@@ -825,6 +825,30 @@
 "lmtp": {
 "title": "Lockheed Martin 2026 annual meeting results (8-K)",
 "url": "https://investors.lockheedmartin.com/node/52821/html"
+},
+"bacm": {
+"title": "Boardroom Alpha: Bank of America 2026 annual meeting",
+"url": "https://www.boardroomalpha.com/meetings/bac-2026-annual-meeting"
+},
+"vzm": {
+"title": "Boardroom Alpha: Verizon 2026 annual meeting",
+"url": "https://www.boardroomalpha.com/meetings/vz-2026-annual-meeting"
+},
+"llym": {
+"title": "Boardroom Alpha: Eli Lilly 2026 annual meeting",
+"url": "https://www.boardroomalpha.com/meetings/lly-2026-annual-meeting"
+},
+"nocm": {
+"title": "Boardroom Alpha: Northrop Grumman 2026 annual meeting",
+"url": "https://www.boardroomalpha.com/meetings/noc-2026-annual-meeting"
+},
+"vm": {
+"title": "Boardroom Alpha: Visa 2026 annual meeting",
+"url": "https://www.boardroomalpha.com/meetings/v-2026-annual-meeting"
+},
+"fdxm": {
+"title": "Boardroom Alpha: FedEx 2026 annual meeting",
+"url": "https://www.boardroomalpha.com/meetings/fdx-2026-annual-meeting"
 }
 },
 "entities": [
@@ -5795,6 +5819,279 @@
 "type": "person"
 },
 {
+"id": "bofa",
+"name": "Bank of America",
+"type": "company"
+},
+{
+"id": "verizon",
+"name": "Verizon",
+"type": "company"
+},
+{
+"id": "lilly",
+"name": "Eli Lilly",
+"type": "company",
+"note": "Only the directors elected in 2026 are listed here; Lilly’s board is elected in staggered classes."
+},
+{
+"id": "northrop",
+"name": "Northrop Grumman",
+"type": "company"
+},
+{
+"id": "visa",
+"name": "Visa",
+"type": "company"
+},
+{
+"id": "fedex",
+"name": "FedEx",
+"type": "company"
+},
+{
+"id": "lillyendow",
+"name": "Lilly Endowment",
+"type": "trust",
+"note": "A private foundation in Indianapolis, set up by the Lilly family in 1937 with gifts of company stock. It is one of the largest foundations in the United States."
+},
+{
+"id": "pnc",
+"name": "PNC Financial Services",
+"type": "financial",
+"note": "A Pittsburgh bank. Large stakes it reports are often held as a trustee for clients."
+},
+{
+"id": "p-sharon-allen",
+"name": "Sharon Allen",
+"type": "person"
+},
+{
+"id": "p-jos-almeida",
+"name": "José Almeida",
+"type": "person"
+},
+{
+"id": "p-pierre-de-weck",
+"name": "Pierre de Weck",
+"type": "person"
+},
+{
+"id": "p-brian-moynihan",
+"name": "Brian Moynihan",
+"type": "person"
+},
+{
+"id": "p-lionel-nowell-iii",
+"name": "Lionel Nowell III",
+"type": "person"
+},
+{
+"id": "p-denise-ramos",
+"name": "Denise Ramos",
+"type": "person"
+},
+{
+"id": "p-clayton-rose",
+"name": "Clayton Rose",
+"type": "person"
+},
+{
+"id": "p-michael-white",
+"name": "Michael White",
+"type": "person"
+},
+{
+"id": "p-thomas-woods",
+"name": "Thomas Woods",
+"type": "person"
+},
+{
+"id": "p-maria-zuber",
+"name": "Maria Zuber",
+"type": "person"
+},
+{
+"id": "p-shellye-archambeau",
+"name": "Shellye Archambeau",
+"type": "person"
+},
+{
+"id": "p-roxanne-austin",
+"name": "Roxanne Austin",
+"type": "person"
+},
+{
+"id": "p-mark-bertolini",
+"name": "Mark Bertolini",
+"type": "person"
+},
+{
+"id": "p-vittorio-colao",
+"name": "Vittorio Colao",
+"type": "person"
+},
+{
+"id": "p-caroline-litchfield",
+"name": "Caroline Litchfield",
+"type": "person"
+},
+{
+"id": "p-jennifer-mann",
+"name": "Jennifer Mann",
+"type": "person"
+},
+{
+"id": "p-laxman-narasimhan",
+"name": "Laxman Narasimhan",
+"type": "person"
+},
+{
+"id": "p-daniel-schulman",
+"name": "Daniel Schulman",
+"type": "person"
+},
+{
+"id": "p-carolyn-bertozzi",
+"name": "Carolyn Bertozzi",
+"type": "person"
+},
+{
+"id": "p-william-kaelin-jr",
+"name": "William Kaelin Jr.",
+"type": "person"
+},
+{
+"id": "p-jon-moeller",
+"name": "Jon Moeller",
+"type": "person"
+},
+{
+"id": "p-david-ricks",
+"name": "David Ricks",
+"type": "person"
+},
+{
+"id": "p-christopher-grady",
+"name": "Christopher Grady",
+"type": "person"
+},
+{
+"id": "p-gary-roughead",
+"name": "Gary Roughead",
+"type": "person"
+},
+{
+"id": "p-thomas-schoewe",
+"name": "Thomas Schoewe",
+"type": "person"
+},
+{
+"id": "p-james-turley",
+"name": "James Turley",
+"type": "person"
+},
+{
+"id": "p-mark-welsh-iii",
+"name": "Mark Welsh III",
+"type": "person"
+},
+{
+"id": "p-mary-winston",
+"name": "Mary Winston",
+"type": "person"
+},
+{
+"id": "p-lloyd-carney",
+"name": "Lloyd Carney",
+"type": "person"
+},
+{
+"id": "p-kermit-crawford",
+"name": "Kermit Crawford",
+"type": "person"
+},
+{
+"id": "p-francisco-javier-fern-ndez-carbajal",
+"name": "Francisco Javier Fernández-Carbajal",
+"type": "person"
+},
+{
+"id": "p-john-lundgren",
+"name": "John Lundgren",
+"type": "person"
+},
+{
+"id": "p-ryan-mcinerney",
+"name": "Ryan McInerney",
+"type": "person"
+},
+{
+"id": "p-denise-morrison",
+"name": "Denise Morrison",
+"type": "person"
+},
+{
+"id": "p-pamela-murphy",
+"name": "Pamela Murphy",
+"type": "person"
+},
+{
+"id": "p-william-ready",
+"name": "William Ready",
+"type": "person"
+},
+{
+"id": "p-linda-rendle",
+"name": "Linda Rendle",
+"type": "person"
+},
+{
+"id": "p-maynard-webb-jr",
+"name": "Maynard Webb Jr.",
+"type": "person"
+},
+{
+"id": "p-mark-edmunds",
+"name": "Mark Edmunds",
+"type": "person"
+},
+{
+"id": "p-marvin-ellison",
+"name": "Marvin Ellison",
+"type": "person"
+},
+{
+"id": "p-susan-griffith",
+"name": "Susan Griffith",
+"type": "person"
+},
+{
+"id": "p-r-brad-martin",
+"name": "R. Brad Martin",
+"type": "person"
+},
+{
+"id": "p-nancy-norton",
+"name": "Nancy Norton",
+"type": "person"
+},
+{
+"id": "p-frederick-perpall",
+"name": "Frederick Perpall",
+"type": "person"
+},
+{
+"id": "p-joshua-cooper-ramo",
+"name": "Joshua Cooper Ramo",
+"type": "person"
+},
+{
+"id": "p-richard-smith",
+"name": "Richard Smith",
+"type": "person"
+},
+{
 "id": "o-mckinsey-company",
 "name": "McKinsey & Company",
 "type": "company",
@@ -5881,12 +6178,6 @@
 {
 "id": "o-danaher",
 "name": "Danaher",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-visa",
-"name": "Visa",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
@@ -5993,12 +6284,6 @@
 "note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
 },
 {
-"id": "o-fedex",
-"name": "FedEx",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
 "id": "o-yahoo",
 "name": "Yahoo!",
 "type": "company",
@@ -6023,14 +6308,8 @@
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
-"id": "o-eli-lilly",
-"name": "Eli Lilly",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-bank-of-america",
-"name": "Bank of America",
+"id": "o-charles-schwab",
+"name": "Charles Schwab",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
@@ -6047,14 +6326,14 @@
 "note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
 },
 {
-"id": "o-northrop-grumman",
-"name": "Northrop Grumman",
+"id": "o-baker-hughes",
+"name": "Baker Hughes",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
-"id": "o-baker-hughes",
-"name": "Baker Hughes",
+"id": "o-lowe-s",
+"name": "Lowe’s",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
@@ -6209,6 +6488,18 @@
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
+"id": "o-chipotle-mexican-grill",
+"name": "Chipotle Mexican Grill",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-starwood-property-trust",
+"name": "Starwood Property Trust",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
 "id": "o-land-o-lakes",
 "name": "Land O’Lakes",
 "type": "company",
@@ -6221,8 +6512,26 @@
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
+"id": "o-c-h-robinson",
+"name": "C.H. Robinson",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-rtx",
+"name": "RTX",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
 "id": "o-bristol-myers-squibb",
 "name": "Bristol-Myers Squibb",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-ge-vernova",
+"name": "GE Vernova",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
@@ -6235,6 +6544,12 @@
 {
 "id": "o-marriott-international",
 "name": "Marriott International",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-applovin",
+"name": "AppLovin",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
@@ -6253,6 +6568,12 @@
 {
 "id": "o-dow",
 "name": "Dow",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-lululemon",
+"name": "Lululemon",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
@@ -6277,6 +6598,30 @@
 {
 "id": "o-bank-of-new-york-mellon",
 "name": "Bank of New York Mellon",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-adobe",
+"name": "Adobe",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-emerson-electric",
+"name": "Emerson Electric",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-abbvie",
+"name": "AbbVie",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-iqvia",
+"name": "IQVIA",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 }
@@ -9590,6 +9935,96 @@
 "basis": "Latest 13F quarter, 2026",
 "src": "tgtm",
 "pct": 6.6
+},
+{
+"from": "vanguard",
+"to": "bofa",
+"kind": "shares",
+"note": "Vanguard Capital Management, one of Vanguard’s two advisers. From its latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "bacm",
+"pct": 6.2
+},
+{
+"from": "vanguard",
+"to": "verizon",
+"kind": "shares",
+"note": "Vanguard Capital Management, one of Vanguard’s two advisers. From its latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "vzm",
+"pct": 6.6
+},
+{
+"from": "statestreet",
+"to": "verizon",
+"kind": "shares",
+"note": "From the holder’s latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "vzm",
+"pct": 5.1
+},
+{
+"from": "lillyendow",
+"to": "lilly",
+"kind": "shares",
+"note": "From the holder’s latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "llym",
+"pct": 9.6
+},
+{
+"from": "vanguard",
+"to": "lilly",
+"kind": "shares",
+"note": "Vanguard Capital Management, one of Vanguard’s two advisers. From its latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "llym",
+"pct": 5.7
+},
+{
+"from": "pnc",
+"to": "lilly",
+"kind": "shares",
+"note": "From the holder’s latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "llym",
+"pct": 5.4
+},
+{
+"from": "statestreet",
+"to": "northrop",
+"kind": "shares",
+"note": "From the holder’s latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "nocm",
+"pct": 9.3
+},
+{
+"from": "vanguard",
+"to": "northrop",
+"kind": "shares",
+"note": "Vanguard Capital Management, one of Vanguard’s two advisers. From its latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "nocm",
+"pct": 6.3
+},
+{
+"from": "vanguard",
+"to": "visa",
+"kind": "shares",
+"note": "Vanguard Capital Management, one of Vanguard’s two advisers. From its latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "vm",
+"pct": 6.2
+},
+{
+"from": "vanguard",
+"to": "fedex",
+"kind": "shares",
+"note": "Vanguard Capital Management, one of Vanguard’s two advisers. From its latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "fdxm",
+"pct": 6.1
 }
 ],
 "roles": [
@@ -10378,7 +10813,7 @@
 "title": "Director",
 "current": true,
 "src": "msft",
-"org": "o-visa"
+"org": "visa"
 },
 {
 "person": "p-teri-list",
@@ -11446,7 +11881,7 @@
 "title": "President and CEO",
 "current": true,
 "src": "pgx",
-"org": "o-fedex"
+"org": "fedex"
 },
 {
 "person": "p-ron-vachris",
@@ -11800,7 +12235,7 @@
 "title": "Former CIO",
 "current": false,
 "src": "mck",
-"org": "o-eli-lilly"
+"org": "lilly"
 },
 {
 "person": "p-deborah-dunsire",
@@ -11924,7 +12359,7 @@
 "title": "Director",
 "current": true,
 "src": "mck",
-"org": "o-bank-of-america"
+"org": "bofa"
 },
 {
 "person": "p-maria-martinez",
@@ -12071,7 +12506,8 @@
 "orgName": "Charles Schwab",
 "title": "Head of Wealth and Advice Solutions",
 "current": true,
-"src": "ci"
+"src": "ci",
+"org": "o-charles-schwab"
 },
 {
 "person": "p-michael-hennigan",
@@ -12226,7 +12662,7 @@
 "title": "Director",
 "current": true,
 "src": "ci",
-"org": "o-northrop-grumman"
+"org": "northrop"
 },
 {
 "person": "p-kimberly-ross",
@@ -12264,7 +12700,8 @@
 "orgName": "Lowe’s",
 "title": "Former director",
 "current": false,
-"src": "ci"
+"src": "ci",
+"org": "o-lowe-s"
 },
 {
 "person": "p-donna-zarcone",
@@ -14682,7 +15119,7 @@
 "title": "Former executive and deputy general counsel",
 "current": false,
 "src": "cvsp",
-"org": "o-eli-lilly"
+"org": "lilly"
 },
 {
 "person": "p-anne-finucane",
@@ -14706,7 +15143,7 @@
 "title": "Former Vice Chairman",
 "current": false,
 "src": "cvsp",
-"org": "o-bank-of-america"
+"org": "bofa"
 },
 {
 "person": "p-john-gallina",
@@ -15207,7 +15644,8 @@
 "orgName": "Chipotle Mexican Grill",
 "title": "Former President and Chief Brand Officer",
 "current": false,
-"src": "hsyp"
+"src": "hsyp",
+"org": "o-chipotle-mexican-grill"
 },
 {
 "person": "p-christopher-brandt",
@@ -15640,7 +16078,8 @@
 "orgName": "Starwood Property Trust",
 "title": "Chairman and CEO",
 "current": true,
-"src": "elp"
+"src": "elp",
+"org": "o-starwood-property-trust"
 },
 {
 "person": "p-scott-aakre",
@@ -15816,7 +16255,8 @@
 "orgName": "C.H. Robinson",
 "title": "Former CFO",
 "current": false,
-"src": "hrlp"
+"src": "hrlp",
+"org": "o-c-h-robinson"
 },
 {
 "person": "p-david-coors",
@@ -16007,7 +16447,8 @@
 "orgName": "RTX",
 "title": "Director",
 "current": true,
-"src": "tapp"
+"src": "tapp",
+"org": "o-rtx"
 },
 {
 "person": "p-chris-cocks",
@@ -16257,7 +16698,8 @@
 "orgName": "GE Vernova",
 "title": "Director",
 "current": true,
-"src": "clp"
+"src": "clp",
+"org": "o-ge-vernova"
 },
 {
 "person": "p-martina-hund-mejean",
@@ -17083,7 +17525,8 @@
 "orgName": "AppLovin",
 "title": "Director",
 "current": true,
-"src": "mcdp"
+"src": "mcdp",
+"org": "o-applovin"
 },
 {
 "person": "p-jennifer-taubert",
@@ -17115,7 +17558,7 @@
 "title": "Director",
 "current": true,
 "src": "mcdp",
-"org": "o-fedex"
+"org": "fedex"
 },
 {
 "person": "p-paul-walsh",
@@ -18186,7 +18629,7 @@
 "title": "Former Chairman and CEO",
 "current": false,
 "src": "gmp",
-"org": "o-visa"
+"org": "visa"
 },
 {
 "person": "p-jonathan-mcneill",
@@ -18201,7 +18644,8 @@
 "orgName": "Lululemon",
 "title": "Director",
 "current": true,
-"src": "gmp"
+"src": "gmp",
+"org": "o-lululemon"
 },
 {
 "person": "p-jami-miscik",
@@ -18867,7 +19311,8 @@
 "orgName": "Adobe",
 "title": "Chair and CEO",
 "current": true,
-"src": "pfep"
+"src": "pfep",
+"org": "o-adobe"
 },
 {
 "person": "p-suzanne-nora-johnson",
@@ -19166,7 +19611,7 @@
 "title": "Director",
 "current": true,
 "src": "catm",
-"org": "o-fedex"
+"org": "fedex"
 },
 {
 "person": "p-susan-schwab",
@@ -19276,7 +19721,7 @@
 "title": "Director",
 "current": true,
 "src": "mam",
-"org": "o-eli-lilly"
+"org": "lilly"
 },
 {
 "person": "p-harit-talwar",
@@ -19395,7 +19840,8 @@
 "orgName": "Verizon",
 "title": "Director",
 "current": true,
-"src": "upsm"
+"src": "upsm",
+"org": "verizon"
 },
 {
 "person": "p-douglas-baker-jr",
@@ -19450,7 +19896,8 @@
 "orgName": "Emerson Electric",
 "title": "Executive",
 "current": true,
-"src": "mrkp"
+"src": "mrkp",
+"org": "o-emerson-electric"
 },
 {
 "person": "p-risa-lavizzo-mourey",
@@ -19546,7 +19993,7 @@
 "title": "Director",
 "current": true,
 "src": "ibmm",
-"org": "o-northrop-grumman"
+"org": "northrop"
 },
 {
 "person": "p-ramon-laguarta",
@@ -19584,7 +20031,8 @@
 "orgName": "AbbVie",
 "title": "Director",
 "current": true,
-"src": "ibmm"
+"src": "ibmm",
+"org": "o-abbvie"
 },
 {
 "person": "p-martha-pollack",
@@ -19646,7 +20094,8 @@
 "orgName": "IQVIA",
 "title": "Chairman and CEO",
 "current": true,
-"src": "hdm"
+"src": "hdm",
+"org": "o-iqvia"
 },
 {
 "person": "p-jeffery-boyd",
@@ -19771,7 +20220,7 @@
 "title": "Director",
 "current": true,
 "src": "tgtm",
-"org": "o-northrop-grumman"
+"org": "northrop"
 },
 {
 "person": "p-douglas-baker-jr",
@@ -19923,7 +20372,7 @@
 "title": "Director",
 "current": true,
 "src": "tgtm",
-"org": "o-bank-of-america"
+"org": "bofa"
 },
 {
 "person": "p-grace-puma",
@@ -20176,6 +20625,694 @@
 "current": true,
 "src": "lmtp",
 "org": "lockheed"
+},
+{
+"person": "p-sharon-allen",
+"orgName": "Bank of America",
+"title": "Director",
+"current": true,
+"src": "bacm",
+"org": "bofa"
+},
+{
+"person": "p-sharon-allen",
+"orgName": "Albertsons",
+"title": "Director",
+"current": true,
+"src": "bacm"
+},
+{
+"person": "p-jos-almeida",
+"orgName": "Bank of America",
+"title": "Director",
+"current": true,
+"src": "bacm",
+"org": "bofa"
+},
+{
+"person": "p-pierre-de-weck",
+"orgName": "Bank of America",
+"title": "Director",
+"current": true,
+"src": "bacm",
+"org": "bofa"
+},
+{
+"person": "p-arnold-donald",
+"orgName": "Bank of America",
+"title": "Director",
+"current": true,
+"src": "bacm",
+"org": "bofa"
+},
+{
+"person": "p-arnold-donald",
+"orgName": "GE Vernova",
+"title": "Director",
+"current": true,
+"src": "bacm",
+"org": "o-ge-vernova"
+},
+{
+"person": "p-brian-moynihan",
+"orgName": "Bank of America",
+"title": "Chairman and CEO",
+"current": true,
+"src": "bacm",
+"org": "bofa"
+},
+{
+"person": "p-lionel-nowell-iii",
+"orgName": "Bank of America",
+"title": "Director",
+"current": true,
+"src": "bacm",
+"org": "bofa"
+},
+{
+"person": "p-lionel-nowell-iii",
+"orgName": "Ecolab",
+"title": "Director",
+"current": true,
+"src": "bacm",
+"org": "o-ecolab"
+},
+{
+"person": "p-lionel-nowell-iii",
+"orgName": "Textron",
+"title": "Director",
+"current": true,
+"src": "bacm"
+},
+{
+"person": "p-denise-ramos",
+"orgName": "Bank of America",
+"title": "Director",
+"current": true,
+"src": "bacm",
+"org": "bofa"
+},
+{
+"person": "p-denise-ramos",
+"orgName": "RTX",
+"title": "Director",
+"current": true,
+"src": "bacm",
+"org": "o-rtx"
+},
+{
+"person": "p-clayton-rose",
+"orgName": "Bank of America",
+"title": "Director",
+"current": true,
+"src": "bacm",
+"org": "bofa"
+},
+{
+"person": "p-michael-white",
+"orgName": "Bank of America",
+"title": "Director",
+"current": true,
+"src": "bacm",
+"org": "bofa"
+},
+{
+"person": "p-thomas-woods",
+"orgName": "Bank of America",
+"title": "Director",
+"current": true,
+"src": "bacm",
+"org": "bofa"
+},
+{
+"person": "p-maria-zuber",
+"orgName": "Bank of America",
+"title": "Director",
+"current": true,
+"src": "bacm",
+"org": "bofa"
+},
+{
+"person": "p-maria-zuber",
+"orgName": "Textron",
+"title": "Director",
+"current": true,
+"src": "bacm"
+},
+{
+"person": "p-shellye-archambeau",
+"orgName": "Verizon",
+"title": "Director",
+"current": true,
+"src": "vzm",
+"org": "verizon"
+},
+{
+"person": "p-shellye-archambeau",
+"orgName": "Roper Technologies",
+"title": "Director",
+"current": true,
+"src": "vzm"
+},
+{
+"person": "p-roxanne-austin",
+"orgName": "Verizon",
+"title": "Director",
+"current": true,
+"src": "vzm",
+"org": "verizon"
+},
+{
+"person": "p-roxanne-austin",
+"orgName": "AbbVie",
+"title": "Director",
+"current": true,
+"src": "vzm",
+"org": "o-abbvie"
+},
+{
+"person": "p-roxanne-austin",
+"orgName": "CrowdStrike",
+"title": "Director",
+"current": true,
+"src": "vzm"
+},
+{
+"person": "p-mark-bertolini",
+"orgName": "Verizon",
+"title": "Director",
+"current": true,
+"src": "vzm",
+"org": "verizon"
+},
+{
+"person": "p-mark-bertolini",
+"orgName": "Oscar Health",
+"title": "CEO",
+"current": true,
+"src": "vzm"
+},
+{
+"person": "p-mark-bertolini",
+"orgName": "CVS Health",
+"title": "Former Chairman and CEO of Aetna",
+"current": false,
+"src": "vzm",
+"org": "cvs"
+},
+{
+"person": "p-vittorio-colao",
+"orgName": "Verizon",
+"title": "Director",
+"current": true,
+"src": "vzm",
+"org": "verizon"
+},
+{
+"person": "p-caroline-litchfield",
+"orgName": "Verizon",
+"title": "Director",
+"current": true,
+"src": "vzm",
+"org": "verizon"
+},
+{
+"person": "p-jennifer-mann",
+"orgName": "Verizon",
+"title": "Director",
+"current": true,
+"src": "vzm",
+"org": "verizon"
+},
+{
+"person": "p-jennifer-mann",
+"orgName": "Coca-Cola FEMSA",
+"title": "Director",
+"current": true,
+"src": "vzm"
+},
+{
+"person": "p-laxman-narasimhan",
+"orgName": "Verizon",
+"title": "Director",
+"current": true,
+"src": "vzm",
+"org": "verizon"
+},
+{
+"person": "p-laxman-narasimhan",
+"orgName": "Starbucks",
+"title": "Former CEO",
+"current": false,
+"src": "vzm",
+"org": "starbucks"
+},
+{
+"person": "p-daniel-schulman",
+"orgName": "Verizon",
+"title": "CEO",
+"current": true,
+"src": "vzm",
+"org": "verizon"
+},
+{
+"person": "p-daniel-schulman",
+"orgName": "Lazard",
+"title": "Director",
+"current": true,
+"src": "vzm"
+},
+{
+"person": "p-carolyn-bertozzi",
+"orgName": "Eli Lilly",
+"title": "Director",
+"current": true,
+"src": "llym",
+"org": "lilly"
+},
+{
+"person": "p-william-kaelin-jr",
+"orgName": "Eli Lilly",
+"title": "Director",
+"current": true,
+"src": "llym",
+"org": "lilly"
+},
+{
+"person": "p-william-kaelin-jr",
+"orgName": "IQVIA",
+"title": "Director",
+"current": true,
+"src": "llym",
+"org": "o-iqvia"
+},
+{
+"person": "p-jon-moeller",
+"orgName": "Eli Lilly",
+"title": "Director",
+"current": true,
+"src": "llym",
+"org": "lilly"
+},
+{
+"person": "p-jon-moeller",
+"orgName": "Procter & Gamble",
+"title": "Former Chairman and CEO",
+"current": false,
+"src": "llym",
+"org": "pg"
+},
+{
+"person": "p-david-ricks",
+"orgName": "Eli Lilly",
+"title": "Chair and CEO",
+"current": true,
+"src": "llym",
+"org": "lilly"
+},
+{
+"person": "p-david-ricks",
+"orgName": "Adobe",
+"title": "Director",
+"current": true,
+"src": "llym",
+"org": "o-adobe"
+},
+{
+"person": "p-kathy-warden",
+"orgName": "Northrop Grumman",
+"title": "Chair, CEO and President",
+"current": true,
+"src": "nocm",
+"org": "northrop"
+},
+{
+"person": "p-marianne-brown",
+"orgName": "Northrop Grumman",
+"title": "Director",
+"current": true,
+"src": "nocm",
+"org": "northrop"
+},
+{
+"person": "p-marianne-brown",
+"orgName": "Charles Schwab",
+"title": "Director",
+"current": true,
+"src": "nocm",
+"org": "o-charles-schwab"
+},
+{
+"person": "p-christopher-grady",
+"orgName": "Northrop Grumman",
+"title": "Director",
+"current": true,
+"src": "nocm",
+"org": "northrop"
+},
+{
+"person": "p-gary-roughead",
+"orgName": "Northrop Grumman",
+"title": "Director",
+"current": true,
+"src": "nocm",
+"org": "northrop"
+},
+{
+"person": "p-thomas-schoewe",
+"orgName": "Northrop Grumman",
+"title": "Director",
+"current": true,
+"src": "nocm",
+"org": "northrop"
+},
+{
+"person": "p-thomas-schoewe",
+"orgName": "Walmart",
+"title": "Former CFO",
+"current": false,
+"src": "nocm",
+"org": "walmart"
+},
+{
+"person": "p-james-turley",
+"orgName": "Northrop Grumman",
+"title": "Director",
+"current": true,
+"src": "nocm",
+"org": "northrop"
+},
+{
+"person": "p-james-turley",
+"orgName": "Citigroup",
+"title": "Director",
+"current": true,
+"src": "nocm",
+"org": "o-citigroup"
+},
+{
+"person": "p-james-turley",
+"orgName": "Emerson Electric",
+"title": "Director",
+"current": true,
+"src": "nocm",
+"org": "o-emerson-electric"
+},
+{
+"person": "p-mark-welsh-iii",
+"orgName": "Northrop Grumman",
+"title": "Director",
+"current": true,
+"src": "nocm",
+"org": "northrop"
+},
+{
+"person": "p-mary-winston",
+"orgName": "Northrop Grumman",
+"title": "Director",
+"current": true,
+"src": "nocm",
+"org": "northrop"
+},
+{
+"person": "p-mary-winston",
+"orgName": "Chipotle Mexican Grill",
+"title": "Director",
+"current": true,
+"src": "nocm",
+"org": "o-chipotle-mexican-grill"
+},
+{
+"person": "p-lloyd-carney",
+"orgName": "Visa",
+"title": "Director",
+"current": true,
+"src": "vm",
+"org": "visa"
+},
+{
+"person": "p-lloyd-carney",
+"orgName": "Vertex Pharmaceuticals",
+"title": "Director",
+"current": true,
+"src": "vm"
+},
+{
+"person": "p-kermit-crawford",
+"orgName": "Visa",
+"title": "Director",
+"current": true,
+"src": "vm",
+"org": "visa"
+},
+{
+"person": "p-kermit-crawford",
+"orgName": "Allstate",
+"title": "Director",
+"current": true,
+"src": "vm",
+"org": "o-allstate"
+},
+{
+"person": "p-kermit-crawford",
+"orgName": "C.H. Robinson",
+"title": "Director",
+"current": true,
+"src": "vm",
+"org": "o-c-h-robinson"
+},
+{
+"person": "p-francisco-javier-fern-ndez-carbajal",
+"orgName": "Visa",
+"title": "Director",
+"current": true,
+"src": "vm",
+"org": "visa"
+},
+{
+"person": "p-francisco-javier-fern-ndez-carbajal",
+"orgName": "Cemex",
+"title": "Director",
+"current": true,
+"src": "vm"
+},
+{
+"person": "p-francisco-javier-fern-ndez-carbajal",
+"orgName": "FEMSA",
+"title": "Director",
+"current": true,
+"src": "vm"
+},
+{
+"person": "p-teri-list",
+"orgName": "Lululemon",
+"title": "Director",
+"current": true,
+"src": "vm",
+"org": "o-lululemon"
+},
+{
+"person": "p-john-lundgren",
+"orgName": "Visa",
+"title": "Director",
+"current": true,
+"src": "vm",
+"org": "visa"
+},
+{
+"person": "p-ryan-mcinerney",
+"orgName": "Visa",
+"title": "CEO",
+"current": true,
+"src": "vm",
+"org": "visa"
+},
+{
+"person": "p-denise-morrison",
+"orgName": "Visa",
+"title": "Director",
+"current": true,
+"src": "vm",
+"org": "visa"
+},
+{
+"person": "p-denise-morrison",
+"orgName": "Quest Diagnostics",
+"title": "Director",
+"current": true,
+"src": "vm"
+},
+{
+"person": "p-denise-morrison",
+"orgName": "The Campbell’s Company",
+"title": "Former President and CEO",
+"current": false,
+"src": "vm",
+"org": "campbells"
+},
+{
+"person": "p-pamela-murphy",
+"orgName": "Visa",
+"title": "Director",
+"current": true,
+"src": "vm",
+"org": "visa"
+},
+{
+"person": "p-pamela-murphy",
+"orgName": "Rockwell Automation",
+"title": "Director",
+"current": true,
+"src": "vm"
+},
+{
+"person": "p-william-ready",
+"orgName": "Visa",
+"title": "Director",
+"current": true,
+"src": "vm",
+"org": "visa"
+},
+{
+"person": "p-william-ready",
+"orgName": "Pinterest",
+"title": "CEO",
+"current": true,
+"src": "vm"
+},
+{
+"person": "p-william-ready",
+"orgName": "Williams-Sonoma",
+"title": "Director",
+"current": true,
+"src": "vm",
+"org": "o-williams-sonoma"
+},
+{
+"person": "p-linda-rendle",
+"orgName": "Visa",
+"title": "Director",
+"current": true,
+"src": "vm",
+"org": "visa"
+},
+{
+"person": "p-linda-rendle",
+"orgName": "Clorox",
+"title": "CEO",
+"current": true,
+"src": "vm",
+"org": "o-clorox"
+},
+{
+"person": "p-maynard-webb-jr",
+"orgName": "Visa",
+"title": "Director",
+"current": true,
+"src": "vm",
+"org": "visa"
+},
+{
+"person": "p-maynard-webb-jr",
+"orgName": "AppLovin",
+"title": "Director",
+"current": true,
+"src": "vm",
+"org": "o-applovin"
+},
+{
+"person": "p-mark-edmunds",
+"orgName": "FedEx",
+"title": "Director",
+"current": true,
+"src": "fdxm",
+"org": "fedex"
+},
+{
+"person": "p-marvin-ellison",
+"orgName": "FedEx",
+"title": "Director",
+"current": true,
+"src": "fdxm",
+"org": "fedex"
+},
+{
+"person": "p-marvin-ellison",
+"orgName": "Lowe’s",
+"title": "Chairman and CEO",
+"current": true,
+"src": "fdxm",
+"org": "o-lowe-s"
+},
+{
+"person": "p-susan-griffith",
+"orgName": "FedEx",
+"title": "Director",
+"current": true,
+"src": "fdxm",
+"org": "fedex"
+},
+{
+"person": "p-susan-griffith",
+"orgName": "Progressive",
+"title": "Director",
+"current": true,
+"src": "fdxm"
+},
+{
+"person": "p-r-brad-martin",
+"orgName": "FedEx",
+"title": "Executive Chairman",
+"current": true,
+"src": "fdxm",
+"org": "fedex"
+},
+{
+"person": "p-nancy-norton",
+"orgName": "FedEx",
+"title": "Director",
+"current": true,
+"src": "fdxm",
+"org": "fedex"
+},
+{
+"person": "p-nancy-norton",
+"orgName": "Leidos",
+"title": "Director",
+"current": true,
+"src": "fdxm"
+},
+{
+"person": "p-frederick-perpall",
+"orgName": "FedEx",
+"title": "Director",
+"current": true,
+"src": "fdxm",
+"org": "fedex"
+},
+{
+"person": "p-frederick-perpall",
+"orgName": "Starwood Property Trust",
+"title": "Director",
+"current": true,
+"src": "fdxm",
+"org": "o-starwood-property-trust"
+},
+{
+"person": "p-joshua-cooper-ramo",
+"orgName": "FedEx",
+"title": "Director",
+"current": true,
+"src": "fdxm",
+"org": "fedex"
+},
+{
+"person": "p-richard-smith",
+"orgName": "FedEx",
+"title": "Director",
+"current": true,
+"src": "fdxm",
+"org": "fedex"
 }
 ]
 }
