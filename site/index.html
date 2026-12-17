@@ -350,7 +350,7 @@ function verdict(id){const n=E[id],os=owners(id),cs=os.filter(ctl);
     else s+=`, and ultimately by ${list(u.map(the))}.`;
     cs.forEach(l=>{if(l.econ!=null)s+=` <span class="tie">${the(l.from).replace(/^the /,'The ')} ${E[l.from].type==='family'?'hold':'holds'} ${esc(l.pct)}% of the votes but only ${esc(l.econ)}% of the company, because ${E[l.from].type==='family'?'their':'his'} shares carry extra votes.</span>`;else if(l.unit&&l.kind==='votes')s+=` ${the(l.from).replace(/^the /,'The ')} ${E[l.from].type==='family'?'hold':'holds'} ${esc(l.pct)}% ${esc(l.unit)}.`});return s}
   const top=os.find(l=>l.pct!=null);
-  if(top)return `No single owner controls ${esc(n.name)}. Its largest holder is ${ln(top.from)}, with ${esc(top.pct)}% of its ${top.kind==='votes'?'votes':'shares'}.`;
+  if(top)return `No single owner controls ${esc(n.name)}. Its largest holder is ${the(top.from)}, with ${esc(top.pct)}% of its ${top.kind==='votes'?'votes':'shares'}.`;
   const h=OUT[id]||[];
   if(h.length&&n.type!=='company')return `${(n.type==='family'||n.type==='trust')&&!/^the /i.test(n.name)?'The ':''}${esc(n.name)} sits at the top of its chain here. It holds stakes in ${h.length} ${h.length===1?'company':'companies and brands'} on this site${h.filter(ctl).length?` and controls ${h.filter(ctl).length}`:''}.`;
   const pl=plinks(id),ps=new Set((RO[id]||[]).map(r=>r.person));

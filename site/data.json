@@ -777,6 +777,26 @@
 "pfep": {
 "title": "Pfizer 2026 proxy statement (Boardroom Alpha copy)",
 "url": "https://www.boardroomalpha.com/sec/pfe-def-14a-2026-03-12-0000078003-26-000033"
+},
+"bam": {
+"title": "Boardroom Alpha: Boeing 2026 annual meeting",
+"url": "https://www.boardroomalpha.com/meetings/ba-2026-annual-meeting"
+},
+"catm": {
+"title": "Boardroom Alpha: Caterpillar 2026 annual meeting",
+"url": "https://www.boardroomalpha.com/meetings/cat-2026-annual-meeting"
+},
+"mam": {
+"title": "Boardroom Alpha: Mastercard 2026 annual meeting",
+"url": "https://www.boardroomalpha.com/meetings/ma-2026-annual-meeting"
+},
+"upsm": {
+"title": "Boardroom Alpha: UPS 2026 annual meeting",
+"url": "https://www.boardroomalpha.com/meetings/ups-2026-annual-meeting"
+},
+"mrkp": {
+"title": "Merck 2026 proxy statement",
+"url": "https://www.merck.com/wp-content/uploads/sites/124/2026/04/2026-Merck-Proxy-Statement.pdf"
 }
 },
 "entities": [
@@ -5196,6 +5216,273 @@
 "type": "person"
 },
 {
+"id": "boeing",
+"name": "Boeing",
+"type": "company"
+},
+{
+"id": "caterpillar",
+"name": "Caterpillar",
+"type": "company"
+},
+{
+"id": "mastercard",
+"name": "Mastercard",
+"type": "company"
+},
+{
+"id": "ups",
+"name": "UPS",
+"type": "company"
+},
+{
+"id": "merck",
+"name": "Merck",
+"type": "company",
+"note": "Its largest shareholders haven’t been added yet."
+},
+{
+"id": "mastercardfdn",
+"name": "Mastercard Foundation",
+"type": "trust",
+"note": "A Canadian foundation, independent of the company, created when Mastercard went public in 2006 and given a large block of its shares."
+},
+{
+"id": "p-robert-bradway",
+"name": "Robert Bradway",
+"type": "person"
+},
+{
+"id": "p-david-gitlin",
+"name": "David Gitlin",
+"type": "person"
+},
+{
+"id": "p-stayce-harris",
+"name": "Stayce Harris",
+"type": "person"
+},
+{
+"id": "p-akhil-johri",
+"name": "Akhil Johri",
+"type": "person"
+},
+{
+"id": "p-david-joyce",
+"name": "David Joyce",
+"type": "person"
+},
+{
+"id": "p-steven-mollenkopf",
+"name": "Steven Mollenkopf",
+"type": "person"
+},
+{
+"id": "p-kelly-ortberg",
+"name": "Kelly Ortberg",
+"type": "person"
+},
+{
+"id": "p-john-richardson",
+"name": "John Richardson",
+"type": "person"
+},
+{
+"id": "p-bradley-tilden",
+"name": "Bradley Tilden",
+"type": "person"
+},
+{
+"id": "p-joseph-creed",
+"name": "Joseph Creed",
+"type": "person"
+},
+{
+"id": "p-james-fish-jr",
+"name": "James Fish Jr.",
+"type": "person"
+},
+{
+"id": "p-gerald-johnson",
+"name": "Gerald Johnson",
+"type": "person"
+},
+{
+"id": "p-nazzic-keene",
+"name": "Nazzic Keene",
+"type": "person"
+},
+{
+"id": "p-david-maclennan",
+"name": "David MacLennan",
+"type": "person"
+},
+{
+"id": "p-judith-marks",
+"name": "Judith Marks",
+"type": "person"
+},
+{
+"id": "p-susan-schwab",
+"name": "Susan Schwab",
+"type": "person"
+},
+{
+"id": "p-merit-janow",
+"name": "Merit Janow",
+"type": "person"
+},
+{
+"id": "p-candido-bracher",
+"name": "Candido Bracher",
+"type": "person"
+},
+{
+"id": "p-julius-genachowski",
+"name": "Julius Genachowski",
+"type": "person"
+},
+{
+"id": "p-choon-phong-goh",
+"name": "Choon Phong Goh",
+"type": "person"
+},
+{
+"id": "p-oki-matsumoto",
+"name": "Oki Matsumoto",
+"type": "person"
+},
+{
+"id": "p-michael-miebach",
+"name": "Michael Miebach",
+"type": "person"
+},
+{
+"id": "p-youngme-moon",
+"name": "Youngme Moon",
+"type": "person"
+},
+{
+"id": "p-gabrielle-sulzberger",
+"name": "Gabrielle Sulzberger",
+"type": "person"
+},
+{
+"id": "p-harit-talwar",
+"name": "Harit Talwar",
+"type": "person"
+},
+{
+"id": "p-lance-uggla",
+"name": "Lance Uggla",
+"type": "person"
+},
+{
+"id": "p-rodney-adkins",
+"name": "Rodney Adkins",
+"type": "person"
+},
+{
+"id": "p-eva-boratto",
+"name": "Eva Boratto",
+"type": "person"
+},
+{
+"id": "p-kevin-clark",
+"name": "Kevin Clark",
+"type": "person"
+},
+{
+"id": "p-angela-hwang",
+"name": "Angela Hwang",
+"type": "person"
+},
+{
+"id": "p-william-johnson",
+"name": "William Johnson",
+"type": "person"
+},
+{
+"id": "p-franck-moison",
+"name": "Franck Moison",
+"type": "person"
+},
+{
+"id": "p-christiana-smith-shi",
+"name": "Christiana Smith Shi",
+"type": "person"
+},
+{
+"id": "p-russell-stokes",
+"name": "Russell Stokes",
+"type": "person"
+},
+{
+"id": "p-kevin-warsh",
+"name": "Kevin Warsh",
+"type": "person"
+},
+{
+"id": "p-carol-tom",
+"name": "Carol Tomé",
+"type": "person"
+},
+{
+"id": "p-douglas-baker-jr",
+"name": "Douglas Baker Jr.",
+"type": "person"
+},
+{
+"id": "p-mary-ellen-coe",
+"name": "Mary Ellen Coe",
+"type": "person"
+},
+{
+"id": "p-pamela-craig",
+"name": "Pamela Craig",
+"type": "person"
+},
+{
+"id": "p-robert-davis",
+"name": "Robert Davis",
+"type": "person"
+},
+{
+"id": "p-surendralal-karsanbhai",
+"name": "Surendralal Karsanbhai",
+"type": "person"
+},
+{
+"id": "p-risa-lavizzo-mourey",
+"name": "Risa Lavizzo-Mourey",
+"type": "person"
+},
+{
+"id": "p-stephen-mayo",
+"name": "Stephen Mayo",
+"type": "person"
+},
+{
+"id": "p-paul-rothman",
+"name": "Paul Rothman",
+"type": "person"
+},
+{
+"id": "p-christine-seidman",
+"name": "Christine Seidman",
+"type": "person"
+},
+{
+"id": "p-inge-thulin",
+"name": "Inge Thulin",
+"type": "person"
+},
+{
+"id": "p-kathy-warden",
+"name": "Kathy Warden",
+"type": "person"
+},
+{
 "id": "o-mckinsey-company",
 "name": "McKinsey & Company",
 "type": "company",
@@ -5328,6 +5615,12 @@
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
+"id": "o-aptiv",
+"name": "Aptiv",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
 "id": "o-metlife",
 "name": "MetLife",
 "type": "company",
@@ -5342,12 +5635,6 @@
 {
 "id": "o-banco-santander",
 "name": "Banco Santander",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-boeing",
-"name": "Boeing",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
@@ -5406,26 +5693,20 @@
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
-"id": "o-mastercard",
-"name": "Mastercard",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
 "id": "o-eli-lilly",
 "name": "Eli Lilly",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
-"id": "o-merck",
-"name": "Merck",
+"id": "o-bank-of-america",
+"name": "Bank of America",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
-"id": "o-bank-of-america",
-"name": "Bank of America",
+"id": "o-waste-management",
+"name": "Waste Management",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
@@ -5450,6 +5731,12 @@
 {
 "id": "o-brown-forman",
 "name": "Brown-Forman",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-carrier-global",
+"name": "Carrier Global",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
@@ -5586,6 +5873,12 @@
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
+"id": "o-w-w-grainger",
+"name": "W.W. Grainger",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
 "id": "o-bristol-myers-squibb",
 "name": "Bristol-Myers Squibb",
 "type": "company",
@@ -5594,6 +5887,12 @@
 {
 "id": "o-kenvue",
 "name": "Kenvue",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-marriott-international",
+"name": "Marriott International",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
@@ -5616,12 +5915,6 @@
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
-"id": "o-ups",
-"name": "UPS",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
 "id": "o-dow",
 "name": "Dow",
 "type": "company",
@@ -5634,14 +5927,14 @@
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
-"id": "o-caterpillar",
-"name": "Caterpillar",
+"id": "o-allstate",
+"name": "Allstate",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
-"id": "o-allstate",
-"name": "Allstate",
+"id": "o-ecolab",
+"name": "Ecolab",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 }
@@ -8838,6 +9131,60 @@
 "basis": "Latest 13F quarter, 2026",
 "src": "wfcm",
 "pct": 6.6
+},
+{
+"from": "vanguard",
+"to": "boeing",
+"kind": "shares",
+"note": "Vanguard Capital Management, one of Vanguard’s two advisers. From its latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "bam",
+"pct": 6.5
+},
+{
+"from": "statestreet",
+"to": "caterpillar",
+"kind": "shares",
+"note": "From the holder’s latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "catm",
+"pct": 7.5
+},
+{
+"from": "vanguard",
+"to": "caterpillar",
+"kind": "shares",
+"note": "Vanguard Capital Management, one of Vanguard’s two advisers. From its latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "catm",
+"pct": 6.6
+},
+{
+"from": "mastercardfdn",
+"to": "mastercard",
+"kind": "shares",
+"note": "Through Mastercard Foundation Asset Management. From the holder’s latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "mam",
+"pct": 6.6
+},
+{
+"from": "vanguard",
+"to": "mastercard",
+"kind": "shares",
+"note": "Vanguard Capital Management, one of Vanguard’s two advisers. From its latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "mam",
+"pct": 6.0
+},
+{
+"from": "vanguard",
+"to": "ups",
+"kind": "shares",
+"note": "Vanguard Capital Management, one of Vanguard’s two advisers. From its latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "upsm",
+"pct": 5.8
 }
 ],
 "roles": [
@@ -10008,7 +10355,8 @@
 "orgName": "Aptiv",
 "title": "Director",
 "current": true,
-"src": "xom"
+"src": "xom",
+"org": "o-aptiv"
 },
 {
 "person": "p-joseph-hooley",
@@ -10399,7 +10747,7 @@
 "title": "Former President, Boeing International",
 "current": false,
 "src": "pgx",
-"org": "o-boeing"
+"org": "boeing"
 },
 {
 "person": "p-craig-arnold",
@@ -10984,7 +11332,7 @@
 "title": "Director",
 "current": true,
 "src": "mck",
-"org": "o-boeing"
+"org": "boeing"
 },
 {
 "person": "p-lynne-doughtie",
@@ -11036,7 +11384,7 @@
 "title": "Former President, Global Technology and Operations",
 "current": false,
 "src": "mck",
-"org": "o-mastercard"
+"org": "mastercard"
 },
 {
 "person": "p-roy-dunbar",
@@ -11090,7 +11438,7 @@
 "title": "Former EVP and Chief Patient Officer",
 "current": false,
 "src": "mck",
-"org": "o-merck"
+"org": "merck"
 },
 {
 "person": "p-julie-gerberding",
@@ -11382,7 +11730,8 @@
 "orgName": "Waste Management",
 "title": "Non-executive chair",
 "current": true,
-"src": "ci"
+"src": "ci",
+"org": "o-waste-management"
 },
 {
 "person": "p-mark-mcclellan",
@@ -11843,7 +12192,8 @@
 "orgName": "Carrier Global",
 "title": "Director",
 "current": true,
-"src": "mdlzx"
+"src": "mdlzx",
+"org": "o-carrier-global"
 },
 {
 "person": "p-michael-todman",
@@ -15031,7 +15381,8 @@
 "orgName": "W.W. Grainger",
 "title": "Director",
 "current": true,
-"src": "hrlp"
+"src": "hrlp",
+"org": "o-w-w-grainger"
 },
 {
 "person": "p-steven-white",
@@ -15503,7 +15854,7 @@
 "title": "Former CFO",
 "current": false,
 "src": "clp",
-"org": "o-mastercard"
+"org": "mastercard"
 },
 {
 "person": "p-kimberly-nelson",
@@ -15752,7 +16103,7 @@
 "title": "President, Human Health International",
 "current": true,
 "src": "kmbp",
-"org": "o-merck"
+"org": "merck"
 },
 {
 "person": "p-dunia-shive",
@@ -16236,7 +16587,8 @@
 "orgName": "Marriott International",
 "title": "President and CEO",
 "current": true,
-"src": "mcdp"
+"src": "mcdp",
+"org": "o-marriott-international"
 },
 {
 "person": "p-kareem-daniel",
@@ -17148,7 +17500,7 @@
 "title": "CFO",
 "current": true,
 "src": "crmp",
-"org": "o-mastercard"
+"org": "mastercard"
 },
 {
 "person": "p-mason-morfit",
@@ -17304,7 +17656,7 @@
 "title": "Director",
 "current": true,
 "src": "jnjp",
-"org": "o-ups"
+"org": "ups"
 },
 {
 "person": "p-john-morikis",
@@ -17492,7 +17844,7 @@
 "title": "Director",
 "current": true,
 "src": "gmp",
-"org": "o-merck"
+"org": "merck"
 },
 {
 "person": "p-mark-tatum",
@@ -17595,7 +17947,7 @@
 "title": "Director",
 "current": true,
 "src": "cvxm",
-"org": "o-caterpillar"
+"org": "caterpillar"
 },
 {
 "person": "p-debra-reed-klages",
@@ -17619,7 +17971,7 @@
 "title": "Former CEO",
 "current": false,
 "src": "cvxm",
-"org": "o-caterpillar"
+"org": "caterpillar"
 },
 {
 "person": "p-cynthia-warner",
@@ -17666,7 +18018,7 @@
 "title": "Director",
 "current": true,
 "src": "msp",
-"org": "o-merck"
+"org": "merck"
 },
 {
 "person": "p-lynn-good",
@@ -17682,7 +18034,7 @@
 "title": "Director",
 "current": true,
 "src": "msp",
-"org": "o-boeing"
+"org": "boeing"
 },
 {
 "person": "p-lynn-good",
@@ -17832,7 +18184,7 @@
 "title": "Director",
 "current": true,
 "src": "msp",
-"org": "o-caterpillar"
+"org": "caterpillar"
 },
 {
 "person": "p-rayford-wilkins-jr",
@@ -17888,7 +18240,7 @@
 "title": "Director",
 "current": true,
 "src": "wfcp",
-"org": "o-mastercard"
+"org": "mastercard"
 },
 {
 "person": "p-richard-davis",
@@ -17935,7 +18287,7 @@
 "title": "Director",
 "current": true,
 "src": "wfcp",
-"org": "o-ups"
+"org": "ups"
 },
 {
 "person": "p-cecelia-morken",
@@ -17998,7 +18350,8 @@
 "orgName": "Ecolab",
 "title": "Director",
 "current": true,
-"src": "wfcp"
+"src": "wfcp",
+"org": "o-ecolab"
 },
 {
 "person": "p-suzanne-vautrinot",
@@ -18037,7 +18390,7 @@
 "title": "Director",
 "current": true,
 "src": "pfep",
-"org": "o-boeing"
+"org": "boeing"
 },
 {
 "person": "p-mortimer-buckley",
@@ -18157,6 +18510,581 @@
 "current": false,
 "src": "pfep",
 "org": "statestreet"
+},
+{
+"person": "p-robert-bradway",
+"orgName": "Boeing",
+"title": "Director",
+"current": true,
+"src": "bam",
+"org": "boeing"
+},
+{
+"person": "p-robert-bradway",
+"orgName": "Amgen",
+"title": "Chairman and CEO",
+"current": true,
+"src": "bam",
+"org": "o-amgen"
+},
+{
+"person": "p-david-gitlin",
+"orgName": "Boeing",
+"title": "Director",
+"current": true,
+"src": "bam",
+"org": "boeing"
+},
+{
+"person": "p-david-gitlin",
+"orgName": "Carrier Global",
+"title": "Chairman and CEO",
+"current": true,
+"src": "bam",
+"org": "o-carrier-global"
+},
+{
+"person": "p-stayce-harris",
+"orgName": "Boeing",
+"title": "Director",
+"current": true,
+"src": "bam",
+"org": "boeing"
+},
+{
+"person": "p-akhil-johri",
+"orgName": "Boeing",
+"title": "Director",
+"current": true,
+"src": "bam",
+"org": "boeing"
+},
+{
+"person": "p-akhil-johri",
+"orgName": "Cardinal Health",
+"title": "Director",
+"current": true,
+"src": "bam"
+},
+{
+"person": "p-david-joyce",
+"orgName": "Boeing",
+"title": "Director",
+"current": true,
+"src": "bam",
+"org": "boeing"
+},
+{
+"person": "p-steven-mollenkopf",
+"orgName": "Boeing",
+"title": "Director",
+"current": true,
+"src": "bam",
+"org": "boeing"
+},
+{
+"person": "p-steven-mollenkopf",
+"orgName": "Dell Technologies",
+"title": "Director",
+"current": true,
+"src": "bam",
+"org": "dell"
+},
+{
+"person": "p-kelly-ortberg",
+"orgName": "Boeing",
+"title": "President and CEO",
+"current": true,
+"src": "bam",
+"org": "boeing"
+},
+{
+"person": "p-kelly-ortberg",
+"orgName": "Aptiv",
+"title": "Director",
+"current": true,
+"src": "bam",
+"org": "o-aptiv"
+},
+{
+"person": "p-john-richardson",
+"orgName": "Boeing",
+"title": "Director",
+"current": true,
+"src": "bam",
+"org": "boeing"
+},
+{
+"person": "p-john-richardson",
+"orgName": "Constellation Energy",
+"title": "Director",
+"current": true,
+"src": "bam"
+},
+{
+"person": "p-bradley-tilden",
+"orgName": "Boeing",
+"title": "Director",
+"current": true,
+"src": "bam",
+"org": "boeing"
+},
+{
+"person": "p-bradley-tilden",
+"orgName": "Matson",
+"title": "Director",
+"current": true,
+"src": "bam"
+},
+{
+"person": "p-joseph-creed",
+"orgName": "Caterpillar",
+"title": "CEO",
+"current": true,
+"src": "catm",
+"org": "caterpillar"
+},
+{
+"person": "p-joseph-creed",
+"orgName": "Walmart",
+"title": "Director",
+"current": true,
+"src": "catm",
+"org": "walmart"
+},
+{
+"person": "p-james-fish-jr",
+"orgName": "Caterpillar",
+"title": "Director",
+"current": true,
+"src": "catm",
+"org": "caterpillar"
+},
+{
+"person": "p-james-fish-jr",
+"orgName": "Waste Management",
+"title": "Director",
+"current": true,
+"src": "catm",
+"org": "o-waste-management"
+},
+{
+"person": "p-lynn-good",
+"orgName": "Caterpillar",
+"title": "Director",
+"current": true,
+"src": "catm",
+"org": "caterpillar"
+},
+{
+"person": "p-gerald-johnson",
+"orgName": "Caterpillar",
+"title": "Director",
+"current": true,
+"src": "catm",
+"org": "caterpillar"
+},
+{
+"person": "p-gerald-johnson",
+"orgName": "Eaton",
+"title": "Director",
+"current": true,
+"src": "catm",
+"org": "o-eaton"
+},
+{
+"person": "p-nazzic-keene",
+"orgName": "Caterpillar",
+"title": "Director",
+"current": true,
+"src": "catm",
+"org": "caterpillar"
+},
+{
+"person": "p-nazzic-keene",
+"orgName": "ADP",
+"title": "Director",
+"current": true,
+"src": "catm"
+},
+{
+"person": "p-david-maclennan",
+"orgName": "Caterpillar",
+"title": "Director",
+"current": true,
+"src": "catm",
+"org": "caterpillar"
+},
+{
+"person": "p-david-maclennan",
+"orgName": "Ecolab",
+"title": "Director",
+"current": true,
+"src": "catm",
+"org": "o-ecolab"
+},
+{
+"person": "p-judith-marks",
+"orgName": "Caterpillar",
+"title": "Director",
+"current": true,
+"src": "catm",
+"org": "caterpillar"
+},
+{
+"person": "p-judith-marks",
+"orgName": "Otis Worldwide",
+"title": "Chair, President and CEO",
+"current": true,
+"src": "catm"
+},
+{
+"person": "p-susan-schwab",
+"orgName": "Caterpillar",
+"title": "Director",
+"current": true,
+"src": "catm",
+"org": "caterpillar"
+},
+{
+"person": "p-susan-schwab",
+"orgName": "FedEx",
+"title": "Director",
+"current": true,
+"src": "catm",
+"org": "o-fedex"
+},
+{
+"person": "p-susan-schwab",
+"orgName": "Marriott International",
+"title": "Director",
+"current": true,
+"src": "catm",
+"org": "o-marriott-international"
+},
+{
+"person": "p-merit-janow",
+"orgName": "Mastercard",
+"title": "Chair",
+"current": true,
+"src": "mam",
+"org": "mastercard"
+},
+{
+"person": "p-merit-janow",
+"orgName": "Aptiv",
+"title": "Director",
+"current": true,
+"src": "mam",
+"org": "o-aptiv"
+},
+{
+"person": "p-candido-bracher",
+"orgName": "Mastercard",
+"title": "Director",
+"current": true,
+"src": "mam",
+"org": "mastercard"
+},
+{
+"person": "p-candido-bracher",
+"orgName": "Itaú Unibanco",
+"title": "Director",
+"current": true,
+"src": "mam"
+},
+{
+"person": "p-julius-genachowski",
+"orgName": "Mastercard",
+"title": "Director",
+"current": true,
+"src": "mam",
+"org": "mastercard"
+},
+{
+"person": "p-julius-genachowski",
+"orgName": "Mattel",
+"title": "Director",
+"current": true,
+"src": "mam"
+},
+{
+"person": "p-choon-phong-goh",
+"orgName": "Mastercard",
+"title": "Director",
+"current": true,
+"src": "mam",
+"org": "mastercard"
+},
+{
+"person": "p-oki-matsumoto",
+"orgName": "Mastercard",
+"title": "Director",
+"current": true,
+"src": "mam",
+"org": "mastercard"
+},
+{
+"person": "p-michael-miebach",
+"orgName": "Mastercard",
+"title": "CEO",
+"current": true,
+"src": "mam",
+"org": "mastercard"
+},
+{
+"person": "p-michael-miebach",
+"orgName": "IBM",
+"title": "Director",
+"current": true,
+"src": "mam",
+"org": "o-ibm"
+},
+{
+"person": "p-youngme-moon",
+"orgName": "Mastercard",
+"title": "Director",
+"current": true,
+"src": "mam",
+"org": "mastercard"
+},
+{
+"person": "p-gabrielle-sulzberger",
+"orgName": "Mastercard",
+"title": "Director",
+"current": true,
+"src": "mam",
+"org": "mastercard"
+},
+{
+"person": "p-gabrielle-sulzberger",
+"orgName": "Eli Lilly",
+"title": "Director",
+"current": true,
+"src": "mam",
+"org": "o-eli-lilly"
+},
+{
+"person": "p-harit-talwar",
+"orgName": "Mastercard",
+"title": "Director",
+"current": true,
+"src": "mam",
+"org": "mastercard"
+},
+{
+"person": "p-lance-uggla",
+"orgName": "Mastercard",
+"title": "Director",
+"current": true,
+"src": "mam",
+"org": "mastercard"
+},
+{
+"person": "p-rodney-adkins",
+"orgName": "UPS",
+"title": "Director",
+"current": true,
+"src": "upsm",
+"org": "ups"
+},
+{
+"person": "p-rodney-adkins",
+"orgName": "W.W. Grainger",
+"title": "Director",
+"current": true,
+"src": "upsm",
+"org": "o-w-w-grainger"
+},
+{
+"person": "p-eva-boratto",
+"orgName": "UPS",
+"title": "Director",
+"current": true,
+"src": "upsm",
+"org": "ups"
+},
+{
+"person": "p-kevin-clark",
+"orgName": "UPS",
+"title": "Director",
+"current": true,
+"src": "upsm",
+"org": "ups"
+},
+{
+"person": "p-kevin-clark",
+"orgName": "Aptiv",
+"title": "Director",
+"current": true,
+"src": "upsm",
+"org": "o-aptiv"
+},
+{
+"person": "p-angela-hwang",
+"orgName": "UPS",
+"title": "Director",
+"current": true,
+"src": "upsm",
+"org": "ups"
+},
+{
+"person": "p-william-johnson",
+"orgName": "UPS",
+"title": "Director",
+"current": true,
+"src": "upsm",
+"org": "ups"
+},
+{
+"person": "p-franck-moison",
+"orgName": "UPS",
+"title": "Director",
+"current": true,
+"src": "upsm",
+"org": "ups"
+},
+{
+"person": "p-christiana-smith-shi",
+"orgName": "UPS",
+"title": "Director",
+"current": true,
+"src": "upsm",
+"org": "ups"
+},
+{
+"person": "p-russell-stokes",
+"orgName": "UPS",
+"title": "Director",
+"current": true,
+"src": "upsm",
+"org": "ups"
+},
+{
+"person": "p-kevin-warsh",
+"orgName": "UPS",
+"title": "Director",
+"current": true,
+"src": "upsm",
+"org": "ups"
+},
+{
+"person": "p-carol-tom",
+"orgName": "UPS",
+"title": "CEO",
+"current": true,
+"src": "upsm",
+"org": "ups"
+},
+{
+"person": "p-carol-tom",
+"orgName": "Verizon",
+"title": "Director",
+"current": true,
+"src": "upsm"
+},
+{
+"person": "p-douglas-baker-jr",
+"orgName": "Merck",
+"title": "Director",
+"current": true,
+"src": "mrkp",
+"org": "merck"
+},
+{
+"person": "p-mary-ellen-coe",
+"orgName": "Merck",
+"title": "Director",
+"current": true,
+"src": "mrkp",
+"org": "merck"
+},
+{
+"person": "p-mary-ellen-coe",
+"orgName": "Alphabet",
+"title": "Executive at YouTube",
+"current": true,
+"src": "mrkp",
+"org": "alphabet"
+},
+{
+"person": "p-pamela-craig",
+"orgName": "Merck",
+"title": "Director",
+"current": true,
+"src": "mrkp",
+"org": "merck"
+},
+{
+"person": "p-robert-davis",
+"orgName": "Merck",
+"title": "Chairman, CEO and President",
+"current": true,
+"src": "mrkp",
+"org": "merck"
+},
+{
+"person": "p-surendralal-karsanbhai",
+"orgName": "Merck",
+"title": "Director",
+"current": true,
+"src": "mrkp",
+"org": "merck"
+},
+{
+"person": "p-surendralal-karsanbhai",
+"orgName": "Emerson Electric",
+"title": "Executive",
+"current": true,
+"src": "mrkp"
+},
+{
+"person": "p-risa-lavizzo-mourey",
+"orgName": "Merck",
+"title": "Director",
+"current": true,
+"src": "mrkp",
+"org": "merck"
+},
+{
+"person": "p-stephen-mayo",
+"orgName": "Merck",
+"title": "Director",
+"current": true,
+"src": "mrkp",
+"org": "merck"
+},
+{
+"person": "p-paul-rothman",
+"orgName": "Merck",
+"title": "Director",
+"current": true,
+"src": "mrkp",
+"org": "merck"
+},
+{
+"person": "p-christine-seidman",
+"orgName": "Merck",
+"title": "Director",
+"current": true,
+"src": "mrkp",
+"org": "merck"
+},
+{
+"person": "p-inge-thulin",
+"orgName": "Merck",
+"title": "Director",
+"current": true,
+"src": "mrkp",
+"org": "merck"
+},
+{
+"person": "p-kathy-warden",
+"orgName": "Merck",
+"title": "Director",
+"current": true,
+"src": "mrkp",
+"org": "merck"
 }
 ]
 }
