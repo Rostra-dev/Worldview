@@ -189,13 +189,13 @@ const attr = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '
 async function share(request, env, id) {
   const base = new URL('/', request.url);
   if (!DATA) DATA = await (await env.ASSETS.fetch(new URL('/data.json', base))).json();
-  const e = DATA.entities.find((x) => x.id === id);
+  const e = id === 'council' ? { id: 'council', name: 'the council' } : DATA.entities.find((x) => x.id === id);
   if (!e) return Response.redirect(base.href, 302);
   let img = new URL('/og/' + encodeURIComponent(id) + '.jpg', base).href;
   const head = await env.ASSETS.fetch(new Request(img, { method: 'HEAD' }));
   if (!head.ok) img = new URL('/og/home.jpg', base).href;
-  const title = `Who owns ${e.name}? · Worldview`;
-  const desc = `Follow ${e.name} up the chain to whoever is really in charge, with the filing behind every step.`;
+  const title = id === 'council' ? 'The council · Worldview' : `Who owns ${e.name}? · Worldview`;
+  const desc = id === 'council' ? 'If everyone who sits on the boards of two or more of the world’s biggest companies met in one room.' : `Follow ${e.name} up the chain to whoever is really in charge, with the filing behind every step.`;
   const page = await env.ASSETS.fetch(new Request(base.href));
   const tags = `<meta property="og:title" content="${attr(title)}"><meta property="og:description" content="${attr(desc)}"><meta property="og:image" content="${attr(img)}"><meta property="og:url" content="${attr(request.url)}"><meta name="twitter:title" content="${attr(title)}"><meta name="twitter:image" content="${attr(img)}"><script>if(!location.hash)history.replaceState(null,'','/#'+${JSON.stringify(id).replace(/</g, '\\u003c')})</script>`;
   const out = new HTMLRewriter()
