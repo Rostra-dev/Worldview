@@ -673,6 +673,46 @@
 "lorb": {
 "title": "L’Oréal: board of directors",
 "url": "https://www.loreal.com/en/governance/board-of-directors/"
+},
+"clp": {
+"title": "Colgate-Palmolive 2026 proxy statement",
+"url": "https://investor.colgatepalmolive.com/node/44591/html"
+},
+"clb": {
+"title": "Colgate-Palmolive: our brands",
+"url": "https://www.colgatepalmolive.com/en-us/brands"
+},
+"kmbp": {
+"title": "Kimberly-Clark 2026 proxy statement (SEC DEF 14A)",
+"url": "https://www.sec.gov/Archives/edgar/data/55785/000162828026020404/kmb-20260323.htm"
+},
+"kmbk": {
+"title": "Kimberly-Clark 2025 annual report (SEC 10-K)",
+"url": "https://www.sec.gov/Archives/edgar/data/55785/000162828026007567/kmb-20251231.htm"
+},
+"cpbp": {
+"title": "Campbell’s 2025 proxy statement (SEC DEF 14A)",
+"url": "https://www.sec.gov/Archives/edgar/data/16732/000130817925000618/cpb-20251007.htm"
+},
+"cpbw": {
+"title": "Wikiwand (Wikipedia): Campbell’s",
+"url": "https://wikiwand.com/en/articles/Campbell's"
+},
+"sjmp": {
+"title": "J.M. Smucker 2025 proxy statement (SEC DEF 14A)",
+"url": "https://www.sec.gov/Archives/edgar/data/91419/000119312525149673/d876403ddef14a.htm"
+},
+"sjmq": {
+"title": "J.M. Smucker results, Nov 2026 (SEC 8-K)",
+"url": "https://www.sec.gov/Archives/edgar/data/0000091419/000009141926000110/sjm20261124exhibit991.htm"
+},
+"kdpp": {
+"title": "Keurig Dr Pepper 2026 proxy statement (Boardroom Alpha copy)",
+"url": "https://www.boardroomalpha.com/sec/kdp-def-14a-2026-04-24-0001193125-26-177266"
+},
+"kdpw": {
+"title": "Wikipedia: list of Keurig Dr Pepper brands",
+"url": "https://en.wikipedia.org/wiki/List_of_Keurig_Dr_Pepper_brands"
 }
 },
 "entities": [
@@ -3918,6 +3958,488 @@
 "type": "person"
 },
 {
+"id": "colgate",
+"name": "Colgate-Palmolive",
+"type": "company"
+},
+{
+"id": "kimberlyclark",
+"name": "Kimberly-Clark",
+"type": "company"
+},
+{
+"id": "campbells",
+"name": "The Campbell’s Company",
+"type": "company",
+"note": "Formerly Campbell Soup Company. Descendants of John T. Dorrance, who bought control in 1915, still hold large stakes."
+},
+{
+"id": "smucker",
+"name": "The J.M. Smucker Company",
+"type": "company",
+"note": "Founded in 1897 by Jerome Monroe Smucker. Family members still run it, but together hold only a few percent of the shares."
+},
+{
+"id": "kdp",
+"name": "Keurig Dr Pepper",
+"type": "company",
+"note": "Formed in 2018 when Keurig, owned by JAB Holding, merged with Dr Pepper Snapple. JAB stopped being a 5% holder in May 2025."
+},
+{
+"id": "p-bennett-dorrance",
+"name": "Bennett Dorrance",
+"type": "person",
+"note": "Grandson of John T. Dorrance. Holds his stake through DMB Associates and family trusts."
+},
+{
+"id": "p-mary-alice-dorrance-malone",
+"name": "Mary Alice Dorrance Malone",
+"type": "person",
+"note": "Granddaughter of John T. Dorrance. Holds her stake through a revocable trust."
+},
+{
+"id": "p-richard-smucker",
+"name": "Richard Smucker",
+"type": "person",
+"note": "Former CEO and executive chairman of the J.M. Smucker Company."
+},
+{
+"id": "harrisassoc",
+"name": "Harris Associates",
+"type": "financial",
+"note": "A Chicago fund manager, known for its Oakmark funds."
+},
+{
+"id": "b-colgate-colgate",
+"name": "Colgate",
+"type": "brand"
+},
+{
+"id": "b-colgate-palmolive",
+"name": "Palmolive",
+"type": "brand"
+},
+{
+"id": "b-colgate-softsoap",
+"name": "Softsoap",
+"type": "brand"
+},
+{
+"id": "b-colgate-irishspring",
+"name": "Irish Spring",
+"type": "brand"
+},
+{
+"id": "b-colgate-hillssciencediet",
+"name": "Hill’s Science Diet",
+"type": "brand"
+},
+{
+"id": "b-colgate-tomsofmaine",
+"name": "Tom’s of Maine",
+"type": "brand"
+},
+{
+"id": "b-kimberlyclark-huggies",
+"name": "Huggies",
+"type": "brand"
+},
+{
+"id": "b-kimberlyclark-kleenex",
+"name": "Kleenex",
+"type": "brand"
+},
+{
+"id": "b-kimberlyclark-cottonelle",
+"name": "Cottonelle",
+"type": "brand"
+},
+{
+"id": "b-kimberlyclark-scott",
+"name": "Scott",
+"type": "brand"
+},
+{
+"id": "b-kimberlyclark-kotex",
+"name": "Kotex",
+"type": "brand"
+},
+{
+"id": "b-kimberlyclark-depend",
+"name": "Depend",
+"type": "brand"
+},
+{
+"id": "b-kimberlyclark-pullups",
+"name": "Pull-Ups",
+"type": "brand"
+},
+{
+"id": "b-campbells-campbells",
+"name": "Campbell’s",
+"type": "brand"
+},
+{
+"id": "b-campbells-goldfish",
+"name": "Goldfish",
+"type": "brand"
+},
+{
+"id": "b-campbells-pepperidgefarm",
+"name": "Pepperidge Farm",
+"type": "brand"
+},
+{
+"id": "b-campbells-prego",
+"name": "Prego",
+"type": "brand"
+},
+{
+"id": "b-campbells-raos",
+"name": "Rao’s",
+"type": "brand"
+},
+{
+"id": "b-campbells-v8",
+"name": "V8",
+"type": "brand"
+},
+{
+"id": "b-campbells-pace",
+"name": "Pace",
+"type": "brand"
+},
+{
+"id": "b-campbells-snydersofhanover",
+"name": "Snyder’s of Hanover",
+"type": "brand"
+},
+{
+"id": "b-campbells-capecod",
+"name": "Cape Cod",
+"type": "brand"
+},
+{
+"id": "b-smucker-jif",
+"name": "Jif",
+"type": "brand"
+},
+{
+"id": "b-smucker-smuckers",
+"name": "Smucker’s",
+"type": "brand"
+},
+{
+"id": "b-smucker-folgers",
+"name": "Folgers",
+"type": "brand"
+},
+{
+"id": "b-smucker-uncrustables",
+"name": "Uncrustables",
+"type": "brand"
+},
+{
+"id": "b-smucker-cafbustelo",
+"name": "Café Bustelo",
+"type": "brand"
+},
+{
+"id": "b-smucker-milkbone",
+"name": "Milk-Bone",
+"type": "brand"
+},
+{
+"id": "b-smucker-meowmix",
+"name": "Meow Mix",
+"type": "brand"
+},
+{
+"id": "b-smucker-hostess",
+"name": "Hostess",
+"type": "brand"
+},
+{
+"id": "b-kdp-drpepper",
+"name": "Dr Pepper",
+"type": "brand"
+},
+{
+"id": "b-kdp-keurig",
+"name": "Keurig",
+"type": "brand"
+},
+{
+"id": "b-kdp-canadadry",
+"name": "Canada Dry",
+"type": "brand"
+},
+{
+"id": "b-kdp-snapple",
+"name": "Snapple",
+"type": "brand"
+},
+{
+"id": "b-kdp-7up",
+"name": "7UP",
+"type": "brand"
+},
+{
+"id": "b-kdp-greenmountaincoffee",
+"name": "Green Mountain Coffee",
+"type": "brand"
+},
+{
+"id": "b-kdp-motts",
+"name": "Mott’s",
+"type": "brand"
+},
+{
+"id": "p-john-bilbrey",
+"name": "John Bilbrey",
+"type": "person"
+},
+{
+"id": "p-christopher-boerner",
+"name": "Christopher Boerner",
+"type": "person"
+},
+{
+"id": "p-lisa-edwards",
+"name": "Lisa Edwards",
+"type": "person"
+},
+{
+"id": "p-c-martin-harris",
+"name": "C. Martin Harris",
+"type": "person"
+},
+{
+"id": "p-martina-hund-mejean",
+"name": "Martina Hund-Mejean",
+"type": "person"
+},
+{
+"id": "p-kimberly-nelson",
+"name": "Kimberly Nelson",
+"type": "person"
+},
+{
+"id": "p-brian-newman",
+"name": "Brian Newman",
+"type": "person"
+},
+{
+"id": "p-lorrie-norrington",
+"name": "Lorrie Norrington",
+"type": "person"
+},
+{
+"id": "p-noel-wallace",
+"name": "Noel Wallace",
+"type": "person"
+},
+{
+"id": "p-sylvia-burwell",
+"name": "Sylvia Burwell",
+"type": "person"
+},
+{
+"id": "p-john-culver",
+"name": "John Culver",
+"type": "person"
+},
+{
+"id": "p-michael-hsu",
+"name": "Michael Hsu",
+"type": "person"
+},
+{
+"id": "p-mae-jemison",
+"name": "Mae Jemison",
+"type": "person"
+},
+{
+"id": "p-deeptha-khanna",
+"name": "Deeptha Khanna",
+"type": "person"
+},
+{
+"id": "p-todd-maclin",
+"name": "Todd Maclin",
+"type": "person"
+},
+{
+"id": "p-sherilyn-mccoy",
+"name": "Sherilyn McCoy",
+"type": "person"
+},
+{
+"id": "p-christa-quarles",
+"name": "Christa Quarles",
+"type": "person"
+},
+{
+"id": "p-jaime-ramirez",
+"name": "Jaime Ramirez",
+"type": "person"
+},
+{
+"id": "p-joseph-romanelli",
+"name": "Joseph Romanelli",
+"type": "person"
+},
+{
+"id": "p-dunia-shive",
+"name": "Dunia Shive",
+"type": "person"
+},
+{
+"id": "p-mark-smucker",
+"name": "Mark Smucker",
+"type": "person"
+},
+{
+"id": "p-fabiola-arredondo",
+"name": "Fabiola Arredondo",
+"type": "person"
+},
+{
+"id": "p-howard-averill",
+"name": "Howard Averill",
+"type": "person"
+},
+{
+"id": "p-mick-beekhuizen",
+"name": "Mick Beekhuizen",
+"type": "person"
+},
+{
+"id": "p-bennett-dorrance-jr",
+"name": "Bennett Dorrance Jr.",
+"type": "person"
+},
+{
+"id": "p-tessa-hilado",
+"name": "Tessa Hilado",
+"type": "person"
+},
+{
+"id": "p-grant-hill",
+"name": "Grant Hill",
+"type": "person"
+},
+{
+"id": "p-sarah-hofstetter",
+"name": "Sarah Hofstetter",
+"type": "person"
+},
+{
+"id": "p-marc-lautenbach",
+"name": "Marc Lautenbach",
+"type": "person"
+},
+{
+"id": "p-mary-alice-malone-jr",
+"name": "Mary Alice Malone Jr.",
+"type": "person"
+},
+{
+"id": "p-keith-mcloughlin",
+"name": "Keith McLoughlin",
+"type": "person"
+},
+{
+"id": "p-kurt-schmidt",
+"name": "Kurt Schmidt",
+"type": "person"
+},
+{
+"id": "p-archbold-van-beuren",
+"name": "Archbold van Beuren",
+"type": "person"
+},
+{
+"id": "p-mercedes-abramo",
+"name": "Mercedes Abramo",
+"type": "person"
+},
+{
+"id": "p-tarang-amin",
+"name": "Tarang Amin",
+"type": "person"
+},
+{
+"id": "p-susan-chapman-hughes",
+"name": "Susan Chapman-Hughes",
+"type": "person"
+},
+{
+"id": "p-jay-henderson",
+"name": "Jay Henderson",
+"type": "person"
+},
+{
+"id": "p-jonathan-johnson-iii",
+"name": "Jonathan Johnson III",
+"type": "person"
+},
+{
+"id": "p-kirk-perry",
+"name": "Kirk Perry",
+"type": "person"
+},
+{
+"id": "p-jodi-taylor",
+"name": "Jodi Taylor",
+"type": "person"
+},
+{
+"id": "p-dawn-willoughby",
+"name": "Dawn Willoughby",
+"type": "person"
+},
+{
+"id": "p-timothy-cofer",
+"name": "Timothy Cofer",
+"type": "person"
+},
+{
+"id": "p-oray-boston",
+"name": "Oray Boston",
+"type": "person"
+},
+{
+"id": "p-brian-driscoll",
+"name": "Brian Driscoll",
+"type": "person"
+},
+{
+"id": "p-juliette-hickman",
+"name": "Juliette Hickman",
+"type": "person"
+},
+{
+"id": "p-pamela-patsley",
+"name": "Pamela Patsley",
+"type": "person"
+},
+{
+"id": "p-debra-sandler",
+"name": "Debra Sandler",
+"type": "person"
+},
+{
+"id": "p-michael-van-de-ven",
+"name": "Michael Van de Ven",
+"type": "person"
+},
+{
+"id": "p-lawson-whiting",
+"name": "Lawson Whiting",
+"type": "person"
+},
+{
 "id": "o-wells-fargo",
 "name": "Wells Fargo",
 "type": "company",
@@ -3978,12 +4500,6 @@
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
-"id": "o-colgate-palmolive",
-"name": "Colgate-Palmolive",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
 "id": "o-goldman-sachs",
 "name": "Goldman Sachs",
 "type": "company",
@@ -3992,6 +4508,12 @@
 {
 "id": "o-yum-brands",
 "name": "Yum! Brands",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-diageo",
+"name": "Diageo",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
@@ -4170,8 +4692,20 @@
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
+"id": "o-mastercard",
+"name": "Mastercard",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
 "id": "o-eli-lilly",
 "name": "Eli Lilly",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-merck",
+"name": "Merck",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
@@ -4194,6 +4728,12 @@
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
+"id": "o-brown-forman",
+"name": "Brown-Forman",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
 "id": "o-executive-office-of-the-president",
 "name": "Executive Office of the President",
 "type": "state",
@@ -4212,8 +4752,20 @@
 "note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
 },
 {
+"id": "o-cummins",
+"name": "Cummins",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
 "id": "o-american-airlines",
 "name": "American Airlines",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-northern-trust",
+"name": "Northern Trust",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
@@ -4242,8 +4794,14 @@
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
-"id": "o-kimberly-clark",
-"name": "Kimberly-Clark",
+"id": "o-clorox",
+"name": "Clorox",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-kenvue",
+"name": "Kenvue",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 }
@@ -6723,6 +7281,464 @@
 "basis": "",
 "src": "pubw",
 "flag": "check"
+},
+{
+"from": "vanguard",
+"to": "colgate",
+"kind": "shares",
+"note": "",
+"basis": "Jan 31, 2025 filing",
+"src": "clp",
+"pct": 10.26
+},
+{
+"from": "blackrock",
+"to": "colgate",
+"kind": "shares",
+"note": "",
+"basis": "Sep 30, 2024 filing",
+"src": "clp",
+"pct": 8.18
+},
+{
+"from": "statestreet",
+"to": "colgate",
+"kind": "shares",
+"note": "",
+"basis": "Dec 31, 2023 filing",
+"src": "clp",
+"pct": 5.95
+},
+{
+"from": "vanguard",
+"to": "kimberlyclark",
+"kind": "shares",
+"note": "",
+"basis": "Dec 31, 2025",
+"src": "kmbp",
+"pct": 12.2
+},
+{
+"from": "blackrock",
+"to": "kimberlyclark",
+"kind": "shares",
+"note": "",
+"basis": "Dec 31, 2025",
+"src": "kmbp",
+"pct": 7.6
+},
+{
+"from": "statestreet",
+"to": "kimberlyclark",
+"kind": "shares",
+"note": "",
+"basis": "Dec 31, 2025",
+"src": "kmbp",
+"pct": 5.4
+},
+{
+"from": "p-bennett-dorrance",
+"to": "campbells",
+"kind": "shares",
+"note": "",
+"basis": "Sep 24, 2025",
+"src": "cpbp",
+"pct": 15.08
+},
+{
+"from": "p-mary-alice-dorrance-malone",
+"to": "campbells",
+"kind": "shares",
+"note": "",
+"basis": "Jun 16, 2025",
+"src": "cpbp",
+"pct": 13.42
+},
+{
+"from": "vanguard",
+"to": "campbells",
+"kind": "shares",
+"note": "",
+"basis": "Dec 29, 2023 filing",
+"src": "cpbp",
+"pct": 7.87
+},
+{
+"from": "blackrock",
+"to": "campbells",
+"kind": "shares",
+"note": "",
+"basis": "Mar 31, 2025 filing",
+"src": "cpbp",
+"pct": 7.41
+},
+{
+"from": "vanguard",
+"to": "smucker",
+"kind": "shares",
+"note": "",
+"basis": "Dec 29, 2023 filing",
+"src": "sjmp",
+"pct": 12.7
+},
+{
+"from": "blackrock",
+"to": "smucker",
+"kind": "shares",
+"note": "",
+"basis": "Sep 30, 2024 filing",
+"src": "sjmp",
+"pct": 7.7
+},
+{
+"from": "statestreet",
+"to": "smucker",
+"kind": "shares",
+"note": "",
+"basis": "Dec 31, 2023 filing",
+"src": "sjmp",
+"pct": 6.6
+},
+{
+"from": "p-richard-smucker",
+"to": "smucker",
+"kind": "shares",
+"note": "Includes family trusts where he is trustee.",
+"basis": "Jun 16, 2025",
+"src": "sjmp",
+"pct": 1.9
+},
+{
+"from": "fidelity",
+"to": "kdp",
+"kind": "shares",
+"note": "",
+"basis": "Dec 31, 2025",
+"src": "kdpp",
+"pct": 10.0
+},
+{
+"from": "capitalworld",
+"to": "kdp",
+"kind": "shares",
+"note": "",
+"basis": "Dec 31, 2025",
+"src": "kdpp",
+"pct": 7.3
+},
+{
+"from": "blackrock",
+"to": "kdp",
+"kind": "shares",
+"note": "",
+"basis": "Dec 31, 2024",
+"src": "kdpp",
+"pct": 6.8
+},
+{
+"from": "harrisassoc",
+"to": "kdp",
+"kind": "shares",
+"note": "",
+"basis": "Dec 31, 2025",
+"src": "kdpp",
+"pct": 6.3
+},
+{
+"from": "colgate",
+"to": "b-colgate-colgate",
+"kind": "brand",
+"note": "Brand owned by Colgate-Palmolive",
+"basis": "Company brand list",
+"src": "clb"
+},
+{
+"from": "colgate",
+"to": "b-colgate-palmolive",
+"kind": "brand",
+"note": "Brand owned by Colgate-Palmolive",
+"basis": "Company brand list",
+"src": "clb"
+},
+{
+"from": "colgate",
+"to": "b-colgate-softsoap",
+"kind": "brand",
+"note": "Brand owned by Colgate-Palmolive",
+"basis": "Company brand list",
+"src": "clb"
+},
+{
+"from": "colgate",
+"to": "b-colgate-irishspring",
+"kind": "brand",
+"note": "Brand owned by Colgate-Palmolive",
+"basis": "Company brand list",
+"src": "clb"
+},
+{
+"from": "colgate",
+"to": "b-colgate-hillssciencediet",
+"kind": "brand",
+"note": "Brand owned by Colgate-Palmolive",
+"basis": "Company brand list",
+"src": "clb"
+},
+{
+"from": "colgate",
+"to": "b-colgate-tomsofmaine",
+"kind": "brand",
+"note": "Brand owned by Colgate-Palmolive",
+"basis": "Company brand list",
+"src": "clb"
+},
+{
+"from": "kimberlyclark",
+"to": "b-kimberlyclark-huggies",
+"kind": "brand",
+"note": "Brand owned by Kimberly-Clark",
+"basis": "Company brand list",
+"src": "kmbk"
+},
+{
+"from": "kimberlyclark",
+"to": "b-kimberlyclark-kleenex",
+"kind": "brand",
+"note": "Brand owned by Kimberly-Clark",
+"basis": "Company brand list",
+"src": "kmbk"
+},
+{
+"from": "kimberlyclark",
+"to": "b-kimberlyclark-cottonelle",
+"kind": "brand",
+"note": "Brand owned by Kimberly-Clark",
+"basis": "Company brand list",
+"src": "kmbk"
+},
+{
+"from": "kimberlyclark",
+"to": "b-kimberlyclark-scott",
+"kind": "brand",
+"note": "Brand owned by Kimberly-Clark",
+"basis": "Company brand list",
+"src": "kmbk"
+},
+{
+"from": "kimberlyclark",
+"to": "b-kimberlyclark-kotex",
+"kind": "brand",
+"note": "Brand owned by Kimberly-Clark",
+"basis": "Company brand list",
+"src": "kmbk"
+},
+{
+"from": "kimberlyclark",
+"to": "b-kimberlyclark-depend",
+"kind": "brand",
+"note": "Brand owned by Kimberly-Clark",
+"basis": "Company brand list",
+"src": "kmbk"
+},
+{
+"from": "kimberlyclark",
+"to": "b-kimberlyclark-pullups",
+"kind": "brand",
+"note": "Brand owned by Kimberly-Clark",
+"basis": "Company brand list",
+"src": "kmbk"
+},
+{
+"from": "campbells",
+"to": "b-campbells-campbells",
+"kind": "brand",
+"note": "Brand owned by The Campbell’s Company",
+"basis": "Company brand list",
+"src": "cpbw"
+},
+{
+"from": "campbells",
+"to": "b-campbells-goldfish",
+"kind": "brand",
+"note": "Brand owned by The Campbell’s Company",
+"basis": "Company brand list",
+"src": "cpbw"
+},
+{
+"from": "campbells",
+"to": "b-campbells-pepperidgefarm",
+"kind": "brand",
+"note": "Brand owned by The Campbell’s Company",
+"basis": "Company brand list",
+"src": "cpbw"
+},
+{
+"from": "campbells",
+"to": "b-campbells-prego",
+"kind": "brand",
+"note": "Brand owned by The Campbell’s Company",
+"basis": "Company brand list",
+"src": "cpbw"
+},
+{
+"from": "campbells",
+"to": "b-campbells-raos",
+"kind": "brand",
+"note": "Brand owned by The Campbell’s Company",
+"basis": "Company brand list",
+"src": "cpbw"
+},
+{
+"from": "campbells",
+"to": "b-campbells-v8",
+"kind": "brand",
+"note": "Brand owned by The Campbell’s Company",
+"basis": "Company brand list",
+"src": "cpbw"
+},
+{
+"from": "campbells",
+"to": "b-campbells-pace",
+"kind": "brand",
+"note": "Brand owned by The Campbell’s Company",
+"basis": "Company brand list",
+"src": "cpbw"
+},
+{
+"from": "campbells",
+"to": "b-campbells-snydersofhanover",
+"kind": "brand",
+"note": "Brand owned by The Campbell’s Company",
+"basis": "Company brand list",
+"src": "cpbw"
+},
+{
+"from": "campbells",
+"to": "b-campbells-capecod",
+"kind": "brand",
+"note": "Brand owned by The Campbell’s Company",
+"basis": "Company brand list",
+"src": "cpbw"
+},
+{
+"from": "smucker",
+"to": "b-smucker-jif",
+"kind": "brand",
+"note": "Brand owned by The J.M. Smucker Company",
+"basis": "Company brand list",
+"src": "sjmq"
+},
+{
+"from": "smucker",
+"to": "b-smucker-smuckers",
+"kind": "brand",
+"note": "Brand owned by The J.M. Smucker Company",
+"basis": "Company brand list",
+"src": "sjmq"
+},
+{
+"from": "smucker",
+"to": "b-smucker-folgers",
+"kind": "brand",
+"note": "Brand owned by The J.M. Smucker Company",
+"basis": "Company brand list",
+"src": "sjmq"
+},
+{
+"from": "smucker",
+"to": "b-smucker-uncrustables",
+"kind": "brand",
+"note": "Brand owned by The J.M. Smucker Company",
+"basis": "Company brand list",
+"src": "sjmq"
+},
+{
+"from": "smucker",
+"to": "b-smucker-cafbustelo",
+"kind": "brand",
+"note": "Brand owned by The J.M. Smucker Company",
+"basis": "Company brand list",
+"src": "sjmq"
+},
+{
+"from": "smucker",
+"to": "b-smucker-milkbone",
+"kind": "brand",
+"note": "Brand owned by The J.M. Smucker Company",
+"basis": "Company brand list",
+"src": "sjmq"
+},
+{
+"from": "smucker",
+"to": "b-smucker-meowmix",
+"kind": "brand",
+"note": "Brand owned by The J.M. Smucker Company",
+"basis": "Company brand list",
+"src": "sjmq"
+},
+{
+"from": "smucker",
+"to": "b-smucker-hostess",
+"kind": "brand",
+"note": "Brand owned by The J.M. Smucker Company",
+"basis": "Company brand list",
+"src": "sjmq"
+},
+{
+"from": "kdp",
+"to": "b-kdp-drpepper",
+"kind": "brand",
+"note": "Brand owned by Keurig Dr Pepper",
+"basis": "Company brand list",
+"src": "kdpw"
+},
+{
+"from": "kdp",
+"to": "b-kdp-keurig",
+"kind": "brand",
+"note": "Brand owned by Keurig Dr Pepper",
+"basis": "Company brand list",
+"src": "kdpw"
+},
+{
+"from": "kdp",
+"to": "b-kdp-canadadry",
+"kind": "brand",
+"note": "Brand owned by Keurig Dr Pepper",
+"basis": "Company brand list",
+"src": "kdpw"
+},
+{
+"from": "kdp",
+"to": "b-kdp-snapple",
+"kind": "brand",
+"note": "Brand owned by Keurig Dr Pepper",
+"basis": "Company brand list",
+"src": "kdpw"
+},
+{
+"from": "kdp",
+"to": "b-kdp-7up",
+"kind": "brand",
+"note": "Brand owned by Keurig Dr Pepper",
+"basis": "Company brand list",
+"src": "kdpw"
+},
+{
+"from": "kdp",
+"to": "b-kdp-greenmountaincoffee",
+"kind": "brand",
+"note": "Brand owned by Keurig Dr Pepper",
+"basis": "Company brand list",
+"src": "kdpw"
+},
+{
+"from": "kdp",
+"to": "b-kdp-motts",
+"kind": "brand",
+"note": "Brand owned by Keurig Dr Pepper",
+"basis": "Company brand list",
+"src": "kdpw"
 }
 ],
 "roles": [
@@ -7206,7 +8222,7 @@
 "title": "Former Chairman, President and CEO",
 "current": false,
 "src": "pepx",
-"org": "o-colgate-palmolive"
+"org": "colgate"
 },
 {
 "person": "p-cesar-conde",
@@ -7330,7 +8346,8 @@
 "orgName": "Diageo",
 "title": "CEO",
 "current": true,
-"src": "pepx"
+"src": "pepx",
+"org": "o-diageo"
 },
 {
 "person": "p-robert-pohlad",
@@ -8915,7 +9932,8 @@
 "orgName": "Mastercard",
 "title": "Former President, Global Technology and Operations",
 "current": false,
-"src": "mck"
+"src": "mck",
+"org": "o-mastercard"
 },
 {
 "person": "p-roy-dunbar",
@@ -8968,7 +9986,8 @@
 "orgName": "Merck",
 "title": "Former EVP and Chief Patient Officer",
 "current": false,
-"src": "mck"
+"src": "mck",
+"org": "o-merck"
 },
 {
 "person": "p-julie-gerberding",
@@ -9712,7 +10731,8 @@
 "orgName": "Brown-Forman",
 "title": "Director",
 "current": true,
-"src": "mdlzx"
+"src": "mdlzx",
+"org": "o-brown-forman"
 },
 {
 "person": "p-michael-todman",
@@ -9910,7 +10930,8 @@
 "orgName": "Cummins",
 "title": "Director",
 "current": true,
-"src": "wmt"
+"src": "wmt",
+"org": "o-cummins"
 },
 {
 "person": "p-carla-harris",
@@ -10039,7 +11060,8 @@
 "orgName": "Northern Trust",
 "title": "Director",
 "current": true,
-"src": "wmt"
+"src": "wmt",
+"org": "o-northern-trust"
 },
 {
 "person": "p-robert-moritz",
@@ -11033,7 +12055,7 @@
 "title": "Former CFO",
 "current": false,
 "src": "gis",
-"org": "o-kimberly-clark"
+"org": "kimberlyclark"
 },
 {
 "person": "p-joan-bottarini",
@@ -11063,7 +12085,8 @@
 "orgName": "Clorox",
 "title": "Former Chairman and CEO",
 "current": false,
-"src": "gis"
+"src": "gis",
+"org": "o-clorox"
 },
 {
 "person": "p-jo-ann-jenkins",
@@ -11948,7 +12971,7 @@
 "title": "Director",
 "current": true,
 "src": "khcp",
-"org": "o-colgate-palmolive"
+"org": "colgate"
 },
 {
 "person": "p-john-cahill",
@@ -11979,7 +13002,7 @@
 "title": "Director",
 "current": true,
 "src": "khcp",
-"org": "o-colgate-palmolive"
+"org": "colgate"
 },
 {
 "person": "p-steve-cahillane",
@@ -12134,7 +13157,7 @@
 "title": "Former executive",
 "current": false,
 "src": "khcp",
-"org": "o-kimberly-clark"
+"org": "kimberlyclark"
 },
 {
 "person": "p-tony-palmer",
@@ -13287,6 +14310,816 @@
 "current": true,
 "src": "lorb",
 "org": "loreal"
+},
+{
+"person": "p-john-bilbrey",
+"orgName": "Colgate-Palmolive",
+"title": "Director",
+"current": true,
+"src": "clp",
+"org": "colgate"
+},
+{
+"person": "p-john-bilbrey",
+"orgName": "Olaplex",
+"title": "Executive Chair",
+"current": true,
+"src": "clp"
+},
+{
+"person": "p-christopher-boerner",
+"orgName": "Colgate-Palmolive",
+"title": "Director",
+"current": true,
+"src": "clp",
+"org": "colgate"
+},
+{
+"person": "p-christopher-boerner",
+"orgName": "Bristol-Myers Squibb",
+"title": "Chair and CEO",
+"current": true,
+"src": "clp"
+},
+{
+"person": "p-john-cahill",
+"orgName": "American Airlines",
+"title": "Director",
+"current": true,
+"src": "clp",
+"org": "o-american-airlines"
+},
+{
+"person": "p-lisa-edwards",
+"orgName": "Colgate-Palmolive",
+"title": "Director",
+"current": true,
+"src": "clp",
+"org": "colgate"
+},
+{
+"person": "p-c-martin-harris",
+"orgName": "Colgate-Palmolive",
+"title": "Director",
+"current": true,
+"src": "clp",
+"org": "colgate"
+},
+{
+"person": "p-c-martin-harris",
+"orgName": "Thermo Fisher Scientific",
+"title": "Director",
+"current": true,
+"src": "clp"
+},
+{
+"person": "p-martina-hund-mejean",
+"orgName": "Colgate-Palmolive",
+"title": "Director",
+"current": true,
+"src": "clp",
+"org": "colgate"
+},
+{
+"person": "p-martina-hund-mejean",
+"orgName": "Prudential Financial",
+"title": "Director",
+"current": true,
+"src": "clp",
+"org": "o-prudential-financial"
+},
+{
+"person": "p-martina-hund-mejean",
+"orgName": "GE Vernova",
+"title": "Director",
+"current": true,
+"src": "clp"
+},
+{
+"person": "p-martina-hund-mejean",
+"orgName": "Mastercard",
+"title": "Former CFO",
+"current": false,
+"src": "clp",
+"org": "o-mastercard"
+},
+{
+"person": "p-kimberly-nelson",
+"orgName": "Colgate-Palmolive",
+"title": "Director",
+"current": true,
+"src": "clp",
+"org": "colgate"
+},
+{
+"person": "p-kimberly-nelson",
+"orgName": "Cummins",
+"title": "Director",
+"current": true,
+"src": "clp",
+"org": "o-cummins"
+},
+{
+"person": "p-kimberly-nelson",
+"orgName": "General Mills",
+"title": "Former SVP, External Relations",
+"current": false,
+"src": "clp",
+"org": "generalmills"
+},
+{
+"person": "p-brian-newman",
+"orgName": "Colgate-Palmolive",
+"title": "Director",
+"current": true,
+"src": "clp",
+"org": "colgate"
+},
+{
+"person": "p-brian-newman",
+"orgName": "CVS Health",
+"title": "EVP and CFO",
+"current": true,
+"src": "clp",
+"org": "cvs"
+},
+{
+"person": "p-lorrie-norrington",
+"orgName": "Colgate-Palmolive",
+"title": "Director",
+"current": true,
+"src": "clp",
+"org": "colgate"
+},
+{
+"person": "p-lorrie-norrington",
+"orgName": "HubSpot",
+"title": "Lead director",
+"current": true,
+"src": "clp"
+},
+{
+"person": "p-lorrie-norrington",
+"orgName": "Asana",
+"title": "Director",
+"current": true,
+"src": "clp"
+},
+{
+"person": "p-noel-wallace",
+"orgName": "Colgate-Palmolive",
+"title": "Chairman, President and CEO",
+"current": true,
+"src": "clp",
+"org": "colgate"
+},
+{
+"person": "p-noel-wallace",
+"orgName": "American Express",
+"title": "Director",
+"current": true,
+"src": "clp",
+"org": "o-american-express"
+},
+{
+"person": "p-sylvia-burwell",
+"orgName": "Kimberly-Clark",
+"title": "Director",
+"current": true,
+"src": "kmbp",
+"org": "kimberlyclark"
+},
+{
+"person": "p-sylvia-burwell",
+"orgName": "U.S. Department of Health and Human Services",
+"title": "Former Secretary",
+"current": false,
+"src": "kmbp",
+"sector": "gov"
+},
+{
+"person": "p-john-culver",
+"orgName": "Kimberly-Clark",
+"title": "Director",
+"current": true,
+"src": "kmbp",
+"org": "kimberlyclark"
+},
+{
+"person": "p-john-culver",
+"orgName": "Starbucks",
+"title": "Former Group President and COO",
+"current": false,
+"src": "kmbp",
+"org": "o-starbucks"
+},
+{
+"person": "p-john-culver",
+"orgName": "Columbia Sportswear",
+"title": "Director",
+"current": true,
+"src": "kmbp"
+},
+{
+"person": "p-michael-hsu",
+"orgName": "Kimberly-Clark",
+"title": "Chairman and CEO",
+"current": true,
+"src": "kmbp",
+"org": "kimberlyclark"
+},
+{
+"person": "p-michael-hsu",
+"orgName": "McDonald’s",
+"title": "Director",
+"current": true,
+"src": "kmbp",
+"org": "o-mcdonald-s"
+},
+{
+"person": "p-mae-jemison",
+"orgName": "Kimberly-Clark",
+"title": "Director",
+"current": true,
+"src": "kmbp",
+"org": "kimberlyclark"
+},
+{
+"person": "p-deeptha-khanna",
+"orgName": "Kimberly-Clark",
+"title": "Director",
+"current": true,
+"src": "kmbp",
+"org": "kimberlyclark"
+},
+{
+"person": "p-deeptha-khanna",
+"orgName": "Philips",
+"title": "EVP, Personal Health",
+"current": true,
+"src": "kmbp"
+},
+{
+"person": "p-todd-maclin",
+"orgName": "Kimberly-Clark",
+"title": "Director",
+"current": true,
+"src": "kmbp",
+"org": "kimberlyclark"
+},
+{
+"person": "p-todd-maclin",
+"orgName": "JPMorgan Chase",
+"title": "Former Chairman, Commercial and Consumer Banking",
+"current": false,
+"src": "kmbp",
+"org": "jpm"
+},
+{
+"person": "p-deirdre-mahlan",
+"orgName": "Kimberly-Clark",
+"title": "Director",
+"current": true,
+"src": "kmbp",
+"org": "kimberlyclark"
+},
+{
+"person": "p-deirdre-mahlan",
+"orgName": "Diageo",
+"title": "Interim CFO",
+"current": true,
+"src": "kmbp",
+"org": "o-diageo"
+},
+{
+"person": "p-sherilyn-mccoy",
+"orgName": "Kimberly-Clark",
+"title": "Director",
+"current": true,
+"src": "kmbp",
+"org": "kimberlyclark"
+},
+{
+"person": "p-sherilyn-mccoy",
+"orgName": "Avon Products",
+"title": "Former CEO",
+"current": false,
+"src": "kmbp"
+},
+{
+"person": "p-christa-quarles",
+"orgName": "Kimberly-Clark",
+"title": "Director",
+"current": true,
+"src": "kmbp",
+"org": "kimberlyclark"
+},
+{
+"person": "p-christa-quarles",
+"orgName": "Alludo",
+"title": "CEO",
+"current": true,
+"src": "kmbp"
+},
+{
+"person": "p-jaime-ramirez",
+"orgName": "Kimberly-Clark",
+"title": "Director",
+"current": true,
+"src": "kmbp",
+"org": "kimberlyclark"
+},
+{
+"person": "p-jaime-ramirez",
+"orgName": "Fluidra",
+"title": "CEO",
+"current": true,
+"src": "kmbp"
+},
+{
+"person": "p-joseph-romanelli",
+"orgName": "Kimberly-Clark",
+"title": "Director",
+"current": true,
+"src": "kmbp",
+"org": "kimberlyclark"
+},
+{
+"person": "p-joseph-romanelli",
+"orgName": "Merck",
+"title": "President, Human Health International",
+"current": true,
+"src": "kmbp",
+"org": "o-merck"
+},
+{
+"person": "p-dunia-shive",
+"orgName": "Kimberly-Clark",
+"title": "Director",
+"current": true,
+"src": "kmbp",
+"org": "kimberlyclark"
+},
+{
+"person": "p-dunia-shive",
+"orgName": "Belo",
+"title": "Former CEO",
+"current": false,
+"src": "kmbp"
+},
+{
+"person": "p-mark-smucker",
+"orgName": "Kimberly-Clark",
+"title": "Director",
+"current": true,
+"src": "kmbp",
+"org": "kimberlyclark"
+},
+{
+"person": "p-mark-smucker",
+"orgName": "The J.M. Smucker Company",
+"title": "Chair, President and CEO",
+"current": true,
+"src": "kmbp",
+"org": "smucker"
+},
+{
+"person": "p-fabiola-arredondo",
+"orgName": "The Campbell’s Company",
+"title": "Director",
+"current": true,
+"src": "cpbp",
+"org": "campbells"
+},
+{
+"person": "p-fabiola-arredondo",
+"orgName": "Fair Isaac",
+"title": "Director",
+"current": true,
+"src": "cpbp"
+},
+{
+"person": "p-howard-averill",
+"orgName": "The Campbell’s Company",
+"title": "Director",
+"current": true,
+"src": "cpbp",
+"org": "campbells"
+},
+{
+"person": "p-howard-averill",
+"orgName": "Time Warner",
+"title": "Former CFO",
+"current": false,
+"src": "cpbp"
+},
+{
+"person": "p-mick-beekhuizen",
+"orgName": "The Campbell’s Company",
+"title": "President and CEO",
+"current": true,
+"src": "cpbp",
+"org": "campbells"
+},
+{
+"person": "p-bennett-dorrance-jr",
+"orgName": "The Campbell’s Company",
+"title": "Director",
+"current": true,
+"src": "cpbp",
+"org": "campbells"
+},
+{
+"person": "p-tessa-hilado",
+"orgName": "The Campbell’s Company",
+"title": "Director",
+"current": true,
+"src": "cpbp",
+"org": "campbells"
+},
+{
+"person": "p-tessa-hilado",
+"orgName": "Zimmer Biomet",
+"title": "Director",
+"current": true,
+"src": "cpbp"
+},
+{
+"person": "p-tessa-hilado",
+"orgName": "Allergan",
+"title": "Former CFO",
+"current": false,
+"src": "cpbp"
+},
+{
+"person": "p-grant-hill",
+"orgName": "The Campbell’s Company",
+"title": "Director",
+"current": true,
+"src": "cpbp",
+"org": "campbells"
+},
+{
+"person": "p-grant-hill",
+"orgName": "Empire State Realty Trust",
+"title": "Director",
+"current": true,
+"src": "cpbp"
+},
+{
+"person": "p-sarah-hofstetter",
+"orgName": "The Campbell’s Company",
+"title": "Director",
+"current": true,
+"src": "cpbp",
+"org": "campbells"
+},
+{
+"person": "p-sarah-hofstetter",
+"orgName": "Kenvue",
+"title": "Director",
+"current": true,
+"src": "cpbp",
+"org": "o-kenvue"
+},
+{
+"person": "p-marc-lautenbach",
+"orgName": "The Campbell’s Company",
+"title": "Director",
+"current": true,
+"src": "cpbp",
+"org": "campbells"
+},
+{
+"person": "p-marc-lautenbach",
+"orgName": "Pitney Bowes",
+"title": "Former CEO",
+"current": false,
+"src": "cpbp"
+},
+{
+"person": "p-mary-alice-malone-jr",
+"orgName": "The Campbell’s Company",
+"title": "Director",
+"current": true,
+"src": "cpbp",
+"org": "campbells"
+},
+{
+"person": "p-keith-mcloughlin",
+"orgName": "The Campbell’s Company",
+"title": "Director",
+"current": true,
+"src": "cpbp",
+"org": "campbells"
+},
+{
+"person": "p-keith-mcloughlin",
+"orgName": "Electrolux",
+"title": "Former CEO",
+"current": false,
+"src": "cpbp"
+},
+{
+"person": "p-kurt-schmidt",
+"orgName": "The Campbell’s Company",
+"title": "Director",
+"current": true,
+"src": "cpbp",
+"org": "campbells"
+},
+{
+"person": "p-archbold-van-beuren",
+"orgName": "The Campbell’s Company",
+"title": "Director",
+"current": true,
+"src": "cpbp",
+"org": "campbells"
+},
+{
+"person": "p-mercedes-abramo",
+"orgName": "The J.M. Smucker Company",
+"title": "Director",
+"current": true,
+"src": "sjmp",
+"org": "smucker"
+},
+{
+"person": "p-mercedes-abramo",
+"orgName": "Ralph Lauren",
+"title": "Regional CEO, North America",
+"current": true,
+"src": "sjmp",
+"org": "o-ralph-lauren"
+},
+{
+"person": "p-tarang-amin",
+"orgName": "The J.M. Smucker Company",
+"title": "Director",
+"current": true,
+"src": "sjmp",
+"org": "smucker"
+},
+{
+"person": "p-tarang-amin",
+"orgName": "e.l.f. Beauty",
+"title": "Chairman and CEO",
+"current": true,
+"src": "sjmp"
+},
+{
+"person": "p-susan-chapman-hughes",
+"orgName": "The J.M. Smucker Company",
+"title": "Director",
+"current": true,
+"src": "sjmp",
+"org": "smucker"
+},
+{
+"person": "p-susan-chapman-hughes",
+"orgName": "Toast",
+"title": "Director",
+"current": true,
+"src": "sjmp"
+},
+{
+"person": "p-susan-chapman-hughes",
+"orgName": "American Express",
+"title": "Former EVP",
+"current": false,
+"src": "sjmp",
+"org": "o-american-express"
+},
+{
+"person": "p-jay-henderson",
+"orgName": "The J.M. Smucker Company",
+"title": "Director",
+"current": true,
+"src": "sjmp",
+"org": "smucker"
+},
+{
+"person": "p-jay-henderson",
+"orgName": "Illinois Tool Works",
+"title": "Director",
+"current": true,
+"src": "sjmp"
+},
+{
+"person": "p-jay-henderson",
+"orgName": "Northern Trust",
+"title": "Director",
+"current": true,
+"src": "sjmp",
+"org": "o-northern-trust"
+},
+{
+"person": "p-jay-henderson",
+"orgName": "PwC",
+"title": "Former Vice Chairman",
+"current": false,
+"src": "sjmp",
+"org": "o-pwc"
+},
+{
+"person": "p-jonathan-johnson-iii",
+"orgName": "The J.M. Smucker Company",
+"title": "Director",
+"current": true,
+"src": "sjmp",
+"org": "smucker"
+},
+{
+"person": "p-kirk-perry",
+"orgName": "The J.M. Smucker Company",
+"title": "Director",
+"current": true,
+"src": "sjmp",
+"org": "smucker"
+},
+{
+"person": "p-kirk-perry",
+"orgName": "Kenvue",
+"title": "Director",
+"current": true,
+"src": "sjmp",
+"org": "o-kenvue"
+},
+{
+"person": "p-jodi-taylor",
+"orgName": "The J.M. Smucker Company",
+"title": "Director",
+"current": true,
+"src": "sjmp",
+"org": "smucker"
+},
+{
+"person": "p-jodi-taylor",
+"orgName": "Mister Car Wash",
+"title": "Director",
+"current": true,
+"src": "sjmp"
+},
+{
+"person": "p-dawn-willoughby",
+"orgName": "The J.M. Smucker Company",
+"title": "Director",
+"current": true,
+"src": "sjmp",
+"org": "smucker"
+},
+{
+"person": "p-dawn-willoughby",
+"orgName": "International Flavors & Fragrances",
+"title": "Director",
+"current": true,
+"src": "sjmp",
+"org": "o-international-flavors-fragrances"
+},
+{
+"person": "p-dawn-willoughby",
+"orgName": "TE Connectivity",
+"title": "Director",
+"current": true,
+"src": "sjmp"
+},
+{
+"person": "p-dawn-willoughby",
+"orgName": "Clorox",
+"title": "Former EVP and COO",
+"current": false,
+"src": "sjmp",
+"org": "o-clorox"
+},
+{
+"person": "p-timothy-cofer",
+"orgName": "Keurig Dr Pepper",
+"title": "CEO",
+"current": true,
+"src": "kdpp",
+"org": "kdp"
+},
+{
+"person": "p-oray-boston",
+"orgName": "Keurig Dr Pepper",
+"title": "Director",
+"current": true,
+"src": "kdpp",
+"org": "kdp"
+},
+{
+"person": "p-oray-boston",
+"orgName": "Johnson & Johnson",
+"title": "Worldwide President, TECA and Sports, Orthopaedics",
+"current": true,
+"src": "kdpp",
+"org": "o-johnson-johnson"
+},
+{
+"person": "p-brian-driscoll",
+"orgName": "Keurig Dr Pepper",
+"title": "Director",
+"current": true,
+"src": "kdpp",
+"org": "kdp"
+},
+{
+"person": "p-juliette-hickman",
+"orgName": "Keurig Dr Pepper",
+"title": "Director",
+"current": true,
+"src": "kdpp",
+"org": "kdp"
+},
+{
+"person": "p-william-newlands",
+"orgName": "Keurig Dr Pepper",
+"title": "Director",
+"current": true,
+"src": "kdpp",
+"org": "kdp"
+},
+{
+"person": "p-pamela-patsley",
+"orgName": "Keurig Dr Pepper",
+"title": "Director",
+"current": true,
+"src": "kdpp",
+"org": "kdp"
+},
+{
+"person": "p-pamela-patsley",
+"orgName": "Texas Instruments",
+"title": "Director",
+"current": true,
+"src": "kdpp"
+},
+{
+"person": "p-pamela-patsley",
+"orgName": "MoneyGram",
+"title": "Former Executive Chairman and CEO",
+"current": false,
+"src": "kdpp"
+},
+{
+"person": "p-debra-sandler",
+"orgName": "Keurig Dr Pepper",
+"title": "Director",
+"current": true,
+"src": "kdpp",
+"org": "kdp"
+},
+{
+"person": "p-debra-sandler",
+"orgName": "Archer-Daniels-Midland",
+"title": "Director",
+"current": true,
+"src": "kdpp"
+},
+{
+"person": "p-debra-sandler",
+"orgName": "Dollar General",
+"title": "Director",
+"current": true,
+"src": "kdpp"
+},
+{
+"person": "p-michael-van-de-ven",
+"orgName": "Keurig Dr Pepper",
+"title": "Director",
+"current": true,
+"src": "kdpp",
+"org": "kdp"
+},
+{
+"person": "p-michael-van-de-ven",
+"orgName": "Fifth Third Bancorp",
+"title": "Director",
+"current": true,
+"src": "kdpp"
+},
+{
+"person": "p-michael-van-de-ven",
+"orgName": "Southwest Airlines",
+"title": "Executive advisor",
+"current": true,
+"src": "kdpp"
+},
+{
+"person": "p-lawson-whiting",
+"orgName": "Keurig Dr Pepper",
+"title": "Director",
+"current": true,
+"src": "kdpp",
+"org": "kdp"
+},
+{
+"person": "p-lawson-whiting",
+"orgName": "Brown-Forman",
+"title": "President and CEO",
+"current": true,
+"src": "kdpp",
+"org": "o-brown-forman"
 }
 ]
 }
