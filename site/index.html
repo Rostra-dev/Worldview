@@ -89,6 +89,47 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .rsb{margin-top:18px}.btn{font:inherit;font-size:15px;min-height:44px;padding:0 18px;border-radius:22px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}.btn.ghost{background:transparent;color:var(--ink)}.btn:hover{opacity:.85}
 .resn{margin-top:12px;padding:12px 16px;border-radius:12px;border:1.5px dashed var(--acc);background:color-mix(in srgb,var(--acc) 6%,var(--card));font-size:15px}.resn p{margin:0}.resn .btn{margin-top:10px;min-height:40px;font-size:14px}
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;z-index:20;max-width:min(92vw,520px);font-size:15px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+
+.shelfband{background:#06222e;color:#e6f4f9;padding:clamp(32px,6vw,72px) 0 clamp(28px,4vw,48px);margin-top:calc(-1*env(safe-area-inset-top,0px));overflow:hidden}
+.shelfband .wrap{position:relative}.kick{margin:0 0 10px;font-size:14px;color:#9ec4d0}
+.big{font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-weight:500;font-size:clamp(40px,7vw,76px);line-height:1;margin:0 0 14px;letter-spacing:-.02em}
+.sublede{max-width:620px;font-size:clamp(16px,2vw,18px);color:#c8e2ea;margin:0 0 28px}
+.shelf{background:linear-gradient(#0b3243,#082a38);border-radius:18px;padding:18px 14px 6px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
+.srow{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(4px,1.2vw,14px);align-items:end;padding:0 6px}
+.plank{height:12px;border-radius:3px;background:linear-gradient(#c9935a,#9c6a37);margin:0 0 18px;box-shadow:0 6px 12px rgba(0,0,0,.35)}
+.pk{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:#e6f4f9;position:relative;padding-top:6px;border-radius:12px;outline:none}
+.pk svg{width:100%;max-width:74px;height:auto;filter:drop-shadow(0 6px 6px rgba(0,0,0,.35));transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+.pk:hover svg,.pk:focus-visible svg{transform:translateY(-10px) rotate(-3deg)}
+.pk:focus-visible{box-shadow:0 0 0 3px #ff2e7e}
+.pn{font-size:12px;line-height:1.15;text-align:center;margin:6px 0 4px;min-height:2.3em;color:#e6f4f9}
+.po{position:absolute;top:-10px;left:50%;transform:translate(-50%,-6px);background:#ff2e7e;color:#fff;font-size:12px;padding:4px 9px;border-radius:99px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:3}
+.pk:hover .po,.pk:focus-visible .po{opacity:1;transform:translate(-50%,-14px)}
+.lucky{margin-top:18px;background:#ff2e7e;border-color:#ff2e7e;color:#fff}
+@media(max-width:700px){.srow{grid-template-columns:repeat(4,minmax(0,1fr))}.srow>a:nth-child(n+5){display:none}.pk svg{max-width:56px}}
+.factband{padding-top:clamp(28px,4vw,48px)}.fhead{display:flex;justify-content:space-between;align-items:center;gap:12px}.fhead h2{margin:0}.fnav{display:flex;gap:8px}.fnav .btn{min-width:44px;padding:0 12px}
+.facts{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 2px 8px;scrollbar-width:none}.facts::-webkit-scrollbar{display:none}
+.fact{flex:0 0 min(84%,380px);scroll-snap-align:start;min-width:0;background:var(--c);color:#fff;border-radius:18px;padding:22px 22px 20px;text-decoration:none;display:flex;flex-direction:column;gap:10px;min-height:190px;transition:transform .2s}
+.fact:hover{transform:translateY(-4px)}.fact b{font-family:'Space Grotesk',Inter,sans-serif;font-weight:500;font-size:22px;line-height:1.15}.fact span{font-size:15px;opacity:.92;margin-top:auto}
+:root[data-theme=dark] .fact,.fact{color:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .fact{color:#06222e}}:root[data-theme=dark] .fact{color:#06222e}
+.bigq{font-family:'Space Grotesk',Inter,sans-serif;font-weight:500;font-size:clamp(28px,4vw,42px);line-height:1.08;margin:0 0 12px}
+.trace{margin:18px 0 8px;background:#06222e;color:#e6f4f9;border-radius:20px;padding:22px clamp(16px,3vw,28px) 20px;position:relative;overflow:hidden}
+.tcol{display:flex;flex-direction:column;align-items:flex-start;max-width:640px}
+.tcard{display:flex;flex-direction:column;gap:2px;background:#0b3243;border-left:6px solid var(--c);border-radius:12px;padding:10px 16px 12px;color:#e6f4f9;text-decoration:none;min-width:min(100%,260px);opacity:0;transform:translateY(14px)}
+.tcard small{font-size:12px;color:#9ec4d0}.tcard b{font-family:'Space Grotesk',Inter,sans-serif;font-weight:500;font-size:20px;line-height:1.2}
+.tcard.end{background:var(--c);border-left-color:var(--c);color:#fff;transform:translateY(14px) scale(.96)}.tcard.end small{color:rgba(255,255,255,.85)}.tcard.end b{font-size:clamp(24px,3.4vw,32px)}
+.tcard:hover{filter:brightness(1.1)}
+.tlink{position:relative;padding:6px 0 6px 26px;margin-left:18px;border-left:3px solid #ff2e7e;opacity:0;transform-origin:top;transform:scaleY(0)}
+.tlink span{font-size:14px;color:#c8e2ea}.tlink em{font-style:normal;color:#ff9ec1;margin-left:4px}
+.tfan{display:flex;flex-wrap:wrap;gap:8px;opacity:0;transform:translateY(14px)}.tf{display:flex;gap:8px;align-items:baseline;background:#0b3243;border-left:5px solid var(--c);border-radius:10px;padding:8px 12px;color:#e6f4f9;text-decoration:none}.tf b{font-weight:600}.tf small{color:#ff9ec1;font-size:14px}
+.tline{font-family:'Space Grotesk',Inter,sans-serif;font-size:clamp(19px,2.6vw,24px);line-height:1.25;margin:18px 0 0;opacity:0;max-width:640px}
+.tbtn{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.trace .btn.ghost{color:#e6f4f9;border-color:#5f8796}
+.trace.go .tcard,.trace.go .tfan{animation:trise .5s cubic-bezier(.2,.8,.2,1) var(--d) both}.trace.go .tcard.end{animation:tpop .6s cubic-bezier(.2,.9,.3,1.2) var(--d) both}
+.trace.go .tlink{animation:tgrow .38s ease-out var(--d) both}.trace.go .tline{animation:trise .6s ease-out var(--d) both}
+@keyframes trise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}@keyframes tpop{from{opacity:0;transform:translateY(14px) scale(.9)}to{opacity:1;transform:none}}@keyframes tgrow{from{opacity:0;transform:scaleY(0)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.trace .tcard,.trace .tlink,.trace .tfan,.trace .tline{opacity:1!important;transform:none!important;animation:none!important}}
+.shelfband{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+@media(min-width:900px){.trace{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}.tline{font-size:clamp(26px,2.8vw,36px);margin-top:0}}
 .jump{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:22px}.jump span{color:var(--mute);font-size:14px;margin-right:4px}.jump button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}.jump button:hover{background:var(--ink);color:var(--bg)}.jump button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .cart{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}.grp{background:var(--card);border-radius:16px;padding:16px 18px}.grp h3{margin:0;font-size:19px}.grp h3 a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:8px}.grp h3 a:hover{text-decoration:underline}.gs{margin:4px 0 12px;color:var(--mute);font-size:14px}.pill b.via{font-weight:500;color:var(--mute)}
 .sp{display:flex;height:14px;border-radius:7px;overflow:hidden;background:color-mix(in srgb,var(--line) 45%,transparent)}.sp .d{background:var(--dem)}.sp .r{background:var(--rep)}.sk{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin:4px 0 6px}.sk b{font-weight:600}.sk .dd{color:var(--dem)}.sk .rr{color:var(--rep)}
@@ -239,6 +280,62 @@ function gridSec(){
   return `<section class="band" id="grid" style="padding-top:0"><div class="wrap"><h2>The same few names own a piece of almost everything</h2><p class="lede" style="margin-bottom:16px">Each row is a company; each column is an owner that holds 5% or more of at least three of them. Bigger dots mean bigger stakes; pink means control. The last column names who controls the company, or else its next-largest holder.</p>
 <div class="mxw"><table class="mx"><thead><tr><th class="rh">Company</th>${cols.map(o=>`<th><a href="#${esc(o)}">${esc(E[o].name)}</a><small>${cnt[o]} companies</small></th>`).join('')}<th class="cb">Controller, or another big holder</th></tr></thead><tbody>${rows.map(c=>`<tr><th class="rh"><a href="#${esc(c.id)}">${esc(c.name)}</a></th>${cols.map(o=>cell(c,o)).join('')}<td class="cb">${boss(c)}</td></tr>`).join('')}</tbody></table></div>
 <p class="meta" style="margin-top:8px">Hover or tap a dot for the exact stake. Faded dots rest on older filings. Fund managers like Vanguard and BlackRock hold shares for millions of savers and vote them, but they don’t control these companies.</p></div></section>`}
+
+// ---------- Shelf, trace and facts ----------
+const SHELF=[
+ ['Frosted Flakes','box','#1f6fd1'],['Cheerios','box','#f2b705'],['Pringles','tube','#d7263d'],['Nutella','jar','#7a3e1d'],['Ben & Jerry’s','tub','#3f8fd2'],['Doritos','bag','#e4572e'],
+ ['Pop-Tarts','box','#2fa4e7'],['Oreo','box','#1d3c8f'],['Gatorade','bottle','#f28c28'],['Sprite','can','#2ba84a'],['Coca-Cola','can','#d61f26'],['Topo Chico','bottle','#c9a227'],
+ ['Heinz','bottle','#c8102e'],['Oscar Mayer','pack','#f5c400'],['Jimmy Dean','pack','#b5121b'],['Tide','jug','#f37021'],['Dove','bar','#7fb3d5'],['M&M’s','bag','#6b3fa0'],
+ ['Snickers','bar','#6d4c2f'],['Kirkland Signature','box','#c0392b'],['Great Value','box','#1a73c8'],['Cheez-It','box','#e03b24'],['Keebler','bag','#c0392b'],['Hellmann’s','jar','#2457a6']];
+function pkgSvg(kind,c){const sh='rgba(0,0,0,.18)',hi='rgba(255,255,255,.28)';
+ const S={box:`<rect x="8" y="6" width="44" height="84" rx="3" fill="${c}"/><rect x="40" y="6" width="12" height="84" rx="2" fill="${sh}"/><rect x="14" y="34" width="26" height="22" rx="3" fill="#fff" opacity=".9"/><rect x="11" y="9" width="4" height="78" fill="${hi}"/>`,
+  tube:`<rect x="16" y="4" width="28" height="88" rx="10" fill="${c}"/><ellipse cx="30" cy="6" rx="14" ry="4" fill="${sh}"/><rect x="34" y="8" width="8" height="82" rx="4" fill="${sh}"/><rect x="19" y="36" width="22" height="16" rx="3" fill="#fff" opacity=".9"/>`,
+  jar:`<rect x="14" y="28" width="32" height="62" rx="9" fill="${c}"/><rect x="16" y="18" width="28" height="12" rx="3" fill="#fff"/><rect x="18" y="48" width="24" height="18" rx="3" fill="#fff" opacity=".9"/><rect x="36" y="30" width="7" height="58" rx="4" fill="${sh}"/>`,
+  tub:`<path d="M10 40 L50 40 L46 90 L14 90 Z" fill="${c}"/><rect x="8" y="34" width="44" height="8" rx="3" fill="#fff"/><rect x="18" y="56" width="24" height="16" rx="3" fill="#fff" opacity=".9"/><path d="M40 42 L48 42 L45 88 L38 88Z" fill="${sh}"/>`,
+  bag:`<path d="M10 14 Q30 6 50 14 L48 90 Q30 96 12 90 Z" fill="${c}"/><path d="M10 14 Q30 6 50 14 L50 20 Q30 12 10 20Z" fill="${sh}"/><ellipse cx="30" cy="54" rx="13" ry="11" fill="#fff" opacity=".9"/><path d="M40 18 L48 16 L46 88 L39 90Z" fill="${sh}"/>`,
+  bottle:`<rect x="25" y="4" width="10" height="8" rx="2" fill="#fff"/><path d="M24 12 L36 12 L38 28 Q46 34 46 44 L46 86 Q46 92 40 92 L20 92 Q14 92 14 86 L14 44 Q14 34 22 28 Z" fill="${c}"/><rect x="16" y="52" width="28" height="18" rx="2" fill="#fff" opacity=".9"/><rect x="37" y="40" width="7" height="48" rx="3" fill="${sh}"/>`,
+  can:`<rect x="14" y="26" width="32" height="64" rx="6" fill="${c}"/><ellipse cx="30" cy="27" rx="16" ry="4" fill="#cfd8dc"/><rect x="16" y="48" width="28" height="16" rx="2" fill="#fff" opacity=".9"/><rect x="37" y="30" width="7" height="58" rx="3" fill="${sh}"/>`,
+  pack:`<rect x="6" y="40" width="48" height="50" rx="6" fill="${c}"/><rect x="12" y="52" width="36" height="22" rx="4" fill="#fff" opacity=".9"/><rect x="42" y="42" width="10" height="46" rx="4" fill="${sh}"/>`,
+  jug:`<path d="M14 30 Q14 20 24 20 L36 20 L36 12 L46 12 L46 30 Q50 34 50 44 L50 86 Q50 92 44 92 L18 92 Q12 92 12 86 L12 40 Z" fill="${c}"/><path d="M38 26 h8 v14 h-8z" fill="${sh}"/><rect x="16" y="50" width="28" height="20" rx="3" fill="#fff" opacity=".9"/>`,
+  bar:`<rect x="4" y="58" width="52" height="30" rx="5" fill="${c}"/><rect x="10" y="64" width="40" height="16" rx="3" fill="#fff" opacity=".9"/><rect x="44" y="60" width="10" height="26" rx="3" fill="${sh}"/>`};
+ return `<svg viewBox="0 0 60 96" aria-hidden="true">${S[kind]||S.box}</svg>`}
+function shelfSec(){const items=SHELF.map(([nm,k,c])=>{const e=D.entities.find(x=>x.type==='brand'&&x.name===nm);if(!e)return'';const u=ult(e.id).filter(x=>x!==e.id);const top=u.length?E[u[0]]:null;
+  return `<a class="pk" href="#${esc(e.id)}" style="--pc:${c}">${pkgSvg(k,c)}<span class="pn">${esc(nm)}</span><span class="po">${top?'→ '+esc(E[u[0]].type==='company'?'no one in control':E[u[0]].name):''}</span></a>`}).filter(Boolean);
+  const rows=[];for(let i=0;i<items.length;i+=8)rows.push(items.slice(i,i+8));
+  return `<section class="shelfband"><div class="wrap"><p class="kick">Worldview</p><h1 class="big">See who owns<br>your world.</h1><p class="sublede">Tap anything on the shelf, or search for any brand, company or person. Worldview follows it up the chain to whoever is really in charge, with the filing behind every step.</p>
+  <div class="shelf">${rows.map(r=>`<div class="srow">${r.join('')}</div><div class="plank"></div>`).join('')}</div>
+  <button type="button" class="btn lucky" id="lucky">Surprise me</button></div></section>`}
+document.addEventListener('click',e=>{if(!e.target.closest('#lucky,#tnext'))return;const bs=SHELF.map(x=>D.entities.find(y=>y.type==='brand'&&y.name===x[0])).filter(Boolean);const cur=decodeURIComponent(location.hash.slice(1));const pick=bs.filter(b=>b.id!==cur);location.hash=pick[Math.floor(Math.random()*pick.length)].id});
+function chainOf(id){const steps=[{id,l:null}];let cur=id;const seen=new Set([id]);
+  for(let i=0;i<8;i++){const c=(IN[cur]||[]).filter(l=>ctl(l)&&l.kind!=='former').sort((a,b)=>(b.kind==='brand')-(a.kind==='brand')||(b.pct||0)-(a.pct||0))[0];if(!c||seen.has(c.from))break;seen.add(c.from);steps.push({id:c.from,l:c});cur=c.from}
+  const top=steps[steps.length-1].id,fan=(IN[top]||[]).filter(l=>l.pct!=null&&l.kind!=='former'&&!ctl(l)).sort((a,b)=>b.pct-a.pct).slice(0,3);return {steps,fan}}
+const relOf=l=>!l?'':l.kind==='brand'?'made and owned by':l.kind==='votes'?`controlled through ${l.pct}% of ${l.unit?l.unit.replace(/^of /,''):'the votes'} by`:l.pct>=99.5?'wholly owned by':`${l.pct}% owned by`;
+const yrOf=l=>{const m=String((l&&(l.note||'')+' '+(l.basis||''))||'').match(/\b(19|20)\d\d\b/g);return m?m[m.length-1]:''};
+function traceHtml(id){const n=E[id];if(!n||n.type==='person')return'';const {steps,fan}=chainOf(id);if(steps.length<2&&!fan.length)return'';
+  const top=E[steps[steps.length-1].id],tt=top.type;let d=0;
+  const card=(st,i)=>{const e=E[st.id],last=i===steps.length-1;return `${i?`<div class="tlink" style="--d:${(d++)*.42}s"><span>${esc(relOf(st.l))}${yrOf(st.l)?` <em>(${esc(yrOf(st.l))})</em>`:''}</span></div>`:''}<a class="tcard${last?' end':''}" href="#${esc(st.id)}" style="--c:var(--${e.type==='company'&&last&&!fan.length?'company':e.type});--d:${(d++)*.42}s"><small>${esc(TL[e.type])}</small><b>${esc(e.name)}</b></a>`};
+  // steps are bottom-up (product first); show product at top reading down to owner
+  let html=steps.map(card).join('');
+  let end='';
+  if(fan.length&&(tt==='company'||tt==='financial')){end=`<div class="tlink" style="--d:${(d++)*.42}s"><span>is owned by many investors, the largest being</span></div><div class="tfan" style="--d:${(d++)*.42}s">${fan.map(l=>`<a href="#${esc(l.from)}" class="tf" style="--c:var(--${E[l.from].type})"><b>${esc(E[l.from].name)}</b><small>${esc(l.pct)}%</small></a>`).join('')}</div>`}
+  const who=tt==='family'?`the ${top.name}`:tt==='state'||tt==='person'?top.name:null;
+  const line=who?`${n.name} answers to ${who}.`:steps.length>1?`No single owner controls ${top.name}. Its biggest holders are fund managers investing for millions of savers.`:`No single owner controls ${n.name}.`;
+  return `<div class="trace" id="trace"><div class="tcol">${html}${end}</div><div class="tside"><p class="tline" style="--d:${(d++)*.42}s">${esc(line)}</p><div class="tbtn"><button type="button" class="btn ghost" id="treplay">Replay</button><button type="button" class="btn ghost" id="tnext">Trace something else</button></div></div></div>`}
+document.addEventListener('click',e=>{if(!e.target.closest('#treplay'))return;const t=document.getElementById('trace');if(!t)return;t.classList.remove('go');void t.offsetWidth;t.classList.add('go')});
+function factsSec(){const F=[];
+  // brands from different makers that share a non-fund ultimate owner
+  const byOwner={};D.entities.filter(e=>e.type==='brand'&&!e.res).forEach(b=>{const u=ult(b.id).filter(x=>x!==b.id);if(u.length!==1||E[u[0]].type==='company'||E[u[0]].type==='financial')return;const mk=(IN[b.id]||[]).find(l=>l.kind==='brand');if(!mk)return;(byOwner[u[0]]=byOwner[u[0]]||[]).push({b,mk:mk.from})});
+  Object.entries(byOwner).forEach(([o,xs])=>{const ms=[...new Set(xs.map(x=>x.mk))];if(ms.length<2)return;const a=xs.find(x=>x.mk===ms[0]),b=xs.find(x=>x.mk===ms[1]);F.push({c:E[o].type,h:`${a.b.name} and ${b.b.name} have the same owner.`,p:`Different makers, one ${TL[E[o].type].toLowerCase()} at the top: ${E[o].type==='family'?'the ':''}${E[o].name}.`,to:a.b.id})});
+  D.links.filter(l=>l.econ!=null).forEach(l=>F.push({c:E[l.from].type,h:`${E[l.from].name} ${E[l.from].type==='family'?'have':'has'} ${l.pct}% of ${E[l.to].name}’s votes but owns ${l.econ}% of it.`,p:'Shares with extra votes let a founder or family keep control while owning a small slice.',to:l.to}));
+  D.links.filter(l=>ctl(l)&&l.kind!=='brand'&&E[l.from]&&E[l.from].type==='state'&&E[l.to].rev>=240).slice(0,3).forEach(l=>F.push({c:'state',h:`${E[l.from].name} controls ${E[l.to].name}.`,p:`${E[l.to].name} took in ${fmt(E[l.to].rev)} last year, and a government is its controlling owner.`,to:l.to}));
+  const vg=(OUT.vanguard||[]).filter(l=>l.pct>=5).length,br=(OUT.blackrock||[]).filter(l=>l.pct>=5).length;F.push({c:'financial',h:`Vanguard holds 5% or more of ${vg} companies here. BlackRock, ${br}.`,p:'They invest for millions of savers through index funds, and vote those shares at annual meetings.',to:'vanguard'});
+  const pr=pairs()[0];if(pr)F.push({c:'person',h:`${E[pr.a].name} and ${E[pr.b].name} share ${pr.ps.length} people.`,p:'Directors and executives who have sat at both. Tap to see who.',to:pr.a});
+  const tie=D.entities.find(e=>e.name==='F. William McNabb III');if(tie)F.push({c:'person',h:'UnitedHealth’s lead director used to run its largest shareholder.',p:'Bill McNabb was chairman and CEO of Vanguard, which holds 7.5% of UnitedHealth Group.',to:tie.id});
+  for(let i=F.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[F[i],F[j]]=[F[j],F[i]]}
+  return `<section class="band factband"><div class="wrap"><div class="fhead"><h2>Did you know?</h2><div class="fnav"><button type="button" class="btn ghost" data-fs="-1" aria-label="Previous">←</button><button type="button" class="btn ghost" data-fs="1" aria-label="Next">→</button></div></div>
+  <div class="facts" id="facts">${F.map(f=>`<a class="fact" href="#${esc(f.to)}" style="--c:var(--${f.c==='company'?'company':f.c})"><b>${esc(f.h)}</b><span>${esc(f.p)}</span></a>`).join('')}</div></div></section>`}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-fs]');if(!b)return;const f=document.getElementById('facts');f.scrollBy({left:Number(b.dataset.fs)*Math.min(f.clientWidth*.9,420),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+
 function home(){
   const big=D.entities.filter(e=>e.type==='company'&&e.rev>=240).sort((a,b)=>b.rev-a.rev);
   const g={};big.forEach(e=>(g[cat(e.id)]=g[cat(e.id)]||[]).push(e));
@@ -246,8 +343,8 @@ function home(){
   const bar=order.filter(c=>g[c]).map(c=>{const r=g[c].reduce((s,e)=>s+e.rev,0),p=r/tot*100;return `<a href="#cat-${c}" class="${c==='untraced'?'hatch':''}" style="width:${p}%;background:var(--${c==='widely'?'widely':c==='untraced'?'line':c})" title="${esc(CAT[c][0])}: ${fmt(r)}">${p>=9?Math.round(p)+'%':''}</a>`}).join('');
   const cats=order.filter(c=>g[c]).map(c=>{const r=g[c].reduce((s,e)=>s+e.rev,0);return `<div class="cat" id="cat-${c}"><h3><i class="dot" style="background:var(--${c==='widely'?'widely':c==='untraced'?'line':c})"></i>${esc(CAT[c][0])} · ${g[c].length}</h3><p>${fmt(r)} in revenue. ${esc(CAT[c][1])}</p><div class="chips">${g[c].map(e=>{const u=ult(e.id).filter(x=>x!==e.id);return `<a class="pill" href="#${esc(e.id)}"><span>${esc(e.name)}</span>${u.length&&c!=='widely'?`<b>${esc(u.map(x=>E[x].name).join(' & '))}</b>`:''}</a>`}).join('')}</div></div>`}).join('');
   const picks=['Cheerios','Pringles','Frosted Flakes','Ben & Jerry’s','Nutella','Great Value','Doritos','Oreo','Gatorade','Tide','Whole Foods','YouTube','Audi','Heinz','Sprite','Kirkland Signature'].map(nm=>D.entities.find(e=>e.name===nm)).filter(Boolean);
-  app.innerHTML=`<section class="band"><div class="wrap">
-<h1>Of the world’s ${big.length} largest companies, ${k('state')} answer to a government and ${k('family')+k('person')} to a family or founder.</h1>
+  app.innerHTML=`${shelfSec()}${factsSec()}<section class="band"><div class="wrap">
+<h2 class="bigq">Of the world’s ${big.length} largest companies, ${k('state')} answer to a government and ${k('family')+k('person')} to a family or founder.</h2>
 <p class="lede">The other ${k('widely')} have no controlling owner${k('untraced')?`, and ${k('untraced')} ${k('untraced')===1?'is':'are'} not traced yet`:''}. The bar splits their ${fmt(tot)} in combined revenue by who holds control. Companies are from the 2026 Fortune Global 500.</p>
 <div class="stack" role="img" aria-label="Revenue share by type of controlling owner">${bar}</div>
 <div class="cats">${cats}</div><nav class="jump" aria-label="Sections"><span>Keep exploring</span>${[['grid','Who owns everything'],['cart','Your shopping cart'],['people','People and government'],['lobby','Lobbying'],['pac','Campaign money']].map(([k,t])=>`<button type="button" data-go="${k}">${t}</button>`).join('')}</nav></div></section>
@@ -271,7 +368,7 @@ function entity(id){const n=E[id];document.title=n.name+' · Worldview';
   const pl=plinks(id),hasMap=up.length||dn.length||pl.length;
   app.innerHTML=`<section class="band"><div class="wrap">
 <a class="crumb" href="#">← All companies</a>
-<h1 tabindex="-1">${esc(n.name)}</h1>
+<h1 tabindex="-1">${esc(n.name)}</h1>${traceHtml(id)}
 <p class="meta">${esc(TL[n.type])}${n.rev?` · revenue ${fmt(n.rev)}${S[n.revSrc]?` (<a href="${esc(S[n.revSrc].url)}" target="_blank" rel="noopener">${esc(S[n.revSrc].title)}</a>)`:''}`:''}</p>
 <p class="verdict">${verdict(id)}</p>${n.res?resNote(n):''}${n.note?`<p class="meta" style="margin-top:8px">${esc(n.note)}${n.noteSrc?' '+sl(n.noteSrc):''}</p>`:''}
 ${n.type==='person'?personMap(id):hasMap?`<div class="map" id="map" data-pr="${esc(pr||'')}"><svg class="wires" aria-hidden="true"></svg>
@@ -304,7 +401,7 @@ function wire(){const map=document.getElementById('map');if(!map)return;const sv
 
   svg.innerHTML=s}
 function route(){const id=decodeURIComponent(location.hash.slice(1));
-  if(id&&E[id]){entity(id);scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true})}
+  if(id&&E[id]){entity(id);playTrace();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true})}
   else{document.title='Worldview';home();if(id.startsWith('cat-'))document.getElementById(id)?.scrollIntoView();else scrollTo(0,0)}}
 let sel=-1;
 function search(){const raw=q.value.trim(),v=norm(raw);sel=-1;if(!raw){hits.innerHTML='';return}
@@ -348,7 +445,8 @@ function rebuild(){if(!BASE)return;const ents=[...BASE.entities],links=[...BASE.
   D={...BASE,entities:ents,links,sources:src};S=src;E={};IN={};OUT={};RP={};RO={};
   ents.forEach(e=>E[e.id]=e);links.forEach(l=>{if(!E[l.from]||!E[l.to])return;(IN[l.to]=IN[l.to]||[]).push(l);(OUT[l.from]=OUT[l.from]||[]).push(l)});
   (BASE.roles||[]).forEach(r=>{(RP[r.person]=RP[r.person]||[]).push(r);if(r.org)(RO[r.org]=RO[r.org]||[]).push(r)})}
-function rerender(){const y=scrollY,id=decodeURIComponent(location.hash.slice(1));if(BUSY)return;if(id&&E[id])entity(id);else home();scrollTo(0,y)}
+function playTrace(){const t=document.getElementById('trace');if(t)requestAnimationFrame(()=>t.classList.add('go'))}
+function rerender(){const y=scrollY,id=decodeURIComponent(location.hash.slice(1));if(BUSY)return;if(id&&E[id]){entity(id);playTrace()}else home();scrollTo(0,y)}
 const allRes=()=>{const m=new Map();[...RES,...LOCAL].forEach(r=>{if(r.ok&&!m.has(r.rid))m.set(r.rid,r)});return [...m.values()].sort((a,b)=>String(b.at).localeCompare(String(a.at)))};
 const day=x=>{const d=new Date(x);return isNaN(d)?'':d.toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'})};
 function resNote(n){const r=[...RES,...LOCAL].find(x=>x.rid===n.res);const saved=RES.some(x=>x.rid===n.res);
