@@ -217,6 +217,14 @@ footer{background:var(--bg);font-size:12px;line-height:1.5;border-top:1px solid 
 .toast{border-radius:14px;background:var(--ink);color:var(--paper)}
 .resn{border:1px dashed color-mix(in srgb,var(--acc) 60%,transparent);background:color-mix(in srgb,var(--acc) 5%,var(--card));border-radius:16px;text-align:left}
 .rsbar i{background:var(--acc)}
+.mycart{max-width:820px;margin:0 auto clamp(40px,6vw,64px)}.cartbox{background:var(--card);border-radius:24px;padding:clamp(18px,3vw,28px);box-shadow:var(--sh)}
+.paper .cartbox{background:var(--bg);box-shadow:none}
+.cartin{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.cartin .pin-w{flex:1 1 260px}
+.cartsum{font-size:clamp(20px,2.4vw,26px);font-weight:600;letter-spacing:-.02em;margin:22px 0 12px;line-height:1.25}.cartsum span{display:block;font-size:13px;font-weight:500;color:var(--mute);letter-spacing:0;margin-bottom:4px}
+.cbar{display:flex;gap:3px;height:14px;border-radius:7px;overflow:hidden;margin-bottom:18px}.cbar i{display:block;min-width:6px}
+.cgroups{display:grid;gap:14px}.cg{display:grid;gap:8px}.cgh{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:baseline;column-gap:8px;text-decoration:none}.cgh .dot{align-self:center}@media(max-width:520px){.cgh{grid-template-columns:auto minmax(0,1fr)}.cgh small{grid-column:2}}.cgh b{font-weight:600}.cgh small{color:var(--mute);font-size:14px}
+.cg .pill{padding:4px 6px 4px 14px;gap:4px}.cg .pill a{text-decoration:none}.pill .x{border:0;background:none;color:var(--mute);font-size:18px;width:30px;height:30px;border-radius:50%;cursor:pointer}.pill .x:hover{background:color-mix(in srgb,var(--ink) 8%,transparent);color:var(--ink)}
+.paper .cg .pill{background:var(--card)}
 .pair2{display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;max-width:860px;margin:0 auto}.pin-w{flex:1 1 260px}.pin-w input{width:100%;font:inherit;font-size:17px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:0 20px 0 44px;min-height:52px;box-shadow:var(--sh)}.pin-w input:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 4px color-mix(in srgb,var(--acc) 18%,transparent)}.pin-w svg{left:18px;width:17px;height:17px}.pin-w .hitl{position:absolute;left:0;right:0;list-style:none;padding:0;background:var(--card);overflow:hidden}.pin-w .hitl a{display:flex;gap:10px;align-items:center;text-decoration:none}.pin-w .hitl small{margin-left:auto;color:var(--mute)}.pair2 .and{color:var(--mute)}.pair2 .cta{min-height:52px}
 #pathout .trace{margin-top:clamp(28px,4vw,44px)}#pathout .tcard.end{padding:18px 30px 20px}#pathout .tcard.end b{font-size:clamp(22px,3vw,28px)}
 .chap{padding-block:clamp(56px,8vw,110px)}
@@ -349,7 +357,7 @@ function cartSec(){
       return ch.length?`${t==='Controls'?'Controls '+esc(E[ch[0]].name)+(ch.length>1?', which controls '+esc(ch.slice(1).map(i=>E[i].name).join(', ')):''):'Family-owned, through '+esc(ch.map(i=>E[i].name).join(' and '))}`:t}
     const tp=(IN[o.id]||[]).filter(l=>l.pct!=null).sort((a,b)=>b.pct-a.pct)[0];
     return tp?`No controlling owner. Largest holder: ${esc(E[tp.from].name)}, ${esc(tp.pct)}%`:'No controlling owner'};
-  return `<section class="band chap" id="cart"><div class="wrap"><div class="sec-h"><h2>Who’s behind your shopping cart.</h2><p>${bs.length} household brands, grouped by who ultimately controls them. After buying both halves of Kellogg’s in 2025, the Mars and Ferrero families own much of the cereal and snack aisle. Most other brands answer to companies that no single investor controls.</p></div>
+  return `<section class="band chap" id="cart"><div class="wrap"><div class="sec-h"><h2>Who’s behind your shopping cart.</h2><p>${bs.length} household brands, grouped by who ultimately controls them. After buying both halves of Kellogg’s in 2025, the Mars and Ferrero families own much of the cereal and snack aisle. Most other brands answer to companies that no single investor controls.</p></div><div class="mycart" id="mycart">${myCart()}</div><h3 class="sub">Every brand on the site, by owner</h3>
 <div class="cart">${gs.map((g,i)=>{const o=E[g.u[0]];return `<div class="grp${i>=6?' xr':''}"${i>=6?' hidden':''}><h3><a href="#${esc(o.id)}"><i class="dot" style="background:var(--${o.type==='company'?'widely':o.type})"></i>${esc(o.name)}</a></h3><p class="gs">${sub(g)}</p><div class="chips">${g.items.map(x=>`<a class="pill" href="#${esc(x.b)}"><span>${esc(E[x.b].name)}</span>${x.m!==top(g)&&x.m!==o.id?`<b class="via">${esc(E[x.m].name)}</b>`:''}</a>`).join('')}</div></div>`}).join('')}</div>${gs.length>6?`<p class="xall"><button type="button" class="lnk" data-xall="cart">See all ${gs.length} owners ›</button></p>`:''}</div></section>`}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-xall]');if(!b)return;document.getElementById(b.dataset.xall).querySelectorAll('.xr').forEach(x=>x.hidden=false);(b.parentElement.classList.contains('xall')?b.parentElement:b).remove()});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;e.preventDefault();const k=b.dataset.go,t=document.getElementById(k);if(t){t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});return}location.hash='';setTimeout(()=>document.getElementById(k)?.scrollIntoView(),80)});
@@ -425,6 +433,33 @@ document.addEventListener('click',e=>{const k=e.target.closest('[data-pick]');if
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches&&e.target.matches('.pin')){const f=e.target.parentElement.querySelector('[data-pick]');if(f){e.preventDefault();f.click()}}});
 document.addEventListener('submit',e=>{if(e.target.id!=='pairf')return;e.preventDefault();const pick=i=>i.dataset.id||(i.parentElement.querySelector('[data-pick]')||{}).dataset?.pick;const pa=document.getElementById('pa'),pb=document.getElementById('pb'),a=pick(pa),b=pick(pb);
   if(!a||!b){toast('Pick two things from the suggestions first.');return}showPath(a,b)});
+
+const CARTX=['Cheerios','Oreo','Coca-Cola','Pringles','Tide','Reese’s','Spam','Ziploc'];
+let CART=null;
+function cartIds(){if(CART)return CART;let v=null;try{v=JSON.parse(localStorage.getItem('wv-cart')||'null')}catch(e){}
+  CART=(Array.isArray(v)?v:CARTX.map(n=>(D.entities.find(e=>e.type==='brand'&&e.name===n)||{}).id)).filter(id=>id&&E[id]);CART.ex=!Array.isArray(v);return CART}
+function saveCart(){try{localStorage.setItem('wv-cart',JSON.stringify([...CART]))}catch(e){}CART.ex=false}
+function myCart(){const ids=cartIds(),G=new Map();
+  ids.forEach(id=>{const u=ult(id).filter(x=>x!==id),mk=(IN[id]||[]).find(l=>l.kind==='brand');const k=u.length?u.join('+'):mk?mk.from:id;if(!G.has(k))G.set(k,{u:u.length?u:[k],items:[]});G.get(k).items.push(id)});
+  const gs=[...G.values()].sort((a,b)=>b.items.length-a.items.length),ty=x=>{const t=E[x].type;return t==='company'||t==='financial'?'company':t};
+  const label=g=>g.u.map(x=>E[x].name).join(' & '),sub=g=>{const t=E[g.u[0]].type;return t==='company'||t==='financial'?'No controlling owner':TL[t]};
+  const n=ids.length;
+  return `<div class="cartbox"><div class="cartin"><div class="find pin-w">${SV}<input class="cin" id="cin" placeholder="Add something from your cart" autocomplete="off" aria-label="Add a product to your cart"><ul class="hitl"></ul></div>
+  <button type="button" class="lnk" data-cart="clear">Clear</button>${CART.ex?'':`<button type="button" class="lnk" data-cart="example">Use example</button>`}</div>
+  ${n?`<p class="cartsum">${CART.ex?'<span>Example cart</span>':''}Your ${n} ${n===1?'item answers':'items answer'} to <b>${gs.length} ${gs.length===1?'owner':'owners'}</b>.</p>
+  <div class="cbar" role="img" aria-label="Share of your cart by ultimate owner">${gs.map(g=>`<i style="flex:${g.items.length};background:var(--${ty(g.u[0])})" title="${esc(label(g))}: ${g.items.length}"></i>`).join('')}</div>
+  <div class="cgroups">${gs.map(g=>`<div class="cg"><a class="cgh" href="#${esc(g.u[0])}"><i class="dot" style="background:var(--${ty(g.u[0])})"></i><b>${esc(label(g))}</b><small>${esc(sub(g))}</small></a><div class="chips">${g.items.map(id=>`<span class="pill"><a href="#${esc(id)}">${esc(E[id].name)}</a><button type="button" class="x" data-cart="rm" data-id="${esc(id)}" aria-label="Remove ${esc(E[id].name)}">×</button></span>`).join('')}</div></div>`).join('')}</div>`
+  :'<p class="cartsum">Your cart is empty. Add the brands you buy to see who they answer to.</p>'}</div>`}
+function redrawCart(){const m=document.getElementById('mycart');if(m){m.innerHTML=myCart();const i=document.getElementById('cin');if(i&&document.activeElement===document.body)i.focus({preventScroll:true})}}
+document.addEventListener('input',e=>{const t=e.target;if(!t.matches||!t.matches('.cin'))return;const v=norm(t.value),h=t.parentElement.querySelector('.hitl');if(!v){h.innerHTML='';return}
+  h.innerHTML=D.entities.filter(x=>(x.type==='brand'||x.type==='company')&&!x.id.startsWith('o-')&&norm(x.name).includes(v)).sort((a,b)=>(b.type==='brand')-(a.type==='brand')||(norm(b.name).startsWith(v)-norm(a.name).startsWith(v))).slice(0,6).map(x=>`<li><a href="#" data-cadd="${esc(x.id)}"><i class="dot" style="background:var(--${x.type})"></i>${esc(x.name)}<small>${esc(TL[x.type])}</small></a></li>`).join('')||'<li><a aria-disabled="true">Not on Worldview yet</a></li>'});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches&&e.target.matches('.cin')){const f=e.target.parentElement.querySelector('[data-cadd]');if(f){e.preventDefault();f.click()}}});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-cadd]');if(a){e.preventDefault();cartIds();if(CART.ex)CART.length=0;if(!CART.includes(a.dataset.cadd))CART.push(a.dataset.cadd);saveCart();redrawCart();setTimeout(()=>document.getElementById('cin')?.focus({preventScroll:true}));return}
+  const b=e.target.closest('[data-cart]');if(!b)return;cartIds();const k=b.dataset.cart;
+  if(k==='rm'){const i=CART.indexOf(b.dataset.id);if(i>=0)CART.splice(i,1);saveCart()}
+  else if(k==='clear'){CART.length=0;saveCart()}
+  else if(k==='example'){try{localStorage.removeItem('wv-cart')}catch(err){}CART=null}
+  redrawCart()});
 function heroSec(){const bs=SHELF.map(x=>D.entities.find(y=>y.type==='brand'&&y.name===x[0])).filter(b=>b&&chainOf(b.id).steps.length>2),f=bs[Math.floor(Math.random()*bs.length)];
   const tries=['Cheerios','Ben & Jerry’s','YouTube','Audi','Whole Foods'].map(nm=>D.entities.find(e=>e.name===nm)).filter(Boolean);
   return `<section class="band hero"><div class="wrap"><h1>See who owns your world.</h1><p class="sub">Search any brand, company or person. Worldview follows it up the chain to whoever is really in charge.</p>
