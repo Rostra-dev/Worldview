@@ -797,6 +797,34 @@
 "mrkp": {
 "title": "Merck 2026 proxy statement",
 "url": "https://www.merck.com/wp-content/uploads/sites/124/2026/04/2026-Merck-Proxy-Statement.pdf"
+},
+"pfem": {
+"title": "Boardroom Alpha: Pfizer 2026 annual meeting",
+"url": "https://www.boardroomalpha.com/meetings/pfe-2026-annual-meeting"
+},
+"ibmm": {
+"title": "Boardroom Alpha: IBM 2026 annual meeting",
+"url": "https://www.boardroomalpha.com/meetings/ibm-2026-annual-meeting"
+},
+"hdm": {
+"title": "Boardroom Alpha: Home Depot 2026 annual meeting",
+"url": "https://www.boardroomalpha.com/meetings/hd-2026-annual-meeting"
+},
+"tgtm": {
+"title": "Boardroom Alpha: Target 2026 annual meeting",
+"url": "https://www.boardroomalpha.com/meetings/tgt-2026-annual-meeting"
+},
+"nkem": {
+"title": "Boardroom Alpha: Nike 2026 annual meeting",
+"url": "https://www.boardroomalpha.com/meetings/nke-2026-annual-meeting"
+},
+"aaplm": {
+"title": "Boardroom Alpha: Apple 2026 annual meeting",
+"url": "https://www.boardroomalpha.com/meetings/aapl-2026-annual-meeting"
+},
+"lmtp": {
+"title": "Lockheed Martin 2026 annual meeting results (8-K)",
+"url": "https://investors.lockheedmartin.com/node/52821/html"
 }
 },
 "entities": [
@@ -4916,8 +4944,7 @@
 {
 "id": "pfizer",
 "name": "Pfizer",
-"type": "company",
-"note": "Its largest shareholders haven’t been added yet."
+"type": "company"
 },
 {
 "id": "mufg",
@@ -5483,6 +5510,291 @@
 "type": "person"
 },
 {
+"id": "ibm",
+"name": "IBM",
+"type": "company"
+},
+{
+"id": "homedepot",
+"name": "The Home Depot",
+"type": "company"
+},
+{
+"id": "target",
+"name": "Target",
+"type": "company"
+},
+{
+"id": "p-marianne-brown",
+"name": "Marianne Brown",
+"type": "person"
+},
+{
+"id": "p-thomas-buberl",
+"name": "Thomas Buberl",
+"type": "person"
+},
+{
+"id": "p-david-farr",
+"name": "David Farr",
+"type": "person"
+},
+{
+"id": "p-michelle-howard",
+"name": "Michelle Howard",
+"type": "person"
+},
+{
+"id": "p-arvind-krishna",
+"name": "Arvind Krishna",
+"type": "person"
+},
+{
+"id": "p-andrew-liveris",
+"name": "Andrew Liveris",
+"type": "person"
+},
+{
+"id": "p-frederick-waddell",
+"name": "Frederick Waddell",
+"type": "person"
+},
+{
+"id": "p-martha-pollack",
+"name": "Martha Pollack",
+"type": "person"
+},
+{
+"id": "p-peter-voser",
+"name": "Peter Voser",
+"type": "person"
+},
+{
+"id": "p-alfred-zollar",
+"name": "Alfred Zollar",
+"type": "person"
+},
+{
+"id": "p-gerard-arpey",
+"name": "Gerard Arpey",
+"type": "person"
+},
+{
+"id": "p-ari-bousbib",
+"name": "Ari Bousbib",
+"type": "person"
+},
+{
+"id": "p-jeffery-boyd",
+"name": "Jeffery Boyd",
+"type": "person"
+},
+{
+"id": "p-gregory-brenneman",
+"name": "Gregory Brenneman",
+"type": "person"
+},
+{
+"id": "p-j-frank-brown",
+"name": "J. Frank Brown",
+"type": "person"
+},
+{
+"id": "p-edward-decker",
+"name": "Edward Decker",
+"type": "person"
+},
+{
+"id": "p-manuel-kadre",
+"name": "Manuel Kadre",
+"type": "person"
+},
+{
+"id": "p-stephanie-linnartz",
+"name": "Stephanie Linnartz",
+"type": "person"
+},
+{
+"id": "p-paula-santilli",
+"name": "Paula Santilli",
+"type": "person"
+},
+{
+"id": "p-caryn-seidman-becker",
+"name": "Caryn Seidman-Becker",
+"type": "person"
+},
+{
+"id": "p-asha-sharma",
+"name": "Asha Sharma",
+"type": "person"
+},
+{
+"id": "p-david-abney",
+"name": "David Abney",
+"type": "person"
+},
+{
+"id": "p-george-barrett",
+"name": "George Barrett",
+"type": "person"
+},
+{
+"id": "p-gail-boudreaux",
+"name": "Gail Boudreaux",
+"type": "person"
+},
+{
+"id": "p-stephen-bratspies",
+"name": "Stephen Bratspies",
+"type": "person"
+},
+{
+"id": "p-brian-cornell",
+"name": "Brian Cornell",
+"type": "person"
+},
+{
+"id": "p-robert-edwards",
+"name": "Robert Edwards",
+"type": "person"
+},
+{
+"id": "p-michael-fiddelke",
+"name": "Michael Fiddelke",
+"type": "person"
+},
+{
+"id": "p-john-hoke-iii",
+"name": "John Hoke III",
+"type": "person"
+},
+{
+"id": "p-donald-knauss",
+"name": "Donald Knauss",
+"type": "person"
+},
+{
+"id": "p-christine-leahy",
+"name": "Christine Leahy",
+"type": "person"
+},
+{
+"id": "p-monica-lozano",
+"name": "Monica Lozano",
+"type": "person"
+},
+{
+"id": "p-grace-puma",
+"name": "Grace Puma",
+"type": "person"
+},
+{
+"id": "p-dmitri-stockton",
+"name": "Dmitri Stockton",
+"type": "person"
+},
+{
+"id": "p-tim-cook",
+"name": "Tim Cook",
+"type": "person"
+},
+{
+"id": "p-peter-henry",
+"name": "Peter Henry",
+"type": "person"
+},
+{
+"id": "p-elliott-hill",
+"name": "Elliott Hill",
+"type": "person"
+},
+{
+"id": "p-mark-parker",
+"name": "Mark Parker",
+"type": "person"
+},
+{
+"id": "p-michelle-peluso",
+"name": "Michelle Peluso",
+"type": "person"
+},
+{
+"id": "p-thasunda-duckett",
+"name": "Thasunda Duckett",
+"type": "person"
+},
+{
+"id": "p-robert-swan",
+"name": "Robert Swan",
+"type": "person"
+},
+{
+"id": "p-andrea-jung",
+"name": "Andrea Jung",
+"type": "person"
+},
+{
+"id": "p-art-levinson",
+"name": "Art Levinson",
+"type": "person"
+},
+{
+"id": "p-ron-sugar",
+"name": "Ron Sugar",
+"type": "person"
+},
+{
+"id": "p-sue-wagner",
+"name": "Sue Wagner",
+"type": "person"
+},
+{
+"id": "lockheed",
+"name": "Lockheed Martin",
+"type": "company"
+},
+{
+"id": "p-john-aquilino",
+"name": "John Aquilino",
+"type": "person"
+},
+{
+"id": "p-david-burritt",
+"name": "David Burritt",
+"type": "person"
+},
+{
+"id": "p-john-donovan",
+"name": "John Donovan",
+"type": "person"
+},
+{
+"id": "p-thomas-falk",
+"name": "Thomas Falk",
+"type": "person"
+},
+{
+"id": "p-vicki-hollub",
+"name": "Vicki Hollub",
+"type": "person"
+},
+{
+"id": "p-james-taiclet",
+"name": "James Taiclet",
+"type": "person"
+},
+{
+"id": "p-heather-wilson",
+"name": "Heather Wilson",
+"type": "person"
+},
+{
+"id": "p-patricia-yarrington",
+"name": "Patricia Yarrington",
+"type": "person"
+},
+{
 "id": "o-mckinsey-company",
 "name": "McKinsey & Company",
 "type": "company",
@@ -5579,6 +5891,12 @@
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
+"id": "o-citigroup",
+"name": "Citigroup",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
 "id": "o-u-s-department-of-commerce",
 "name": "U.S. Department of Commerce",
 "type": "state",
@@ -5599,6 +5917,12 @@
 {
 "id": "o-amgen",
 "name": "Amgen",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-phillips-66",
+"name": "Phillips 66",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
@@ -5687,6 +6011,12 @@
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
+"id": "o-republic-services",
+"name": "Republic Services",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
 "id": "o-duke-energy",
 "name": "Duke Energy",
 "type": "company",
@@ -5715,6 +6045,24 @@
 "name": "U.S. Food and Drug Administration",
 "type": "state",
 "note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-northrop-grumman",
+"name": "Northrop Grumman",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-baker-hughes",
+"name": "Baker Hughes",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-cdw",
+"name": "CDW",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
 "id": "o-abbott-laboratories",
@@ -5803,12 +6151,6 @@
 {
 "id": "o-intuit",
 "name": "Intuit",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-ibm",
-"name": "IBM",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
@@ -5909,12 +6251,6 @@
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
-"id": "o-lockheed-martin",
-"name": "Lockheed Martin",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
 "id": "o-dow",
 "name": "Dow",
 "type": "company",
@@ -5935,6 +6271,12 @@
 {
 "id": "o-ecolab",
 "name": "Ecolab",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-bank-of-new-york-mellon",
+"name": "Bank of New York Mellon",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 }
@@ -9185,6 +9527,69 @@
 "basis": "Latest 13F quarter, 2026",
 "src": "upsm",
 "pct": 5.8
+},
+{
+"from": "vanguard",
+"to": "pfizer",
+"kind": "shares",
+"note": "Vanguard Capital Management, one of Vanguard’s two advisers. From its latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "pfem",
+"pct": 6.5
+},
+{
+"from": "statestreet",
+"to": "pfizer",
+"kind": "shares",
+"note": "From the holder’s latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "pfem",
+"pct": 5.4
+},
+{
+"from": "vanguard",
+"to": "ibm",
+"kind": "shares",
+"note": "Vanguard Capital Management, one of Vanguard’s two advisers. From its latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "ibmm",
+"pct": 6.5
+},
+{
+"from": "statestreet",
+"to": "ibm",
+"kind": "shares",
+"note": "From the holder’s latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "ibmm",
+"pct": 5.9
+},
+{
+"from": "vanguard",
+"to": "homedepot",
+"kind": "shares",
+"note": "Vanguard Capital Management, one of Vanguard’s two advisers. From its latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "hdm",
+"pct": 6.5
+},
+{
+"from": "statestreet",
+"to": "target",
+"kind": "shares",
+"note": "From the holder’s latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "tgtm",
+"pct": 7.9
+},
+{
+"from": "vanguard",
+"to": "target",
+"kind": "shares",
+"note": "Vanguard Capital Management, one of Vanguard’s two advisers. From its latest quarterly 13F filing.",
+"basis": "Latest 13F quarter, 2026",
+"src": "tgtm",
+"pct": 6.6
 }
 ],
 "roles": [
@@ -10026,7 +10431,8 @@
 "orgName": "Citigroup",
 "title": "Executive Vice Chair; former CFO",
 "current": true,
-"src": "msft"
+"src": "msft",
+"org": "o-citigroup"
 },
 {
 "person": "p-sandra-peterson",
@@ -10280,7 +10686,8 @@
 "orgName": "Phillips 66",
 "title": "Former Chair and CEO",
 "current": false,
-"src": "xom"
+"src": "xom",
+"org": "o-phillips-66"
 },
 {
 "person": "p-john-harris-ii",
@@ -11292,7 +11699,8 @@
 "orgName": "Republic Services",
 "title": "Director",
 "current": true,
-"src": "mck"
+"src": "mck",
+"org": "o-republic-services"
 },
 {
 "person": "p-dominic-caruso",
@@ -11817,14 +12225,16 @@
 "orgName": "Northrop Grumman",
 "title": "Director",
 "current": true,
-"src": "ci"
+"src": "ci",
+"org": "o-northrop-grumman"
 },
 {
 "person": "p-kimberly-ross",
 "orgName": "Baker Hughes",
 "title": "Former SVP and CFO",
 "current": false,
-"src": "ci"
+"src": "ci",
+"org": "o-baker-hughes"
 },
 {
 "person": "p-kimberly-ross",
@@ -11869,7 +12279,8 @@
 "orgName": "CDW",
 "title": "Director",
 "current": true,
-"src": "ci"
+"src": "ci",
+"org": "o-cdw"
 },
 {
 "person": "p-donna-zarcone",
@@ -12946,7 +13357,7 @@
 "title": "Director",
 "current": true,
 "src": "jpm",
-"org": "o-ibm"
+"org": "ibm"
 },
 {
 "person": "p-alex-gorsky",
@@ -13008,7 +13419,7 @@
 "title": "Former Chairman, President and CEO",
 "current": false,
 "src": "jpm",
-"org": "o-ibm"
+"org": "ibm"
 },
 {
 "person": "p-mark-weinberger",
@@ -13159,7 +13570,7 @@
 "title": "Former director",
 "current": false,
 "src": "brkx",
-"org": "o-ibm"
+"org": "ibm"
 },
 {
 "person": "p-kenneth-chenault",
@@ -14148,7 +14559,7 @@
 "title": "Director",
 "current": true,
 "src": "unhp",
-"org": "o-ibm"
+"org": "ibm"
 },
 {
 "person": "p-f-william-mcnabb-iii",
@@ -14561,7 +14972,7 @@
 "title": "Former SVP and Chief HR Officer",
 "current": false,
 "src": "khcp",
-"org": "o-ibm"
+"org": "ibm"
 },
 {
 "person": "p-mary-lou-kelley",
@@ -17025,7 +17436,8 @@
 "orgName": "Target",
 "title": "Director",
 "current": true,
-"src": "disp"
+"src": "disp",
+"org": "target"
 },
 {
 "person": "p-derica-rice",
@@ -17601,7 +18013,7 @@
 "title": "Former Chair and CEO",
 "current": false,
 "src": "jnjp",
-"org": "o-lockheed-martin"
+"org": "lockheed"
 },
 {
 "person": "p-paula-johnson",
@@ -17955,7 +18367,7 @@
 "title": "Director",
 "current": true,
 "src": "cvxm",
-"org": "o-lockheed-martin"
+"org": "lockheed"
 },
 {
 "person": "p-james-umpleby-iii",
@@ -18279,7 +18691,8 @@
 "orgName": "Home Depot",
 "title": "Director",
 "current": true,
-"src": "wfcp"
+"src": "wfcp",
+"org": "homedepot"
 },
 {
 "person": "p-wayne-hewett",
@@ -18430,7 +18843,8 @@
 "orgName": "Bank of New York Mellon",
 "title": "Director",
 "current": true,
-"src": "pfep"
+"src": "pfep",
+"org": "o-bank-of-new-york-mellon"
 },
 {
 "person": "p-dan-littman",
@@ -18838,7 +19252,7 @@
 "title": "Director",
 "current": true,
 "src": "mam",
-"org": "o-ibm"
+"org": "ibm"
 },
 {
 "person": "p-youngme-moon",
@@ -19085,6 +19499,683 @@
 "current": true,
 "src": "mrkp",
 "org": "merck"
+},
+{
+"person": "p-marianne-brown",
+"orgName": "IBM",
+"title": "Director",
+"current": true,
+"src": "ibmm",
+"org": "ibm"
+},
+{
+"person": "p-thomas-buberl",
+"orgName": "IBM",
+"title": "Director",
+"current": true,
+"src": "ibmm",
+"org": "ibm"
+},
+{
+"person": "p-david-farr",
+"orgName": "IBM",
+"title": "Director",
+"current": true,
+"src": "ibmm",
+"org": "ibm"
+},
+{
+"person": "p-michelle-howard",
+"orgName": "IBM",
+"title": "Director",
+"current": true,
+"src": "ibmm",
+"org": "ibm"
+},
+{
+"person": "p-arvind-krishna",
+"orgName": "IBM",
+"title": "Chairman and CEO",
+"current": true,
+"src": "ibmm",
+"org": "ibm"
+},
+{
+"person": "p-arvind-krishna",
+"orgName": "Northrop Grumman",
+"title": "Director",
+"current": true,
+"src": "ibmm",
+"org": "o-northrop-grumman"
+},
+{
+"person": "p-ramon-laguarta",
+"orgName": "IBM",
+"title": "Director",
+"current": true,
+"src": "ibmm",
+"org": "ibm"
+},
+{
+"person": "p-andrew-liveris",
+"orgName": "IBM",
+"title": "Director",
+"current": true,
+"src": "ibmm",
+"org": "ibm"
+},
+{
+"person": "p-andrew-liveris",
+"orgName": "Lucid Group",
+"title": "Director",
+"current": true,
+"src": "ibmm"
+},
+{
+"person": "p-frederick-waddell",
+"orgName": "IBM",
+"title": "Director",
+"current": true,
+"src": "ibmm",
+"org": "ibm"
+},
+{
+"person": "p-frederick-waddell",
+"orgName": "AbbVie",
+"title": "Director",
+"current": true,
+"src": "ibmm"
+},
+{
+"person": "p-martha-pollack",
+"orgName": "IBM",
+"title": "Director",
+"current": true,
+"src": "ibmm",
+"org": "ibm"
+},
+{
+"person": "p-peter-voser",
+"orgName": "IBM",
+"title": "Director",
+"current": true,
+"src": "ibmm",
+"org": "ibm"
+},
+{
+"person": "p-alfred-zollar",
+"orgName": "IBM",
+"title": "Director",
+"current": true,
+"src": "ibmm",
+"org": "ibm"
+},
+{
+"person": "p-alfred-zollar",
+"orgName": "Nasdaq",
+"title": "Director",
+"current": true,
+"src": "ibmm"
+},
+{
+"person": "p-alfred-zollar",
+"orgName": "Bank of New York Mellon",
+"title": "Director",
+"current": true,
+"src": "ibmm",
+"org": "o-bank-of-new-york-mellon"
+},
+{
+"person": "p-gerard-arpey",
+"orgName": "The Home Depot",
+"title": "Director",
+"current": true,
+"src": "hdm",
+"org": "homedepot"
+},
+{
+"person": "p-ari-bousbib",
+"orgName": "The Home Depot",
+"title": "Director",
+"current": true,
+"src": "hdm",
+"org": "homedepot"
+},
+{
+"person": "p-ari-bousbib",
+"orgName": "IQVIA",
+"title": "Chairman and CEO",
+"current": true,
+"src": "hdm"
+},
+{
+"person": "p-jeffery-boyd",
+"orgName": "The Home Depot",
+"title": "Director",
+"current": true,
+"src": "hdm",
+"org": "homedepot"
+},
+{
+"person": "p-jeffery-boyd",
+"orgName": "Clear Secure",
+"title": "Director",
+"current": true,
+"src": "hdm"
+},
+{
+"person": "p-gregory-brenneman",
+"orgName": "The Home Depot",
+"title": "Director",
+"current": true,
+"src": "hdm",
+"org": "homedepot"
+},
+{
+"person": "p-gregory-brenneman",
+"orgName": "Baker Hughes",
+"title": "Director",
+"current": true,
+"src": "hdm",
+"org": "o-baker-hughes"
+},
+{
+"person": "p-j-frank-brown",
+"orgName": "The Home Depot",
+"title": "Director",
+"current": true,
+"src": "hdm",
+"org": "homedepot"
+},
+{
+"person": "p-edward-decker",
+"orgName": "The Home Depot",
+"title": "Chair, President and CEO",
+"current": true,
+"src": "hdm",
+"org": "homedepot"
+},
+{
+"person": "p-manuel-kadre",
+"orgName": "The Home Depot",
+"title": "Director",
+"current": true,
+"src": "hdm",
+"org": "homedepot"
+},
+{
+"person": "p-manuel-kadre",
+"orgName": "Republic Services",
+"title": "Director",
+"current": true,
+"src": "hdm",
+"org": "o-republic-services"
+},
+{
+"person": "p-stephanie-linnartz",
+"orgName": "The Home Depot",
+"title": "Director",
+"current": true,
+"src": "hdm",
+"org": "homedepot"
+},
+{
+"person": "p-paula-santilli",
+"orgName": "The Home Depot",
+"title": "Director",
+"current": true,
+"src": "hdm",
+"org": "homedepot"
+},
+{
+"person": "p-caryn-seidman-becker",
+"orgName": "The Home Depot",
+"title": "Director",
+"current": true,
+"src": "hdm",
+"org": "homedepot"
+},
+{
+"person": "p-caryn-seidman-becker",
+"orgName": "Clear Secure",
+"title": "Chair and CEO",
+"current": true,
+"src": "hdm"
+},
+{
+"person": "p-asha-sharma",
+"orgName": "The Home Depot",
+"title": "Director",
+"current": true,
+"src": "hdm",
+"org": "homedepot"
+},
+{
+"person": "p-asha-sharma",
+"orgName": "Coupang",
+"title": "Director",
+"current": true,
+"src": "hdm"
+},
+{
+"person": "p-david-abney",
+"orgName": "Target",
+"title": "Director",
+"current": true,
+"src": "tgtm",
+"org": "target"
+},
+{
+"person": "p-david-abney",
+"orgName": "Northrop Grumman",
+"title": "Director",
+"current": true,
+"src": "tgtm",
+"org": "o-northrop-grumman"
+},
+{
+"person": "p-douglas-baker-jr",
+"orgName": "Target",
+"title": "Director",
+"current": true,
+"src": "tgtm",
+"org": "target"
+},
+{
+"person": "p-george-barrett",
+"orgName": "Target",
+"title": "Director",
+"current": true,
+"src": "tgtm",
+"org": "target"
+},
+{
+"person": "p-gail-boudreaux",
+"orgName": "Target",
+"title": "Director",
+"current": true,
+"src": "tgtm",
+"org": "target"
+},
+{
+"person": "p-gail-boudreaux",
+"orgName": "Elevance Health",
+"title": "President and CEO",
+"current": true,
+"src": "tgtm",
+"org": "o-elevance-health"
+},
+{
+"person": "p-stephen-bratspies",
+"orgName": "Target",
+"title": "Director",
+"current": true,
+"src": "tgtm",
+"org": "target"
+},
+{
+"person": "p-stephen-bratspies",
+"orgName": "Clorox",
+"title": "Director",
+"current": true,
+"src": "tgtm",
+"org": "o-clorox"
+},
+{
+"person": "p-stephen-bratspies",
+"orgName": "Yum! Brands",
+"title": "Director",
+"current": true,
+"src": "tgtm",
+"org": "o-yum-brands"
+},
+{
+"person": "p-brian-cornell",
+"orgName": "Target",
+"title": "Executive Chair",
+"current": true,
+"src": "tgtm",
+"org": "target"
+},
+{
+"person": "p-brian-cornell",
+"orgName": "Yum! Brands",
+"title": "Director",
+"current": true,
+"src": "tgtm",
+"org": "o-yum-brands"
+},
+{
+"person": "p-robert-edwards",
+"orgName": "Target",
+"title": "Director",
+"current": true,
+"src": "tgtm",
+"org": "target"
+},
+{
+"person": "p-michael-fiddelke",
+"orgName": "Target",
+"title": "CEO",
+"current": true,
+"src": "tgtm",
+"org": "target"
+},
+{
+"person": "p-john-hoke-iii",
+"orgName": "Target",
+"title": "Director",
+"current": true,
+"src": "tgtm",
+"org": "target"
+},
+{
+"person": "p-john-hoke-iii",
+"orgName": "Nike",
+"title": "Former Chief Innovation Officer",
+"current": false,
+"src": "tgtm",
+"org": "nike"
+},
+{
+"person": "p-donald-knauss",
+"orgName": "Target",
+"title": "Director",
+"current": true,
+"src": "tgtm",
+"org": "target"
+},
+{
+"person": "p-christine-leahy",
+"orgName": "Target",
+"title": "Director",
+"current": true,
+"src": "tgtm",
+"org": "target"
+},
+{
+"person": "p-christine-leahy",
+"orgName": "CDW",
+"title": "Chair and CEO",
+"current": true,
+"src": "tgtm",
+"org": "o-cdw"
+},
+{
+"person": "p-monica-lozano",
+"orgName": "Target",
+"title": "Director",
+"current": true,
+"src": "tgtm",
+"org": "target"
+},
+{
+"person": "p-monica-lozano",
+"orgName": "Apple",
+"title": "Director",
+"current": true,
+"src": "tgtm",
+"org": "apple"
+},
+{
+"person": "p-monica-lozano",
+"orgName": "Bank of America",
+"title": "Director",
+"current": true,
+"src": "tgtm",
+"org": "o-bank-of-america"
+},
+{
+"person": "p-grace-puma",
+"orgName": "Target",
+"title": "Director",
+"current": true,
+"src": "tgtm",
+"org": "target"
+},
+{
+"person": "p-grace-puma",
+"orgName": "Phillips 66",
+"title": "Director",
+"current": true,
+"src": "tgtm",
+"org": "o-phillips-66"
+},
+{
+"person": "p-dmitri-stockton",
+"orgName": "Target",
+"title": "Director",
+"current": true,
+"src": "tgtm",
+"org": "target"
+},
+{
+"person": "p-dmitri-stockton",
+"orgName": "Deere",
+"title": "Director",
+"current": true,
+"src": "tgtm"
+},
+{
+"person": "p-tim-cook",
+"orgName": "Nike",
+"title": "Lead independent director",
+"current": true,
+"src": "nkem",
+"org": "nike"
+},
+{
+"person": "p-tim-cook",
+"orgName": "Apple",
+"title": "CEO",
+"current": true,
+"src": "nkem",
+"org": "apple"
+},
+{
+"person": "p-maria-henry",
+"orgName": "Nike",
+"title": "Director",
+"current": true,
+"src": "nkem",
+"org": "nike"
+},
+{
+"person": "p-peter-henry",
+"orgName": "Nike",
+"title": "Director",
+"current": true,
+"src": "nkem",
+"org": "nike"
+},
+{
+"person": "p-peter-henry",
+"orgName": "Citigroup",
+"title": "Director",
+"current": true,
+"src": "nkem",
+"org": "o-citigroup"
+},
+{
+"person": "p-elliott-hill",
+"orgName": "Nike",
+"title": "President and CEO",
+"current": true,
+"src": "nkem",
+"org": "nike"
+},
+{
+"person": "p-mark-parker",
+"orgName": "Nike",
+"title": "Executive Chairman",
+"current": true,
+"src": "nkem",
+"org": "nike"
+},
+{
+"person": "p-michelle-peluso",
+"orgName": "Nike",
+"title": "Director",
+"current": true,
+"src": "nkem",
+"org": "nike"
+},
+{
+"person": "p-thasunda-duckett",
+"orgName": "Nike",
+"title": "Director",
+"current": true,
+"src": "nkem",
+"org": "nike"
+},
+{
+"person": "p-robert-swan",
+"orgName": "Nike",
+"title": "Director",
+"current": true,
+"src": "nkem",
+"org": "nike"
+},
+{
+"person": "p-robert-swan",
+"orgName": "Micron",
+"title": "Director",
+"current": true,
+"src": "nkem"
+},
+{
+"person": "p-andrea-jung",
+"orgName": "Apple",
+"title": "Director",
+"current": true,
+"src": "aaplm",
+"org": "apple"
+},
+{
+"person": "p-andrea-jung",
+"orgName": "Wayfair",
+"title": "Director",
+"current": true,
+"src": "aaplm"
+},
+{
+"person": "p-art-levinson",
+"orgName": "Apple",
+"title": "Chairman",
+"current": true,
+"src": "aaplm",
+"org": "apple"
+},
+{
+"person": "p-ron-sugar",
+"orgName": "Apple",
+"title": "Director",
+"current": true,
+"src": "aaplm",
+"org": "apple"
+},
+{
+"person": "p-ron-sugar",
+"orgName": "Uber",
+"title": "Director",
+"current": true,
+"src": "aaplm"
+},
+{
+"person": "p-sue-wagner",
+"orgName": "Apple",
+"title": "Director",
+"current": true,
+"src": "aaplm",
+"org": "apple"
+},
+{
+"person": "p-sue-wagner",
+"orgName": "BlackRock",
+"title": "Director",
+"current": true,
+"src": "aaplm",
+"org": "blackrock"
+},
+{
+"person": "p-david-abney",
+"orgName": "UPS",
+"title": "Former CEO",
+"current": false,
+"src": "tgtm",
+"org": "ups"
+},
+{
+"person": "p-donald-knauss",
+"orgName": "Clorox",
+"title": "Former Chairman and CEO",
+"current": false,
+"src": "tgtm",
+"org": "o-clorox"
+},
+{
+"person": "p-john-aquilino",
+"orgName": "Lockheed Martin",
+"title": "Director",
+"current": true,
+"src": "lmtp",
+"org": "lockheed"
+},
+{
+"person": "p-david-burritt",
+"orgName": "Lockheed Martin",
+"title": "Director",
+"current": true,
+"src": "lmtp",
+"org": "lockheed"
+},
+{
+"person": "p-john-donovan",
+"orgName": "Lockheed Martin",
+"title": "Director",
+"current": true,
+"src": "lmtp",
+"org": "lockheed"
+},
+{
+"person": "p-thomas-falk",
+"orgName": "Lockheed Martin",
+"title": "Director",
+"current": true,
+"src": "lmtp",
+"org": "lockheed"
+},
+{
+"person": "p-vicki-hollub",
+"orgName": "Lockheed Martin",
+"title": "Director",
+"current": true,
+"src": "lmtp",
+"org": "lockheed"
+},
+{
+"person": "p-james-taiclet",
+"orgName": "Lockheed Martin",
+"title": "Chairman and CEO",
+"current": true,
+"src": "lmtp",
+"org": "lockheed"
+},
+{
+"person": "p-heather-wilson",
+"orgName": "Lockheed Martin",
+"title": "Director",
+"current": true,
+"src": "lmtp",
+"org": "lockheed"
+},
+{
+"person": "p-patricia-yarrington",
+"orgName": "Lockheed Martin",
+"title": "Director",
+"current": true,
+"src": "lmtp",
+"org": "lockheed"
 }
 ]
 }

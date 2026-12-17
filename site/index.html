@@ -485,7 +485,7 @@ function seats(N){const rows=Math.max(3,Math.round(Math.sqrt(N/2.2))),rs=[...Arr
   let ns=rs.map(r=>Math.max(3,Math.round(N*r/sum)));ns[rows-1]+=N-ns.reduce((a,b)=>a+b,0);
   const pts=[];rs.forEach((r,i)=>{const n=ns[i];for(let j=0;j<n;j++){const a=Math.PI*(1-(j+.5)/n);pts.push({x:500+460*r*Math.cos(a),y:500-460*r*Math.sin(a),a,r})}});
   return pts.sort((p,q)=>q.a-p.a||p.r-q.r)}
-function councilPage(){document.title='The council · Worldview';document.body.classList.remove('home');const {M,cc}=councilData();const N=M.length,pts=seats(N),sr=Math.min(18,Math.max(9,260/Math.sqrt(N)));
+function councilPage(){document.title='The council · Worldview';document.body.classList.remove('home');const {M,cc}=councilData();const N=M.length,pts=seats(N),rows=Math.max(3,Math.round(Math.sqrt(N/2.2))),sr=Math.min(18,0.42*460*0.58/(rows-1),Math.max(8,260/Math.sqrt(N)));
   if(!CSEL||!M.find(m=>m.id===CSEL))CSEL=M.slice().sort((a,b)=>b.orgs.length-a.orgs.length)[0]?.id;
   const nS=M.reduce((a,m)=>a+m.orgs.length,0),cos=Object.keys(cc).sort((a,b)=>cc[b]-cc[a]);
   app.innerHTML=`<section class="band ehead council"><div class="wrap"><a class="crumb" href="#">‹ Worldview</a><p class="eyebrow">The council</p><h1 tabindex="-1">If they all met in one room.</h1>
@@ -495,8 +495,8 @@ function councilPage(){document.title='The council · Worldview';document.body.c
   <p class="ckey"><span><i class="seat-k s2"></i>2 companies</span><span><i class="seat-k s3"></i>3</span><span><i class="seat-k s4"></i>4 or more</span></p></div>
   <div class="member" id="member" aria-live="polite"></div></div></section>
   <section class="band chap paper"><div class="wrap"><div class="sec-h"><h2>Which boards meet here.</h2><p>Tap a company to light up its people in the chamber.</p></div><div class="chips cco" style="justify-content:center">${cos.map(o=>`<button type="button" class="pill" data-cco="${esc(o)}"><span>${esc(E[o].name)}</span><b>${cc[o]}</b></button>`).join('')}</div></div></section>
-  <section class="band chap"><div class="wrap"><div class="sec-h"><h2>Roll call.</h2><p>Every member and the companies they connect. Roles come from company proxy statements and filings.</p></div>
-  <div class="roll">${M.slice().sort((a,b)=>b.orgs.length-a.orgs.length||E[a.id].name.localeCompare(E[b.id].name)).map(m=>`<div class="rc"><a class="rcn" href="#${esc(m.id)}">${esc(E[m.id].name)}</a><div class="chips">${m.roles.map(r=>`<a class="pill" href="#${esc(r.org)}"><span>${esc(E[r.org].name)}</span><b>${esc(String(r.title).split(/[;(]/)[0].trim())}</b></a>`).join('')}</div></div>`).join('')}</div></div></section>`;
+  <section class="band chap" id="roll"><div class="wrap"><div class="sec-h"><h2>Roll call.</h2><p>Every member and the companies they connect. Roles come from company proxy statements and filings.</p></div>
+  <div class="roll">${M.slice().sort((a,b)=>b.orgs.length-a.orgs.length||E[a.id].name.localeCompare(E[b.id].name)).map((m,i)=>`<div class="rc${i>=30?' xr':''}"${i>=30?' hidden':''}><a class="rcn" href="#${esc(m.id)}">${esc(E[m.id].name)}</a><div class="chips">${m.roles.map(r=>`<a class="pill" href="#${esc(r.org)}"><span>${esc(E[r.org].name)}</span><b>${esc(String(r.title).split(/[;(]/)[0].trim())}</b></a>`).join('')}</div></div>`).join('')}</div>${N>30?`<p class="xall"><button type="button" class="lnk" data-xall="roll">See all ${N} members ›</button></p>`:''}</div></section>`;
   showMember(CSEL);hiCo()}
 function showMember(id){CSEL=id;const {M}=councilData(),m=M.find(x=>x.id===id),o=document.getElementById('member');if(!m||!o)return;
   document.querySelectorAll('#hemi .seat').forEach(c=>c.classList.toggle('on',c.dataset.p===id));
