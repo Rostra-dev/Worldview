@@ -107,7 +107,7 @@ footer p{margin:0 0 6px;max-width:80ch}
 
 /* ---- Worldview: quiet premium ---- */
 :root{--bg:light-dark(#f5f5f7,#111113);--paper:light-dark(#fff,#000);--card:light-dark(#fff,#1c1c1e);--chip:light-dark(#f5f5f7,#2c2c2e);--ink:light-dark(#1d1d1f,#f5f5f7);--mute:light-dark(#6e6e73,#a1a1a6);--line:light-dark(#d2d2d7,#3a3a3c);--acc:light-dark(#0071e3,#2997ff);--dem:light-dark(#3a6fb5,#7aa7e8);--rep:light-dark(#b5473f,#e88a82);
---company:light-dark(#3a6b7e,#7fb0c2);--brand:light-dark(#7f9aa4,#a9c3cc);--financial:light-dark(#56657c,#9aa9bf);--person:light-dark(#b0603f,#e39a7c);--family:light-dark(#7d4e7a,#c79ac4);--state:light-dark(#a67c2e,#dcb566);--crowd:light-dark(#8e8e93,#8e8e93);--widely:var(--company);
+--company:light-dark(#3a6b7e,#7fb0c2);--brand:light-dark(#7f9aa4,#a9c3cc);--financial:light-dark(#56657c,#9aa9bf);--person:light-dark(#b0603f,#e39a7c);--family:light-dark(#7d4e7a,#c79ac4);--state:light-dark(#a67c2e,#dcb566);--trust:light-dark(#5b7a63,#9dbba4);--crowd:light-dark(#8e8e93,#8e8e93);--widely:var(--company);
 --sh:0 1px 2px rgba(0,0,0,.04),0 6px 24px rgba(0,0,0,.06);--ease:cubic-bezier(.25,.1,.25,1)}
 body{font:17px/1.47 Inter,-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;letter-spacing:-.011em;-webkit-font-smoothing:antialiased}
 h1,h2,.mark,.me{font-family:inherit;font-weight:600;letter-spacing:-.025em}
@@ -241,7 +241,7 @@ body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style></head>
 <script>
 {
 const app=document.getElementById('app');let q=document.getElementById('q'),hits=document.getElementById('hits');const SV='<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
-const TL={company:'Company',brand:'Brand',financial:'Financial group',person:'Person',family:'Family',state:'Government',crowd:'Many small holders'};
+const TL={company:'Company',brand:'Brand',financial:'Financial group',person:'Person',family:'Family',state:'Government',crowd:'Many small holders',trust:'Trust or foundation'};
 const CAT={state:['Answer to a government','State asset agencies and sovereign funds hold control.'],family:['Controlled by a family','Family holding vehicles hold control.'],person:['Controlled by founders or individuals','One or two people hold control through their votes.'],widely:['No controlling owner','Widely held. The largest holders are usually fund managers holding for millions of savers.'],untraced:['Not traced yet','Ownership tables we could not yet retrieve.']};
 let D,E={},IN={},OUT={},S={},RP={},RO={};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -250,9 +250,9 @@ const rank=(a,b)=>(ctl(b)-ctl(a))||((b.pct??-1)-(a.pct??-1));
 const owners=id=>(IN[id]||[]).slice().sort(rank);
 const holds=id=>(OUT[id]||[]).slice().sort(rank);
 function ult(id,seen=new Set()){if(seen.has(id))return[id];seen.add(id);const cs=(IN[id]||[]).filter(ctl);if(!cs.length)return[id];return[...new Set(cs.flatMap(l=>ult(l.from,seen)))]}
-function cat(id){const os=IN[id]||[];if(!os.some(l=>l.pct!=null||l.kind==='brand'))return'untraced';const u=ult(id).map(x=>E[x].type);for(const t of['state','family','person'])if(u.includes(t))return t;return'widely'}
+function cat(id){const os=IN[id]||[];if(!os.some(l=>l.pct!=null||l.kind==='brand'))return'untraced';const u=ult(id).map(x=>E[x].type);for(const t of['state','family','person','trust'])if(u.includes(t))return t==='trust'?'family':t;return'widely'}
 const ln=id=>`<a href="#${esc(id)}">${esc(E[id].name)}</a>`;
-const the=id=>{const e=E[id];return (e.type==='family'||e.type==='crowd'||(e.type==='state'&&!/’s /.test(e.name))?'the ':'')+ln(id)};
+const the=id=>{const e=E[id];return (e.type==='family'||e.type==='crowd'||e.type==='trust'||(e.type==='state'&&!/’s /.test(e.name))?'the ':'')+ln(id)};
 const list=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
 const fmt=v=>v>=1000?'$'+(v/1000).toFixed(1)+' trillion':'$'+v.toFixed(1)+' billion';
 function pill(l,other,k){const o=E[other],v=l.kind==='brand'?'brand':l.kind==='former'?'former':l.pct!=null?l.pct+'%':'';
@@ -332,7 +332,7 @@ function verdict(id){const n=E[id],os=owners(id),cs=os.filter(ctl);
   const top=os.find(l=>l.pct!=null);
   if(top)return `No single owner controls ${esc(n.name)}. Its largest holder is ${ln(top.from)}, with ${esc(top.pct)}% of its ${top.kind==='votes'?'votes':'shares'}.`;
   const h=OUT[id]||[];
-  if(h.length&&n.type!=='company')return `${esc(n.name)} sits at the top of its chain here. It holds stakes in ${h.length} ${h.length===1?'company':'companies and brands'} on this site${h.filter(ctl).length?` and controls ${h.filter(ctl).length}`:''}.`;
+  if(h.length&&n.type!=='company')return `${(n.type==='family'||n.type==='trust')&&!/^the /i.test(n.name)?'The ':''}${esc(n.name)} sits at the top of its chain here. It holds stakes in ${h.length} ${h.length===1?'company':'companies and brands'} on this site${h.filter(ctl).length?` and controls ${h.filter(ctl).length}`:''}.`;
   const pl=plinks(id),ps=new Set((RO[id]||[]).map(r=>r.person));
   if(pl.length){const names=pl.slice(0,3).map(x=>ln(x.org));return `${n.type==='state'?esc(n.name)+' is part of a government, so it has no shareholders.':'We haven’t traced who owns '+esc(n.name)+' yet.'} ${ps.size} ${ps.size===1?'person':'people'} here tie it to ${list(pl.length>3?names.concat([(pl.length-3)+' more']):names)}.`}
   return `We haven’t traced who owns ${esc(n.name)} yet.`}
@@ -372,7 +372,7 @@ ${rows.length>12?`<p class="xall"><button type="button" class="lnk" data-xall="g
 
 // ---------- Shelf, trace and facts ----------
 const SHELF=[
- ['Frosted Flakes','box','#1f6fd1'],['Cheerios','box','#f2b705'],['Pringles','tube','#d7263d'],['Nutella','jar','#7a3e1d'],['Ben & Jerry’s','tub','#3f8fd2'],['Doritos','bag','#e4572e'],
+ ['Reese’s','bar','#f07d00'],['Budweiser','can','#c8102e'],['Red Bull','can','#1e3a8a'],['Spam','can','#1d4e9e'],['LEGO','box','#d01012'],['Ziploc','bag','#2a6ebb'],['Frosted Flakes','box','#1f6fd1'],['Cheerios','box','#f2b705'],['Pringles','tube','#d7263d'],['Nutella','jar','#7a3e1d'],['Ben & Jerry’s','tub','#3f8fd2'],['Doritos','bag','#e4572e'],
  ['Pop-Tarts','box','#2fa4e7'],['Oreo','box','#1d3c8f'],['Gatorade','bottle','#f28c28'],['Sprite','can','#2ba84a'],['Coca-Cola','can','#d61f26'],['Topo Chico','bottle','#c9a227'],
  ['Heinz','bottle','#c8102e'],['Oscar Mayer','pack','#f5c400'],['Jimmy Dean','pack','#b5121b'],['Tide','jug','#f37021'],['Dove','bar','#7fb3d5'],['M&M’s','bag','#6b3fa0'],
  ['Snickers','bar','#6d4c2f'],['Kirkland Signature','box','#c0392b'],['Great Value','box','#1a73c8'],['Cheez-It','box','#e03b24'],['Keebler','bag','#c0392b'],['Hellmann’s','jar','#2457a6']];
@@ -444,8 +444,9 @@ function traceHtml(id,hero){const n=E[id];if(!n||n.type==='person')return'';cons
   let html=steps.map(card).join('');
   let end='';
   if(fan.length&&(tt==='company'||tt==='financial')){end=`<div class="tlink" style="--d:${(d++)*.42}s"><span>is owned by many investors, the largest being</span></div><div class="tfan" style="--d:${(d++)*.42}s">${fan.map(l=>`<a href="#${esc(l.from)}" class="tf" style="--c:var(--${E[l.from].type})"><b>${esc(E[l.from].name)}</b><small>${esc(l.pct)}%</small></a>`).join('')}</div>`}
-  const who=tt==='family'||(tt==='state'&&/government$/i.test(top.name)&&!/^the /i.test(top.name))?`the ${top.name}`:tt==='state'||tt==='person'?top.name:null;
-  const line=who?`${n.name} answers to ${who}.`:steps.length>1?`No single owner controls ${top.name}. Its biggest holders are fund managers investing for millions of savers.`:`No single owner controls ${n.name}.`;
+  const who=(tt==='family'||tt==='trust'||(tt==='state'&&/government$/i.test(top.name)))&&!/^the /i.test(top.name)?`the ${top.name}`:tt==='trust'?top.name:tt==='state'||tt==='person'?top.name:null;
+  const U=ult(id).filter(x=>x!==id&&!['company','financial','brand'].includes(E[x].type)),nm=x=>(['family','trust','crowd'].includes(E[x].type)||(E[x].type==='state'&&/government$/i.test(E[x].name)))&&!/^the /i.test(E[x].name)?'the '+E[x].name:E[x].name;
+  const line=U.length&&(U.length>1||!who)?`${n.name} answers to ${U.map(nm).join(' and ')}.`:who?`${n.name} answers to ${who}.`:steps.length>1?`No single owner controls ${top.name}. Its biggest holders are fund managers investing for millions of savers.`:`No single owner controls ${n.name}.`;
   return `<div class="trace" id="trace"><div class="tcol">${html}${end}</div><div class="tside"><p class="tline" style="--d:${(d++)*.42}s">${esc(line)}</p><div class="tbtn" style="--d:${(d++)*.42}s">${hero?`<a class="cta" href="#${esc(id)}">See the full picture</a>`:`<button type="button" class="cta" id="tnext">Trace something else</button>`}<button type="button" class="lnk" id="treplay">Replay ↻</button>${hero?'':`<button type="button" class="lnk" data-share="${esc(id)}">Share ↗</button>`}</div></div></div>`}
 document.addEventListener('click',e=>{if(!e.target.closest('#treplay'))return;const t=document.getElementById('trace');if(!t)return;t.classList.remove('go');void t.offsetWidth;t.classList.add('go')});
 function factsSec(){const F=[];
