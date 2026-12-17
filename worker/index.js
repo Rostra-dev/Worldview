@@ -184,6 +184,29 @@ document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();to
 L.addEventListener('click',async e=>{const b=e.target.closest('[data-a]');if(!b)return;b.disabled=true;await fetch('/api/admin/'+b.dataset.a,{method:'POST',headers:{authorization:'Bearer '+tok,'content-type':'application/json'},body:JSON.stringify({rid:b.dataset.r})});load()});
 load()}</script></body></html>`;
 
+let DATA = null;
+const attr = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+async function share(request, env, id) {
+  const base = new URL('/', request.url);
+  if (!DATA) DATA = await (await env.ASSETS.fetch(new URL('/data.json', base))).json();
+  const e = DATA.entities.find((x) => x.id === id);
+  if (!e) return Response.redirect(base.href, 302);
+  let img = new URL('/og/' + encodeURIComponent(id) + '.jpg', base).href;
+  const head = await env.ASSETS.fetch(new Request(img, { method: 'HEAD' }));
+  if (!head.ok) img = new URL('/og/home.jpg', base).href;
+  const title = `Who owns ${e.name}? · Worldview`;
+  const desc = `Follow ${e.name} up the chain to whoever is really in charge, with the filing behind every step.`;
+  const page = await env.ASSETS.fetch(new Request(base.href));
+  const tags = `<meta property="og:title" content="${attr(title)}"><meta property="og:description" content="${attr(desc)}"><meta property="og:image" content="${attr(img)}"><meta property="og:url" content="${attr(request.url)}"><meta name="twitter:title" content="${attr(title)}"><meta name="twitter:image" content="${attr(img)}"><script>if(!location.hash)history.replaceState(null,'','/#'+${JSON.stringify(id).replace(/</g, '\\u003c')})</script>`;
+  const out = new HTMLRewriter()
+    .on('title', { element(el) { el.setInnerContent(title); } })
+    .on('meta[property="og:title"],meta[property="og:description"],meta[property="og:image"]', { element(el) { el.remove(); } })
+    .on('head', { element(el) { el.append(tags, { html: true }); } })
+    .transform(page);
+  const h = new Headers(out.headers); h.set('cache-control', 'public, max-age=600'); h.delete('content-length');
+  return new Response(out.body, { status: 200, headers: h });
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -195,6 +218,7 @@ export default {
     if (p === '/api/admin/approve' && request.method === 'POST') return adminSet(request, env, 'approved');
     if (p === '/api/admin/reject' && request.method === 'POST') return adminSet(request, env, 'rejected');
     if (p === '/admin' || p === '/admin/') return new Response(ADMIN_PAGE, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' } });
+    if (p.startsWith('/o/')) return share(request, env, decodeURIComponent(p.slice(3)).replace(/\/$/, ''));
     if (p.startsWith('/api/')) return json({ error: 'not_found' }, 404);
     return env.ASSETS.fetch(request);
   },
