@@ -311,7 +311,7 @@ function search(){const raw=q.value.trim(),v=norm(raw);sel=-1;if(!raw){hits.inne
   const r=v?D.entities.filter(e=>norm(e.name).includes(v)).sort((a,b)=>(norm(b.name).startsWith(v)-norm(a.name).startsWith(v))||((b.rev||0)-(a.rev||0))).slice(0,7):[];
   if(r.length){hits.innerHTML=r.map(e=>{const p=e.type==='brand'?(IN[e.id]||[]).find(ctl):null,rn=e.type==='person'?roleNow(e.id):null;return `<li><a href="#${esc(e.id)}"><i class="dot" style="background:var(--${e.type})"></i>${esc(e.name)}<small>${p?'brand of '+esc(E[p.from].name):rn?esc(rn.title+', '+rn.orgName):esc(TL[e.type])}</small></a></li>`}).join('');return}
   if(BUSY){hits.innerHTML='<li><a aria-disabled="true">Nothing matches. A lookup is already running.</a></li>';return}
-  hits.innerHTML=SAMPLE&&CANSEARCH?`<li><button type="button" class="rs" data-q="${esc(raw.slice(0,80))}"><span>Look up “${esc(raw.slice(0,80))}”</span><small>Claude will find who makes it and who owns that company, then add it here</small></button></li>`
+  hits.innerHTML=SAMPLE&&CANSEARCH?`<li><button type="button" class="rs" data-q="${esc(raw.slice(0,80))}"><span>Look up “${esc(raw.slice(0,80))}”</span><small>Claude will find who makes it and who owns that company</small></button></li>`
     :`<li><a aria-disabled="true">Nothing matches yet</a></li>`}
 q.addEventListener('input',search);
 q.addEventListener('keydown',e=>{const a=[...hits.querySelectorAll('a[href]')];if(!a.length){const b=hits.querySelector('.rs');if(b&&e.key==='Enter'){e.preventDefault();b.click()}return}
@@ -320,14 +320,14 @@ q.addEventListener('keydown',e=>{const a=[...hits.querySelectorAll('a[href]')];i
 hits.addEventListener('click',e=>{const b=e.target.closest('.rs');const t=b?b.dataset.q:'';q.value='';hits.innerHTML='';if(b)research(t)});
 addEventListener('hashchange',()=>{q.value='';hits.innerHTML='';route()});
 document.addEventListener('click',e=>{if(!e.target.closest('.find'))hits.innerHTML=''});
-let BASE=null,RES=[],LOCAL=[],SAMPLE=undefined,CANSEARCH=false,DB=null,UID=null,OWNER=false,BUSY=false,SIG='';
+let PUBLIC=false,LASTQ='',BASE=null,RES=[],LOCAL=[],SAMPLE=undefined,CANSEARCH=false,DB=null,UID=null,OWNER=false,BUSY=false,SIG='';
 const norm=x=>String(x||'').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/&/g,' and ').replace(/[’'`.,()®™]/g,'').replace(/\b(the|inc|incorporated|corp|corporation|co|company|plc|llc|ltd|limited|sa|ag|nv|se|holdings?)\b/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
 const slugR=x=>norm(x).replace(/ /g,'-').slice(0,48)||'item';
 function clean(r,byId,nameIx,baseIds){const raw=r&&r.raw;if(!raw||typeof raw!=='object'||!Array.isArray(raw.entities)||!Array.isArray(raw.links))return null;
   const T=['company','brand','financial','person','family','state','crowd'],key={},ents=[],src={},links=[];
   for(const x of raw.entities.slice(0,16)){if(!x||typeof x!=='object')continue;const name=String(x.name||'').replace(/\s+/g,' ').trim().slice(0,80);if(!name)continue;
     let id=(typeof x.id==='string'&&baseIds.has(x.id))?x.id:(nameIx.get(norm(name))||null);
-    if(!id){id='r-'+slugR(name);if(!ents.some(e=>e.id===id))ents.push({id,name,type:T.includes(x.type)?x.type:'company',note:String(x.note||'').replace(/\s+/g,' ').slice(0,240),res:r.rid})}
+    if(!id){const ty=T.includes(x.type)?x.type:'company';id='r-'+slugR(name);const same=ents.find(e=>e.id===id);if(same&&(same.name!==name||same.type!==ty))id+='-'+ty;if(!ents.some(e=>e.id===id))ents.push({id,name,type:ty,note:String(x.note||'').replace(/\s+/g,' ').slice(0,240),res:r.rid})}
     for(const k of [x.key,x.id,name])if(typeof k==='string'&&k)key[k]=id}
   const idOf=v=>typeof v!=='string'?null:(key[v]||(byId.has(v)?v:null)||nameIx.get(norm(v))||null);
   raw.links.slice(0,24).forEach((l,i)=>{if(!l||typeof l!=='object')return;const f=idOf(l.from),t=idOf(l.to);if(!f||!t||f===t)return;
@@ -352,7 +352,7 @@ function rerender(){const y=scrollY,id=decodeURIComponent(location.hash.slice(1)
 const allRes=()=>{const m=new Map();[...RES,...LOCAL].forEach(r=>{if(r.ok&&!m.has(r.rid))m.set(r.rid,r)});return [...m.values()].sort((a,b)=>String(b.at).localeCompare(String(a.at)))};
 const day=x=>{const d=new Date(x);return isNaN(d)?'':d.toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'})};
 function resNote(n){const r=[...RES,...LOCAL].find(x=>x.rid===n.res);const saved=RES.some(x=>x.rid===n.res);
-  return `<div class="resn"><p><b>Looked up by Claude${r?`, ${esc(day(r.at))}`:''}.</b> Someone searched for “${esc(r?r.q:n.name)}” and Claude traced it from the sources linked below. Nobody has checked it yet.${r&&r.summary?` Claude’s summary: “${esc(r.summary)}”`:''}${saved?'':' This lookup is visible only to you, because this view can’t save to the site.'}</p>${OWNER&&saved?`<button type="button" class="btn ghost" data-rm="${esc(n.res)}">Remove this lookup</button>`:''}</div>`}
+  return `<div class="resn"><p><b>Looked up by Claude${r?`, ${esc(day(r.at))}`:''}.</b> Someone searched for “${esc(r?r.q:n.name)}” and Claude traced it from the sources linked below. Nobody has checked it yet.${r&&r.summary?` Claude’s summary: “${esc(r.summary)}”`:''}${saved?'':PUBLIC?' Only you can see it until it has been reviewed.':' This lookup is visible only to you, because this view can’t save to the site.'}</p>${OWNER&&saved?`<button type="button" class="btn ghost" data-rm="${esc(n.res)}">Remove this lookup</button>`:''}</div>`}
 function foundSec(){const xs=allRes().slice(0,12);if(!xs.length)return'';
   return `<section class="band" id="found" style="padding-top:0"><div class="wrap"><h2>Looked up by visitors</h2><p class="lede" style="margin-bottom:14px">When a search finds nothing, Claude researches the product and adds it. These entries come from the sources on each page and haven’t been checked by a person yet.</p><div class="chips">${xs.map(r=>{const t=r.target&&E[r.target];if(!t)return'';const u=ult(t.id).filter(x=>x!==t.id);return `<a class="pill" href="#${esc(t.id)}"><i class="dot" style="background:var(--${t.type})"></i><span>${esc(t.name)}</span>${u.length?`<b>${esc(u.map(x=>E[x].name).join(' & '))}</b>`:''}</a>`}).join('')}</div></div></section>`}
 function knownList(){return BASE.entities.filter(e=>e.type!=='person'&&e.type!=='brand'&&!e.id.startsWith('o-')).map(e=>e.id+': '+e.name).join('\n')}
@@ -381,8 +381,8 @@ async function save(rec){if(!DB||!UID)return false;try{const ref=DB.collection('
   items.push({rid:rec.rid,q:rec.q,at:rec.at,summary:rec.summary,raw:rec.raw});while(items.length>1&&JSON.stringify(items).length>200000)items.shift();await ref.set({items});return true}catch(e){return false}}
 async function removeRes(rid){const r=RES.find(x=>x.rid===rid);if(!r||!DB)return;try{const ref=DB.collection('research').doc(r.uid);const sn=await ref.get();if(!sn.exists)return;await ref.set({items:(sn.data().items||[]).filter(i=>i.rid!==rid)});location.hash=''}catch(e){}}
 let rmArm='';document.addEventListener('click',e=>{const b=e.target.closest('[data-rm]');if(!b)return;if(rmArm===b.dataset.rm){removeRes(b.dataset.rm);b.disabled=true;b.textContent='Removing…'}else{rmArm=b.dataset.rm;b.textContent='Click again to remove it for everyone'}});
-const RMSG={not_granted:'Looking things up needs your permission to use Claude, and it wasn’t given.',sampling_disabled:'Claude isn’t available on this account.',rate_limited:'You’ve hit a usage limit. Try again later.',session_expired:'Sign in to Claude again, then try once more.',refused:'Claude declined to research that.',invalid_json:'Claude’s answer came back in a form the site couldn’t read. Try again.',upstream_error:'The connection dropped. Try again.'};
-async function research(text){const t=String(text||'').trim().slice(0,80);if(!t||!SAMPLE||BUSY)return;BUSY=true;const ctl=new AbortController(),t0=Date.now();document.title='Looking up '+t+' · Worldview';
+const RMSG={daily_limit:'Today’s lookups are used up. Try again tomorrow.',visitor_limit:'You’ve reached today’s limit of lookups. Try again tomorrow.',not_configured:'Lookups aren’t switched on yet.',not_granted:'Looking things up needs your permission to use Claude, and it wasn’t given.',sampling_disabled:'Claude isn’t available on this account.',rate_limited:'You’ve hit a usage limit. Try again later.',session_expired:'Sign in to Claude again, then try once more.',refused:'Claude declined to research that.',invalid_json:'Claude’s answer came back in a form the site couldn’t read. Try again.',upstream_error:'The connection dropped. Try again.'};
+async function research(text){const t=String(text||'').trim().slice(0,80);if(!t||!SAMPLE||BUSY)return;BUSY=true;LASTQ=t;const ctl=new AbortController(),t0=Date.now();document.title='Looking up '+t+' · Worldview';
   app.innerHTML=`<section class="band"><div class="wrap rsx"><p class="crumb"><a href="#">← All companies</a></p><h1 tabindex="-1">Looking up “<span id="rq"></span>”</h1><p class="lede" id="rst">Claude is searching filings and company sites for who makes it and who owns that company.</p><div class="rsbar" aria-hidden="true"><i></i></div><p class="meta" id="rtime" aria-live="polite"></p><div class="rsb"><button type="button" class="btn ghost" id="rstop">Stop</button></div></div></section>`;
   document.getElementById('rq').textContent=t;scrollTo(0,0);
   const tick=setInterval(()=>{const el=document.getElementById('rtime');if(el)el.textContent=`${Math.round((Date.now()-t0)/1000)} seconds. A lookup usually takes one to three minutes.`},1000);
@@ -394,10 +394,15 @@ async function research(text){const t=String(text||'').trim().slice(0,80);if(!t|
     LOCAL.push(rec);rebuild();if(!rec.ok){LOCAL.pop();rebuild();done('Claude found an answer, but not with sources the site can link to, so nothing was added. Try again, or search for the company name.');return}
     const el=document.getElementById('rst');if(el)el.textContent='Saving to the site.';const ok=await save(rec);clearInterval(tick);BUSY=false;
     location.hash=rec.target;if(decodeURIComponent(location.hash.slice(1))===rec.target)route();
-    toast(ok?`Added “${t}” to the site.`:`Added “${t}” for you. This view can’t save it for everyone.`)}
+    toast(ok?`Added “${t}” to the site.`:PUBLIC?(raw._status==='approved'?`“${t}” was already on the site.`:`Found “${t}”. It goes live for everyone once it’s been checked.`):`Added “${t}” for you. This view can’t save it for everyone.`)}
   catch(e){done(e&&e.code==='cancelled'?'Stopped. Nothing was added.':(RMSG[e&&e.code]||'Something went wrong, so nothing was added. Try again.'))}}
 function toast(m){const d=document.createElement('div');d.className='toast';d.setAttribute('role','status');d.textContent=m;document.body.append(d);setTimeout(()=>d.remove(),6000)}
-function boot(){const c=window.claude;if(!c||typeof c.use!=='function'){SAMPLE=null;return}
+function bootPublic(){PUBLIC=true;SAMPLE=null;
+  fetch('/api/research').then(r=>r.ok?r.json():[]).then(xs=>{if(!Array.isArray(xs))return;RES=xs.filter(x=>x&&typeof x.rid==='string'&&/^[a-z0-9-]{1,90}$/.test(x.rid)&&typeof x.q==='string'&&x.raw&&typeof x.raw==='object').map(x=>({rid:x.rid,q:x.q.slice(0,80),at:String(x.at||''),summary:String(x.summary||'').slice(0,300),raw:x.raw,uid:'site'}));if(RES.length){rebuild();rerender()}}).catch(()=>{});
+  fetch('/api/status').then(r=>r.ok?r.json():null).then(st=>{if(!st||!st.lookups)return;CANSEARCH=true;
+    SAMPLE={json:async(_p,o)=>{const r=await fetch('/api/lookup',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({q:LASTQ}),signal:o&&o.signal}).catch(e=>{throw{code:e&&e.name==='AbortError'?'cancelled':'upstream_error'}});
+      const d=await r.json().catch(()=>null);if(!r.ok)throw{code:(d&&d.error)||'upstream_error'};if(!d)throw{code:'upstream_error'};if(d.found===false)return d;if(d.raw)return {...d.raw,found:true,summary:d.summary,_status:d.status};return d}}}).catch(()=>{})}
+function boot(){const c=window.claude;if(!c||typeof c.use!=='function'){bootPublic();return}
   c.use('sample').then(sm=>{SAMPLE=sm;if(sm)sm.limits().then(l=>{CANSEARCH=!!(l&&l.webSearch)}).catch(()=>{CANSEARCH=false})}).catch(()=>{SAMPLE=null});
   c.use('user').then(async u=>{if(!u)return;try{UID=await u.id()}catch(e){}try{OWNER=!!(await u.isOwner())}catch(e){}if(OWNER)rerender()}).catch(()=>{});
   c.use('db').then(db=>{if(!db)return;DB=db;db.collection('research').onSnapshot(snap=>{const out=[];
