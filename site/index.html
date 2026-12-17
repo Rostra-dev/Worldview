@@ -217,6 +217,18 @@ footer{background:var(--bg);font-size:12px;line-height:1.5;border-top:1px solid 
 .toast{border-radius:14px;background:var(--ink);color:var(--paper)}
 .resn{border:1px dashed color-mix(in srgb,var(--acc) 60%,transparent);background:color-mix(in srgb,var(--acc) 5%,var(--card));border-radius:16px;text-align:left}
 .rsbar i{background:var(--acc)}
+footer .copy{margin-top:14px;padding-top:12px;border-top:1px solid color-mix(in srgb,var(--line) 60%,transparent)}
+.chamber{max-width:900px;margin:clamp(28px,4vw,44px) auto 0}#hemi{width:100%;height:auto;display:block;overflow:visible}
+.seat{cursor:pointer;transition:opacity .3s,transform .3s;transform-box:fill-box;transform-origin:center;stroke:var(--paper);stroke-width:3}.seat:hover,.seat:focus-visible{transform:scale(1.18);outline:none}
+.seat.s2{fill:color-mix(in srgb,var(--company) 55%,var(--paper))}#hemi .seat{animation:fade .5s ease-out calc(var(--i)*14ms) both}@media(prefers-reduced-motion:reduce){#hemi .seat{animation:none}}.seat.s3{fill:var(--company)}.seat.s4{fill:var(--family)}
+.seat.on{stroke:var(--acc);stroke-width:5}.seat.dim{opacity:.12!important}
+.hc{font:600 56px Inter,system-ui,sans-serif;fill:var(--ink);letter-spacing:-2px}.hl{font:400 22px Inter,system-ui,sans-serif;fill:var(--mute)}
+.ckey{display:flex;gap:18px;justify-content:center;color:var(--mute);font-size:14px;margin:8px 0 0}.ckey span{display:flex;gap:6px;align-items:center}.seat-k{width:12px;height:12px;border-radius:50%;display:inline-block}.seat-k.s2{background:color-mix(in srgb,var(--company) 45%,var(--paper))}.seat-k.s3{background:var(--company)}.seat-k.s4{background:var(--family)}
+.member{max-width:640px;margin:28px auto clamp(40px,6vw,64px);text-align:left}.mcard{background:var(--card);border-radius:24px;padding:24px 26px;box-shadow:var(--sh)}.mk{margin:0;color:var(--mute);font-size:14px;font-weight:500}.mcard h2{margin:2px 0 12px}.mcard h2 a{text-decoration:none}
+.mroles{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:8px}.mroles li{display:flex;justify-content:space-between;gap:12px;border-top:1px solid color-mix(in srgb,var(--line) 60%,transparent);padding-top:8px}.mroles span{color:var(--mute)}.mroles a{font-weight:600;text-align:right}
+.mm{font-size:14px;color:var(--mute);margin:0 0 8px}button.pill{font:inherit;color:inherit;cursor:pointer}
+.cco .pill[aria-pressed=true]{background:var(--ink);color:var(--paper)}.cco .pill[aria-pressed=true] b{color:var(--paper)}
+.roll{display:grid;gap:0}.rc{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:8px 20px;padding:14px 0;border-top:1px solid color-mix(in srgb,var(--line) 60%,transparent);align-items:baseline}.rcn{font-weight:600;text-decoration:none}@media(max-width:600px){.rc{grid-template-columns:1fr}}
 .mycart{max-width:820px;margin:0 auto clamp(40px,6vw,64px)}.cartbox{background:var(--card);border-radius:24px;padding:clamp(18px,3vw,28px);box-shadow:var(--sh)}
 .paper .cartbox{background:var(--bg);box-shadow:none}
 .cartin{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.cartin .pin-w{flex:1 1 260px}
@@ -240,11 +252,11 @@ body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style></head>
 
 <header class="top band"><div class="wrap">
 <a class="mark" href="#">Worldview</a>
-<nav class="nav" aria-label="Sections"><a href="#" data-go="overview">Overview</a><a href="#" data-go="grid">Investors</a><a href="#" data-go="cart">Your cart</a><a href="#" data-go="people">People</a><a href="#" data-go="pac">Money</a></nav>
+<nav class="nav" aria-label="Sections"><a href="#" data-go="overview">Overview</a><a href="#" data-go="grid">Investors</a><a href="#" data-go="cart">Your cart</a><a href="#council">Council</a><a href="#" data-go="pac">Money</a></nav>
 <div class="find"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input id="q" class="qin" type="search" placeholder="Search" autocomplete="off" aria-label="Search a company, brand or person"><ul id="hits" class="hitl"></ul></div>
 </div></header>
 <main id="app"><section class="band"><div class="wrap"><p class="lede">Loading ownership data…</p></div></section></main>
-<footer class="band"><div class="wrap" id="foot"><p>Control means holding more than 25% of a company’s votes or shares, the line UK and EU beneficial-ownership rules use. Every figure links to its source.</p></div></footer>
+<footer class="band"><div class="wrap" id="foot"><p>Control means holding more than 25% of a company’s votes or shares, the line UK and EU beneficial-ownership rules use. Every figure links to its source.</p><p class="copy">© 2026 Rostra Labs. Ownership facts come from public filings and are free to use. The site’s design, text and code are not; ask before copying them.</p></div></footer>
 
 <script>
 {
@@ -460,6 +472,42 @@ document.addEventListener('click',e=>{const a=e.target.closest('[data-cadd]');if
   else if(k==='clear'){CART.length=0;saveCart()}
   else if(k==='example'){try{localStorage.removeItem('wv-cart')}catch(err){}CART=null}
   redrawCart()});
+
+let CSEL=null,CCO=null;
+function councilData(){const P=new Map();
+  (BASE.roles||[]).forEach(r=>{const o=r.org;if(!r.current||!o||!E[o]||!E[r.person]||!['company','financial'].includes(E[o].type)||r.sector==='gov'||r.sector==='nonprofit')return;if(!P.has(r.person))P.set(r.person,new Map());const m=P.get(r.person);if(!m.has(o))m.set(o,r)});
+  const M=[...P].filter(([,m])=>m.size>=2).map(([id,m])=>({id,orgs:[...m.keys()],roles:[...m.values()]}));
+  const cc={};M.forEach(x=>x.orgs.forEach(o=>cc[o]=(cc[o]||0)+1));
+  M.forEach(x=>{x.home=x.orgs.slice().sort((a,b)=>cc[b]-cc[a]||(E[b].rev||0)-(E[a].rev||0))[0]});
+  const homes=Object.keys(cc).sort((a,b)=>cc[b]-cc[a]);M.sort((a,b)=>homes.indexOf(a.home)-homes.indexOf(b.home)||b.orgs.length-a.orgs.length);
+  return {M,cc}}
+function seats(N){const rows=Math.max(3,Math.round(Math.sqrt(N/2.2))),rs=[...Array(rows)].map((_,i)=>.42+.58*i/(rows-1)),sum=rs.reduce((a,b)=>a+b,0);
+  let ns=rs.map(r=>Math.max(3,Math.round(N*r/sum)));ns[rows-1]+=N-ns.reduce((a,b)=>a+b,0);
+  const pts=[];rs.forEach((r,i)=>{const n=ns[i];for(let j=0;j<n;j++){const a=Math.PI*(1-(j+.5)/n);pts.push({x:500+460*r*Math.cos(a),y:500-460*r*Math.sin(a),a,r})}});
+  return pts.sort((p,q)=>q.a-p.a||p.r-q.r)}
+function councilPage(){document.title='The council · Worldview';document.body.classList.remove('home');const {M,cc}=councilData();const N=M.length,pts=seats(N),sr=Math.min(18,Math.max(9,260/Math.sqrt(N)));
+  if(!CSEL||!M.find(m=>m.id===CSEL))CSEL=M.slice().sort((a,b)=>b.orgs.length-a.orgs.length)[0]?.id;
+  const nS=M.reduce((a,m)=>a+m.orgs.length,0),cos=Object.keys(cc).sort((a,b)=>cc[b]-cc[a]);
+  app.innerHTML=`<section class="band ehead council"><div class="wrap"><a class="crumb" href="#">‹ Worldview</a><p class="eyebrow">The council</p><h1 tabindex="-1">If they all met in one room.</h1>
+  <p class="verdict">${N} people each sit on the board of, or help run, two or more of the companies on Worldview. Between them they hold ${nS} seats across ${cos.length} companies. This is their imaginary council.</p>
+  <div class="chamber"><svg viewBox="0 0 1000 520" id="hemi" role="group" aria-label="Council seats, one per person">${M.map((m,i)=>{const p=pts[i];return `<circle class="seat s${Math.min(m.orgs.length,4)}" style="--i:${i}" data-p="${esc(m.id)}" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${sr.toFixed(1)}" tabindex="0" role="button" aria-label="${esc(E[m.id].name)}, ${m.orgs.length} companies"><title>${esc(E[m.id].name)}: ${esc(m.orgs.map(o=>E[o].name).join(', '))}</title></circle>`}).join('')}
+  <text x="500" y="470" text-anchor="middle" class="hc">${N}</text><text x="500" y="502" text-anchor="middle" class="hl">members</text></svg>
+  <p class="ckey"><span><i class="seat-k s2"></i>2 companies</span><span><i class="seat-k s3"></i>3</span><span><i class="seat-k s4"></i>4 or more</span></p></div>
+  <div class="member" id="member" aria-live="polite"></div></div></section>
+  <section class="band chap paper"><div class="wrap"><div class="sec-h"><h2>Which boards meet here.</h2><p>Tap a company to light up its people in the chamber.</p></div><div class="chips cco" style="justify-content:center">${cos.map(o=>`<button type="button" class="pill" data-cco="${esc(o)}"><span>${esc(E[o].name)}</span><b>${cc[o]}</b></button>`).join('')}</div></div></section>
+  <section class="band chap"><div class="wrap"><div class="sec-h"><h2>Roll call.</h2><p>Every member and the companies they connect. Roles come from company proxy statements and filings.</p></div>
+  <div class="roll">${M.slice().sort((a,b)=>b.orgs.length-a.orgs.length||E[a.id].name.localeCompare(E[b.id].name)).map(m=>`<div class="rc"><a class="rcn" href="#${esc(m.id)}">${esc(E[m.id].name)}</a><div class="chips">${m.roles.map(r=>`<a class="pill" href="#${esc(r.org)}"><span>${esc(E[r.org].name)}</span><b>${esc(String(r.title).split(/[;(]/)[0].trim())}</b></a>`).join('')}</div></div>`).join('')}</div></div></section>`;
+  showMember(CSEL);hiCo()}
+function showMember(id){CSEL=id;const {M}=councilData(),m=M.find(x=>x.id===id),o=document.getElementById('member');if(!m||!o)return;
+  document.querySelectorAll('#hemi .seat').forEach(c=>c.classList.toggle('on',c.dataset.p===id));
+  const mates=M.filter(x=>x.id!==id&&x.orgs.some(g=>m.orgs.includes(g)));
+  o.innerHTML=`<div class="mcard"><p class="mk">${m.orgs.length} companies</p><h2><a href="#${esc(id)}">${esc(E[id].name)}</a></h2>
+  <ul class="mroles">${m.roles.map(r=>`<li><span>${esc(r.title)}</span>${ln(r.org)}</li>`).join('')}</ul>
+  ${mates.length?`<p class="mm">Shares a boardroom with ${mates.length} other ${mates.length===1?'member':'members'}</p><div class="chips">${mates.map(x=>`<button type="button" class="pill" data-p="${esc(x.id)}"><span>${esc(E[x.id].name)}</span></button>`).join('')}</div>`:''}</div>`}
+function hiCo(){document.querySelectorAll('#hemi .seat').forEach(c=>{const {M}=councilData();const m=M.find(x=>x.id===c.dataset.p);c.classList.toggle('dim',!!CCO&&!m.orgs.includes(CCO))});document.querySelectorAll('[data-cco]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cco===CCO))}
+document.addEventListener('click',e=>{const s=e.target.closest('[data-p]');if(s&&document.getElementById('hemi')){showMember(s.dataset.p);if(!e.target.closest('#hemi'))document.getElementById('hemi').scrollIntoView({block:'center',behavior:'smooth'});return}
+  const c=e.target.closest('[data-cco]');if(c){CCO=CCO===c.dataset.cco?null:c.dataset.cco;hiCo();document.getElementById('hemi').scrollIntoView({block:'center',behavior:'smooth'})}});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('#hemi .seat')){e.preventDefault();showMember(e.target.dataset.p)}});
 function heroSec(){const bs=SHELF.map(x=>D.entities.find(y=>y.type==='brand'&&y.name===x[0])).filter(b=>b&&chainOf(b.id).steps.length>2),f=bs[Math.floor(Math.random()*bs.length)];
   const tries=['Cheerios','Ben & Jerry’s','YouTube','Audi','Whole Foods'].map(nm=>D.entities.find(e=>e.name===nm)).filter(Boolean);
   return `<section class="band hero"><div class="wrap"><h1>See who owns your world.</h1><p class="sub">Search any brand, company or person. Worldview follows it up the chain to whoever is really in charge.</p>
@@ -513,7 +561,7 @@ function home(){
 <div class="stack" role="img" aria-label="Revenue share by type of controlling owner">${bar}</div>
 <div class="cats">${cats}</div></div></section>
 ${foundSec()}${gridSec()}${cartSec()}
-<section class="band chap" id="people"><div class="wrap"><div class="sec-h"><h2>Follow the people.</h2><p>Directors and executives link companies too. These pairs share the most people across their boards and past jobs.</p></div><div class="pairs">${pairs().slice(0,8).map(x=>`<div class="pair"><div class="chips"><a class="pill" href="#${esc(x.a)}"><span>${esc(E[x.a].name)}</span></a><span class="amp">and</span><a class="pill" href="#${esc(x.b)}"><span>${esc(E[x.b].name)}</span></a></div><p>${x.ps.length} shared ${x.ps.length===1?'person':'people'}: ${list(x.ps.map(ln))}</p></div>`).join('')}</div>
+<section class="band chap" id="people"><div class="wrap"><div class="sec-h"><h2>Follow the people.</h2><p>Directors and executives link companies too. These pairs share the most people across their boards and past jobs.</p><p style="margin-top:14px"><a class="cta" href="#council">Meet the council</a></p></div><div class="pairs">${pairs().slice(0,8).map(x=>`<div class="pair"><div class="chips"><a class="pill" href="#${esc(x.a)}"><span>${esc(E[x.a].name)}</span></a><span class="amp">and</span><a class="pill" href="#${esc(x.b)}"><span>${esc(E[x.b].name)}</span></a></div><p>${x.ps.length} shared ${x.ps.length===1?'person':'people'}: ${list(x.ps.map(ln))}</p></div>`).join('')}</div>
 <h3 class="sub">People who moved between government and business</h3><div class="chips" style="margin-bottom:22px">${D.entities.filter(e=>e.type==='person'&&govOf(e.id).length).map((e,i,A)=>{const g=govOf(e.id)[0],b=(RP[e.id]||[]).find(r=>r.org&&E[r.org]&&r.sector!=='gov');return (i===10?`<button type="button" class="more" data-xall="people">All ${A.length} people ›</button>`:'')+`<a class="pill${i>=10?' xr':''}"${i>=10?' hidden':''} href="#${esc(e.id)}"><i class="dot" style="background:var(--state)"></i><span>${esc(e.name)}</span><b>${esc(g.orgName.replace(/^U\.S\. /,''))}${b?' → '+esc(E[b.org].name):''}</b></a>`}).join('')}</div>
 <h3 class="sub">Start with a person</h3><div class="chips">${['Greg Foran','Jennifer Bailey','Dina Dublon','Lori Ryerkerk','Steuart Walton','Warren Buffett'].map(nm=>D.entities.find(e=>e.name===nm)).filter(Boolean).map(e=>{const r=roleNow(e.id);return `<a class="pill" href="#${esc(e.id)}"><i class="dot" style="background:var(--person)"></i><span>${esc(e.name)}</span>${r?`<b>${esc(r.orgName)}</b>`:''}</a>`}).join('')}</div></div></section>
 <section class="band chap" id="lobby"><div class="wrap"><div class="sec-h"><h2>Who spends most lobbying Washington.</h2><p>Federal lobbying in 2025, as companies reported it to Congress. Where trackers disagree, the bar shows the higher figure and the label the range.</p></div>${(()=>{const xs=D.entities.filter(e=>e.lobby).sort((a,b)=>Math.max(b.lobby.v,b.lobby.alt||0)-Math.max(a.lobby.v,a.lobby.alt||0)),mx=Math.max(...xs.map(e=>Math.max(e.lobby.v,e.lobby.alt||0)));return `<div class="lob">${xs.map((e,i)=>{const l=e.lobby,hi=Math.max(l.v,l.alt||0),lo=Math.min(l.v,l.alt||l.v);return `<a class="lr${i>=10?' xr':''}"${i>=10?' hidden':''} href="#${esc(e.id)}"><span class="ln">${esc(e.name)}</span><span class="lb"><i style="width:${hi/mx*100}%"><b style="width:${lo/hi*100}%"></b></i></span><span class="lv">${lo===hi?mil(hi):rng(lo,hi)}</span></a>`}).join('')}</div>${xs.length>10?`<p class="xall"><button type="button" class="lnk" data-xall="lobby">See all ${xs.length} companies ›</button></p>`:''}`})()}<p class="meta" style="margin-top:10px">Sources: ${sl('dm')} · ${sl('l1')}. Companies not shown haven’t been matched to a filing yet.</p></div></section>
@@ -567,7 +615,7 @@ function wire(){const map=document.getElementById('map');if(!map)return;const sv
   map.querySelectorAll('[data-k="d1"]').forEach(el=>line(el,pt(me,false),pt(el.getBoundingClientRect(),true)));
 
   svg.innerHTML=s}
-function route(){const id=decodeURIComponent(location.hash.slice(1));
+function route(){const id=decodeURIComponent(location.hash.slice(1));if(id==='council'){councilPage();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true});return}
   if(id&&E[id]){entity(id);playTrace();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true})}
   else{document.title='Worldview';home();playTrace();if(id.startsWith('cat-'))document.getElementById(id)?.scrollIntoView();else scrollTo(0,0)}}
 let sel=-1;
@@ -615,7 +663,7 @@ function rebuild(){if(!BASE)return;const ents=[...BASE.entities],links=[...BASE.
   ents.forEach(e=>E[e.id]=e);links.forEach(l=>{if(!E[l.from]||!E[l.to])return;(IN[l.to]=IN[l.to]||[]).push(l);(OUT[l.from]=OUT[l.from]||[]).push(l)});
   (BASE.roles||[]).forEach(r=>{(RP[r.person]=RP[r.person]||[]).push(r);if(r.org)(RO[r.org]=RO[r.org]||[]).push(r)})}
 function playTrace(){const t=document.getElementById('trace');if(t)requestAnimationFrame(()=>t.classList.add('go'))}
-function rerender(){const y=scrollY,id=decodeURIComponent(location.hash.slice(1));if(BUSY)return;if(id&&E[id])entity(id);else home();playTrace();scrollTo(0,y)}
+function rerender(){const y=scrollY,id=decodeURIComponent(location.hash.slice(1));if(BUSY)return;if(id==='council')councilPage();else if(id&&E[id])entity(id);else home();playTrace();scrollTo(0,y)}
 const allRes=()=>{const m=new Map();[...RES,...LOCAL].forEach(r=>{if(r.ok&&!m.has(r.rid))m.set(r.rid,r)});return [...m.values()].sort((a,b)=>String(b.at).localeCompare(String(a.at)))};
 const day=x=>{const d=new Date(x);return isNaN(d)?'':d.toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'})};
 function resNote(n){const r=[...RES,...LOCAL].find(x=>x.rid===n.res);const saved=RES.some(x=>x.rid===n.res);
@@ -677,7 +725,7 @@ function boot(){const c=window.claude;if(!c||typeof c.use!=='function'){bootPubl
     snap.docs.forEach(d=>{const it=d.data()?.items;if(!Array.isArray(it))return;it.slice(0,200).forEach(x=>{if(x&&typeof x.rid==='string'&&/^[a-z0-9-]{1,90}$/.test(x.rid)&&typeof x.q==='string'&&x.raw&&typeof x.raw==='object')out.push({rid:x.rid,q:x.q.slice(0,80),at:String(x.at||''),summary:String(x.summary||'').slice(0,300),raw:x.raw,uid:d.id})})});
     RES=out;LOCAL=LOCAL.filter(x=>!RES.some(r=>r.rid===x.rid));const sig=RES.map(r=>r.rid).join(',');if(sig===SIG)return;SIG=sig;rebuild();rerender()},()=>{})}).catch(()=>{})}
 fetch('data.json').then(r=>r.json()).then(d=>{BASE=d;rebuild();
-  document.getElementById('foot').insertAdjacentHTML('beforeend',`<p>Figures gathered up to ${esc(d.asOf)} from company filings and annual reports, with some from secondary summaries where marked. ${d.entities.length} companies, people and brands so far, plus anything visitors have looked up.</p>`);route();boot()})
+  document.querySelector('#foot .copy').insertAdjacentHTML('beforebegin',`<p>Figures gathered up to ${esc(d.asOf)} from company filings and annual reports, with some from secondary summaries where marked. ${d.entities.length} companies, people and brands so far, plus anything visitors have looked up.</p>`);route();boot()})
  .catch(()=>{app.innerHTML='<section class="band"><div class="wrap"><p class="lede">The ownership data didn’t load. Reload the page to try again.</p></div></section>'});
 }
 </script>
