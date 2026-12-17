@@ -669,6 +669,10 @@
 "pubw": {
 "title": "Wikipedia: Publix",
 "url": "https://en.wikipedia.org/wiki/Publix"
+},
+"lorb": {
+"title": "L’Oréal: board of directors",
+"url": "https://www.loreal.com/en/governance/board-of-directors/"
 }
 },
 "entities": [
@@ -3133,318 +3137,6 @@
 "type": "person"
 },
 {
-"id": "o-wells-fargo",
-"name": "Wells Fargo",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-mckinsey-company",
-"name": "McKinsey & Company",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-avery-dennison",
-"name": "Avery Dennison",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-macy-s",
-"name": "Macy’s",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-bayer",
-"name": "Bayer",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-morgan-stanley",
-"name": "Morgan Stanley",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-pwc",
-"name": "PwC",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-eaton",
-"name": "Eaton",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-colgate-palmolive",
-"name": "Colgate-Palmolive",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-goldman-sachs",
-"name": "Goldman Sachs",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-yum-brands",
-"name": "Yum! Brands",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-novartis",
-"name": "Novartis",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-starbucks",
-"name": "Starbucks",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-ey",
-"name": "EY",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-paypal",
-"name": "PayPal",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-prudential-financial",
-"name": "Prudential Financial",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-danaher",
-"name": "Danaher",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-johnson-johnson",
-"name": "Johnson & Johnson",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-u-s-department-of-commerce",
-"name": "U.S. Department of Commerce",
-"type": "state",
-"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-gsk",
-"name": "GSK",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-american-express",
-"name": "American Express",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-trinet",
-"name": "TriNet",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-cisco-systems",
-"name": "Cisco Systems",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-kyndryl",
-"name": "Kyndryl",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-metlife",
-"name": "MetLife",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-graham-holdings",
-"name": "Graham Holdings",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-pfizer",
-"name": "Pfizer",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-banco-santander",
-"name": "Banco Santander",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-the-walt-disney-company",
-"name": "The Walt Disney Company",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-boeing",
-"name": "Boeing",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-kkr",
-"name": "KKR",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-medtronic",
-"name": "Medtronic",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-salesforce",
-"name": "Salesforce",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-quantinuum",
-"name": "Quantinuum",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-general-motors",
-"name": "General Motors",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-mcdonald-s",
-"name": "McDonald’s",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-american-enterprise-institute",
-"name": "American Enterprise Institute",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-u-s-senate",
-"name": "U.S. Senate",
-"type": "state",
-"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-yahoo",
-"name": "Yahoo!",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-gates-foundation",
-"name": "Gates Foundation",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-eli-lilly",
-"name": "Eli Lilly",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-bank-of-america",
-"name": "Bank of America",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-u-s-food-and-drug-administration",
-"name": "U.S. Food and Drug Administration",
-"type": "state",
-"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-ralph-lauren",
-"name": "Ralph Lauren",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-executive-office-of-the-president",
-"name": "Executive Office of the President",
-"type": "state",
-"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-centers-for-medicare-medicaid-services",
-"name": "Centers for Medicare & Medicaid Services",
-"type": "state",
-"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-american-airlines",
-"name": "American Airlines",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-corning",
-"name": "Corning",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-ibm",
-"name": "IBM",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-illumina",
-"name": "Illumina",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-tiaa",
-"name": "TIAA",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-kimberly-clark",
-"name": "Kimberly-Clark",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
 "id": "b-cocacola-topo-chico",
 "name": "Topo Chico",
 "type": "brand",
@@ -3894,6 +3586,666 @@
 "name": "Publix employees and former employees",
 "type": "crowd",
 "note": "Hundreds of thousands of current and former workers, who receive stock through the company’s employee stock ownership plan and buy it in yearly offerings."
+},
+{
+"id": "p-christopher-brandt",
+"name": "Christopher Brandt",
+"type": "person"
+},
+{
+"id": "p-timothy-curoe",
+"name": "Timothy Curoe",
+"type": "person"
+},
+{
+"id": "p-huong-maria-kraus",
+"name": "Huong Maria Kraus",
+"type": "person"
+},
+{
+"id": "p-deirdre-mahlan",
+"name": "Deirdre Mahlan",
+"type": "person"
+},
+{
+"id": "p-barry-nalebuff",
+"name": "Barry Nalebuff",
+"type": "person"
+},
+{
+"id": "p-guy-persaud",
+"name": "Guy Persaud",
+"type": "person"
+},
+{
+"id": "p-marie-quintero-johnson",
+"name": "Marie Quintero-Johnson",
+"type": "person"
+},
+{
+"id": "p-cordel-robbin-coker",
+"name": "Cordel Robbin-Coker",
+"type": "person"
+},
+{
+"id": "p-harold-singleton-iii",
+"name": "Harold Singleton III",
+"type": "person"
+},
+{
+"id": "p-kirk-tanner",
+"name": "Kirk Tanner",
+"type": "person"
+},
+{
+"id": "p-william-lauder",
+"name": "William Lauder",
+"type": "person"
+},
+{
+"id": "p-st-phane-de-la-faverie",
+"name": "Stéphane de La Faverie",
+"type": "person"
+},
+{
+"id": "p-annabelle-yu-long",
+"name": "Annabelle Yu Long",
+"type": "person"
+},
+{
+"id": "p-dana-strong",
+"name": "Dana Strong",
+"type": "person"
+},
+{
+"id": "p-jennifer-tejada",
+"name": "Jennifer Tejada",
+"type": "person"
+},
+{
+"id": "p-richard-zannino",
+"name": "Richard Zannino",
+"type": "person"
+},
+{
+"id": "p-eric-zinterhofer",
+"name": "Eric Zinterhofer",
+"type": "person"
+},
+{
+"id": "p-charlene-barshefsky",
+"name": "Charlene Barshefsky",
+"type": "person"
+},
+{
+"id": "p-gary-lauder",
+"name": "Gary Lauder",
+"type": "person"
+},
+{
+"id": "p-jane-lauder",
+"name": "Jane Lauder",
+"type": "person"
+},
+{
+"id": "p-paul-fribourg",
+"name": "Paul Fribourg",
+"type": "person"
+},
+{
+"id": "p-jennifer-hyman",
+"name": "Jennifer Hyman",
+"type": "person"
+},
+{
+"id": "p-arturo-nu-ez",
+"name": "Arturo Nuñez",
+"type": "person"
+},
+{
+"id": "p-barry-sternlicht",
+"name": "Barry Sternlicht",
+"type": "person"
+},
+{
+"id": "p-scott-aakre",
+"name": "Scott Aakre",
+"type": "person"
+},
+{
+"id": "p-gary-bhojwani",
+"name": "Gary Bhojwani",
+"type": "person"
+},
+{
+"id": "p-jeffrey-ettinger",
+"name": "Jeffrey Ettinger",
+"type": "person"
+},
+{
+"id": "p-john-ghingo",
+"name": "John Ghingo",
+"type": "person"
+},
+{
+"id": "p-stephen-lacy",
+"name": "Stephen Lacy",
+"type": "person"
+},
+{
+"id": "p-elsa-murano",
+"name": "Elsa Murano",
+"type": "person"
+},
+{
+"id": "p-william-newlands",
+"name": "William Newlands",
+"type": "person"
+},
+{
+"id": "p-christopher-policinski",
+"name": "Christopher Policinski",
+"type": "person"
+},
+{
+"id": "p-debbra-schoneman",
+"name": "Debbra Schoneman",
+"type": "person"
+},
+{
+"id": "p-sally-smith",
+"name": "Sally Smith",
+"type": "person"
+},
+{
+"id": "p-steven-white",
+"name": "Steven White",
+"type": "person"
+},
+{
+"id": "p-michael-zechmeister",
+"name": "Michael Zechmeister",
+"type": "person"
+},
+{
+"id": "p-david-coors",
+"name": "David Coors",
+"type": "person"
+},
+{
+"id": "p-peter-j-coors",
+"name": "Peter J. Coors",
+"type": "person"
+},
+{
+"id": "p-mary-lynn-ferguson-mchugh",
+"name": "Mary Lynn Ferguson-McHugh",
+"type": "person"
+},
+{
+"id": "p-gavin-hattersley",
+"name": "Gavin Hattersley",
+"type": "person"
+},
+{
+"id": "p-andrew-molson",
+"name": "Andrew Molson",
+"type": "person"
+},
+{
+"id": "p-geoffrey-molson",
+"name": "Geoffrey Molson",
+"type": "person"
+},
+{
+"id": "p-nessa-o-sullivan",
+"name": "Nessa O’Sullivan",
+"type": "person"
+},
+{
+"id": "p-h-sanford-riley",
+"name": "H. Sanford Riley",
+"type": "person"
+},
+{
+"id": "p-jill-timm",
+"name": "Jill Timm",
+"type": "person"
+},
+{
+"id": "p-leroy-williams-jr",
+"name": "Leroy Williams Jr.",
+"type": "person"
+},
+{
+"id": "p-james-winnefeld-jr",
+"name": "James Winnefeld Jr.",
+"type": "person"
+},
+{
+"id": "p-chris-cocks",
+"name": "Chris Cocks",
+"type": "person"
+},
+{
+"id": "p-roger-eaton",
+"name": "Roger Eaton",
+"type": "person"
+},
+{
+"id": "p-charles-herington",
+"name": "Charles Herington",
+"type": "person"
+},
+{
+"id": "p-jean-paul-agon",
+"name": "Jean-Paul Agon",
+"type": "person"
+},
+{
+"id": "p-nicolas-hieronimus",
+"name": "Nicolas Hieronimus",
+"type": "person"
+},
+{
+"id": "p-jean-victor-meyers",
+"name": "Jean-Victor Meyers",
+"type": "person"
+},
+{
+"id": "p-sophie-bellon",
+"name": "Sophie Bellon",
+"type": "person"
+},
+{
+"id": "p-christel-bories",
+"name": "Christel Bories",
+"type": "person"
+},
+{
+"id": "p-patrice-caine",
+"name": "Patrice Caine",
+"type": "person"
+},
+{
+"id": "p-fabienne-dulac",
+"name": "Fabienne Dulac",
+"type": "person"
+},
+{
+"id": "p-aur-lie-jean",
+"name": "Aurélie Jean",
+"type": "person"
+},
+{
+"id": "p-ilham-kadri",
+"name": "Ilham Kadri",
+"type": "person"
+},
+{
+"id": "p-anna-lenz",
+"name": "Anna Lenz",
+"type": "person"
+},
+{
+"id": "p-nicolas-meyers",
+"name": "Nicolas Meyers",
+"type": "person"
+},
+{
+"id": "p-catherine-olivry",
+"name": "Catherine Olivry",
+"type": "person"
+},
+{
+"id": "p-alexandre-ricard",
+"name": "Alexandre Ricard",
+"type": "person"
+},
+{
+"id": "p-jacques-ripoll",
+"name": "Jacques Ripoll",
+"type": "person"
+},
+{
+"id": "p-isabelle-seillier",
+"name": "Isabelle Seillier",
+"type": "person"
+},
+{
+"id": "p-benny-de-vlieger",
+"name": "Benny de Vlieger",
+"type": "person"
+},
+{
+"id": "o-wells-fargo",
+"name": "Wells Fargo",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-mckinsey-company",
+"name": "McKinsey & Company",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-avery-dennison",
+"name": "Avery Dennison",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-tapestry",
+"name": "Tapestry",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-macy-s",
+"name": "Macy’s",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-bayer",
+"name": "Bayer",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-international-flavors-fragrances",
+"name": "International Flavors & Fragrances",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-morgan-stanley",
+"name": "Morgan Stanley",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-pwc",
+"name": "PwC",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-eaton",
+"name": "Eaton",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-colgate-palmolive",
+"name": "Colgate-Palmolive",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-goldman-sachs",
+"name": "Goldman Sachs",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-yum-brands",
+"name": "Yum! Brands",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-novartis",
+"name": "Novartis",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-starbucks",
+"name": "Starbucks",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-ey",
+"name": "EY",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-paypal",
+"name": "PayPal",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-prudential-financial",
+"name": "Prudential Financial",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-danaher",
+"name": "Danaher",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-johnson-johnson",
+"name": "Johnson & Johnson",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-u-s-department-of-commerce",
+"name": "U.S. Department of Commerce",
+"type": "state",
+"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-gsk",
+"name": "GSK",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-american-express",
+"name": "American Express",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-trinet",
+"name": "TriNet",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-cisco-systems",
+"name": "Cisco Systems",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-kyndryl",
+"name": "Kyndryl",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-metlife",
+"name": "MetLife",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-graham-holdings",
+"name": "Graham Holdings",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-pfizer",
+"name": "Pfizer",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-banco-santander",
+"name": "Banco Santander",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-the-walt-disney-company",
+"name": "The Walt Disney Company",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-boeing",
+"name": "Boeing",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-kkr",
+"name": "KKR",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-medtronic",
+"name": "Medtronic",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-salesforce",
+"name": "Salesforce",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-quantinuum",
+"name": "Quantinuum",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-general-motors",
+"name": "General Motors",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-mcdonald-s",
+"name": "McDonald’s",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-american-enterprise-institute",
+"name": "American Enterprise Institute",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-u-s-senate",
+"name": "U.S. Senate",
+"type": "state",
+"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-yahoo",
+"name": "Yahoo!",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-gates-foundation",
+"name": "Gates Foundation",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-eli-lilly",
+"name": "Eli Lilly",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-bank-of-america",
+"name": "Bank of America",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-u-s-food-and-drug-administration",
+"name": "U.S. Food and Drug Administration",
+"type": "state",
+"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-ralph-lauren",
+"name": "Ralph Lauren",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-executive-office-of-the-president",
+"name": "Executive Office of the President",
+"type": "state",
+"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-office-of-the-u-s-trade-representative",
+"name": "Office of the U.S. Trade Representative",
+"type": "state",
+"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-centers-for-medicare-medicaid-services",
+"name": "Centers for Medicare & Medicaid Services",
+"type": "state",
+"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-american-airlines",
+"name": "American Airlines",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-corning",
+"name": "Corning",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-ibm",
+"name": "IBM",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-illumina",
+"name": "Illumina",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-tiaa",
+"name": "TIAA",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-kimberly-clark",
+"name": "Kimberly-Clark",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 }
 ],
 "links": [
@@ -6517,7 +6869,8 @@
 "orgName": "Tapestry",
 "title": "Chair",
 "current": true,
-"src": "kr"
+"src": "kr",
+"org": "o-tapestry"
 },
 {
 "person": "p-anne-gates",
@@ -6660,7 +7013,8 @@
 "orgName": "International Flavors & Fragrances",
 "title": "Former CEO",
 "current": false,
-"src": "cor"
+"src": "cor",
+"org": "o-international-flavors-fragrances"
 },
 {
 "person": "p-ellen-cooper",
@@ -9405,7 +9759,8 @@
 "title": "Former U.S. Trade Representative",
 "current": false,
 "src": "pgx",
-"sector": "gov"
+"sector": "gov",
+"org": "o-office-of-the-u-s-trade-representative"
 },
 {
 "person": "p-robert-portman",
@@ -10869,8 +11224,7 @@
 "orgName": "Swiss State Secretariat for Economic Affairs",
 "title": "Former State Secretary",
 "current": false,
-"src": "nesgov",
-"sector": "gov"
+"src": "nesgov"
 },
 {
 "person": "p-renato-fassbind",
@@ -11827,8 +12181,7 @@
 "title": "Member",
 "current": true,
 "src": "fordp",
-"org": "f-ford",
-"sector": "family"
+"org": "f-ford"
 },
 {
 "person": "p-alexandra-ford-english",
@@ -11844,8 +12197,7 @@
 "title": "Member",
 "current": true,
 "src": "fordp",
-"org": "f-ford",
-"sector": "family"
+"org": "f-ford"
 },
 {
 "person": "p-henry-ford-iii",
@@ -11861,8 +12213,7 @@
 "title": "Member",
 "current": true,
 "src": "fordp",
-"org": "f-ford",
-"sector": "family"
+"org": "f-ford"
 },
 {
 "person": "p-mark-zuckerberg",
@@ -11894,8 +12245,7 @@
 "title": "Member",
 "current": true,
 "src": "nkep",
-"org": "f-knight",
-"sector": "family"
+"org": "f-knight"
 },
 {
 "person": "p-travis-knight",
@@ -11918,8 +12268,7 @@
 "title": "Member",
 "current": true,
 "src": "nkep",
-"org": "f-knight",
-"sector": "family"
+"org": "f-knight"
 },
 {
 "person": "p-larry-ellison",
@@ -11944,6 +12293,1000 @@
 "current": true,
 "src": "dellp",
 "org": "dell"
+},
+{
+"person": "p-christopher-brandt",
+"orgName": "The Hershey Company",
+"title": "Director",
+"current": true,
+"src": "hsyp",
+"org": "hershey"
+},
+{
+"person": "p-christopher-brandt",
+"orgName": "Chipotle Mexican Grill",
+"title": "Former President and Chief Brand Officer",
+"current": false,
+"src": "hsyp"
+},
+{
+"person": "p-christopher-brandt",
+"orgName": "Tractor Beverage Company",
+"title": "Director",
+"current": true,
+"src": "hsyp"
+},
+{
+"person": "p-timothy-curoe",
+"orgName": "The Hershey Company",
+"title": "Director",
+"current": true,
+"src": "hsyp",
+"org": "hershey"
+},
+{
+"person": "p-timothy-curoe",
+"orgName": "R.D. Offutt Company",
+"title": "CEO",
+"current": true,
+"src": "hsyp"
+},
+{
+"person": "p-huong-maria-kraus",
+"orgName": "The Hershey Company",
+"title": "Chairman",
+"current": true,
+"src": "hsyp",
+"org": "hershey"
+},
+{
+"person": "p-huong-maria-kraus",
+"orgName": "Hershey Trust Company",
+"title": "Chairman (trustee of the trust)",
+"current": true,
+"src": "hsyp",
+"org": "mhst"
+},
+{
+"person": "p-huong-maria-kraus",
+"orgName": "Wedgewood Pharmacy",
+"title": "CFO",
+"current": true,
+"src": "hsyp"
+},
+{
+"person": "p-deirdre-mahlan",
+"orgName": "The Hershey Company",
+"title": "Director",
+"current": true,
+"src": "hsyp",
+"org": "hershey"
+},
+{
+"person": "p-deirdre-mahlan",
+"orgName": "The Duckhorn Portfolio",
+"title": "Former President, CEO and Chair",
+"current": false,
+"src": "hsyp"
+},
+{
+"person": "p-barry-nalebuff",
+"orgName": "The Hershey Company",
+"title": "Director",
+"current": true,
+"src": "hsyp",
+"org": "hershey"
+},
+{
+"person": "p-barry-nalebuff",
+"orgName": "Yale School of Management",
+"title": "Professor",
+"current": true,
+"src": "hsyp"
+},
+{
+"person": "p-kevin-ozan",
+"orgName": "McDonald’s",
+"title": "Former Senior EVP",
+"current": false,
+"src": "hsyp",
+"org": "o-mcdonald-s"
+},
+{
+"person": "p-guy-persaud",
+"orgName": "The Hershey Company",
+"title": "Director",
+"current": true,
+"src": "hsyp",
+"org": "hershey"
+},
+{
+"person": "p-guy-persaud",
+"orgName": "Procter & Gamble",
+"title": "President, New Business",
+"current": true,
+"src": "hsyp",
+"org": "pg"
+},
+{
+"person": "p-marie-quintero-johnson",
+"orgName": "The Hershey Company",
+"title": "Director",
+"current": true,
+"src": "hsyp",
+"org": "hershey"
+},
+{
+"person": "p-marie-quintero-johnson",
+"orgName": "Rothschild & Co",
+"title": "Senior Advisor",
+"current": true,
+"src": "hsyp"
+},
+{
+"person": "p-cordel-robbin-coker",
+"orgName": "The Hershey Company",
+"title": "Director",
+"current": true,
+"src": "hsyp",
+"org": "hershey"
+},
+{
+"person": "p-cordel-robbin-coker",
+"orgName": "Hershey Trust Company",
+"title": "Director (trustee of the trust)",
+"current": true,
+"src": "hsyp",
+"org": "mhst"
+},
+{
+"person": "p-cordel-robbin-coker",
+"orgName": "Carry1st",
+"title": "Co-founder and CEO",
+"current": true,
+"src": "hsyp"
+},
+{
+"person": "p-harold-singleton-iii",
+"orgName": "The Hershey Company",
+"title": "Director",
+"current": true,
+"src": "hsyp",
+"org": "hershey"
+},
+{
+"person": "p-harold-singleton-iii",
+"orgName": "Hershey Trust Company",
+"title": "Director (trustee of the trust)",
+"current": true,
+"src": "hsyp",
+"org": "mhst"
+},
+{
+"person": "p-kirk-tanner",
+"orgName": "The Hershey Company",
+"title": "President and CEO",
+"current": true,
+"src": "hsyp",
+"org": "hershey"
+},
+{
+"person": "p-william-lauder",
+"orgName": "The Estée Lauder Companies",
+"title": "Chair",
+"current": true,
+"src": "elp",
+"org": "esteelauder"
+},
+{
+"person": "p-william-lauder",
+"orgName": "Lauder family",
+"title": "Member",
+"current": true,
+"src": "elp",
+"org": "lauders"
+},
+{
+"person": "p-st-phane-de-la-faverie",
+"orgName": "The Estée Lauder Companies",
+"title": "President and CEO",
+"current": true,
+"src": "elp",
+"org": "esteelauder"
+},
+{
+"person": "p-annabelle-yu-long",
+"orgName": "The Estée Lauder Companies",
+"title": "Director",
+"current": true,
+"src": "elp",
+"org": "esteelauder"
+},
+{
+"person": "p-annabelle-yu-long",
+"orgName": "BAI Capital",
+"title": "Managing Partner",
+"current": true,
+"src": "elp"
+},
+{
+"person": "p-annabelle-yu-long",
+"orgName": "Tapestry",
+"title": "Director",
+"current": true,
+"src": "elp",
+"org": "o-tapestry"
+},
+{
+"person": "p-annabelle-yu-long",
+"orgName": "NIO",
+"title": "Director",
+"current": true,
+"src": "elp"
+},
+{
+"person": "p-dana-strong",
+"orgName": "The Estée Lauder Companies",
+"title": "Director",
+"current": true,
+"src": "elp",
+"org": "esteelauder"
+},
+{
+"person": "p-dana-strong",
+"orgName": "Sky Group",
+"title": "CEO",
+"current": true,
+"src": "elp"
+},
+{
+"person": "p-jennifer-tejada",
+"orgName": "The Estée Lauder Companies",
+"title": "Director",
+"current": true,
+"src": "elp",
+"org": "esteelauder"
+},
+{
+"person": "p-jennifer-tejada",
+"orgName": "PagerDuty",
+"title": "CEO and Chair",
+"current": true,
+"src": "elp"
+},
+{
+"person": "p-richard-zannino",
+"orgName": "The Estée Lauder Companies",
+"title": "Director",
+"current": true,
+"src": "elp",
+"org": "esteelauder"
+},
+{
+"person": "p-richard-zannino",
+"orgName": "IAC",
+"title": "Director",
+"current": true,
+"src": "elp"
+},
+{
+"person": "p-richard-zannino",
+"orgName": "Ollie’s Bargain Outlet",
+"title": "Director",
+"current": true,
+"src": "elp"
+},
+{
+"person": "p-eric-zinterhofer",
+"orgName": "The Estée Lauder Companies",
+"title": "Director",
+"current": true,
+"src": "elp",
+"org": "esteelauder"
+},
+{
+"person": "p-eric-zinterhofer",
+"orgName": "Charter Communications",
+"title": "Chairman",
+"current": true,
+"src": "elp"
+},
+{
+"person": "p-eric-zinterhofer",
+"orgName": "Liberty Latin America",
+"title": "Director",
+"current": true,
+"src": "elp"
+},
+{
+"person": "p-charlene-barshefsky",
+"orgName": "The Estée Lauder Companies",
+"title": "Director",
+"current": true,
+"src": "elp",
+"org": "esteelauder"
+},
+{
+"person": "p-charlene-barshefsky",
+"orgName": "Stagwell",
+"title": "Director",
+"current": true,
+"src": "elp"
+},
+{
+"person": "p-charlene-barshefsky",
+"orgName": "Office of the U.S. Trade Representative",
+"title": "Former U.S. Trade Representative",
+"current": false,
+"src": "elp",
+"sector": "gov",
+"org": "o-office-of-the-u-s-trade-representative"
+},
+{
+"person": "p-gary-lauder",
+"orgName": "The Estée Lauder Companies",
+"title": "Director",
+"current": true,
+"src": "elp",
+"org": "esteelauder"
+},
+{
+"person": "p-gary-lauder",
+"orgName": "Lauder family",
+"title": "Member",
+"current": true,
+"src": "elp",
+"org": "lauders"
+},
+{
+"person": "p-gary-lauder",
+"orgName": "Lauder Partners",
+"title": "Managing Director",
+"current": true,
+"src": "elp"
+},
+{
+"person": "p-jane-lauder",
+"orgName": "The Estée Lauder Companies",
+"title": "Director",
+"current": true,
+"src": "elp",
+"org": "esteelauder"
+},
+{
+"person": "p-jane-lauder",
+"orgName": "Lauder family",
+"title": "Member",
+"current": true,
+"src": "elp",
+"org": "lauders"
+},
+{
+"person": "p-jane-lauder",
+"orgName": "Eventbrite",
+"title": "Director",
+"current": true,
+"src": "elp"
+},
+{
+"person": "p-paul-fribourg",
+"orgName": "The Estée Lauder Companies",
+"title": "Director",
+"current": true,
+"src": "elp",
+"org": "esteelauder"
+},
+{
+"person": "p-paul-fribourg",
+"orgName": "Continental Grain Company",
+"title": "Chairman and CEO",
+"current": true,
+"src": "elp"
+},
+{
+"person": "p-paul-fribourg",
+"orgName": "International Flavors & Fragrances",
+"title": "Director",
+"current": true,
+"src": "elp",
+"org": "o-international-flavors-fragrances"
+},
+{
+"person": "p-paul-fribourg",
+"orgName": "Loews",
+"title": "Director",
+"current": true,
+"src": "elp"
+},
+{
+"person": "p-jennifer-hyman",
+"orgName": "The Estée Lauder Companies",
+"title": "Director",
+"current": true,
+"src": "elp",
+"org": "esteelauder"
+},
+{
+"person": "p-jennifer-hyman",
+"orgName": "Rent the Runway",
+"title": "Co-founder, CEO and Chair",
+"current": true,
+"src": "elp"
+},
+{
+"person": "p-arturo-nu-ez",
+"orgName": "The Estée Lauder Companies",
+"title": "Director",
+"current": true,
+"src": "elp",
+"org": "esteelauder"
+},
+{
+"person": "p-arturo-nu-ez",
+"orgName": "Abercrombie & Fitch",
+"title": "Director",
+"current": true,
+"src": "elp"
+},
+{
+"person": "p-barry-sternlicht",
+"orgName": "The Estée Lauder Companies",
+"title": "Director",
+"current": true,
+"src": "elp",
+"org": "esteelauder"
+},
+{
+"person": "p-barry-sternlicht",
+"orgName": "Starwood Capital Group",
+"title": "Chairman and CEO",
+"current": true,
+"src": "elp"
+},
+{
+"person": "p-barry-sternlicht",
+"orgName": "Starwood Property Trust",
+"title": "Chairman and CEO",
+"current": true,
+"src": "elp"
+},
+{
+"person": "p-scott-aakre",
+"orgName": "Hormel Foods",
+"title": "Director; Group VP and Chief Marketing Officer",
+"current": true,
+"src": "hrlp",
+"org": "hormel"
+},
+{
+"person": "p-gary-bhojwani",
+"orgName": "Hormel Foods",
+"title": "Director",
+"current": true,
+"src": "hrlp",
+"org": "hormel"
+},
+{
+"person": "p-gary-bhojwani",
+"orgName": "CNO Financial Group",
+"title": "CEO",
+"current": true,
+"src": "hrlp"
+},
+{
+"person": "p-jeffrey-ettinger",
+"orgName": "Hormel Foods",
+"title": "Interim CEO and director",
+"current": true,
+"src": "hrlp",
+"org": "hormel"
+},
+{
+"person": "p-john-ghingo",
+"orgName": "Hormel Foods",
+"title": "President and director",
+"current": true,
+"src": "hrlp",
+"org": "hormel"
+},
+{
+"person": "p-stephen-lacy",
+"orgName": "Hormel Foods",
+"title": "Director",
+"current": true,
+"src": "hrlp",
+"org": "hormel"
+},
+{
+"person": "p-stephen-lacy",
+"orgName": "First Interstate BancSystem",
+"title": "Director",
+"current": true,
+"src": "hrlp"
+},
+{
+"person": "p-stephen-lacy",
+"orgName": "Meredith Corporation",
+"title": "Former CEO",
+"current": false,
+"src": "hrlp"
+},
+{
+"person": "p-elsa-murano",
+"orgName": "Hormel Foods",
+"title": "Director",
+"current": true,
+"src": "hrlp",
+"org": "hormel"
+},
+{
+"person": "p-elsa-murano",
+"orgName": "Texas A&M AgriLife",
+"title": "Director, Norman Borlaug Institute",
+"current": true,
+"src": "hrlp"
+},
+{
+"person": "p-william-newlands",
+"orgName": "Hormel Foods",
+"title": "Director",
+"current": true,
+"src": "hrlp",
+"org": "hormel"
+},
+{
+"person": "p-william-newlands",
+"orgName": "Constellation Brands",
+"title": "President and CEO",
+"current": true,
+"src": "hrlp"
+},
+{
+"person": "p-christopher-policinski",
+"orgName": "Hormel Foods",
+"title": "Director",
+"current": true,
+"src": "hrlp",
+"org": "hormel"
+},
+{
+"person": "p-christopher-policinski",
+"orgName": "Land O’Lakes",
+"title": "Former CEO",
+"current": false,
+"src": "hrlp"
+},
+{
+"person": "p-debbra-schoneman",
+"orgName": "Hormel Foods",
+"title": "Director",
+"current": true,
+"src": "hrlp",
+"org": "hormel"
+},
+{
+"person": "p-debbra-schoneman",
+"orgName": "Piper Sandler",
+"title": "President",
+"current": true,
+"src": "hrlp"
+},
+{
+"person": "p-sally-smith",
+"orgName": "Hormel Foods",
+"title": "Director",
+"current": true,
+"src": "hrlp",
+"org": "hormel"
+},
+{
+"person": "p-sally-smith",
+"orgName": "Buffalo Wild Wings",
+"title": "Former CEO",
+"current": false,
+"src": "hrlp"
+},
+{
+"person": "p-steven-white",
+"orgName": "Hormel Foods",
+"title": "Director",
+"current": true,
+"src": "hrlp",
+"org": "hormel"
+},
+{
+"person": "p-steven-white",
+"orgName": "W.W. Grainger",
+"title": "Director",
+"current": true,
+"src": "hrlp"
+},
+{
+"person": "p-steven-white",
+"orgName": "Comcast",
+"title": "Former executive",
+"current": false,
+"src": "hrlp",
+"org": "comcast"
+},
+{
+"person": "p-michael-zechmeister",
+"orgName": "Hormel Foods",
+"title": "Director",
+"current": true,
+"src": "hrlp",
+"org": "hormel"
+},
+{
+"person": "p-michael-zechmeister",
+"orgName": "C.H. Robinson",
+"title": "Former CFO",
+"current": false,
+"src": "hrlp"
+},
+{
+"person": "p-david-coors",
+"orgName": "Molson Coors",
+"title": "Director",
+"current": true,
+"src": "tapp",
+"org": "molsoncoors"
+},
+{
+"person": "p-david-coors",
+"orgName": "Coors family",
+"title": "Member",
+"current": true,
+"src": "tapp",
+"org": "coorsfam"
+},
+{
+"person": "p-peter-j-coors",
+"orgName": "Molson Coors",
+"title": "Director",
+"current": true,
+"src": "tapp",
+"org": "molsoncoors"
+},
+{
+"person": "p-peter-j-coors",
+"orgName": "Coors family",
+"title": "Member",
+"current": true,
+"src": "tapp",
+"org": "coorsfam"
+},
+{
+"person": "p-mary-lynn-ferguson-mchugh",
+"orgName": "Molson Coors",
+"title": "Director",
+"current": true,
+"src": "tapp",
+"org": "molsoncoors"
+},
+{
+"person": "p-mary-lynn-ferguson-mchugh",
+"orgName": "Smurfit Westrock",
+"title": "Director",
+"current": true,
+"src": "tapp"
+},
+{
+"person": "p-mary-lynn-ferguson-mchugh",
+"orgName": "Procter & Gamble",
+"title": "Former CEO, Family Care and New Business",
+"current": false,
+"src": "tapp",
+"org": "pg"
+},
+{
+"person": "p-gavin-hattersley",
+"orgName": "Molson Coors",
+"title": "President and CEO",
+"current": true,
+"src": "tapp",
+"org": "molsoncoors"
+},
+{
+"person": "p-gavin-hattersley",
+"orgName": "Zoetis",
+"title": "Director",
+"current": true,
+"src": "tapp"
+},
+{
+"person": "p-andrew-molson",
+"orgName": "Molson Coors",
+"title": "Director",
+"current": true,
+"src": "tapp",
+"org": "molsoncoors"
+},
+{
+"person": "p-andrew-molson",
+"orgName": "Molson family",
+"title": "Member",
+"current": true,
+"src": "tapp",
+"org": "molsonfam"
+},
+{
+"person": "p-andrew-molson",
+"orgName": "AVENIR GLOBAL",
+"title": "Chairman",
+"current": true,
+"src": "tapp"
+},
+{
+"person": "p-geoffrey-molson",
+"orgName": "Molson Coors",
+"title": "Director",
+"current": true,
+"src": "tapp",
+"org": "molsoncoors"
+},
+{
+"person": "p-geoffrey-molson",
+"orgName": "Molson family",
+"title": "Member",
+"current": true,
+"src": "tapp",
+"org": "molsonfam"
+},
+{
+"person": "p-geoffrey-molson",
+"orgName": "CH Group",
+"title": "President and CEO",
+"current": true,
+"src": "tapp"
+},
+{
+"person": "p-nessa-o-sullivan",
+"orgName": "Molson Coors",
+"title": "Director",
+"current": true,
+"src": "tapp",
+"org": "molsoncoors"
+},
+{
+"person": "p-nessa-o-sullivan",
+"orgName": "Brambles",
+"title": "Former CFO",
+"current": false,
+"src": "tapp"
+},
+{
+"person": "p-h-sanford-riley",
+"orgName": "Molson Coors",
+"title": "Director",
+"current": true,
+"src": "tapp",
+"org": "molsoncoors"
+},
+{
+"person": "p-h-sanford-riley",
+"orgName": "Richardson Financial Group",
+"title": "President and CEO",
+"current": true,
+"src": "tapp"
+},
+{
+"person": "p-jill-timm",
+"orgName": "Molson Coors",
+"title": "Director",
+"current": true,
+"src": "tapp",
+"org": "molsoncoors"
+},
+{
+"person": "p-jill-timm",
+"orgName": "Kohl’s",
+"title": "CFO",
+"current": true,
+"src": "tapp"
+},
+{
+"person": "p-leroy-williams-jr",
+"orgName": "Molson Coors",
+"title": "Director",
+"current": true,
+"src": "tapp",
+"org": "molsoncoors"
+},
+{
+"person": "p-leroy-williams-jr",
+"orgName": "UMB Financial",
+"title": "Director",
+"current": true,
+"src": "tapp"
+},
+{
+"person": "p-james-winnefeld-jr",
+"orgName": "Molson Coors",
+"title": "Director",
+"current": true,
+"src": "tapp",
+"org": "molsoncoors"
+},
+{
+"person": "p-james-winnefeld-jr",
+"orgName": "RTX",
+"title": "Director",
+"current": true,
+"src": "tapp"
+},
+{
+"person": "p-chris-cocks",
+"orgName": "Molson Coors",
+"title": "Director",
+"current": true,
+"src": "tapp",
+"org": "molsoncoors"
+},
+{
+"person": "p-chris-cocks",
+"orgName": "Hasbro",
+"title": "CEO",
+"current": true,
+"src": "tapp"
+},
+{
+"person": "p-roger-eaton",
+"orgName": "Molson Coors",
+"title": "Director",
+"current": true,
+"src": "tapp",
+"org": "molsoncoors"
+},
+{
+"person": "p-roger-eaton",
+"orgName": "KFC",
+"title": "Former CEO",
+"current": false,
+"src": "tapp"
+},
+{
+"person": "p-charles-herington",
+"orgName": "Molson Coors",
+"title": "Director",
+"current": true,
+"src": "tapp",
+"org": "molsoncoors"
+},
+{
+"person": "p-charles-herington",
+"orgName": "Zumba Fitness",
+"title": "COO and Vice Chairman",
+"current": true,
+"src": "tapp"
+},
+{
+"person": "p-jean-paul-agon",
+"orgName": "L’Oréal",
+"title": "Chairman",
+"current": true,
+"src": "lorb",
+"org": "loreal"
+},
+{
+"person": "p-nicolas-hieronimus",
+"orgName": "L’Oréal",
+"title": "CEO and director",
+"current": true,
+"src": "lorb",
+"org": "loreal"
+},
+{
+"person": "p-jean-victor-meyers",
+"orgName": "L’Oréal",
+"title": "Vice-Chairman",
+"current": true,
+"src": "lorb",
+"org": "loreal"
+},
+{
+"person": "p-sophie-bellon",
+"orgName": "L’Oréal",
+"title": "Director",
+"current": true,
+"src": "lorb",
+"org": "loreal"
+},
+{
+"person": "p-christel-bories",
+"orgName": "L’Oréal",
+"title": "Director",
+"current": true,
+"src": "lorb",
+"org": "loreal"
+},
+{
+"person": "p-patrice-caine",
+"orgName": "L’Oréal",
+"title": "Director",
+"current": true,
+"src": "lorb",
+"org": "loreal"
+},
+{
+"person": "p-fabienne-dulac",
+"orgName": "L’Oréal",
+"title": "Director",
+"current": true,
+"src": "lorb",
+"org": "loreal"
+},
+{
+"person": "p-aur-lie-jean",
+"orgName": "L’Oréal",
+"title": "Director",
+"current": true,
+"src": "lorb",
+"org": "loreal"
+},
+{
+"person": "p-ilham-kadri",
+"orgName": "L’Oréal",
+"title": "Director",
+"current": true,
+"src": "lorb",
+"org": "loreal"
+},
+{
+"person": "p-anna-lenz",
+"orgName": "L’Oréal",
+"title": "Director",
+"current": true,
+"src": "lorb",
+"org": "loreal"
+},
+{
+"person": "p-nicolas-meyers",
+"orgName": "L’Oréal",
+"title": "Director",
+"current": true,
+"src": "lorb",
+"org": "loreal"
+},
+{
+"person": "p-catherine-olivry",
+"orgName": "L’Oréal",
+"title": "Director",
+"current": true,
+"src": "lorb",
+"org": "loreal"
+},
+{
+"person": "p-alexandre-ricard",
+"orgName": "L’Oréal",
+"title": "Director",
+"current": true,
+"src": "lorb",
+"org": "loreal"
+},
+{
+"person": "p-jacques-ripoll",
+"orgName": "L’Oréal",
+"title": "Director",
+"current": true,
+"src": "lorb",
+"org": "loreal"
+},
+{
+"person": "p-isabelle-seillier",
+"orgName": "L’Oréal",
+"title": "Director",
+"current": true,
+"src": "lorb",
+"org": "loreal"
+},
+{
+"person": "p-benny-de-vlieger",
+"orgName": "L’Oréal",
+"title": "Director",
+"current": true,
+"src": "lorb",
+"org": "loreal"
 }
 ]
 }
