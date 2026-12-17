@@ -3,7 +3,7 @@
 <meta name="claude:search" content="An ownership explorer for the world's largest companies and the brands people buy. Search a company or brand to see who owns it, who controls it, and what it owns, with every percentage linked to its source. A grid of dots shows which investors hold 5% or more of each big company. A shopping-cart section groups household brands by the family or company that ultimately controls them. A search that finds nothing can ask Claude to research the product and add it. People pages show board seats and government jobs, and company pages show federal lobbying and PAC giving by party. Light blue pages with a stacked bar of who controls the biggest companies and family-tree style ownership maps, similar to a corporate ownership database.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#dff1f7);--mute:light-dark(#3b5e6b,#9ec4d0);--card:light-dark(#fff,#0b3243);--line:light-dark(#a7cedb,#2a5a6e);--acc:#ff2e7e;--dem:light-dark(#2f6fd6,#6ea3ff);--rep:light-dark(#d33a3a,#ff7a7a);
 --company:light-dark(#0b6e8a,#4cc3e0);--brand:light-dark(#5aa3b7,#93d6e8);--financial:light-dark(#3b4a54,#b9c8d0);--person:light-dark(#d9480f,#ff8f5a);--family:light-dark(#a61e4d,#f783ac);--state:light-dark(#946600,#f2c14e);--crowd:light-dark(#7b939c,#8aa3ab);--widely:var(--company)}
@@ -26,12 +26,12 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 @media(max-width:520px){.top .wrap{flex-wrap:nowrap;gap:12px}.mark{font-size:18px;white-space:nowrap}.top{padding-block:8px}}
 .find input{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:99px;padding:11px 18px;min-height:44px}
 .find input:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-#hits{list-style:none;margin:6px 0 0;padding:0;position:absolute;left:0;right:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 12px 30px rgba(6,34,46,.18)}
-#hits:empty{display:none}
-#hits a{display:flex;gap:10px;align-items:center;padding:11px 16px;text-decoration:none;border-top:1px solid var(--line)}
-#hits li:first-child a{border-top:0}
-#hits a:hover,#hits a.on{background:color-mix(in srgb,var(--company) 12%,transparent)}
-#hits small{color:var(--mute);margin-left:auto}
+.hitl{list-style:none;margin:6px 0 0;padding:0;position:absolute;left:0;right:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 12px 30px rgba(6,34,46,.18)}
+.hitl:empty{display:none}
+.hitl a{display:flex;gap:10px;align-items:center;padding:11px 16px;text-decoration:none;border-top:1px solid var(--line)}
+.hitl li:first-child a{border-top:0}
+.hitl a:hover,.hitl a.on{background:color-mix(in srgb,var(--company) 12%,transparent)}
+.hitl small{color:var(--mute);margin-left:auto}
 .dot{width:10px;height:10px;border-radius:50%;flex:none;display:inline-block}
 .lede{font-size:18px;color:var(--mute);max-width:62ch;margin:0}
 .stack{display:flex;height:64px;border-radius:12px;overflow:hidden;margin:28px 0 10px;background:var(--card)}
@@ -90,46 +90,6 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .resn{margin-top:12px;padding:12px 16px;border-radius:12px;border:1.5px dashed var(--acc);background:color-mix(in srgb,var(--acc) 6%,var(--card));font-size:15px}.resn p{margin:0}.resn .btn{margin-top:10px;min-height:40px;font-size:14px}
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;z-index:20;max-width:min(92vw,520px);font-size:15px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 
-.shelfband{background:#06222e;color:#e6f4f9;padding:clamp(32px,6vw,72px) 0 clamp(28px,4vw,48px);margin-top:calc(-1*env(safe-area-inset-top,0px));overflow:hidden}
-.shelfband .wrap{position:relative}.kick{margin:0 0 10px;font-size:14px;color:#9ec4d0}
-.big{font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-weight:500;font-size:clamp(40px,7vw,76px);line-height:1;margin:0 0 14px;letter-spacing:-.02em}
-.sublede{max-width:620px;font-size:clamp(16px,2vw,18px);color:#c8e2ea;margin:0 0 28px}
-.shelf{background:linear-gradient(#0b3243,#082a38);border-radius:18px;padding:18px 14px 6px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
-.srow{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(4px,1.2vw,14px);align-items:end;padding:0 6px}
-.plank{height:12px;border-radius:3px;background:linear-gradient(#c9935a,#9c6a37);margin:0 0 18px;box-shadow:0 6px 12px rgba(0,0,0,.35)}
-.pk{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:#e6f4f9;position:relative;padding-top:6px;border-radius:12px;outline:none}
-.pk svg{width:100%;max-width:74px;height:auto;filter:drop-shadow(0 6px 6px rgba(0,0,0,.35));transition:transform .25s cubic-bezier(.2,.8,.2,1)}
-.pk:hover svg,.pk:focus-visible svg{transform:translateY(-10px) rotate(-3deg)}
-.pk:focus-visible{box-shadow:0 0 0 3px #ff2e7e}
-.pn{font-size:12px;line-height:1.15;text-align:center;margin:6px 0 4px;min-height:2.3em;color:#e6f4f9}
-.po{position:absolute;top:-10px;left:50%;transform:translate(-50%,-6px);background:#ff2e7e;color:#fff;font-size:12px;padding:4px 9px;border-radius:99px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:3}
-.pk:hover .po,.pk:focus-visible .po{opacity:1;transform:translate(-50%,-14px)}
-.lucky{margin-top:18px;background:#ff2e7e;border-color:#ff2e7e;color:#fff}
-@media(max-width:700px){.srow{grid-template-columns:repeat(4,minmax(0,1fr))}.srow>a:nth-child(n+5){display:none}.pk svg{max-width:56px}}
-.factband{padding-top:clamp(28px,4vw,48px)}.fhead{display:flex;justify-content:space-between;align-items:center;gap:12px}.fhead h2{margin:0}.fnav{display:flex;gap:8px}.fnav .btn{min-width:44px;padding:0 12px}
-.facts{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 2px 8px;scrollbar-width:none}.facts::-webkit-scrollbar{display:none}
-.fact{flex:0 0 min(84%,380px);scroll-snap-align:start;min-width:0;background:var(--c);color:#fff;border-radius:18px;padding:22px 22px 20px;text-decoration:none;display:flex;flex-direction:column;gap:10px;min-height:190px;transition:transform .2s}
-.fact:hover{transform:translateY(-4px)}.fact b{font-family:'Space Grotesk',Inter,sans-serif;font-weight:500;font-size:22px;line-height:1.15}.fact span{font-size:15px;opacity:.92;margin-top:auto}
-:root[data-theme=dark] .fact,.fact{color:#fff}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .fact{color:#06222e}}:root[data-theme=dark] .fact{color:#06222e}
-.bigq{font-family:'Space Grotesk',Inter,sans-serif;font-weight:500;font-size:clamp(28px,4vw,42px);line-height:1.08;margin:0 0 12px}
-.trace{margin:18px 0 8px;background:#06222e;color:#e6f4f9;border-radius:20px;padding:22px clamp(16px,3vw,28px) 20px;position:relative;overflow:hidden}
-.tcol{display:flex;flex-direction:column;align-items:flex-start;max-width:640px}
-.tcard{display:flex;flex-direction:column;gap:2px;background:#0b3243;border-left:6px solid var(--c);border-radius:12px;padding:10px 16px 12px;color:#e6f4f9;text-decoration:none;min-width:min(100%,260px);opacity:0;transform:translateY(14px)}
-.tcard small{font-size:12px;color:#9ec4d0}.tcard b{font-family:'Space Grotesk',Inter,sans-serif;font-weight:500;font-size:20px;line-height:1.2}
-.tcard.end{background:var(--c);border-left-color:var(--c);color:#fff;transform:translateY(14px) scale(.96)}.tcard.end small{color:rgba(255,255,255,.85)}.tcard.end b{font-size:clamp(24px,3.4vw,32px)}
-.tcard:hover{filter:brightness(1.1)}
-.tlink{position:relative;padding:6px 0 6px 26px;margin-left:18px;border-left:3px solid #ff2e7e;opacity:0;transform-origin:top;transform:scaleY(0)}
-.tlink span{font-size:14px;color:#c8e2ea}.tlink em{font-style:normal;color:#ff9ec1;margin-left:4px}
-.tfan{display:flex;flex-wrap:wrap;gap:8px;opacity:0;transform:translateY(14px)}.tf{display:flex;gap:8px;align-items:baseline;background:#0b3243;border-left:5px solid var(--c);border-radius:10px;padding:8px 12px;color:#e6f4f9;text-decoration:none}.tf b{font-weight:600}.tf small{color:#ff9ec1;font-size:14px}
-.tline{font-family:'Space Grotesk',Inter,sans-serif;font-size:clamp(19px,2.6vw,24px);line-height:1.25;margin:18px 0 0;opacity:0;max-width:640px}
-.tbtn{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.trace .btn.ghost{color:#e6f4f9;border-color:#5f8796}
-.trace.go .tcard,.trace.go .tfan{animation:trise .5s cubic-bezier(.2,.8,.2,1) var(--d) both}.trace.go .tcard.end{animation:tpop .6s cubic-bezier(.2,.9,.3,1.2) var(--d) both}
-.trace.go .tlink{animation:tgrow .38s ease-out var(--d) both}.trace.go .tline{animation:trise .6s ease-out var(--d) both}
-@keyframes trise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}@keyframes tpop{from{opacity:0;transform:translateY(14px) scale(.9)}to{opacity:1;transform:none}}@keyframes tgrow{from{opacity:0;transform:scaleY(0)}to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){.trace .tcard,.trace .tlink,.trace .tfan,.trace .tline{opacity:1!important;transform:none!important;animation:none!important}}
-.shelfband{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-@media(min-width:900px){.trace{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}.tline{font-size:clamp(26px,2.8vw,36px);margin-top:0}}
 .jump{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:22px}.jump span{color:var(--mute);font-size:14px;margin-right:4px}.jump button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}.jump button:hover{background:var(--ink);color:var(--bg)}.jump button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .cart{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}.grp{background:var(--card);border-radius:16px;padding:16px 18px}.grp h3{margin:0;font-size:19px}.grp h3 a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:8px}.grp h3 a:hover{text-decoration:underline}.gs{margin:4px 0 12px;color:var(--mute);font-size:14px}.pill b.via{font-weight:500;color:var(--mute)}
 .sp{display:flex;height:14px;border-radius:7px;overflow:hidden;background:color-mix(in srgb,var(--line) 45%,transparent)}.sp .d{background:var(--dem)}.sp .r{background:var(--rep)}.sk{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin:4px 0 6px}.sk b{font-weight:600}.sk .dd{color:var(--dem)}.sk .rr{color:var(--rep)}
@@ -142,18 +102,132 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 footer p{margin:0 0 6px;max-width:80ch}
 @media (prefers-reduced-motion:no-preference){main{animation:in .25s ease-out}@keyframes in{from{opacity:.4;transform:translateY(6px)}}}
+
+/* ---- Worldview: quiet premium ---- */
+:root{--bg:light-dark(#f5f5f7,#111113);--paper:light-dark(#fff,#000);--card:light-dark(#fff,#1c1c1e);--chip:light-dark(#f5f5f7,#2c2c2e);--ink:light-dark(#1d1d1f,#f5f5f7);--mute:light-dark(#6e6e73,#a1a1a6);--line:light-dark(#d2d2d7,#3a3a3c);--acc:light-dark(#0071e3,#2997ff);--dem:light-dark(#3a6fb5,#7aa7e8);--rep:light-dark(#b5473f,#e88a82);
+--company:light-dark(#3a6b7e,#7fb0c2);--brand:light-dark(#7f9aa4,#a9c3cc);--financial:light-dark(#56657c,#9aa9bf);--person:light-dark(#b0603f,#e39a7c);--family:light-dark(#7d4e7a,#c79ac4);--state:light-dark(#a67c2e,#dcb566);--crowd:light-dark(#8e8e93,#8e8e93);--widely:var(--company);
+--sh:0 1px 2px rgba(0,0,0,.04),0 6px 24px rgba(0,0,0,.06);--ease:cubic-bezier(.25,.1,.25,1)}
+body{font:17px/1.47 Inter,-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;letter-spacing:-.011em;-webkit-font-smoothing:antialiased}
+h1,h2,.mark,.me{font-family:inherit;font-weight:600;letter-spacing:-.025em}
+h1{font-size:clamp(40px,6vw,64px);line-height:1.05;max-width:none}
+h2{font-size:clamp(26px,3vw,32px);line-height:1.12;margin-bottom:14px}
+.wrap{max-width:1080px}
+.top{background:color-mix(in srgb,var(--bg) 72%,transparent);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid color-mix(in srgb,var(--ink) 8%,transparent);padding-block:0;min-height:52px}
+body::before{background:color-mix(in srgb,var(--bg) 80%,transparent)}
+.top .wrap{min-height:52px;flex-wrap:nowrap;gap:24px}
+.mark{font-size:19px;font-weight:600;letter-spacing:-.02em}
+.nav{display:flex;gap:22px;margin-left:auto}.nav a{font-size:13px;color:var(--mute);text-decoration:none;white-space:nowrap}.nav a:hover{color:var(--ink)}
+@media(max-width:860px){.nav{display:none}}
+.top .find{flex:0 1 280px;margin-left:auto}.top .find input{min-height:36px;padding:6px 14px 6px 34px;font-size:15px;background:color-mix(in srgb,var(--ink) 6%,transparent);border:0;border-radius:10px}
+.find{position:relative}.find svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:15px;height:15px;color:var(--mute);pointer-events:none}
+.home .top .find{display:none}
+@media(max-width:860px){.top .find{flex:1 1 auto}}
+.find input:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid color-mix(in srgb,var(--acc) 55%,transparent);outline-offset:2px}
+.hitl{border:0;border-radius:16px;box-shadow:0 2px 6px rgba(0,0,0,.06),0 18px 48px rgba(0,0,0,.14);z-index:9;text-align:left;margin-top:8px}
+.hitl a{border-top:1px solid color-mix(in srgb,var(--line) 60%,transparent);padding:12px 18px}
+.hitl a:hover,.hitl a.on{background:var(--chip)}
+.rs:hover,.rs:focus-visible{background:var(--chip)}
+.try .lnk,.try span{display:inline-flex;align-items:center;min-height:40px;line-height:1}
+@media(max-width:520px){.big-find input{font-size:17px;min-height:54px;padding-left:48px}.big-find svg{left:18px}}
+.hero{background:var(--paper);text-align:center;padding-top:clamp(56px,9vw,112px);padding-bottom:clamp(40px,6vw,72px)}
+.hero h1{font-size:clamp(46px,8.4vw,96px);line-height:1.02;letter-spacing:-.04em;margin:0 auto 18px;max-width:12ch}
+.hero .sub{font-size:clamp(19px,2.2vw,24px);line-height:1.35;color:var(--mute);max-width:34ch;margin:0 auto 36px;font-weight:400;letter-spacing:-.015em}
+.big-find{max-width:620px;margin:0 auto}.big-find input{width:100%;font:inherit;font-size:19px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:0 24px 0 54px;min-height:60px;box-shadow:var(--sh);transition:box-shadow .3s var(--ease),border-color .3s}
+.big-find input:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 4px color-mix(in srgb,var(--acc) 18%,transparent),var(--sh)}
+.big-find svg{left:22px;width:20px;height:20px}
+.try{margin:18px auto 0;color:var(--mute);font-size:15px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px}
+.lnk{color:var(--acc);text-decoration:none;background:none;border:0;font:inherit;cursor:pointer;padding:0;min-height:32px}.lnk:hover{text-decoration:underline}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border-radius:99px;background:var(--acc);color:#fff;border:0;font:inherit;font-size:17px;cursor:pointer;text-decoration:none}.cta:hover{filter:brightness(1.08)}
+.hero .trace{margin-top:clamp(44px,6vw,72px)}
+.sec-h{text-align:center;max-width:760px;margin:0 auto clamp(28px,4vw,44px)}.sec-h h2{font-size:clamp(32px,4.6vw,48px);line-height:1.08;letter-spacing:-.035em;margin:0 0 10px}.sec-h p{color:var(--mute);font-size:clamp(17px,1.8vw,21px);margin:0}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 26px;scrollbar-width:none;scroll-padding-left:2px}.rail::-webkit-scrollbar{display:none}
+.tile{flex:0 0 clamp(200px,22vw,236px);scroll-snap-align:start;background:var(--card);border-radius:22px;padding:26px 22px 22px;text-decoration:none;display:flex;flex-direction:column;box-shadow:var(--sh);transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.tile:hover{transform:scale(1.02);box-shadow:0 2px 4px rgba(0,0,0,.05),0 16px 40px rgba(0,0,0,.1)}
+.tile .ic{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 12%,transparent);margin-bottom:22px;color:var(--ink)}
+.tile .ic svg{width:52px;height:52px}
+.tile b{font-size:21px;font-weight:600;letter-spacing:-.02em;line-height:1.15}
+.tile .own{margin-top:auto;padding-top:18px;font-size:14px;color:var(--mute);line-height:1.35}.tile .own strong{display:flex;align-items:center;gap:7px;color:var(--ink);font-weight:500;font-size:15px}
+.railnav{display:flex;justify-content:flex-end;gap:10px}
+.rb{width:40px;height:40px;border-radius:50%;border:0;background:color-mix(in srgb,var(--ink) 8%,transparent);color:var(--ink);font-size:18px;cursor:pointer;display:grid;place-items:center}.rb:hover{background:color-mix(in srgb,var(--ink) 14%,transparent)}
+.fact{flex:0 0 min(86%,360px);scroll-snap-align:start;background:var(--card);border-radius:22px;padding:28px 26px 24px;text-decoration:none;display:flex;flex-direction:column;gap:12px;min-height:260px;box-shadow:var(--sh);transition:transform .4s var(--ease)}
+.fact:hover{transform:scale(1.02)}.fact i{font-style:normal;font-size:14px;font-weight:600;color:var(--c)}.fact b{font-size:24px;line-height:1.18;font-weight:600;letter-spacing:-.025em}.fact span{color:var(--mute);font-size:15px}.fact em{font-style:normal;color:var(--acc);margin-top:auto;font-size:15px}
+.paper{background:var(--paper)}
+.bigq{font-size:clamp(30px,4.4vw,48px);line-height:1.08;letter-spacing:-.035em;font-weight:600;margin:0 0 14px}
+.lede{font-size:clamp(17px,1.8vw,21px);line-height:1.4}
+.stack{height:56px;border-radius:14px;gap:3px;background:none;margin:34px 0 12px}.stack a{border:0;border-radius:6px;font-weight:500;color:#fff}
+.cat,.grp,.pair{background:var(--card);border-radius:20px;padding:22px 22px 20px;box-shadow:var(--sh)}
+.cat h3,.grp h3{font-size:19px;letter-spacing:-.015em}
+.pill{border:1px solid transparent;background:var(--chip);min-height:38px;font-size:15px}
+.cat .pill,.pair .pill,.map .pill,.grp .pill{background:var(--chip)}
+.pill:hover{background:color-mix(in srgb,var(--ink) 10%,var(--chip))}
+.pill[data-c="1"]{border-color:color-mix(in srgb,var(--acc) 60%,transparent)}.pill[data-c="1"] b{color:var(--acc)}
+.pill[data-f]{border-color:var(--line);border-style:dashed}
+.jump button,.more{border:0;background:color-mix(in srgb,var(--ink) 7%,transparent);color:var(--ink);border-radius:99px}.jump button:hover{background:var(--ink);color:var(--paper)}
+.btn{border-radius:99px;border:0;background:var(--acc);color:#fff}.btn.ghost{background:color-mix(in srgb,var(--ink) 7%,transparent);color:var(--ink)}
+.map{background:var(--card);border-radius:24px;box-shadow:var(--sh);margin-top:0}
+.me{background:var(--ink);color:var(--paper);border-radius:16px;font-size:20px}
+.tl{background:var(--card)}
+.item{border-top-color:color-mix(in srgb,var(--line) 70%,transparent)}
+.tag{border-color:var(--line)}.tag.c{border-color:var(--acc);color:var(--acc)}
+.verdict a{text-decoration-color:color-mix(in srgb,var(--acc) 60%,transparent)}
+.mxw{border-radius:20px;box-shadow:var(--sh)}.mx .rh{background:var(--card)}.dotc.on{background:var(--acc)}
+footer{background:var(--bg);font-size:12px;line-height:1.5;border-top:1px solid color-mix(in srgb,var(--line) 70%,transparent)}
+/* entity head */
+.ehead{background:var(--paper);text-align:center;padding-top:clamp(28px,4vw,48px)}
+.ehead .crumb{display:block;text-align:left;margin:0;color:var(--acc);font-size:15px}
+.eyebrow{color:var(--mute);font-size:clamp(15px,1.6vw,19px);font-weight:500;margin:8px 0 6px}
+.ehead h1{margin:0 auto 14px;max-width:18ch}
+.ehead .verdict{margin:0 auto;font-size:clamp(18px,2vw,22px);line-height:1.4;color:var(--mute);max-width:46ch}
+.ehead .verdict a{color:var(--ink)}
+.ehead .meta{margin-top:10px}
+/* trace */
+.trace{display:flex;flex-direction:column;align-items:center;margin:clamp(32px,5vw,56px) auto 0;padding:0 0 clamp(36px,5vw,56px);max-width:560px}
+.tcol{display:flex;flex-direction:column;align-items:center;width:100%}
+.tcard{display:flex;flex-direction:column;align-items:center;gap:2px;background:var(--card);border-radius:20px;padding:16px 28px 18px;text-decoration:none;min-width:min(100%,280px);max-width:100%;box-shadow:var(--sh);opacity:0;transform:translateY(16px);transition:transform .35s var(--ease)}
+.tcard:hover{transform:translateY(-2px)!important}
+.tcard small{font-size:13px;font-weight:600;color:var(--c)}.tcard b{font-size:21px;font-weight:600;letter-spacing:-.02em;line-height:1.2;text-align:center}
+.tcard.end{padding:22px 36px 24px;box-shadow:0 0 0 1px color-mix(in srgb,var(--c) 30%,transparent),0 0 0 8px color-mix(in srgb,var(--c) 7%,transparent),0 18px 50px color-mix(in srgb,var(--c) 30%,transparent)}
+.tcard.end b{font-size:clamp(26px,3.6vw,34px);letter-spacing:-.03em}
+.tlink{display:flex;flex-direction:column;align-items:center;opacity:0}
+.tlink::before,.tlink::after{content:"";width:1.5px;height:20px;background:linear-gradient(var(--line),var(--line));transform-origin:top;transform:scaleY(0)}
+.tlink span{font-size:14px;color:var(--mute);padding:4px 0;text-align:center}.tlink em{font-style:normal;color:var(--mute);opacity:.75}
+.tfan{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;opacity:0;transform:translateY(16px)}
+.tf{display:flex;gap:8px;align-items:baseline;background:var(--card);border-radius:14px;padding:10px 16px;text-decoration:none;box-shadow:var(--sh)}.tf b{font-weight:600}.tf small{color:var(--mute);font-size:14px}
+.tside{text-align:center}
+.tline{font-size:clamp(21px,2.6vw,28px);line-height:1.25;font-weight:600;letter-spacing:-.025em;margin:28px auto 0;opacity:0;max-width:24ch}
+.tbtn{display:flex;gap:18px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:18px;opacity:0}
+.trace.go .tcard,.trace.go .tfan{animation:trise .7s var(--ease) var(--d) both}
+.trace.go .tlink{animation:fade .5s ease-out var(--d) both}.trace.go .tlink::before{animation:draw .35s ease-out var(--d) both}.trace.go .tlink::after{animation:draw .35s ease-out calc(var(--d) + .2s) both}
+.trace.go .tcard.end{animation:trise .7s var(--ease) var(--d) both,glow 2.4s ease-in-out calc(var(--d) + .7s) 1}
+.trace.go .tline,.trace.go .tbtn{animation:trise .8s var(--ease) var(--d) both}
+@keyframes trise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes draw{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes glow{50%{box-shadow:0 0 0 1px color-mix(in srgb,var(--c) 45%,transparent),0 0 0 14px color-mix(in srgb,var(--c) 10%,transparent),0 24px 70px color-mix(in srgb,var(--c) 45%,transparent)}}
+@media(prefers-reduced-motion:reduce){.trace *,.trace *::before,.trace *::after{opacity:1!important;transform:none!important;animation:none!important}}
+/* tabs */
+.tabsbar{position:sticky;top:calc(52px + env(safe-area-inset-top,0px));z-index:4;background:color-mix(in srgb,var(--bg) 80%,transparent);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);padding-block:12px;display:flex;justify-content:center}
+.seg{display:inline-flex;gap:2px;padding:3px;border-radius:99px;background:color-mix(in srgb,var(--ink) 7%,transparent);max-width:100%;overflow-x:auto;scrollbar-width:none}
+.seg button{font:inherit;font-size:15px;border:0;background:none;color:var(--ink);padding:0 18px;min-height:38px;border-radius:99px;cursor:pointer;white-space:nowrap;transition:background .25s,box-shadow .25s}
+.seg button[aria-selected=true]{background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.1),0 1px 1px rgba(0,0,0,.04);font-weight:500}
+.panel{animation:fade .35s ease-out}
+.panel .cols>div>h2,.panel>div>h2{font-size:24px}
+@media(max-width:520px){.seg button{padding:0 13px;font-size:14px}.tile{flex-basis:72%}}
+.toast{border-radius:14px;background:var(--ink);color:var(--paper)}
+.resn{border:1px dashed color-mix(in srgb,var(--acc) 60%,transparent);background:color-mix(in srgb,var(--acc) 5%,var(--card));border-radius:16px;text-align:left}
+.rsbar i{background:var(--acc)}
 body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style></head><body>
 
 <header class="top band"><div class="wrap">
 <a class="mark" href="#">Worldview</a>
-<div class="find"><input id="q" type="search" placeholder="Who owns… a brand, company or person" autocomplete="off" aria-label="Search a company, brand or person"><ul id="hits"></ul></div>
+<nav class="nav" aria-label="Sections"><a href="#" data-go="overview">Overview</a><a href="#" data-go="grid">Investors</a><a href="#" data-go="cart">Your cart</a><a href="#" data-go="people">People</a><a href="#" data-go="pac">Money</a></nav>
+<div class="find"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input id="q" class="qin" type="search" placeholder="Search" autocomplete="off" aria-label="Search a company, brand or person"><ul id="hits" class="hitl"></ul></div>
 </div></header>
 <main id="app"><section class="band"><div class="wrap"><p class="lede">Loading ownership data…</p></div></section></main>
 <footer class="band"><div class="wrap" id="foot"><p>Control means holding more than 25% of a company’s votes or shares, the line UK and EU beneficial-ownership rules use. Every figure links to its source.</p></div></footer>
 
 <script>
 {
-const app=document.getElementById('app'),q=document.getElementById('q'),hits=document.getElementById('hits');
+const app=document.getElementById('app');let q=document.getElementById('q'),hits=document.getElementById('hits');const SV='<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
 const TL={company:'Company',brand:'Brand',financial:'Financial group',person:'Person',family:'Family',state:'Government',crowd:'Many small holders'};
 const CAT={state:['Answer to a government','State asset agencies and sovereign funds hold control.'],family:['Controlled by a family','Family holding vehicles hold control.'],person:['Controlled by founders or individuals','One or two people hold control through their votes.'],widely:['No controlling owner','Widely held. The largest holders are usually fund managers holding for millions of savers.'],untraced:['Not traced yet','Ownership tables we could not yet retrieve.']};
 let D,E={},IN={},OUT={},S={},RP={},RO={};
@@ -209,7 +283,7 @@ function personMap(id){const n=E[id],gs=new Map();
 <div class="tier"><div class="row"><span class="me" id="me">${esc(n.name)}</span></div></div>
 ${tier('Stakes, jobs and board seats',hold.map(l=>pill(l,l.to,'r')).join('')+G.map(rp).join(''))}
 ${tier('Where those ties lead',lp)}
-<p class="key">Solid line: current role. Dashed: former. Pink: a controlling stake. Gold dot: government. Grey dot: nonprofit.</p></div>`}
+<p class="key">Solid line: current role. Dashed: former. Blue: a controlling stake. Gold dot: government. Grey dot: nonprofit.</p></div>`}
 const mil=v=>'$'+v.toFixed(1)+' million',rng=(a,b)=>'$'+a.toFixed(1)+'–'+b.toFixed(1)+' million';
 const usd=v=>v>=1?'$'+v.toFixed(2)+' million':'$'+Math.round(v*1000).toLocaleString('en-US')+',000';
 const split=r=>`<div class="sp" role="img" aria-label="${100-r}% to Democrats, ${r}% to Republicans"><i class="d" style="width:${100-r}%"></i><i class="r" style="width:${r}%"></i></div><div class="sk"><b class="dd">Democrats ${100-r}%</b><b class="rr">Republicans ${r}%</b></div>`;
@@ -264,7 +338,7 @@ function cartSec(){
     return tp?`No controlling owner. Largest holder: ${esc(E[tp.from].name)}, ${esc(tp.pct)}%`:'No controlling owner'};
   return `<section class="band cartband" id="cart"><div class="wrap"><h2>Who’s behind your shopping cart</h2><p class="lede" style="margin-bottom:18px">${bs.length} household brands, grouped by who ultimately controls them. After buying both halves of Kellogg’s in 2025, the Mars and Ferrero families own much of the cereal and snack aisle. Most other brands answer to companies that no single investor controls.</p>
 <div class="cart">${gs.map(g=>{const o=E[g.u[0]];return `<div class="grp"><h3><a href="#${esc(o.id)}"><i class="dot" style="background:var(--${o.type==='company'?'widely':o.type})"></i>${esc(o.name)}</a></h3><p class="gs">${sub(g)}</p><div class="chips">${g.items.map(x=>`<a class="pill" href="#${esc(x.b)}"><span>${esc(E[x.b].name)}</span>${x.m!==top(g)&&x.m!==o.id?`<b class="via">${esc(E[x.m].name)}</b>`:''}</a>`).join('')}</div></div>`}).join('')}</div></div></section>`}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;const t=document.getElementById(b.dataset.go);if(t)t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;e.preventDefault();const k=b.dataset.go,t=document.getElementById(k);if(t){t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});return}location.hash='';setTimeout(()=>document.getElementById(k)?.scrollIntoView(),80)});
 function gridSec(){
   const cos=D.entities.filter(e=>e.type==='company'&&!e.res&&!e.id.startsWith('o-')&&(IN[e.id]||[]).some(l=>l.pct!=null&&l.kind!=='brand'));
   const cnt={};cos.forEach(c=>(IN[c.id]||[]).forEach(l=>{if(l.pct!=null&&l.kind!=='brand')cnt[l.from]=(cnt[l.from]||0)+1}));
@@ -277,7 +351,7 @@ function gridSec(){
   const boss=c=>{const u=ult(c.id).filter(x=>x!==c.id&&!cols.includes(x));if(u.length)return u.map(x=>`<a href="#${esc(x)}" class="bo" style="--c:var(--${E[x].type==='company'?'company':E[x].type})">${esc(E[x].name)}</a>`).join(' ');
     if((IN[c.id]||[]).some(l=>ctl(l)))return'';const o=(IN[c.id]||[]).filter(l=>l.pct!=null&&l.pct>=5&&!cols.includes(l.from)&&l.kind!=='brand').sort((a,b)=>b.pct-a.pct)[0];
     return o?`<a href="#${esc(o.from)}" class="bo minor" style="--c:var(--${E[o.from].type==='company'?'company':E[o.from].type})">${esc(E[o.from].name)} ${esc(o.pct)}%</a>`:''};
-  return `<section class="band" id="grid" style="padding-top:0"><div class="wrap"><h2>The same few names own a piece of almost everything</h2><p class="lede" style="margin-bottom:16px">Each row is a company; each column is an owner that holds 5% or more of at least three of them. Bigger dots mean bigger stakes; pink means control. The last column names who controls the company, or else its next-largest holder.</p>
+  return `<section class="band" id="grid" style="padding-top:0"><div class="wrap"><h2>The same few names own a piece of almost everything</h2><p class="lede" style="margin-bottom:16px">Each row is a company; each column is an owner that holds 5% or more of at least three of them. Bigger dots mean bigger stakes; blue means control. The last column names who controls the company, or else its next-largest holder.</p>
 <div class="mxw"><table class="mx"><thead><tr><th class="rh">Company</th>${cols.map(o=>`<th><a href="#${esc(o)}">${esc(E[o].name)}</a><small>${cnt[o]} companies</small></th>`).join('')}<th class="cb">Controller, or another big holder</th></tr></thead><tbody>${rows.map(c=>`<tr><th class="rh"><a href="#${esc(c.id)}">${esc(c.name)}</a></th>${cols.map(o=>cell(c,o)).join('')}<td class="cb">${boss(c)}</td></tr>`).join('')}</tbody></table></div>
 <p class="meta" style="margin-top:8px">Hover or tap a dot for the exact stake. Faded dots rest on older filings. Fund managers like Vanguard and BlackRock hold shares for millions of savers and vote them, but they don’t control these companies.</p></div></section>`}
 
@@ -287,31 +361,36 @@ const SHELF=[
  ['Pop-Tarts','box','#2fa4e7'],['Oreo','box','#1d3c8f'],['Gatorade','bottle','#f28c28'],['Sprite','can','#2ba84a'],['Coca-Cola','can','#d61f26'],['Topo Chico','bottle','#c9a227'],
  ['Heinz','bottle','#c8102e'],['Oscar Mayer','pack','#f5c400'],['Jimmy Dean','pack','#b5121b'],['Tide','jug','#f37021'],['Dove','bar','#7fb3d5'],['M&M’s','bag','#6b3fa0'],
  ['Snickers','bar','#6d4c2f'],['Kirkland Signature','box','#c0392b'],['Great Value','box','#1a73c8'],['Cheez-It','box','#e03b24'],['Keebler','bag','#c0392b'],['Hellmann’s','jar','#2457a6']];
-function pkgSvg(kind,c){const sh='rgba(0,0,0,.18)',hi='rgba(255,255,255,.28)';
- const S={box:`<rect x="8" y="6" width="44" height="84" rx="3" fill="${c}"/><rect x="40" y="6" width="12" height="84" rx="2" fill="${sh}"/><rect x="14" y="34" width="26" height="22" rx="3" fill="#fff" opacity=".9"/><rect x="11" y="9" width="4" height="78" fill="${hi}"/>`,
-  tube:`<rect x="16" y="4" width="28" height="88" rx="10" fill="${c}"/><ellipse cx="30" cy="6" rx="14" ry="4" fill="${sh}"/><rect x="34" y="8" width="8" height="82" rx="4" fill="${sh}"/><rect x="19" y="36" width="22" height="16" rx="3" fill="#fff" opacity=".9"/>`,
-  jar:`<rect x="14" y="28" width="32" height="62" rx="9" fill="${c}"/><rect x="16" y="18" width="28" height="12" rx="3" fill="#fff"/><rect x="18" y="48" width="24" height="18" rx="3" fill="#fff" opacity=".9"/><rect x="36" y="30" width="7" height="58" rx="4" fill="${sh}"/>`,
-  tub:`<path d="M10 40 L50 40 L46 90 L14 90 Z" fill="${c}"/><rect x="8" y="34" width="44" height="8" rx="3" fill="#fff"/><rect x="18" y="56" width="24" height="16" rx="3" fill="#fff" opacity=".9"/><path d="M40 42 L48 42 L45 88 L38 88Z" fill="${sh}"/>`,
-  bag:`<path d="M10 14 Q30 6 50 14 L48 90 Q30 96 12 90 Z" fill="${c}"/><path d="M10 14 Q30 6 50 14 L50 20 Q30 12 10 20Z" fill="${sh}"/><ellipse cx="30" cy="54" rx="13" ry="11" fill="#fff" opacity=".9"/><path d="M40 18 L48 16 L46 88 L39 90Z" fill="${sh}"/>`,
-  bottle:`<rect x="25" y="4" width="10" height="8" rx="2" fill="#fff"/><path d="M24 12 L36 12 L38 28 Q46 34 46 44 L46 86 Q46 92 40 92 L20 92 Q14 92 14 86 L14 44 Q14 34 22 28 Z" fill="${c}"/><rect x="16" y="52" width="28" height="18" rx="2" fill="#fff" opacity=".9"/><rect x="37" y="40" width="7" height="48" rx="3" fill="${sh}"/>`,
-  can:`<rect x="14" y="26" width="32" height="64" rx="6" fill="${c}"/><ellipse cx="30" cy="27" rx="16" ry="4" fill="#cfd8dc"/><rect x="16" y="48" width="28" height="16" rx="2" fill="#fff" opacity=".9"/><rect x="37" y="30" width="7" height="58" rx="3" fill="${sh}"/>`,
-  pack:`<rect x="6" y="40" width="48" height="50" rx="6" fill="${c}"/><rect x="12" y="52" width="36" height="22" rx="4" fill="#fff" opacity=".9"/><rect x="42" y="42" width="10" height="46" rx="4" fill="${sh}"/>`,
-  jug:`<path d="M14 30 Q14 20 24 20 L36 20 L36 12 L46 12 L46 30 Q50 34 50 44 L50 86 Q50 92 44 92 L18 92 Q12 92 12 86 L12 40 Z" fill="${c}"/><path d="M38 26 h8 v14 h-8z" fill="${sh}"/><rect x="16" y="50" width="28" height="20" rx="3" fill="#fff" opacity=".9"/>`,
-  bar:`<rect x="4" y="58" width="52" height="30" rx="5" fill="${c}"/><rect x="10" y="64" width="40" height="16" rx="3" fill="#fff" opacity=".9"/><rect x="44" y="60" width="10" height="26" rx="3" fill="${sh}"/>`};
- return `<svg viewBox="0 0 60 96" aria-hidden="true">${S[kind]||S.box}</svg>`}
-function shelfSec(){const items=SHELF.map(([nm,k,c])=>{const e=D.entities.find(x=>x.type==='brand'&&x.name===nm);if(!e)return'';const u=ult(e.id).filter(x=>x!==e.id);const top=u.length?E[u[0]]:null;
-  return `<a class="pk" href="#${esc(e.id)}" style="--pc:${c}">${pkgSvg(k,c)}<span class="pn">${esc(nm)}</span><span class="po">${top?'→ '+esc(E[u[0]].type==='company'?'no one in control':E[u[0]].name):''}</span></a>`}).filter(Boolean);
-  const rows=[];for(let i=0;i<items.length;i+=8)rows.push(items.slice(i,i+8));
-  return `<section class="shelfband"><div class="wrap"><p class="kick">Worldview</p><h1 class="big">See who owns<br>your world.</h1><p class="sublede">Tap anything on the shelf, or search for any brand, company or person. Worldview follows it up the chain to whoever is really in charge, with the filing behind every step.</p>
-  <div class="shelf">${rows.map(r=>`<div class="srow">${r.join('')}</div><div class="plank"></div>`).join('')}</div>
-  <button type="button" class="btn lucky" id="lucky">Surprise me</button></div></section>`}
+function pkgSvg(kind){const P={
+ box:'<rect x="18" y="8" width="28" height="48" rx="2.5"/><path d="M18 15h28"/><rect x="23" y="27" width="18" height="13" rx="2"/>',
+ tube:'<rect x="21" y="6" width="22" height="52" rx="10"/><path d="M22 14h20"/><rect x="25" y="27" width="14" height="12" rx="2"/>',
+ jar:'<rect x="20" y="8" width="24" height="8" rx="2"/><path d="M18 21q0-5 5-5h18q5 0 5 5v31q0 6-6 6H24q-6 0-6-6z"/><rect x="23" y="30" width="18" height="12" rx="2"/>',
+ tub:'<rect x="12" y="17" width="40" height="7" rx="2.5"/><path d="M15 24l3.6 29.5q.5 4.5 5 4.5h16.8q4.5 0 5-4.5L49 24"/><path d="M22 36h20"/>',
+ bag:'<path d="M18 8h28l3 6-3 4v30l3 6-3 4H18l-3-4 3-6V18l-3-4z"/><path d="M18 18h28M18 48h28"/><circle cx="32" cy="33" r="7"/>',
+ bottle:'<rect x="27" y="4" width="10" height="6" rx="1.5"/><path d="M28 10v6q-8 4-8 12v24q0 6 6 6h12q6 0 6-6V28q0-8-8-12v-6"/><rect x="20" y="32" width="24" height="12"/>',
+ can:'<rect x="20" y="9" width="24" height="48" rx="5"/><path d="M21 15h22M21 51h22M29 11.5h6"/><rect x="24" y="26" width="16" height="14" rx="2"/>',
+ pack:'<rect x="10" y="21" width="44" height="31" rx="4"/><path d="M10 27h44"/><rect x="18" y="32" width="28" height="13" rx="3"/>',
+ jug:'<path d="M16 24q0-6 6-6h14v-8h8v9q6 4 6 10v23q0 6-6 6H22q-6 0-6-6z"/><path d="M38 24h6v9h-6z"/><rect x="20" y="37" width="18" height="11" rx="2"/>',
+ bar:'<rect x="6" y="24" width="52" height="17" rx="3"/><path d="M12 24v17M52 24v17"/><rect x="19" y="28" width="26" height="9" rx="2"/>'};
+ return `<svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">${P[kind]||P.box}</svg>`}
+function ownerOf(id){const u=ult(id).filter(x=>x!==id);if(!u.length)return null;const t=E[u[0]];return {e:t,many:t.type==='company'||t.type==='financial',all:u}}
+function shelfSec(){const items=SHELF.map(([nm,k])=>{const e=D.entities.find(x=>x.type==='brand'&&x.name===nm);if(!e)return'';const o=ownerOf(e.id);const c=o?(o.many?'company':o.e.type):'company';
+  return `<a class="tile" href="#${esc(e.id)}" style="--c:var(--${c})"><span class="ic">${pkgSvg(k)}</span><b>${esc(nm)}</b><span class="own">${o?`${o.many?'No controlling owner':'Answers to'}<strong><i class="dot" style="background:var(--${c})"></i>${esc(o.many?o.e.name:o.all.map(x=>E[x].name).join(' & '))}</strong>`:''}</span></a>`}).filter(Boolean).join('');
+  return `<section class="band" id="shelf"><div class="wrap"><div class="sec-h"><h2>Start with something you buy.</h2><p>Every product leads somewhere. Pick one to follow it to the top.</p></div>
+  <div class="rail" id="rail">${items}</div><div class="railnav"><button type="button" class="rb" data-rs="rail" data-d="-1" aria-label="Previous">‹</button><button type="button" class="rb" data-rs="rail" data-d="1" aria-label="Next">›</button></div></div></section>`}
+function heroSec(){const bs=SHELF.map(x=>D.entities.find(y=>y.type==='brand'&&y.name===x[0])).filter(b=>b&&chainOf(b.id).steps.length>2),f=bs[Math.floor(Math.random()*bs.length)];
+  const tries=['Cheerios','Ben & Jerry’s','YouTube','Audi','Whole Foods'].map(nm=>D.entities.find(e=>e.name===nm)).filter(Boolean);
+  return `<section class="band hero"><div class="wrap"><h1>See who owns your world.</h1><p class="sub">Search any brand, company or person. Worldview follows it up the chain to whoever is really in charge.</p>
+  <div class="find big-find">${SV}<input id="hq" class="qin" type="search" placeholder="Brand, company or person" autocomplete="off" aria-label="Search a brand, company or person"><ul class="hitl"></ul></div>
+  <p class="try"><span>Try</span>${tries.map(e=>`<a class="lnk" href="#${esc(e.id)}">${esc(e.name)}</a>`).join('')}<button type="button" class="lnk" id="lucky">Surprise me ›</button></p>
+  ${f?traceHtml(f.id,true):''}</div></section>`}
 document.addEventListener('click',e=>{if(!e.target.closest('#lucky,#tnext'))return;const bs=SHELF.map(x=>D.entities.find(y=>y.type==='brand'&&y.name===x[0])).filter(Boolean);const cur=decodeURIComponent(location.hash.slice(1));const pick=bs.filter(b=>b.id!==cur);location.hash=pick[Math.floor(Math.random()*pick.length)].id});
 function chainOf(id){const steps=[{id,l:null}];let cur=id;const seen=new Set([id]);
   for(let i=0;i<8;i++){const c=(IN[cur]||[]).filter(l=>ctl(l)&&l.kind!=='former').sort((a,b)=>(b.kind==='brand')-(a.kind==='brand')||(b.pct||0)-(a.pct||0))[0];if(!c||seen.has(c.from))break;seen.add(c.from);steps.push({id:c.from,l:c});cur=c.from}
   const top=steps[steps.length-1].id,fan=(IN[top]||[]).filter(l=>l.pct!=null&&l.kind!=='former'&&!ctl(l)).sort((a,b)=>b.pct-a.pct).slice(0,3);return {steps,fan}}
 const relOf=l=>!l?'':l.kind==='brand'?'made and owned by':l.kind==='votes'?`controlled through ${l.pct}% of ${l.unit?l.unit.replace(/^of /,''):'the votes'} by`:l.pct>=99.5?'wholly owned by':`${l.pct}% owned by`;
 const yrOf=l=>{const m=String((l&&(l.note||'')+' '+(l.basis||''))||'').match(/\b(19|20)\d\d\b/g);return m?m[m.length-1]:''};
-function traceHtml(id){const n=E[id];if(!n||n.type==='person')return'';const {steps,fan}=chainOf(id);if(steps.length<2&&!fan.length)return'';
+function traceHtml(id,hero){const n=E[id];if(!n||n.type==='person')return'';const {steps,fan}=chainOf(id);if(steps.length<2&&!fan.length)return'';
   const top=E[steps[steps.length-1].id],tt=top.type;let d=0;
   const card=(st,i)=>{const e=E[st.id],last=i===steps.length-1;return `${i?`<div class="tlink" style="--d:${(d++)*.42}s"><span>${esc(relOf(st.l))}${yrOf(st.l)?` <em>(${esc(yrOf(st.l))})</em>`:''}</span></div>`:''}<a class="tcard${last?' end':''}" href="#${esc(st.id)}" style="--c:var(--${e.type==='company'&&last&&!fan.length?'company':e.type});--d:${(d++)*.42}s"><small>${esc(TL[e.type])}</small><b>${esc(e.name)}</b></a>`};
   // steps are bottom-up (product first); show product at top reading down to owner
@@ -320,7 +399,7 @@ function traceHtml(id){const n=E[id];if(!n||n.type==='person')return'';const {st
   if(fan.length&&(tt==='company'||tt==='financial')){end=`<div class="tlink" style="--d:${(d++)*.42}s"><span>is owned by many investors, the largest being</span></div><div class="tfan" style="--d:${(d++)*.42}s">${fan.map(l=>`<a href="#${esc(l.from)}" class="tf" style="--c:var(--${E[l.from].type})"><b>${esc(E[l.from].name)}</b><small>${esc(l.pct)}%</small></a>`).join('')}</div>`}
   const who=tt==='family'?`the ${top.name}`:tt==='state'||tt==='person'?top.name:null;
   const line=who?`${n.name} answers to ${who}.`:steps.length>1?`No single owner controls ${top.name}. Its biggest holders are fund managers investing for millions of savers.`:`No single owner controls ${n.name}.`;
-  return `<div class="trace" id="trace"><div class="tcol">${html}${end}</div><div class="tside"><p class="tline" style="--d:${(d++)*.42}s">${esc(line)}</p><div class="tbtn"><button type="button" class="btn ghost" id="treplay">Replay</button><button type="button" class="btn ghost" id="tnext">Trace something else</button></div></div></div>`}
+  return `<div class="trace" id="trace"><div class="tcol">${html}${end}</div><div class="tside"><p class="tline" style="--d:${(d++)*.42}s">${esc(line)}</p><div class="tbtn" style="--d:${(d++)*.42}s">${hero?`<a class="cta" href="#${esc(id)}">See the full picture</a>`:`<button type="button" class="cta" id="tnext">Trace something else</button>`}<button type="button" class="lnk" id="treplay">Replay ↻</button></div></div></div>`}
 document.addEventListener('click',e=>{if(!e.target.closest('#treplay'))return;const t=document.getElementById('trace');if(!t)return;t.classList.remove('go');void t.offsetWidth;t.classList.add('go')});
 function factsSec(){const F=[];
   // brands from different makers that share a non-fund ultimate owner
@@ -332,9 +411,9 @@ function factsSec(){const F=[];
   const pr=pairs()[0];if(pr)F.push({c:'person',h:`${E[pr.a].name} and ${E[pr.b].name} share ${pr.ps.length} people.`,p:'Directors and executives who have sat at both. Tap to see who.',to:pr.a});
   const tie=D.entities.find(e=>e.name==='F. William McNabb III');if(tie)F.push({c:'person',h:'UnitedHealth’s lead director used to run its largest shareholder.',p:'Bill McNabb was chairman and CEO of Vanguard, which holds 7.5% of UnitedHealth Group.',to:tie.id});
   for(let i=F.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[F[i],F[j]]=[F[j],F[i]]}
-  return `<section class="band factband"><div class="wrap"><div class="fhead"><h2>Did you know?</h2><div class="fnav"><button type="button" class="btn ghost" data-fs="-1" aria-label="Previous">←</button><button type="button" class="btn ghost" data-fs="1" aria-label="Next">→</button></div></div>
-  <div class="facts" id="facts">${F.map(f=>`<a class="fact" href="#${esc(f.to)}" style="--c:var(--${f.c==='company'?'company':f.c})"><b>${esc(f.h)}</b><span>${esc(f.p)}</span></a>`).join('')}</div></div></section>`}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-fs]');if(!b)return;const f=document.getElementById('facts');f.scrollBy({left:Number(b.dataset.fs)*Math.min(f.clientWidth*.9,420),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+  return `<section class="band paper"><div class="wrap"><div class="sec-h"><h2>Did you know?</h2><p>A few things the filings say that most people never see.</p></div>
+  <div class="rail" id="facts">${F.map(f=>`<a class="fact" href="#${esc(f.to)}" style="--c:var(--${f.c})"><i>${esc(TL[f.c]||'')}</i><b>${esc(f.h)}</b><span>${esc(f.p)}</span><em>Follow it ›</em></a>`).join('')}</div><div class="railnav"><button type="button" class="rb" data-rs="facts" data-d="-1" aria-label="Previous">‹</button><button type="button" class="rb" data-rs="facts" data-d="1" aria-label="Next">›</button></div></div></section>`}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-rs]');if(!b)return;const f=document.getElementById(b.dataset.rs);f.scrollBy({left:Number(b.dataset.d)*Math.min(f.clientWidth*.9,760),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
 
 function home(){
   const big=D.entities.filter(e=>e.type==='company'&&e.rev>=240).sort((a,b)=>b.rev-a.rev);
@@ -343,7 +422,7 @@ function home(){
   const bar=order.filter(c=>g[c]).map(c=>{const r=g[c].reduce((s,e)=>s+e.rev,0),p=r/tot*100;return `<a href="#cat-${c}" class="${c==='untraced'?'hatch':''}" style="width:${p}%;background:var(--${c==='widely'?'widely':c==='untraced'?'line':c})" title="${esc(CAT[c][0])}: ${fmt(r)}">${p>=9?Math.round(p)+'%':''}</a>`}).join('');
   const cats=order.filter(c=>g[c]).map(c=>{const r=g[c].reduce((s,e)=>s+e.rev,0);return `<div class="cat" id="cat-${c}"><h3><i class="dot" style="background:var(--${c==='widely'?'widely':c==='untraced'?'line':c})"></i>${esc(CAT[c][0])} · ${g[c].length}</h3><p>${fmt(r)} in revenue. ${esc(CAT[c][1])}</p><div class="chips">${g[c].map(e=>{const u=ult(e.id).filter(x=>x!==e.id);return `<a class="pill" href="#${esc(e.id)}"><span>${esc(e.name)}</span>${u.length&&c!=='widely'?`<b>${esc(u.map(x=>E[x].name).join(' & '))}</b>`:''}</a>`}).join('')}</div></div>`}).join('');
   const picks=['Cheerios','Pringles','Frosted Flakes','Ben & Jerry’s','Nutella','Great Value','Doritos','Oreo','Gatorade','Tide','Whole Foods','YouTube','Audi','Heinz','Sprite','Kirkland Signature'].map(nm=>D.entities.find(e=>e.name===nm)).filter(Boolean);
-  app.innerHTML=`${shelfSec()}${factsSec()}<section class="band"><div class="wrap">
+  document.body.classList.add('home');app.innerHTML=`${heroSec()}${shelfSec()}${factsSec()}<section class="band" id="overview"><div class="wrap">
 <h2 class="bigq">Of the world’s ${big.length} largest companies, ${k('state')} answer to a government and ${k('family')+k('person')} to a family or founder.</h2>
 <p class="lede">The other ${k('widely')} have no controlling owner${k('untraced')?`, and ${k('untraced')} ${k('untraced')===1?'is':'are'} not traced yet`:''}. The bar splits their ${fmt(tot)} in combined revenue by who holds control. Companies are from the 2026 Fortune Global 500.</p>
 <div class="stack" role="img" aria-label="Revenue share by type of controlling owner">${bar}</div>
@@ -356,7 +435,7 @@ ${foundSec()}${gridSec()}${cartSec()}
 <section class="band" style="padding-top:0" id="pac"><div class="wrap"><h2>Where company PACs send their money</h2><p class="lede" style="margin-bottom:14px">Gifts from company PACs to federal candidates and party committees in the 2025–26 election cycle, split by party. PACs are funded by employees; companies can’t give to federal candidates directly.</p>${(()=>{const xs=D.entities.filter(e=>e.pac&&e.pac.cp).sort((a,b)=>b.pac.cp-a.pac.cp),mx=xs[0].pac.cp;return `<div class="lob">${xs.map(e=>{const p=e.pac;return `<a class="lr" href="#${esc(e.id)}"><span class="ln">${esc(e.name)}</span><span class="lb"><span class="sp" style="width:${p.cp/mx*100}%"><i class="d" style="width:${100-p.rs}%"></i><i class="r" style="width:${p.rs}%"></i></span></span><span class="lv">${p.cp>=1?'$'+p.cp.toFixed(1)+'M':'$'+Math.round(p.cp*1000)+'K'} · ${p.rs}% R</span></a>`}).join('')}</div><div class="sk" style="justify-content:flex-start;gap:16px;margin-top:10px"><b class="dd">■ Democrats</b><b class="rr">■ Republicans</b></div>`})()}<p class="meta" style="margin-top:6px">Source: ${sl('dmpm')}. ${D.entities.filter(e=>e.pac&&e.pac.toc&&!e.pac.cp).length} other companies here have PACs that gave less to candidates and parties, or haven’t been split by party yet; their FEC totals are on their pages. Apple has no PAC.</p></div></section>
 <section class="band"><div class="wrap"><h2>How to read this</h2><div class="how">
 <p><strong>Up is ownership</strong>Every company page shows who owns it above, and what it owns below. Tap any name to move along the chain.</p>
-<p><strong>Control is more than 25%</strong>A pink line means an owner holds more than a quarter of the votes or shares. A thin line is a stake without control.</p>
+<p><strong>Control is more than 25%</strong>A blue line means an owner holds more than a quarter of the votes or shares. A thin line is a stake without control.</p>
 <p><strong>Big holders aren’t always owners in charge</strong>Vanguard and BlackRock appear everywhere, but they hold on behalf of the savers in their funds.</p>
 <p><strong>Dotted outlines are people</strong>A dotted outline marks a company linked through a shared director or former executive. It shows a working relationship, not ownership.</p>
 <p><strong>Every figure has a source</strong>Each percentage links to the filing or report it came from. Dashed outlines mark figures that are dated or still need checking.</p>
@@ -366,26 +445,29 @@ function entity(id){const n=E[id];document.title=n.name+' · Worldview';
   const lim=(a,k,f,max)=>a.slice(0,max).map(l=>pill(l,f(l),k)).join('')+(a.length>max?`<button class="more" data-more="${k}">Show all ${a.length}</button>`:'');
   const tier=(label,inner)=>inner?`<div class="tier"><span class="tl">${label}</span><div class="row">${inner}</div></div>`:'';
   const pl=plinks(id),hasMap=up.length||dn.length||pl.length;
-  app.innerHTML=`<section class="band"><div class="wrap">
-<a class="crumb" href="#">← All companies</a>
-<h1 tabindex="-1">${esc(n.name)}</h1>${traceHtml(id)}
-<p class="meta">${esc(TL[n.type])}${n.rev?` · revenue ${fmt(n.rev)}${S[n.revSrc]?` (<a href="${esc(S[n.revSrc].url)}" target="_blank" rel="noopener">${esc(S[n.revSrc].title)}</a>)`:''}`:''}</p>
-<p class="verdict">${verdict(id)}</p>${n.res?resNote(n):''}${n.note?`<p class="meta" style="margin-top:8px">${esc(n.note)}${n.noteSrc?' '+sl(n.noteSrc):''}</p>`:''}
-${n.type==='person'?personMap(id):hasMap?`<div class="map" id="map" data-pr="${esc(pr||'')}"><svg class="wires" aria-hidden="true"></svg>
+  const mapH=n.type==='person'?personMap(id):hasMap?`<div class="map" id="map" data-pr="${esc(pr||'')}"><svg class="wires" aria-hidden="true"></svg>
 ${tier(pr?'Owners of '+esc(E[pr].name):'',lim(up2,'u2',l=>l.from,4))}
 ${tier('Owned by',lim(up,'u1',l=>l.from,6))}
 <div class="tier"><div class="row"><span class="me" id="me">${esc(n.name)}</span></div></div>
 ${tier('Owns or holds',lim(dn,'d1',l=>l.to,12))}
 ${tier(n.type==='person'?'Roles at':'Linked through people',pl.slice(0,10).map(ppill).join('')+(pl.length>10?`<button class="more" data-more="p1">Show all ${pl.length}</button>`:''))}
-</div>`:''}</div></section>
-<section class="band" style="padding-top:0"><div class="wrap cols">
-${n.type==='person'&&!up.length?'':`<div><h2>Who owns ${esc(n.name)}</h2>${up.length?up.map(l=>item(l,l.from)).join(''):'<p class="empty">Nothing traced yet.</p>'}</div>`}
-${dn.length?`<div><h2>What ${esc(n.name)} owns or holds</h2>${dn.map(l=>item(l,l.to)).join('')}</div>`:''}
-${peopleSec(id)}${moneySec(id)}
-</div></section>`;
+</div>`:'';
+  const ownH=(n.type==='person'&&!up.length?'':`<div><h2>Who owns ${esc(n.name)}</h2>${up.length?up.map(l=>item(l,l.from)).join(''):'<p class="empty">Nothing traced yet.</p>'}</div>`)+(dn.length?`<div><h2>What ${esc(n.name)} owns or holds</h2>${dn.map(l=>item(l,l.to)).join('')}</div>`:'');
+  const tabs=[['map','Map',mapH],['own',n.type==='person'?'Holdings':'Ownership',ownH?`<div class="cols">${ownH}</div>`:''],['people',n.type==='person'?'Roles':'People',peopleSec(id)],['money','Money',moneySec(id)]].filter(t=>t[2]);
+  if(!tabs.some(t=>t[0]===TAB))TAB=tabs[0]?.[0]||'';
+  document.body.classList.remove('home');
+  app.innerHTML=`<section class="band ehead"><div class="wrap">
+<a class="crumb" href="#">‹ Worldview</a>
+<p class="eyebrow">${esc(TL[n.type])}${n.rev?` · ${fmt(n.rev)} revenue`:''}</p>
+<h1 tabindex="-1">${esc(n.name)}</h1>
+<p class="verdict">${verdict(id)}</p>${n.res?`<div style="max-width:640px;margin:16px auto 0">${resNote(n)}</div>`:''}${n.note?`<p class="meta" style="max-width:62ch;margin-inline:auto">${esc(n.note)}${n.noteSrc?' '+sl(n.noteSrc):''}</p>`:''}${n.rev&&S[n.revSrc]?`<p class="meta" style="font-size:13px">Revenue: <a href="${esc(S[n.revSrc].url)}" target="_blank" rel="noopener">${esc(S[n.revSrc].title)}</a></p>`:''}
+${traceHtml(id)||'<div style="height:clamp(28px,4vw,48px)"></div>'}</div></section>
+${tabs.length?`<div class="tabsbar band" style="padding-block:12px"><div class="seg" role="tablist" aria-label="Details">${tabs.map(t=>`<button type="button" role="tab" data-tab="${t[0]}" aria-selected="${t[0]===TAB}">${t[1]}</button>`).join('')}</div></div>
+<section class="band" style="padding-top:clamp(16px,3vw,28px)"><div class="wrap">${tabs.map(t=>`<div class="panel" data-panel="${t[0]}"${t[0]===TAB?'':' hidden'}>${t[2]}</div>`).join('')}</div></section>`:''}`;
   const map=document.getElementById('map');if(!map)return;
   map.addEventListener('click',e=>{const m=e.target.closest('[data-more]');if(!m)return;const k=m.dataset.more;if(k==='p1'){m.parentElement.innerHTML=pl.map(ppill).join('');wire();return}const a=k==='u1'?up:k==='u2'?owners(pr):dn,f=k==='d1'?l=>l.to:l=>l.from;m.parentElement.innerHTML=a.map(l=>pill(l,f(l),k)).join('');wire()});
   wire();new ResizeObserver(wire).observe(map)}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(!b)return;TAB=b.dataset.tab;document.querySelectorAll('[data-tab]').forEach(x=>x.setAttribute('aria-selected',x===b));document.querySelectorAll('[data-panel]').forEach(p=>p.hidden=p.dataset.panel!==TAB);if(TAB==='map')wire()});
 function wire(){const map=document.getElementById('map');if(!map)return;const svg=map.querySelector('.wires'),R=map.getBoundingClientRect(),me=document.getElementById('me').getBoundingClientRect();
   if(!document.getElementById('me'))return;
   const pt=(r,top)=>[r.left+r.width/2-R.left,(top?r.top:r.bottom)-R.top];
@@ -402,7 +484,7 @@ function wire(){const map=document.getElementById('map');if(!map)return;const sv
   svg.innerHTML=s}
 function route(){const id=decodeURIComponent(location.hash.slice(1));
   if(id&&E[id]){entity(id);playTrace();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true})}
-  else{document.title='Worldview';home();if(id.startsWith('cat-'))document.getElementById(id)?.scrollIntoView();else scrollTo(0,0)}}
+  else{document.title='Worldview';home();playTrace();if(id.startsWith('cat-'))document.getElementById(id)?.scrollIntoView();else scrollTo(0,0)}}
 let sel=-1;
 function search(){const raw=q.value.trim(),v=norm(raw);sel=-1;if(!raw){hits.innerHTML='';return}
   const r=v?D.entities.filter(e=>norm(e.name).includes(v)).sort((a,b)=>(norm(b.name).startsWith(v)-norm(a.name).startsWith(v))||((b.rev||0)-(a.rev||0))).slice(0,7):[];
@@ -410,13 +492,15 @@ function search(){const raw=q.value.trim(),v=norm(raw);sel=-1;if(!raw){hits.inne
   if(BUSY){hits.innerHTML='<li><a aria-disabled="true">Nothing matches. A lookup is already running.</a></li>';return}
   hits.innerHTML=SAMPLE&&CANSEARCH?`<li><button type="button" class="rs" data-q="${esc(raw.slice(0,80))}"><span>Look up “${esc(raw.slice(0,80))}”</span><small>Claude will find who makes it and who owns that company</small></button></li>`
     :`<li><a aria-disabled="true">Nothing matches yet</a></li>`}
-q.addEventListener('input',search);
-q.addEventListener('keydown',e=>{const a=[...hits.querySelectorAll('a[href]')];if(!a.length){const b=hits.querySelector('.rs');if(b&&e.key==='Enter'){e.preventDefault();b.click()}return}
+const pick=t=>{if(t&&t.matches&&t.matches('.qin')){q=t;hits=t.parentElement.querySelector('.hitl');return true}};
+document.addEventListener('input',e=>{if(pick(e.target))search()});
+document.addEventListener('keydown',e=>{if(!pick(e.target))return;const a=[...hits.querySelectorAll('a[href]')];if(!a.length){const b=hits.querySelector('.rs');if(b&&e.key==='Enter'){e.preventDefault();b.click()}return}
   if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:-1)+a.length)%a.length;a.forEach((x,i)=>x.classList.toggle('on',i===sel))}
   if(e.key==='Enter'){e.preventDefault();location.hash=a[Math.max(sel,0)].getAttribute('href')}});
-hits.addEventListener('click',e=>{const b=e.target.closest('.rs');const t=b?b.dataset.q:'';q.value='';hits.innerHTML='';if(b)research(t)});
-addEventListener('hashchange',()=>{q.value='';hits.innerHTML='';route()});
-document.addEventListener('click',e=>{if(!e.target.closest('.find'))hits.innerHTML=''});
+document.addEventListener('click',e=>{if(!e.target.closest('.hitl'))return;const b=e.target.closest('.rs');const t=b?b.dataset.q:'';q.value='';hits.innerHTML='';if(b)research(t)});
+addEventListener('hashchange',()=>{document.querySelectorAll('.qin').forEach(x=>x.value='');document.querySelectorAll('.hitl').forEach(h=>h.innerHTML='');TAB='';route()});
+let TAB='';
+document.addEventListener('click',e=>{if(!e.target.closest('.find'))document.querySelectorAll('.hitl').forEach(h=>h.innerHTML='')});
 let PUBLIC=false,LASTQ='',BASE=null,RES=[],LOCAL=[],SAMPLE=undefined,CANSEARCH=false,DB=null,UID=null,OWNER=false,BUSY=false,SIG='';
 const norm=x=>String(x||'').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/&/g,' and ').replace(/[’'`.,()®™]/g,'').replace(/\b(the|inc|incorporated|corp|corporation|co|company|plc|llc|ltd|limited|sa|ag|nv|se|holdings?)\b/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
 const slugR=x=>norm(x).replace(/ /g,'-').slice(0,48)||'item';
@@ -446,7 +530,7 @@ function rebuild(){if(!BASE)return;const ents=[...BASE.entities],links=[...BASE.
   ents.forEach(e=>E[e.id]=e);links.forEach(l=>{if(!E[l.from]||!E[l.to])return;(IN[l.to]=IN[l.to]||[]).push(l);(OUT[l.from]=OUT[l.from]||[]).push(l)});
   (BASE.roles||[]).forEach(r=>{(RP[r.person]=RP[r.person]||[]).push(r);if(r.org)(RO[r.org]=RO[r.org]||[]).push(r)})}
 function playTrace(){const t=document.getElementById('trace');if(t)requestAnimationFrame(()=>t.classList.add('go'))}
-function rerender(){const y=scrollY,id=decodeURIComponent(location.hash.slice(1));if(BUSY)return;if(id&&E[id]){entity(id);playTrace()}else home();scrollTo(0,y)}
+function rerender(){const y=scrollY,id=decodeURIComponent(location.hash.slice(1));if(BUSY)return;if(id&&E[id])entity(id);else home();playTrace();scrollTo(0,y)}
 const allRes=()=>{const m=new Map();[...RES,...LOCAL].forEach(r=>{if(r.ok&&!m.has(r.rid))m.set(r.rid,r)});return [...m.values()].sort((a,b)=>String(b.at).localeCompare(String(a.at)))};
 const day=x=>{const d=new Date(x);return isNaN(d)?'':d.toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'})};
 function resNote(n){const r=[...RES,...LOCAL].find(x=>x.rid===n.res);const saved=RES.some(x=>x.rid===n.res);
