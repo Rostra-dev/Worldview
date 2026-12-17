@@ -217,6 +217,8 @@ footer{background:var(--bg);font-size:12px;line-height:1.5;border-top:1px solid 
 .toast{border-radius:14px;background:var(--ink);color:var(--paper)}
 .resn{border:1px dashed color-mix(in srgb,var(--acc) 60%,transparent);background:color-mix(in srgb,var(--acc) 5%,var(--card));border-radius:16px;text-align:left}
 .rsbar i{background:var(--acc)}
+.pair2{display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;max-width:860px;margin:0 auto}.pin-w{flex:1 1 260px}.pin-w input{width:100%;font:inherit;font-size:17px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:0 20px 0 44px;min-height:52px;box-shadow:var(--sh)}.pin-w input:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 4px color-mix(in srgb,var(--acc) 18%,transparent)}.pin-w svg{left:18px;width:17px;height:17px}.pin-w .hitl{position:absolute;left:0;right:0;list-style:none;padding:0;background:var(--card);overflow:hidden}.pin-w .hitl a{display:flex;gap:10px;align-items:center;text-decoration:none}.pin-w .hitl small{margin-left:auto;color:var(--mute)}.pair2 .and{color:var(--mute)}.pair2 .cta{min-height:52px}
+#pathout .trace{margin-top:clamp(28px,4vw,44px)}#pathout .tcard.end{padding:18px 30px 20px}#pathout .tcard.end b{font-size:clamp(22px,3vw,28px)}
 .chap{padding-block:clamp(56px,8vw,110px)}
 .chap .sec-h p a{color:var(--acc)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin:0 0 clamp(28px,4vw,44px);text-align:center}
@@ -391,6 +393,38 @@ function shelfSec(){const items=SHELF.map(([nm,k])=>{const e=D.entities.find(x=>
   return `<a class="tile" href="#${esc(e.id)}" style="--c:var(--${c})"><span class="ic">${pkgSvg(k)}</span><b>${esc(nm)}</b><span class="own">${o?`${o.many?'No controlling owner':'Answers to'}<strong><i class="dot" style="background:var(--${c})"></i>${esc(o.many?o.e.name:o.all.map(x=>E[x].name).join(' & '))}</strong>`:''}</span></a>`}).filter(Boolean).join('');
   return `<section class="band" id="shelf"><div class="wrap"><div class="sec-h"><h2>Start with something you buy.</h2><p>Every product leads somewhere. Pick one to follow it to the top.</p></div>
   <div class="rail" id="rail">${items}</div><div class="railnav"><button type="button" class="rb" data-rs="rail" data-d="-1" aria-label="Previous">‹</button><button type="button" class="rb" data-rs="rail" data-d="1" aria-label="Next">›</button></div></div></section>`}
+
+let GR=null;
+function graph(){if(GR&&GR.d===D)return GR;const A={};const add=(a,b,w,lab)=>{(A[a]=A[a]||[]).push({to:b,w,lab})};
+  D.links.forEach(l=>{if(l.kind==='former'||!E[l.from]||!E[l.to])return;const c=ctl(l),fin=E[l.from].type==='financial'&&!c,w=c?1:fin?3.2:2;
+    const fwd=l.kind==='brand'?'makes':l.kind==='votes'?`holds ${l.pct}% of the votes in`:l.pct>=99.5?'wholly owns':`owns ${l.pct}% of`;
+    add(l.from,l.to,w,fwd);add(l.to,l.from,w,relOf(l))});
+  (BASE.roles||[]).forEach(r=>{if(!r.org||!E[r.org]||!E[r.person])return;const t=String(r.title||'').replace(/^former /i,'').split(/[;(]/)[0].trim()||'role',w=r.current?1.3:1.7;
+    add(r.person,r.org,w,(r.current?'':'formerly ')+t+' at');add(r.org,r.person,w,`whose ${r.current?'':'former '}${t} ${r.current?'is':'was'}`)});
+  return GR={d:D,A}}
+function connect(a,b){const {A}=graph(),dist={[a]:0},prev={},done=new Set();
+  for(;;){let u=null,du=1e9;for(const k in dist)if(!done.has(k)&&dist[k]<du){du=dist[k];u=k}if(u==null||u===b)break;done.add(u);
+    for(const e of A[u]||[]){const nd=du+e.w;if(nd<(dist[e.to]??1e9)){dist[e.to]=nd;prev[e.to]={from:u,lab:e.lab}}}}
+  if(!(b in dist))return null;const path=[];let c=b;while(c!==a){path.unshift({id:c,lab:prev[c].lab});c=prev[c].from}path.unshift({id:a,lab:null});return path}
+const PRESETS=[['b-generalmills-cheerios','cocacola'],['b-meta-instagram','exxon'],['b-kellanova-pringles','buffett'],['walmart','amazon']];
+function linkSec(){const ps=PRESETS.filter(([a,b])=>E[a]&&E[b]);
+  return `<section class="band chap" id="connect"><div class="wrap"><div class="sec-h"><h2>How are these connected?</h2><p>Pick any two brands, companies or people. Worldview finds the shortest chain of owners, stakes and board seats between them.</p></div>
+  <form class="pair2" id="pairf"><div class="find pin-w">${SV}<input class="pin" id="pa" placeholder="Something" autocomplete="off" aria-label="First brand, company or person"><ul class="hitl"></ul></div><span class="and">and</span><div class="find pin-w">${SV}<input class="pin" id="pb" placeholder="Something else" autocomplete="off" aria-label="Second brand, company or person"><ul class="hitl"></ul></div><button class="cta" type="submit">Connect</button></form>
+  <p class="try">${ps.map(([a,b])=>`<button type="button" class="lnk" data-pair="${esc(a)}|${esc(b)}">${esc(E[a].name)} and ${esc(E[b].name)}</button>`).join('')}</p>
+  <div id="pathout" aria-live="polite"></div></div></section>`}
+function showPath(a,b){const o=document.getElementById('pathout');if(!o)return;const pa=document.getElementById('pa'),pb=document.getElementById('pb');pa.value=E[a].name;pa.dataset.id=a;pb.value=E[b].name;pb.dataset.id=b;
+  if(a===b){o.innerHTML='<p class="meta" style="text-align:center">Pick two different things.</p>';return}
+  const path=connect(a,b);if(!path){o.innerHTML=`<p class="meta" style="text-align:center;margin-top:28px">No chain found yet between ${esc(E[a].name)} and ${esc(E[b].name)}. As more owners and boards are traced, more things connect.</p>`;return}
+  let d=0;const ty=id=>E[id].type==='company'?'company':E[id].type;
+  o.innerHTML=`<div class="trace go" id="ptrace"><div class="tcol">${path.map((st,i)=>`${i?`<div class="tlink" style="--d:${(d++)*.3}s"><span>${esc(st.lab)}</span></div>`:''}<a class="tcard${i===path.length-1||i===0?' end':''}" href="#${esc(st.id)}" style="--c:var(--${ty(st.id)});--d:${(d++)*.3}s"><small>${esc(TL[E[st.id].type])}</small><b>${esc(E[st.id].name)}</b></a>`).join('')}</div>
+  <div class="tside"><p class="tline" style="--d:${(d++)*.3}s">${path.length-1} ${path.length===2?'step':'steps'} apart.</p></div></div>`}
+document.addEventListener('input',e=>{const t=e.target;if(!t.matches||!t.matches('.pin'))return;delete t.dataset.id;const v=norm(t.value),h=t.parentElement.querySelector('.hitl');if(!v){h.innerHTML='';return}
+  h.innerHTML=D.entities.filter(x=>!x.id.startsWith('o-')&&norm(x.name).includes(v)).sort((a,b)=>(norm(b.name).startsWith(v)-norm(a.name).startsWith(v))||((b.rev||0)-(a.rev||0))).slice(0,6).map(x=>`<li><a href="#" data-pick="${esc(x.id)}"><i class="dot" style="background:var(--${x.type})"></i>${esc(x.name)}<small>${esc(TL[x.type])}</small></a></li>`).join('')});
+document.addEventListener('click',e=>{const k=e.target.closest('[data-pick]');if(k){e.preventDefault();const i=k.closest('.find').querySelector('.pin');i.value=E[k.dataset.pick].name;i.dataset.id=k.dataset.pick;k.closest('.hitl').innerHTML='';const pa=document.getElementById('pa'),pb=document.getElementById('pb');if(pa.dataset.id&&pb.dataset.id)showPath(pa.dataset.id,pb.dataset.id);else(i===pa?pb:pa).focus();return}
+  const pr=e.target.closest('[data-pair]');if(pr){const [a,b]=pr.dataset.pair.split('|');showPath(a,b)}});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches&&e.target.matches('.pin')){const f=e.target.parentElement.querySelector('[data-pick]');if(f){e.preventDefault();f.click()}}});
+document.addEventListener('submit',e=>{if(e.target.id!=='pairf')return;e.preventDefault();const pick=i=>i.dataset.id||(i.parentElement.querySelector('[data-pick]')||{}).dataset?.pick;const pa=document.getElementById('pa'),pb=document.getElementById('pb'),a=pick(pa),b=pick(pb);
+  if(!a||!b){toast('Pick two things from the suggestions first.');return}showPath(a,b)});
 function heroSec(){const bs=SHELF.map(x=>D.entities.find(y=>y.type==='brand'&&y.name===x[0])).filter(b=>b&&chainOf(b.id).steps.length>2),f=bs[Math.floor(Math.random()*bs.length)];
   const tries=['Cheerios','Ben & Jerry’s','YouTube','Audi','Whole Foods'].map(nm=>D.entities.find(e=>e.name===nm)).filter(Boolean);
   return `<section class="band hero"><div class="wrap"><h1>See who owns your world.</h1><p class="sub">Search any brand, company or person. Worldview follows it up the chain to whoever is really in charge.</p>
@@ -435,7 +469,7 @@ function home(){
   const bar=order.filter(c=>g[c]).map(c=>{const r=g[c].reduce((s,e)=>s+e.rev,0),p=r/tot*100;return `<a href="#cat-${c}" class="${c==='untraced'?'hatch':''}" style="width:${p}%;background:var(--${c==='widely'?'widely':c==='untraced'?'line':c})" title="${esc(CAT[c][0])}: ${fmt(r)}">${p>=9?Math.round(p)+'%':''}</a>`}).join('');
   const cats=order.filter(c=>g[c]).map(c=>{const r=g[c].reduce((s,e)=>s+e.rev,0);return `<div class="cat" id="cat-${c}"><h3><i class="dot" style="background:var(--${c==='widely'?'widely':c==='untraced'?'line':c})"></i>${esc(CAT[c][0])} · ${g[c].length}</h3><p>${fmt(r)} in revenue. ${esc(CAT[c][1])}</p><div class="chips">${g[c].map(e=>{const u=ult(e.id).filter(x=>x!==e.id);return `<a class="pill" href="#${esc(e.id)}"><span>${esc(e.name)}</span>${u.length&&c!=='widely'?`<b>${esc(u.map(x=>E[x].name).join(' & '))}</b>`:''}</a>`}).join('')}</div></div>`}).join('');
   const picks=['Cheerios','Pringles','Frosted Flakes','Ben & Jerry’s','Nutella','Great Value','Doritos','Oreo','Gatorade','Tide','Whole Foods','YouTube','Audi','Heinz','Sprite','Kirkland Signature'].map(nm=>D.entities.find(e=>e.name===nm)).filter(Boolean);
-  document.body.classList.add('home');setTimeout(()=>[...app.querySelectorAll('.chap')].forEach((x,i)=>x.classList.toggle('paper',i%2===1)));app.innerHTML=`${heroSec()}${shelfSec()}${factsSec()}<section class="band chap" id="overview"><div class="wrap"><div class="sec-h">
+  document.body.classList.add('home');setTimeout(()=>[...app.querySelectorAll('.chap')].forEach((x,i)=>x.classList.toggle('paper',i%2===1)));app.innerHTML=`${heroSec()}${shelfSec()}${factsSec()}${linkSec()}<section class="band chap" id="overview"><div class="wrap"><div class="sec-h">
 <h2>Who runs the world’s biggest companies.</h2>
 <p>The ${big.length} largest companies in the 2026 Fortune Global 500, by who holds control${k('untraced')?`. ${k('untraced')} ${k('untraced')===1?'is':'are'} not traced yet`:''}.</p></div>
 <div class="stats">${[['state',k('state'),'answer to a government'],['family',k('family')+k('person'),'answer to a family or founder'],['widely',k('widely'),'have no controlling owner']].map(([c,v,t])=>`<a href="#cat-${c}"><b style="--g:var(--${c})">${v}</b><span>${t}</span></a>`).join('')}</div>
