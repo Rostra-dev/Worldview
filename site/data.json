@@ -713,6 +713,30 @@
 "kdpw": {
 "title": "Wikipedia: list of Keurig Dr Pepper brands",
 "url": "https://en.wikipedia.org/wiki/List_of_Keurig_Dr_Pepper_brands"
+},
+"mcdp": {
+"title": "McDonald’s 2026 proxy statement (Boardroom Alpha copy)",
+"url": "https://www.boardroomalpha.com/sec/mcd-def-14a-2026-04-07-0001193125-26-145548"
+},
+"axpp": {
+"title": "American Express 2026 proxy statement (SEC DEF 14A)",
+"url": "https://www.sec.gov/Archives/edgar/data/4962/000110465926034163/tm2519434-8_def14a.htm"
+},
+"disp": {
+"title": "Walt Disney 2026 proxy statement (SEC DEF 14A)",
+"url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000013/dis-20260122.htm"
+},
+"sbxp": {
+"title": "Starbucks 2026 proxy statement (SEC DEF 14A)",
+"url": "https://www.sec.gov/Archives/edgar/data/829224/000121390026007780/ea0270973-01.htm"
+},
+"gsp": {
+"title": "Goldman Sachs 2026 proxy statement (Boardroom Alpha copy)",
+"url": "https://www.boardroomalpha.com/sec/gs-def-14a-2026-03-20-0001193125-26-117433"
+},
+"crmp": {
+"title": "Salesforce 2026 proxy statement (Stock Titan copy)",
+"url": "https://www.stocktitan.net/sec-filings/CRM/def-14a-salesforce-inc-definitive-proxy-statement-4fca99c61208.html"
 }
 },
 "entities": [
@@ -4440,6 +4464,370 @@
 "type": "person"
 },
 {
+"id": "mcdonalds",
+"name": "McDonald’s",
+"type": "company"
+},
+{
+"id": "amex",
+"name": "American Express",
+"type": "company",
+"note": "Berkshire Hathaway has held a large stake since the 1990s and has agreed to vote its shares as the board recommends."
+},
+{
+"id": "disney",
+"name": "The Walt Disney Company",
+"type": "company"
+},
+{
+"id": "starbucks",
+"name": "Starbucks",
+"type": "company"
+},
+{
+"id": "goldman",
+"name": "Goldman Sachs",
+"type": "company"
+},
+{
+"id": "salesforce",
+"name": "Salesforce",
+"type": "company",
+"note": "Co-founder Marc Benioff, its chair and CEO, owns about 2.8%."
+},
+{
+"id": "capresearch",
+"name": "Capital Research Global Investors",
+"type": "financial",
+"note": "A fund-management unit of Capital Group, the private Los Angeles firm behind the American Funds."
+},
+{
+"id": "p-marc-benioff",
+"name": "Marc Benioff",
+"type": "person",
+"note": "Co-founder, chair and CEO of Salesforce."
+},
+{
+"id": "b-mcdonalds-mcdonalds",
+"name": "McDonald’s",
+"type": "brand"
+},
+{
+"id": "b-starbucks-starbucks",
+"name": "Starbucks",
+"type": "brand"
+},
+{
+"id": "p-anthony-capuano",
+"name": "Anthony Capuano",
+"type": "person"
+},
+{
+"id": "p-kareem-daniel",
+"name": "Kareem Daniel",
+"type": "person"
+},
+{
+"id": "p-lloyd-dean",
+"name": "Lloyd Dean",
+"type": "person"
+},
+{
+"id": "p-catherine-engelbert",
+"name": "Catherine Engelbert",
+"type": "person"
+},
+{
+"id": "p-jim-farley",
+"name": "Jim Farley",
+"type": "person"
+},
+{
+"id": "p-margaret-georgiadis",
+"name": "Margaret Georgiadis",
+"type": "person"
+},
+{
+"id": "p-jennifer-taubert",
+"name": "Jennifer Taubert",
+"type": "person"
+},
+{
+"id": "p-paul-walsh",
+"name": "Paul Walsh",
+"type": "person"
+},
+{
+"id": "p-amy-weaver",
+"name": "Amy Weaver",
+"type": "person"
+},
+{
+"id": "p-miles-white",
+"name": "Miles White",
+"type": "person"
+},
+{
+"id": "p-thomas-baltimore",
+"name": "Thomas Baltimore",
+"type": "person"
+},
+{
+"id": "p-john-brennan",
+"name": "John Brennan",
+"type": "person"
+},
+{
+"id": "p-ted-leonsis",
+"name": "Ted Leonsis",
+"type": "person"
+},
+{
+"id": "p-deborah-majoras",
+"name": "Deborah Majoras",
+"type": "person"
+},
+{
+"id": "p-karen-parkhill",
+"name": "Karen Parkhill",
+"type": "person"
+},
+{
+"id": "p-charles-phillips",
+"name": "Charles Phillips",
+"type": "person"
+},
+{
+"id": "p-lynn-pike",
+"name": "Lynn Pike",
+"type": "person"
+},
+{
+"id": "p-randal-quarles",
+"name": "Randal Quarles",
+"type": "person"
+},
+{
+"id": "p-stephen-squeri",
+"name": "Stephen Squeri",
+"type": "person"
+},
+{
+"id": "p-lisa-wardell",
+"name": "Lisa Wardell",
+"type": "person"
+},
+{
+"id": "p-christopher-young",
+"name": "Christopher Young",
+"type": "person"
+},
+{
+"id": "p-mary-barra",
+"name": "Mary Barra",
+"type": "person"
+},
+{
+"id": "p-jeremy-darroch",
+"name": "Jeremy Darroch",
+"type": "person"
+},
+{
+"id": "p-michael-froman",
+"name": "Michael Froman",
+"type": "person"
+},
+{
+"id": "p-james-gorman",
+"name": "James Gorman",
+"type": "person"
+},
+{
+"id": "p-robert-iger",
+"name": "Robert Iger",
+"type": "person"
+},
+{
+"id": "p-maria-elena-lagomasino",
+"name": "Maria Elena Lagomasino",
+"type": "person"
+},
+{
+"id": "p-derica-rice",
+"name": "Derica Rice",
+"type": "person"
+},
+{
+"id": "p-jeffrey-williams",
+"name": "Jeffrey Williams",
+"type": "person"
+},
+{
+"id": "p-ritch-allison",
+"name": "Ritch Allison",
+"type": "person"
+},
+{
+"id": "p-andy-campion",
+"name": "Andy Campion",
+"type": "person"
+},
+{
+"id": "p-beth-ford",
+"name": "Beth Ford",
+"type": "person"
+},
+{
+"id": "p-j-rgen-vig-knudstorp",
+"name": "Jørgen Vig Knudstorp",
+"type": "person"
+},
+{
+"id": "p-neal-mohan",
+"name": "Neal Mohan",
+"type": "person"
+},
+{
+"id": "p-dambisa-moyo",
+"name": "Dambisa Moyo",
+"type": "person"
+},
+{
+"id": "p-brian-niccol",
+"name": "Brian Niccol",
+"type": "person"
+},
+{
+"id": "p-daniel-servitje",
+"name": "Daniel Servitje",
+"type": "person"
+},
+{
+"id": "p-mike-sievert",
+"name": "Mike Sievert",
+"type": "person"
+},
+{
+"id": "p-wei-zhang",
+"name": "Wei Zhang",
+"type": "person"
+},
+{
+"id": "p-david-solomon",
+"name": "David Solomon",
+"type": "person"
+},
+{
+"id": "p-david-viniar",
+"name": "David Viniar",
+"type": "person"
+},
+{
+"id": "p-michele-burns",
+"name": "Michele Burns",
+"type": "person"
+},
+{
+"id": "p-mark-flaherty",
+"name": "Mark Flaherty",
+"type": "person"
+},
+{
+"id": "p-kimberley-harris",
+"name": "Kimberley Harris",
+"type": "person"
+},
+{
+"id": "p-john-hess",
+"name": "John Hess",
+"type": "person"
+},
+{
+"id": "p-kevin-johnson",
+"name": "Kevin Johnson",
+"type": "person"
+},
+{
+"id": "p-ellen-kullman",
+"name": "Ellen Kullman",
+"type": "person"
+},
+{
+"id": "p-kc-mcclure",
+"name": "KC McClure",
+"type": "person"
+},
+{
+"id": "p-thomas-montag",
+"name": "Thomas Montag",
+"type": "person"
+},
+{
+"id": "p-peter-oppenheimer",
+"name": "Peter Oppenheimer",
+"type": "person"
+},
+{
+"id": "p-jan-tighe",
+"name": "Jan Tighe",
+"type": "person"
+},
+{
+"id": "p-john-waldron",
+"name": "John Waldron",
+"type": "person"
+},
+{
+"id": "p-laura-alber",
+"name": "Laura Alber",
+"type": "person"
+},
+{
+"id": "p-craig-conway",
+"name": "Craig Conway",
+"type": "person"
+},
+{
+"id": "p-arnold-donald",
+"name": "Arnold Donald",
+"type": "person"
+},
+{
+"id": "p-parker-harris",
+"name": "Parker Harris",
+"type": "person"
+},
+{
+"id": "p-david-kirk",
+"name": "David Kirk",
+"type": "person"
+},
+{
+"id": "p-neelie-kroes",
+"name": "Neelie Kroes",
+"type": "person"
+},
+{
+"id": "p-sachin-mehra",
+"name": "Sachin Mehra",
+"type": "person"
+},
+{
+"id": "p-mason-morfit",
+"name": "Mason Morfit",
+"type": "person"
+},
+{
+"id": "p-oscar-munoz",
+"name": "Oscar Munoz",
+"type": "person"
+},
+{
+"id": "p-john-roos",
+"name": "John Roos",
+"type": "person"
+},
+{
 "id": "o-wells-fargo",
 "name": "Wells Fargo",
 "type": "company",
@@ -4500,12 +4888,6 @@
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
-"id": "o-goldman-sachs",
-"name": "Goldman Sachs",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
 "id": "o-yum-brands",
 "name": "Yum! Brands",
 "type": "company",
@@ -4520,12 +4902,6 @@
 {
 "id": "o-novartis",
 "name": "Novartis",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-starbucks",
-"name": "Starbucks",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
@@ -4572,14 +4948,14 @@
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
-"id": "o-american-express",
-"name": "American Express",
+"id": "o-trinet",
+"name": "TriNet",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
-"id": "o-trinet",
-"name": "TriNet",
+"id": "o-amgen",
+"name": "Amgen",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
@@ -4620,12 +4996,6 @@
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
-"id": "o-the-walt-disney-company",
-"name": "The Walt Disney Company",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
 "id": "o-boeing",
 "name": "Boeing",
 "type": "company",
@@ -4644,12 +5014,6 @@
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
-"id": "o-salesforce",
-"name": "Salesforce",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
 "id": "o-quantinuum",
 "name": "Quantinuum",
 "type": "company",
@@ -4658,12 +5022,6 @@
 {
 "id": "o-general-motors",
 "name": "General Motors",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-mcdonald-s",
-"name": "McDonald’s",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
@@ -4678,6 +5036,12 @@
 "name": "U.S. Senate",
 "type": "state",
 "note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-fedex",
+"name": "FedEx",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
 "id": "o-yahoo",
@@ -4722,6 +5086,12 @@
 "note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
 },
 {
+"id": "o-abbott-laboratories",
+"name": "Abbott Laboratories",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
 "id": "o-ralph-lauren",
 "name": "Ralph Lauren",
 "type": "company",
@@ -4758,8 +5128,20 @@
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
+"id": "o-chevron",
+"name": "Chevron",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
 "id": "o-american-airlines",
 "name": "American Airlines",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-at-t",
+"name": "AT&T",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
@@ -4794,8 +5176,38 @@
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
+"id": "o-federal-reserve-board",
+"name": "Federal Reserve Board",
+"type": "state",
+"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
+},
+{
 "id": "o-clorox",
 "name": "Clorox",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-williams-sonoma",
+"name": "Williams-Sonoma",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-united-airlines",
+"name": "United Airlines",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-land-o-lakes",
+"name": "Land O’Lakes",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-bristol-myers-squibb",
+"name": "Bristol-Myers Squibb",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
@@ -7739,6 +8151,184 @@
 "note": "Brand owned by Keurig Dr Pepper",
 "basis": "Company brand list",
 "src": "kdpw"
+},
+{
+"from": "vanguard",
+"to": "mcdonalds",
+"kind": "shares",
+"note": "",
+"basis": "Dec 31, 2025",
+"src": "mcdp",
+"pct": 10.03
+},
+{
+"from": "blackrock",
+"to": "mcdonalds",
+"kind": "shares",
+"note": "",
+"basis": "Dec 31, 2023 filing",
+"src": "mcdp",
+"pct": 7.3
+},
+{
+"from": "statestreet",
+"to": "mcdonalds",
+"kind": "shares",
+"note": "",
+"basis": "Dec 31, 2025",
+"src": "mcdp",
+"pct": 5.1
+},
+{
+"from": "berkshire",
+"to": "amex",
+"kind": "shares",
+"note": "151,610,700 shares. Berkshire has agreed to vote them as the board recommends.",
+"basis": "Dec 31, 2025",
+"src": "axpp",
+"pct": 22.1
+},
+{
+"from": "vanguard",
+"to": "amex",
+"kind": "shares",
+"note": "",
+"basis": "Dec 31, 2023 filing",
+"src": "axpp",
+"pct": 6.8
+},
+{
+"from": "blackrock",
+"to": "amex",
+"kind": "shares",
+"note": "",
+"basis": "Dec 31, 2023 filing",
+"src": "axpp",
+"pct": 6.4
+},
+{
+"from": "vanguard",
+"to": "disney",
+"kind": "shares",
+"note": "",
+"basis": "Jan 15, 2026",
+"src": "disp",
+"pct": 8.5
+},
+{
+"from": "blackrock",
+"to": "disney",
+"kind": "shares",
+"note": "",
+"basis": "Jan 15, 2026",
+"src": "disp",
+"pct": 6.9
+},
+{
+"from": "vanguard",
+"to": "starbucks",
+"kind": "shares",
+"note": "",
+"basis": "Oct 31, 2025",
+"src": "sbxp",
+"pct": 10.0
+},
+{
+"from": "capresearch",
+"to": "starbucks",
+"kind": "shares",
+"note": "",
+"basis": "Jun 30, 2025",
+"src": "sbxp",
+"pct": 6.7
+},
+{
+"from": "capitalworld",
+"to": "starbucks",
+"kind": "shares",
+"note": "",
+"basis": "Mar 31, 2025",
+"src": "sbxp",
+"pct": 6.6
+},
+{
+"from": "vanguard",
+"to": "goldman",
+"kind": "shares",
+"note": "",
+"basis": "Mar 2, 2026",
+"src": "gsp",
+"pct": 9.68
+},
+{
+"from": "blackrock",
+"to": "goldman",
+"kind": "shares",
+"note": "",
+"basis": "Mar 2, 2026",
+"src": "gsp",
+"pct": 7.8
+},
+{
+"from": "statestreet",
+"to": "goldman",
+"kind": "shares",
+"note": "",
+"basis": "Mar 2, 2026",
+"src": "gsp",
+"pct": 6.65
+},
+{
+"from": "vanguard",
+"to": "salesforce",
+"kind": "shares",
+"note": "",
+"basis": "2024 filing",
+"src": "crmp",
+"pct": 10.2
+},
+{
+"from": "blackrock",
+"to": "salesforce",
+"kind": "shares",
+"note": "",
+"basis": "2024 filing",
+"src": "crmp",
+"pct": 8.9
+},
+{
+"from": "statestreet",
+"to": "salesforce",
+"kind": "shares",
+"note": "",
+"basis": "2024 filing",
+"src": "crmp",
+"pct": 6.0
+},
+{
+"from": "p-marc-benioff",
+"to": "salesforce",
+"kind": "shares",
+"note": "",
+"basis": "Mar 25, 2026",
+"src": "crmp",
+"pct": 2.8
+},
+{
+"from": "mcdonalds",
+"to": "b-mcdonalds-mcdonalds",
+"kind": "brand",
+"note": "The restaurant brand",
+"basis": "Company",
+"src": "mcdp"
+},
+{
+"from": "starbucks",
+"to": "b-starbucks-starbucks",
+"kind": "brand",
+"note": "The coffee shop brand",
+"basis": "Company",
+"src": "sbxp"
 }
 ],
 "roles": [
@@ -8269,7 +8859,7 @@
 "title": "Former EVP, Human Capital Management",
 "current": false,
 "src": "pepx",
-"org": "o-goldman-sachs"
+"org": "goldman"
 },
 {
 "person": "p-susan-diamond",
@@ -8442,7 +9032,7 @@
 "title": "Former director",
 "current": false,
 "src": "msft",
-"org": "o-starbucks"
+"org": "starbucks"
 },
 {
 "person": "p-john-collison",
@@ -8735,7 +9325,7 @@
 "title": "Director",
 "current": true,
 "src": "xom",
-"org": "o-american-express"
+"org": "amex"
 },
 {
 "person": "p-michael-angelakis",
@@ -8810,7 +9400,7 @@
 "title": "Former Managing Director",
 "current": false,
 "src": "xom",
-"org": "o-goldman-sachs"
+"org": "goldman"
 },
 {
 "person": "p-greg-garland",
@@ -8825,7 +9415,8 @@
 "orgName": "Amgen",
 "title": "Director",
 "current": true,
-"src": "xom"
+"src": "xom",
+"org": "o-amgen"
 },
 {
 "person": "p-greg-garland",
@@ -9022,7 +9613,7 @@
 "title": "Former Global Head of Sustainability and Inclusive Growth",
 "current": false,
 "src": "xom",
-"org": "o-goldman-sachs"
+"org": "goldman"
 },
 {
 "person": "p-herb-allen",
@@ -9228,7 +9819,7 @@
 "title": "Director",
 "current": true,
 "src": "kox",
-"org": "o-the-walt-disney-company"
+"org": "disney"
 },
 {
 "person": "p-carolyn-everson",
@@ -9408,7 +9999,7 @@
 "title": "Director",
 "current": true,
 "src": "pgx",
-"org": "o-salesforce"
+"org": "salesforce"
 },
 {
 "person": "p-amy-chang",
@@ -9416,7 +10007,7 @@
 "title": "Director",
 "current": true,
 "src": "pgx",
-"org": "o-the-walt-disney-company"
+"org": "disney"
 },
 {
 "person": "p-amy-chang",
@@ -9487,7 +10078,7 @@
 "title": "Chairman, President and CEO",
 "current": true,
 "src": "pgx",
-"org": "o-mcdonald-s"
+"org": "mcdonalds"
 },
 {
 "person": "p-christopher-kempczinski",
@@ -9525,7 +10116,7 @@
 "title": "Former SEVP and CFO",
 "current": false,
 "src": "pgx",
-"org": "o-the-walt-disney-company"
+"org": "disney"
 },
 {
 "person": "p-ashley-mcevoy",
@@ -9589,7 +10180,8 @@
 "orgName": "FedEx",
 "title": "President and CEO",
 "current": true,
-"src": "pgx"
+"src": "pgx",
+"org": "o-fedex"
 },
 {
 "person": "p-ron-vachris",
@@ -10041,7 +10633,7 @@
 "title": "Former EVP and Chief Legal Officer",
 "current": false,
 "src": "mck",
-"org": "o-starbucks"
+"org": "starbucks"
 },
 {
 "person": "p-bradley-lerman",
@@ -10105,7 +10697,7 @@
 "title": "Former EVP and CFO",
 "current": false,
 "src": "mck",
-"org": "o-mcdonald-s"
+"org": "mcdonalds"
 },
 {
 "person": "p-kathleen-wilson-thompson",
@@ -10540,7 +11132,8 @@
 "orgName": "Abbott Laboratories",
 "title": "Director",
 "current": true,
-"src": "mdlzx"
+"src": "mdlzx",
+"org": "o-abbott-laboratories"
 },
 {
 "person": "p-nancy-mckinstry",
@@ -10899,7 +11492,7 @@
 "title": "Former leadership role",
 "current": false,
 "src": "wmt",
-"org": "o-salesforce"
+"org": "salesforce"
 },
 {
 "person": "p-sarah-friar",
@@ -10907,7 +11500,7 @@
 "title": "Former leadership role",
 "current": false,
 "src": "wmt",
-"org": "o-goldman-sachs"
+"org": "goldman"
 },
 {
 "person": "p-carla-harris",
@@ -10962,7 +11555,8 @@
 "orgName": "Chevron",
 "title": "Director",
 "current": true,
-"src": "wmt"
+"src": "wmt",
+"org": "o-chevron"
 },
 {
 "person": "p-thomas-horton",
@@ -10992,7 +11586,8 @@
 "orgName": "AT&T",
 "title": "Director",
 "current": true,
-"src": "wmt"
+"src": "wmt",
+"org": "o-at-t"
 },
 {
 "person": "p-marissa-mayer",
@@ -11007,7 +11602,7 @@
 "title": "Director",
 "current": true,
 "src": "wmt",
-"org": "o-starbucks"
+"org": "starbucks"
 },
 {
 "person": "p-marissa-mayer",
@@ -11091,7 +11686,8 @@
 "orgName": "AT&T",
 "title": "Former Executive Chair and CEO",
 "current": false,
-"src": "wmt"
+"src": "wmt",
+"org": "o-at-t"
 },
 {
 "person": "p-steuart-walton",
@@ -11683,7 +12279,7 @@
 "title": "Former Chairman and CEO",
 "current": false,
 "src": "brkx",
-"org": "o-american-express"
+"org": "amex"
 },
 {
 "person": "p-kenneth-chenault",
@@ -11761,7 +12357,7 @@
 "title": "Former partner",
 "current": false,
 "src": "brkx",
-"org": "o-goldman-sachs"
+"org": "goldman"
 },
 {
 "person": "p-wallace-weitz",
@@ -11893,7 +12489,7 @@
 "title": "Former CFO and CIO",
 "current": false,
 "src": "googx",
-"org": "o-goldman-sachs"
+"org": "goldman"
 },
 {
 "person": "p-marty-ch-vez",
@@ -11969,7 +12565,8 @@
 "title": "Former Vice Chairman",
 "current": false,
 "src": "googx",
-"sector": "gov"
+"sector": "gov",
+"org": "o-federal-reserve-board"
 },
 {
 "person": "p-roger-ferguson-jr",
@@ -12016,7 +12613,7 @@
 "title": "President and Chief Operating and Financial Officer",
 "current": true,
 "src": "googx",
-"org": "o-salesforce"
+"org": "salesforce"
 },
 {
 "person": "p-robin-washington",
@@ -12825,7 +13422,8 @@
 "orgName": "Williams-Sonoma",
 "title": "Director",
 "current": true,
-"src": "cvsp"
+"src": "cvsp",
+"org": "o-williams-sonoma"
 },
 {
 "person": "p-anne-finucane",
@@ -12863,7 +13461,8 @@
 "orgName": "United Airlines",
 "title": "CEO",
 "current": true,
-"src": "cvsp"
+"src": "cvsp",
+"org": "o-united-airlines"
 },
 {
 "person": "p-michael-mahoney",
@@ -13049,7 +13648,7 @@
 "title": "Former Chief Human Resources Officer",
 "current": false,
 "src": "khcp",
-"org": "o-american-express"
+"org": "amex"
 },
 {
 "person": "p-kevin-cox",
@@ -13413,7 +14012,7 @@
 "title": "Former Senior EVP",
 "current": false,
 "src": "hsyp",
-"org": "o-mcdonald-s"
+"org": "mcdonalds"
 },
 {
 "person": "p-guy-persaud",
@@ -13877,7 +14476,8 @@
 "orgName": "Land O’Lakes",
 "title": "Former CEO",
 "current": false,
-"src": "hrlp"
+"src": "hrlp",
+"org": "o-land-o-lakes"
 },
 {
 "person": "p-debbra-schoneman",
@@ -14339,7 +14939,8 @@
 "orgName": "Bristol-Myers Squibb",
 "title": "Chair and CEO",
 "current": true,
-"src": "clp"
+"src": "clp",
+"org": "o-bristol-myers-squibb"
 },
 {
 "person": "p-john-cahill",
@@ -14479,7 +15080,7 @@
 "title": "Director",
 "current": true,
 "src": "clp",
-"org": "o-american-express"
+"org": "amex"
 },
 {
 "person": "p-sylvia-burwell",
@@ -14511,7 +15112,7 @@
 "title": "Former Group President and COO",
 "current": false,
 "src": "kmbp",
-"org": "o-starbucks"
+"org": "starbucks"
 },
 {
 "person": "p-john-culver",
@@ -14534,7 +15135,7 @@
 "title": "Director",
 "current": true,
 "src": "kmbp",
-"org": "o-mcdonald-s"
+"org": "mcdonalds"
 },
 {
 "person": "p-mae-jemison",
@@ -14888,7 +15489,7 @@
 "title": "Former EVP",
 "current": false,
 "src": "sjmp",
-"org": "o-american-express"
+"org": "amex"
 },
 {
 "person": "p-jay-henderson",
@@ -15120,6 +15721,968 @@
 "current": true,
 "src": "kdpp",
 "org": "o-brown-forman"
+},
+{
+"person": "p-anthony-capuano",
+"orgName": "McDonald’s",
+"title": "Director",
+"current": true,
+"src": "mcdp",
+"org": "mcdonalds"
+},
+{
+"person": "p-anthony-capuano",
+"orgName": "Marriott International",
+"title": "President and CEO",
+"current": true,
+"src": "mcdp"
+},
+{
+"person": "p-kareem-daniel",
+"orgName": "McDonald’s",
+"title": "Director",
+"current": true,
+"src": "mcdp",
+"org": "mcdonalds"
+},
+{
+"person": "p-kareem-daniel",
+"orgName": "The Walt Disney Company",
+"title": "Former Chairman, Media and Entertainment Distribution",
+"current": false,
+"src": "mcdp",
+"org": "disney"
+},
+{
+"person": "p-lloyd-dean",
+"orgName": "McDonald’s",
+"title": "Director",
+"current": true,
+"src": "mcdp",
+"org": "mcdonalds"
+},
+{
+"person": "p-lloyd-dean",
+"orgName": "CommonSpirit Health",
+"title": "Chief Executive Emeritus",
+"current": true,
+"src": "mcdp"
+},
+{
+"person": "p-catherine-engelbert",
+"orgName": "McDonald’s",
+"title": "Director",
+"current": true,
+"src": "mcdp",
+"org": "mcdonalds"
+},
+{
+"person": "p-catherine-engelbert",
+"orgName": "WNBA",
+"title": "Commissioner",
+"current": true,
+"src": "mcdp"
+},
+{
+"person": "p-catherine-engelbert",
+"orgName": "Royalty Pharma",
+"title": "Director",
+"current": true,
+"src": "mcdp"
+},
+{
+"person": "p-jim-farley",
+"orgName": "McDonald’s",
+"title": "Director",
+"current": true,
+"src": "mcdp",
+"org": "mcdonalds"
+},
+{
+"person": "p-jim-farley",
+"orgName": "Ford Motor",
+"title": "President and CEO",
+"current": true,
+"src": "mcdp",
+"org": "ford"
+},
+{
+"person": "p-margaret-georgiadis",
+"orgName": "McDonald’s",
+"title": "Director",
+"current": true,
+"src": "mcdp",
+"org": "mcdonalds"
+},
+{
+"person": "p-margaret-georgiadis",
+"orgName": "AppLovin",
+"title": "Director",
+"current": true,
+"src": "mcdp"
+},
+{
+"person": "p-jennifer-taubert",
+"orgName": "McDonald’s",
+"title": "Director",
+"current": true,
+"src": "mcdp",
+"org": "mcdonalds"
+},
+{
+"person": "p-jennifer-taubert",
+"orgName": "Johnson & Johnson",
+"title": "EVP and Worldwide Chairman, Innovative Medicine",
+"current": true,
+"src": "mcdp",
+"org": "o-johnson-johnson"
+},
+{
+"person": "p-paul-walsh",
+"orgName": "McDonald’s",
+"title": "Director",
+"current": true,
+"src": "mcdp",
+"org": "mcdonalds"
+},
+{
+"person": "p-paul-walsh",
+"orgName": "FedEx",
+"title": "Director",
+"current": true,
+"src": "mcdp",
+"org": "o-fedex"
+},
+{
+"person": "p-paul-walsh",
+"orgName": "McLaren Group",
+"title": "Executive Chairman",
+"current": true,
+"src": "mcdp"
+},
+{
+"person": "p-amy-weaver",
+"orgName": "McDonald’s",
+"title": "Director",
+"current": true,
+"src": "mcdp",
+"org": "mcdonalds"
+},
+{
+"person": "p-amy-weaver",
+"orgName": "Direct Relief",
+"title": "CEO",
+"current": true,
+"src": "mcdp"
+},
+{
+"person": "p-amy-weaver",
+"orgName": "Salesforce",
+"title": "Former CFO",
+"current": false,
+"src": "mcdp",
+"org": "salesforce"
+},
+{
+"person": "p-miles-white",
+"orgName": "McDonald’s",
+"title": "Director",
+"current": true,
+"src": "mcdp",
+"org": "mcdonalds"
+},
+{
+"person": "p-miles-white",
+"orgName": "Abbott Laboratories",
+"title": "Former Executive Chairman",
+"current": false,
+"src": "mcdp",
+"org": "o-abbott-laboratories"
+},
+{
+"person": "p-thomas-baltimore",
+"orgName": "American Express",
+"title": "Director",
+"current": true,
+"src": "axpp",
+"org": "amex"
+},
+{
+"person": "p-thomas-baltimore",
+"orgName": "Comcast",
+"title": "Director",
+"current": true,
+"src": "axpp",
+"org": "comcast"
+},
+{
+"person": "p-thomas-baltimore",
+"orgName": "Park Hotels & Resorts",
+"title": "Chairman, President and CEO",
+"current": true,
+"src": "axpp"
+},
+{
+"person": "p-john-brennan",
+"orgName": "American Express",
+"title": "Lead independent director",
+"current": true,
+"src": "axpp",
+"org": "amex"
+},
+{
+"person": "p-john-brennan",
+"orgName": "Vanguard",
+"title": "Former Chairman and CEO",
+"current": false,
+"src": "axpp",
+"org": "vanguard"
+},
+{
+"person": "p-ted-leonsis",
+"orgName": "American Express",
+"title": "Director",
+"current": true,
+"src": "axpp",
+"org": "amex"
+},
+{
+"person": "p-ted-leonsis",
+"orgName": "Monumental Sports & Entertainment",
+"title": "Chairman and CEO",
+"current": true,
+"src": "axpp"
+},
+{
+"person": "p-deborah-majoras",
+"orgName": "American Express",
+"title": "Director",
+"current": true,
+"src": "axpp",
+"org": "amex"
+},
+{
+"person": "p-deborah-majoras",
+"orgName": "Valero Energy",
+"title": "Director",
+"current": true,
+"src": "axpp"
+},
+{
+"person": "p-deborah-majoras",
+"orgName": "Procter & Gamble",
+"title": "Former Chief Legal Officer",
+"current": false,
+"src": "axpp",
+"org": "pg"
+},
+{
+"person": "p-karen-parkhill",
+"orgName": "American Express",
+"title": "Director",
+"current": true,
+"src": "axpp",
+"org": "amex"
+},
+{
+"person": "p-karen-parkhill",
+"orgName": "HP Inc.",
+"title": "EVP and CFO",
+"current": true,
+"src": "axpp"
+},
+{
+"person": "p-charles-phillips",
+"orgName": "American Express",
+"title": "Director",
+"current": true,
+"src": "axpp",
+"org": "amex"
+},
+{
+"person": "p-charles-phillips",
+"orgName": "Compass",
+"title": "Director",
+"current": true,
+"src": "axpp"
+},
+{
+"person": "p-lynn-pike",
+"orgName": "American Express",
+"title": "Director",
+"current": true,
+"src": "axpp",
+"org": "amex"
+},
+{
+"person": "p-randal-quarles",
+"orgName": "American Express",
+"title": "Director",
+"current": true,
+"src": "axpp",
+"org": "amex"
+},
+{
+"person": "p-randal-quarles",
+"orgName": "Federal Reserve Board",
+"title": "Former Vice Chairman for Supervision",
+"current": false,
+"src": "axpp",
+"sector": "gov",
+"org": "o-federal-reserve-board"
+},
+{
+"person": "p-stephen-squeri",
+"orgName": "American Express",
+"title": "Chairman and CEO",
+"current": true,
+"src": "axpp",
+"org": "amex"
+},
+{
+"person": "p-lisa-wardell",
+"orgName": "American Express",
+"title": "Director",
+"current": true,
+"src": "axpp",
+"org": "amex"
+},
+{
+"person": "p-christopher-young",
+"orgName": "American Express",
+"title": "Director",
+"current": true,
+"src": "axpp",
+"org": "amex"
+},
+{
+"person": "p-christopher-young",
+"orgName": "Vertex",
+"title": "President and CEO",
+"current": true,
+"src": "axpp"
+},
+{
+"person": "p-mary-barra",
+"orgName": "The Walt Disney Company",
+"title": "Director",
+"current": true,
+"src": "disp",
+"org": "disney"
+},
+{
+"person": "p-mary-barra",
+"orgName": "General Motors",
+"title": "Chair and CEO",
+"current": true,
+"src": "disp",
+"org": "o-general-motors"
+},
+{
+"person": "p-jeremy-darroch",
+"orgName": "The Walt Disney Company",
+"title": "Director",
+"current": true,
+"src": "disp",
+"org": "disney"
+},
+{
+"person": "p-jeremy-darroch",
+"orgName": "Reckitt",
+"title": "Director",
+"current": true,
+"src": "disp"
+},
+{
+"person": "p-michael-froman",
+"orgName": "The Walt Disney Company",
+"title": "Director",
+"current": true,
+"src": "disp",
+"org": "disney"
+},
+{
+"person": "p-michael-froman",
+"orgName": "Council on Foreign Relations",
+"title": "President",
+"current": true,
+"src": "disp"
+},
+{
+"person": "p-michael-froman",
+"orgName": "Office of the U.S. Trade Representative",
+"title": "Former U.S. Trade Representative",
+"current": false,
+"src": "disp",
+"sector": "gov",
+"org": "o-office-of-the-u-s-trade-representative"
+},
+{
+"person": "p-james-gorman",
+"orgName": "The Walt Disney Company",
+"title": "Director",
+"current": true,
+"src": "disp",
+"org": "disney"
+},
+{
+"person": "p-james-gorman",
+"orgName": "Morgan Stanley",
+"title": "Chairman Emeritus",
+"current": true,
+"src": "disp",
+"org": "o-morgan-stanley"
+},
+{
+"person": "p-robert-iger",
+"orgName": "The Walt Disney Company",
+"title": "CEO",
+"current": true,
+"src": "disp",
+"org": "disney"
+},
+{
+"person": "p-maria-elena-lagomasino",
+"orgName": "The Walt Disney Company",
+"title": "Director",
+"current": true,
+"src": "disp",
+"org": "disney"
+},
+{
+"person": "p-maria-elena-lagomasino",
+"orgName": "The Coca-Cola Company",
+"title": "Director",
+"current": true,
+"src": "disp",
+"org": "cocacola"
+},
+{
+"person": "p-derica-rice",
+"orgName": "The Walt Disney Company",
+"title": "Director",
+"current": true,
+"src": "disp",
+"org": "disney"
+},
+{
+"person": "p-derica-rice",
+"orgName": "Target",
+"title": "Director",
+"current": true,
+"src": "disp"
+},
+{
+"person": "p-derica-rice",
+"orgName": "Bristol-Myers Squibb",
+"title": "Director",
+"current": true,
+"src": "disp",
+"org": "o-bristol-myers-squibb"
+},
+{
+"person": "p-derica-rice",
+"orgName": "CVS Health",
+"title": "Former EVP",
+"current": false,
+"src": "disp",
+"org": "cvs"
+},
+{
+"person": "p-jeffrey-williams",
+"orgName": "The Walt Disney Company",
+"title": "Director",
+"current": true,
+"src": "disp",
+"org": "disney"
+},
+{
+"person": "p-jeffrey-williams",
+"orgName": "Apple",
+"title": "Former COO",
+"current": false,
+"src": "disp",
+"org": "apple"
+},
+{
+"person": "p-ritch-allison",
+"orgName": "Starbucks",
+"title": "Director",
+"current": true,
+"src": "sbxp",
+"org": "starbucks"
+},
+{
+"person": "p-ritch-allison",
+"orgName": "Kenvue",
+"title": "Director",
+"current": true,
+"src": "sbxp",
+"org": "o-kenvue"
+},
+{
+"person": "p-andy-campion",
+"orgName": "Starbucks",
+"title": "Director",
+"current": true,
+"src": "sbxp",
+"org": "starbucks"
+},
+{
+"person": "p-andy-campion",
+"orgName": "Williams-Sonoma",
+"title": "Director",
+"current": true,
+"src": "sbxp",
+"org": "o-williams-sonoma"
+},
+{
+"person": "p-beth-ford",
+"orgName": "Starbucks",
+"title": "Director",
+"current": true,
+"src": "sbxp",
+"org": "starbucks"
+},
+{
+"person": "p-beth-ford",
+"orgName": "Land O’Lakes",
+"title": "President and CEO",
+"current": true,
+"src": "sbxp",
+"org": "o-land-o-lakes"
+},
+{
+"person": "p-j-rgen-vig-knudstorp",
+"orgName": "Starbucks",
+"title": "Director",
+"current": true,
+"src": "sbxp",
+"org": "starbucks"
+},
+{
+"person": "p-j-rgen-vig-knudstorp",
+"orgName": "LEGO Foundation",
+"title": "Deputy Chair",
+"current": true,
+"src": "sbxp",
+"org": "legofdn",
+"sector": "nonprofit"
+},
+{
+"person": "p-j-rgen-vig-knudstorp",
+"orgName": "Nike",
+"title": "Director",
+"current": true,
+"src": "sbxp"
+},
+{
+"person": "p-neal-mohan",
+"orgName": "Starbucks",
+"title": "Director",
+"current": true,
+"src": "sbxp",
+"org": "starbucks"
+},
+{
+"person": "p-neal-mohan",
+"orgName": "Alphabet",
+"title": "CEO of YouTube",
+"current": true,
+"src": "sbxp",
+"org": "alphabet"
+},
+{
+"person": "p-dambisa-moyo",
+"orgName": "Starbucks",
+"title": "Director",
+"current": true,
+"src": "sbxp",
+"org": "starbucks"
+},
+{
+"person": "p-dambisa-moyo",
+"orgName": "Chevron",
+"title": "Director",
+"current": true,
+"src": "sbxp",
+"org": "o-chevron"
+},
+{
+"person": "p-brian-niccol",
+"orgName": "Starbucks",
+"title": "Chairman and CEO",
+"current": true,
+"src": "sbxp",
+"org": "starbucks"
+},
+{
+"person": "p-brian-niccol",
+"orgName": "Walmart",
+"title": "Director",
+"current": true,
+"src": "sbxp",
+"org": "walmart"
+},
+{
+"person": "p-daniel-servitje",
+"orgName": "Starbucks",
+"title": "Director",
+"current": true,
+"src": "sbxp",
+"org": "starbucks"
+},
+{
+"person": "p-daniel-servitje",
+"orgName": "Grupo Bimbo",
+"title": "Executive Chair",
+"current": true,
+"src": "sbxp"
+},
+{
+"person": "p-mike-sievert",
+"orgName": "Starbucks",
+"title": "Director",
+"current": true,
+"src": "sbxp",
+"org": "starbucks"
+},
+{
+"person": "p-mike-sievert",
+"orgName": "T-Mobile US",
+"title": "Vice Chairman",
+"current": true,
+"src": "sbxp"
+},
+{
+"person": "p-wei-zhang",
+"orgName": "Starbucks",
+"title": "Director",
+"current": true,
+"src": "sbxp",
+"org": "starbucks"
+},
+{
+"person": "p-wei-zhang",
+"orgName": "Ralph Lauren",
+"title": "Director",
+"current": true,
+"src": "sbxp",
+"org": "o-ralph-lauren"
+},
+{
+"person": "p-david-solomon",
+"orgName": "Goldman Sachs",
+"title": "Chairman and CEO",
+"current": true,
+"src": "gsp",
+"org": "goldman"
+},
+{
+"person": "p-david-viniar",
+"orgName": "Goldman Sachs",
+"title": "Lead director",
+"current": true,
+"src": "gsp",
+"org": "goldman"
+},
+{
+"person": "p-michele-burns",
+"orgName": "Goldman Sachs",
+"title": "Director",
+"current": true,
+"src": "gsp",
+"org": "goldman"
+},
+{
+"person": "p-michele-burns",
+"orgName": "AB InBev",
+"title": "Director",
+"current": true,
+"src": "gsp",
+"org": "abinbev"
+},
+{
+"person": "p-michele-burns",
+"orgName": "Etsy",
+"title": "Director",
+"current": true,
+"src": "gsp"
+},
+{
+"person": "p-mark-flaherty",
+"orgName": "Goldman Sachs",
+"title": "Director",
+"current": true,
+"src": "gsp",
+"org": "goldman"
+},
+{
+"person": "p-kimberley-harris",
+"orgName": "Goldman Sachs",
+"title": "Director",
+"current": true,
+"src": "gsp",
+"org": "goldman"
+},
+{
+"person": "p-kimberley-harris",
+"orgName": "Comcast",
+"title": "EVP; General Counsel of NBCUniversal",
+"current": true,
+"src": "gsp",
+"org": "comcast"
+},
+{
+"person": "p-john-hess",
+"orgName": "Goldman Sachs",
+"title": "Director",
+"current": true,
+"src": "gsp",
+"org": "goldman"
+},
+{
+"person": "p-john-hess",
+"orgName": "Chevron",
+"title": "Director",
+"current": true,
+"src": "gsp",
+"org": "o-chevron"
+},
+{
+"person": "p-kevin-johnson",
+"orgName": "Goldman Sachs",
+"title": "Director",
+"current": true,
+"src": "gsp",
+"org": "goldman"
+},
+{
+"person": "p-kevin-johnson",
+"orgName": "Starbucks",
+"title": "Former President and CEO",
+"current": false,
+"src": "gsp",
+"org": "starbucks"
+},
+{
+"person": "p-ellen-kullman",
+"orgName": "Goldman Sachs",
+"title": "Director",
+"current": true,
+"src": "gsp",
+"org": "goldman"
+},
+{
+"person": "p-ellen-kullman",
+"orgName": "Amgen",
+"title": "Director",
+"current": true,
+"src": "gsp",
+"org": "o-amgen"
+},
+{
+"person": "p-ellen-kullman",
+"orgName": "Dell Technologies",
+"title": "Director",
+"current": true,
+"src": "gsp"
+},
+{
+"person": "p-kc-mcclure",
+"orgName": "Goldman Sachs",
+"title": "Director",
+"current": true,
+"src": "gsp",
+"org": "goldman"
+},
+{
+"person": "p-kc-mcclure",
+"orgName": "Advanced Micro Devices",
+"title": "Director",
+"current": true,
+"src": "gsp"
+},
+{
+"person": "p-thomas-montag",
+"orgName": "Goldman Sachs",
+"title": "Director",
+"current": true,
+"src": "gsp",
+"org": "goldman"
+},
+{
+"person": "p-thomas-montag",
+"orgName": "Rubicon Carbon",
+"title": "CEO",
+"current": true,
+"src": "gsp"
+},
+{
+"person": "p-peter-oppenheimer",
+"orgName": "Goldman Sachs",
+"title": "Director",
+"current": true,
+"src": "gsp",
+"org": "goldman"
+},
+{
+"person": "p-peter-oppenheimer",
+"orgName": "Apple",
+"title": "Former SVP and CFO",
+"current": false,
+"src": "gsp",
+"org": "apple"
+},
+{
+"person": "p-jan-tighe",
+"orgName": "Goldman Sachs",
+"title": "Director",
+"current": true,
+"src": "gsp",
+"org": "goldman"
+},
+{
+"person": "p-jan-tighe",
+"orgName": "General Motors",
+"title": "Director",
+"current": true,
+"src": "gsp",
+"org": "o-general-motors"
+},
+{
+"person": "p-john-waldron",
+"orgName": "Goldman Sachs",
+"title": "President and COO",
+"current": true,
+"src": "gsp",
+"org": "goldman"
+},
+{
+"person": "p-marc-benioff",
+"orgName": "Salesforce",
+"title": "Chair, CEO and co-founder",
+"current": true,
+"src": "crmp",
+"org": "salesforce"
+},
+{
+"person": "p-laura-alber",
+"orgName": "Salesforce",
+"title": "Director",
+"current": true,
+"src": "crmp",
+"org": "salesforce"
+},
+{
+"person": "p-laura-alber",
+"orgName": "Williams-Sonoma",
+"title": "President and CEO",
+"current": true,
+"src": "crmp",
+"org": "o-williams-sonoma"
+},
+{
+"person": "p-craig-conway",
+"orgName": "Salesforce",
+"title": "Director",
+"current": true,
+"src": "crmp",
+"org": "salesforce"
+},
+{
+"person": "p-arnold-donald",
+"orgName": "Salesforce",
+"title": "Lead independent director",
+"current": true,
+"src": "crmp",
+"org": "salesforce"
+},
+{
+"person": "p-arnold-donald",
+"orgName": "Carnival",
+"title": "Former President and CEO",
+"current": false,
+"src": "crmp"
+},
+{
+"person": "p-parker-harris",
+"orgName": "Salesforce",
+"title": "Co-founder; CTO of Slack",
+"current": true,
+"src": "crmp",
+"org": "salesforce"
+},
+{
+"person": "p-david-kirk",
+"orgName": "Salesforce",
+"title": "Director",
+"current": true,
+"src": "crmp",
+"org": "salesforce"
+},
+{
+"person": "p-neelie-kroes",
+"orgName": "Salesforce",
+"title": "Director",
+"current": true,
+"src": "crmp",
+"org": "salesforce"
+},
+{
+"person": "p-sachin-mehra",
+"orgName": "Salesforce",
+"title": "Director",
+"current": true,
+"src": "crmp",
+"org": "salesforce"
+},
+{
+"person": "p-sachin-mehra",
+"orgName": "Mastercard",
+"title": "CFO",
+"current": true,
+"src": "crmp",
+"org": "o-mastercard"
+},
+{
+"person": "p-mason-morfit",
+"orgName": "Salesforce",
+"title": "Director",
+"current": true,
+"src": "crmp",
+"org": "salesforce"
+},
+{
+"person": "p-mason-morfit",
+"orgName": "ValueAct Capital",
+"title": "Co-CEO and CIO",
+"current": true,
+"src": "crmp"
+},
+{
+"person": "p-oscar-munoz",
+"orgName": "Salesforce",
+"title": "Director",
+"current": true,
+"src": "crmp",
+"org": "salesforce"
+},
+{
+"person": "p-oscar-munoz",
+"orgName": "United Airlines",
+"title": "Former Chairman and CEO",
+"current": false,
+"src": "crmp",
+"org": "o-united-airlines"
+},
+{
+"person": "p-john-roos",
+"orgName": "Salesforce",
+"title": "Director",
+"current": true,
+"src": "crmp",
+"org": "salesforce"
 }
 ]
 }
