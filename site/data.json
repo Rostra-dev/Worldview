@@ -16793,7 +16793,8 @@
 "orgName": "Nike",
 "title": "Director",
 "current": true,
-"src": "sbxp"
+"src": "sbxp",
+"org": "nike"
 },
 {
 "person": "p-neal-mohan",
@@ -17005,7 +17006,8 @@
 "orgName": "Dell Technologies",
 "title": "Director",
 "current": true,
-"src": "gsp"
+"src": "gsp",
+"org": "dell"
 },
 {
 "person": "p-kc-mcclure",
@@ -18169,7 +18171,8 @@
 "orgName": "Shell",
 "title": "Director",
 "current": true,
-"src": "pfep"
+"src": "pfep",
+"org": "shell"
 },
 {
 "person": "p-cyrus-taraporevala",
@@ -18178,6 +18181,303 @@
 "current": false,
 "src": "pfep",
 "org": "statestreet"
+},
+{
+"person": "p-marillyn-hewson",
+"orgName": "Lockheed Martin",
+"title": "Former Chair and CEO",
+"current": false,
+"src": "jnjp",
+"org": "o-lockheed-martin"
+},
+{
+"person": "p-hubert-joly",
+"orgName": "S&P Global",
+"title": "Director",
+"current": true,
+"src": "jnjp",
+"org": "o-s-p-global"
+},
+{
+"person": "p-hubert-joly",
+"orgName": "Best Buy",
+"title": "Former CEO",
+"current": false,
+"src": "jnjp",
+"org": "o-best-buy"
+},
+{
+"person": "p-john-morikis",
+"orgName": "UPS",
+"title": "Director",
+"current": true,
+"src": "jnjp",
+"org": "o-ups"
+},
+{
+"person": "p-john-morikis",
+"orgName": "Whirlpool",
+"title": "Director",
+"current": true,
+"src": "jnjp",
+"org": "o-whirlpool"
+},
+{
+"person": "p-mark-weinberger",
+"orgName": "MetLife",
+"title": "Director",
+"current": true,
+"src": "jnjp",
+"org": "o-metlife"
+},
+{
+"person": "p-wesley-bush",
+"orgName": "Dow",
+"title": "Director",
+"current": true,
+"src": "gmp",
+"org": "o-dow"
+},
+{
+"person": "p-wesley-bush",
+"orgName": "GE Aerospace",
+"title": "Director",
+"current": true,
+"src": "gmp",
+"org": "o-ge-aerospace"
+},
+{
+"person": "p-joanne-crevoiserat",
+"orgName": "Tapestry",
+"title": "CEO",
+"current": true,
+"src": "gmp",
+"org": "o-tapestry"
+},
+{
+"person": "p-alfred-kelly-jr",
+"orgName": "Visa",
+"title": "Former Chairman and CEO",
+"current": false,
+"src": "gmp",
+"org": "o-visa"
+},
+{
+"person": "p-jami-miscik",
+"orgName": "HP Inc.",
+"title": "Director",
+"current": true,
+"src": "gmp",
+"org": "o-hp-inc"
+},
+{
+"person": "p-patricia-russo",
+"orgName": "KKR",
+"title": "Director",
+"current": true,
+"src": "gmp",
+"org": "o-kkr"
+},
+{
+"person": "p-patricia-russo",
+"orgName": "Merck",
+"title": "Director",
+"current": true,
+"src": "gmp",
+"org": "o-merck"
+},
+{
+"person": "p-devin-wenig",
+"orgName": "eBay",
+"title": "Former CEO",
+"current": false,
+"src": "gmp",
+"org": "o-ebay"
+},
+{
+"person": "p-wanda-austin",
+"orgName": "Amgen",
+"title": "Director",
+"current": true,
+"src": "cvxm",
+"org": "o-amgen"
+},
+{
+"person": "p-debra-reed-klages",
+"orgName": "Caterpillar",
+"title": "Director",
+"current": true,
+"src": "cvxm",
+"org": "o-caterpillar"
+},
+{
+"person": "p-debra-reed-klages",
+"orgName": "Lockheed Martin",
+"title": "Director",
+"current": true,
+"src": "cvxm",
+"org": "o-lockheed-martin"
+},
+{
+"person": "p-james-umpleby-iii",
+"orgName": "Caterpillar",
+"title": "Former CEO",
+"current": false,
+"src": "cvxm",
+"org": "o-caterpillar"
+},
+{
+"person": "p-thomas-glocer",
+"orgName": "Merck",
+"title": "Director",
+"current": true,
+"src": "msp",
+"org": "o-merck"
+},
+{
+"person": "p-lynn-good",
+"orgName": "Boeing",
+"title": "Director",
+"current": true,
+"src": "msp",
+"org": "o-boeing"
+},
+{
+"person": "p-lynn-good",
+"orgName": "Duke Energy",
+"title": "Former Chair and CEO",
+"current": false,
+"src": "msp",
+"org": "o-duke-energy"
+},
+{
+"person": "p-douglas-peterson",
+"orgName": "S&P Global",
+"title": "Former President and CEO",
+"current": false,
+"src": "msp",
+"org": "o-s-p-global"
+},
+{
+"person": "p-perry-traquina",
+"orgName": "eBay",
+"title": "Director",
+"current": true,
+"src": "msp",
+"org": "o-ebay"
+},
+{
+"person": "p-perry-traquina",
+"orgName": "Allstate",
+"title": "Director",
+"current": true,
+"src": "msp",
+"org": "o-allstate"
+},
+{
+"person": "p-rayford-wilkins-jr",
+"orgName": "Caterpillar",
+"title": "Director",
+"current": true,
+"src": "msp",
+"org": "o-caterpillar"
+},
+{
+"person": "p-rayford-wilkins-jr",
+"orgName": "Valero Energy",
+"title": "Director",
+"current": true,
+"src": "msp",
+"org": "o-valero-energy"
+},
+{
+"person": "p-theodore-craver-jr",
+"orgName": "Duke Energy",
+"title": "Director",
+"current": true,
+"src": "wfcp",
+"org": "o-duke-energy"
+},
+{
+"person": "p-richard-davis",
+"orgName": "Mastercard",
+"title": "Director",
+"current": true,
+"src": "wfcp",
+"org": "o-mastercard"
+},
+{
+"person": "p-richard-davis",
+"orgName": "Dow",
+"title": "Director",
+"current": true,
+"src": "wfcp",
+"org": "o-dow"
+},
+{
+"person": "p-wayne-hewett",
+"orgName": "UPS",
+"title": "Director",
+"current": true,
+"src": "wfcp",
+"org": "o-ups"
+},
+{
+"person": "p-maria-morris",
+"orgName": "S&P Global",
+"title": "Director",
+"current": true,
+"src": "wfcp",
+"org": "o-s-p-global"
+},
+{
+"person": "p-maria-morris",
+"orgName": "Allstate",
+"title": "Director",
+"current": true,
+"src": "wfcp",
+"org": "o-allstate"
+},
+{
+"person": "p-felicia-norwood",
+"orgName": "Elevance Health",
+"title": "EVP",
+"current": true,
+"src": "wfcp",
+"org": "o-elevance-health"
+},
+{
+"person": "p-mortimer-buckley",
+"orgName": "Boeing",
+"title": "Director",
+"current": true,
+"src": "pfep",
+"org": "o-boeing"
+},
+{
+"person": "p-susan-desmond-hellmann",
+"orgName": "Gates Foundation",
+"title": "Former CEO",
+"current": false,
+"src": "pfep",
+"sector": "nonprofit",
+"org": "o-gates-foundation"
+},
+{
+"person": "p-suzanne-nora-johnson",
+"orgName": "Intuit",
+"title": "Director",
+"current": true,
+"src": "pfep",
+"org": "o-intuit"
+},
+{
+"person": "p-cyrus-taraporevala",
+"orgName": "Shell",
+"title": "Director",
+"current": true,
+"src": "pfep",
+"org": "shell"
 }
 ]
 }
