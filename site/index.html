@@ -249,6 +249,7 @@ body.mapmode{background:#05060b}
 .gxshape{display:flex;flex-wrap:wrap;gap:4px 14px;margin:8px 0 0;font-size:11.5px;color:#aab3c5;width:100%}.gxshape span{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.gxshape b{font-weight:600}.gxshape i{display:inline-block;width:10px;height:10px;flex:none}.sh-c{border-radius:50%;background:#9fb2cf}.sh-o{border-radius:50%;background:#9fb2cf;box-shadow:0 0 0 2.5px #c79ac4}.sh-d{background:#e9b277;transform:rotate(45deg) scale(.85)}
 .gxsec{display:inline-flex;align-items:center;gap:6px;margin-left:10px;font:600 11.5px Inter,system-ui,sans-serif;color:var(--bc);background:color-mix(in srgb,var(--bc) 16%,transparent);border:0;border-radius:99px;padding:3px 9px;cursor:pointer;vertical-align:1px}.gxsec i{width:7px;height:7px;border-radius:50%;background:var(--bc)}
 .gxbl button[aria-pressed=true]{background:rgba(255,255,255,.92);color:#0b1020;border-color:#fff}
+.lflow2{margin:clamp(28px,4vw,44px) 0 0;background:var(--card);border-radius:24px;padding:clamp(20px,3vw,32px);box-shadow:var(--sh)}.lflow2 h3{margin:0 0 6px;font-size:22px}.lfwrap{margin:18px 0 8px}.lfwrap svg{width:100%;height:auto;display:block;overflow:visible}.lfx{font:14px Inter,system-ui,sans-serif}.lfn{font-weight:600;fill:var(--ink)}.lfv{fill:var(--mute);font-weight:400}.lft{font-family:Inter,system-ui,sans-serif;fill:var(--ink);font-weight:500}.lflow2 a:hover .lft{text-decoration:underline}
 .gxlobl{display:flex;gap:9px;align-items:flex-start;margin:10px 0 0;font-size:13.5px;color:#cfd6e4;line-height:1.45}.gxlobl b{color:#f3d3ad;font-weight:600}.gxlobl i{flex:none;width:9px;height:9px;margin-top:5px;background:#e9b277;transform:rotate(45deg)}
 .gxleg.cmoff{display:none!important}
 @media(max-width:700px){.gxcm{margin:0 0 6px;font-size:12px}.gxcm button{min-height:28px;font-size:12px}.gxbl{gap:4px}.gxbl button{font-size:11px!important;min-height:22px!important;padding:0 8px!important;gap:5px!important}.gxbl button i{width:7px!important;height:7px!important}.gxshape{display:none}}
@@ -1022,6 +1023,32 @@ const BGL={member:['Former members of Congress','#c0453a'],senate:['Former Senat
 function sm$(a){return a>=1e6?'$'+(a/1e6).toFixed(1)+'M':'$'+Math.round(a/1e3)+'K'}
 function LYR(){return (D.updated&&D.updated.lobbying?+D.updated.lobbying.slice(0,4):2026)-1}
 function lob25(id){const L=(D.lobby2||{})[id];if(!L)return {v:0,f:0,t:0};const y=String(LYR()),v=L.inh[y]||0,f=L.firms.reduce((a,x)=>a+(x[1]||0),0);return {v,f,t:v||f}}
+
+function lobFlow(id){const L=(D.lobby2||{})[id],n=E[id];if(!L)return'';const fs=L.firms.filter(f=>E[f[0]]).map(f=>[f[0],(f[1]||0)+(f[2]||0)]).filter(f=>f[1]>0).sort((a,b)=>b[1]-a[1]),inh=Object.values(L.inh).reduce((a,v)=>a+v,0);
+  const ft=fs.reduce((a,f)=>a+f[1],0);if(!ft&&!inh)return'';const nar=innerWidth<700,VW=nar?560:1000,MAXF=nar?10:14,top=fs.slice(0,MAXF),rest=fs.slice(MAXF),restV=rest.reduce((a,f)=>a+f[1],0);
+  const rows=top.map(f=>({id:f[0],v:f[1],name:E[f[0]].name,c:(BLOC[blocOf(f[0])]||BLOC.other)[1]}));if(rest.length)rows.push({id:null,v:restV,name:`${rest.length} more firm${rest.length>1?'s':''}`,c:'#a8a8b0'});
+  const pad=34,rowH=nar?30:28,H=Math.max(rows.length*rowH+pad*2,240),tot=inh+ft,g2=ft&&inh?22:0,s1=(H-pad*2-g2)/tot;
+  const x1=nar?0:150,x2=nar?150:420,x3=nar?300:690,bw=12,col=(BLOC[blocOf(id)]||BLOC.other)[1],am='#d9944a',fmt=v=>sm$(v);
+  const rib=(xa,ya,yb,xb,yc,yd,c,o)=>{const xm=(xa+xb)/2;return `<path d="M${xa} ${ya.toFixed(1)}C${xm} ${ya.toFixed(1)} ${xm} ${yc.toFixed(1)} ${xb} ${yc.toFixed(1)}L${xb} ${yd.toFixed(1)}C${xm} ${yd.toFixed(1)} ${xm} ${yb.toFixed(1)} ${xa} ${yb.toFixed(1)}Z" fill="${c}" opacity="${o}"/>`};
+  let out='';const yI0=pad,yI1=pad+inh*s1,yF0=yI1+g2,yF1=yF0+ft*s1;
+  // column 1 -> column 2
+  if(inh)out+=rib(x1+bw,pad,pad+inh*s1,x2,yI0,yI1,col,.28);
+  if(ft)out+=rib(x1+bw,pad+inh*s1,pad+tot*s1,x2,yF0,yF1,am,.28);
+  // column 2 -> firms (rescaled)
+  const gap=nar?5:6,avail=H-pad*2-gap*(rows.length-1),s3=rows.length?avail/ft:0;let y=pad,yo=yF0;const fr=[];
+  rows.forEach(r=>{const h=Math.max(2.5,r.v*s3),hs=r.v*s1;out+=rib(x2+bw,yo,yo+hs,x3,y,y+h,r.c,.34);fr.push({...r,y,h});yo+=hs;y+=h+gap});
+  const trunc=(t,m)=>t.length>m?t.slice(0,m-1)+'…':t,lab=nar?15:14;
+  let nodes=`<rect x="${x1}" y="${pad}" width="${bw}" height="${(tot*s1).toFixed(1)}" rx="3" fill="${col}"/>`;
+  if(inh)nodes+=`<rect x="${x2}" y="${yI0}" width="${bw}" height="${(yI1-yI0).toFixed(1)}" rx="3" fill="${col}"/>`;
+  if(ft)nodes+=`<rect x="${x2}" y="${yF0.toFixed(1)}" width="${bw}" height="${(yF1-yF0).toFixed(1)}" rx="3" fill="${am}"/>`;
+  const t2=(x,y,a,b,anc='start')=>`<text x="${x}" y="${y}" text-anchor="${anc}" class="lfx"><tspan class="lfn">${esc(a)}</tspan><tspan x="${x}" dy="1.25em" class="lfv">${esc(b)}</tspan></text>`;
+  if(!nar)nodes+=t2(x1-12,pad+tot*s1/2-6,n.name,fmt(tot)+' in all','end');
+  if(inh)nodes+=t2(x2-10,(yI0+yI1)/2-6,'Own team',fmt(inh),'end');
+  if(ft)nodes+=t2(x2-10,(yF0+yF1)/2-6,'Outside firms',fmt(ft),'end');
+  nodes+=fr.map(r=>{const cy=r.y+r.h/2,d=6;return `<path d="M${x3+d+2} ${(cy-d).toFixed(1)}L${x3+2*d+2} ${cy.toFixed(1)}L${x3+d+2} ${(cy+d).toFixed(1)}L${x3+2} ${cy.toFixed(1)}Z" fill="${r.c}"/>${r.id?`<a href="${esc(pth(r.id))}">`:''}<text x="${x3+22}" y="${(cy+lab*.36).toFixed(1)}" class="lft" style="font-size:${lab}px">${esc(trunc(r.name,nar?20:36))}<tspan class="lfv" dx="8">${fmt(r.v)}</tspan></text>${r.id?'</a>':''}`}).join('');
+  const zf=ft&&s1?s3/s1:1;if(ft&&zf>=1.5)nodes+=`<text x="${x3}" y="${pad-14}" class="lfx"><tspan class="lfv">Outside firms, drawn ${zf>=10?Math.round(zf):zf.toFixed(1)}× larger</tspan></text>`;
+  return `<div class="lflow2"><h3>Where ${esc(n.name)}’s lobbying money goes</h3><p class="lede2">Since January ${LYR()}, from reports filed with Congress: its own Washington team${fs.length?`, and the ${fs.length} outside firm${fs.length===1?'':'s'} it pays`:''}. Each firm is coloured by its main sector; tap one to see its other clients.</p>
+  <div class="lfwrap"><svg viewBox="0 0 ${VW} ${H}" role="img" aria-label="Lobbying money from ${esc(n.name)} to its own team and outside firms">${out}${nodes}</svg></div><p class="meta">${ls('ldagov')} · <a href="/lobbying">How lobbying works ›</a></p></div>`}
 function lobFor(id){const L=(D.lobby2||{})[id];if(!L||(!L.firms.length&&!Object.keys(L.inh).length))return'';const n=E[id];
   const ih=Object.entries(L.inh).sort(),firms=L.firms.filter(f=>E[f[0]]);
   const revs=D.entities.filter(e=>e.type==='lobbyist'&&e.lb.cov&&e.lb.clients.includes(id)).slice(0,24);
@@ -1263,7 +1290,7 @@ ${tier('Owns or holds',lim(dn,'d1',l=>l.to,12))}
 ${tier(n.type==='person'?'Roles at':'Linked through people',pl.slice(0,10).map(ppill).join('')+(pl.length>10?`<button class="more" data-more="p1">Show all ${pl.length}</button>`:''))}
 </div>`:'';
   const ownH=((n.type==='person'||n.type==='politician'||n.type==='lobbyist'||n.type==='firm')&&!up.length?'':`<div><h2>Who owns ${esc(n.name)}</h2>${visBar(id)}${up.length?up.map(l=>item(l,l.from)).join(''):'<p class="empty">Nothing traced yet.</p>'}</div>`)+(dn.length?`<div><h2>What ${esc(n.name)} owns or holds</h2>${dn.map(l=>item(l,l.to)).join('')}</div>`:'');
-  const tabs=[['map','Map',mapH],['own',n.type==='person'?'Holdings':'Ownership',ownH?`<div class="cols">${ownH}</div>`:''],['people',n.type==='person'?'Roles':'People',peopleSec(id)],['money','Money',n.type==='politician'?polSec(id):n.type==='person'?paySec(id)+giveSec(id):moneySec(id)+lobFor(id)],['lobby','Lobbying',n.type==='lobbyist'||n.type==='firm'?lobSec(id):''],['dark','Seen & unseen',n.type==='person'?darkSec(id):'']].filter(t=>t[2]);
+  const tabs=[['map','Map',mapH+(n.type==='company'?lobFlow(id):'')],['own',n.type==='person'?'Holdings':'Ownership',ownH?`<div class="cols">${ownH}</div>`:''],['people',n.type==='person'?'Roles':'People',peopleSec(id)],['money','Money',n.type==='politician'?polSec(id):n.type==='person'?paySec(id)+giveSec(id):moneySec(id)+lobFor(id)],['lobby','Lobbying',n.type==='lobbyist'||n.type==='firm'?lobSec(id):''],['dark','Seen & unseen',n.type==='person'?darkSec(id):'']].filter(t=>t[2]);
   if(!tabs.some(t=>t[0]===TAB))TAB=tabs[0]?.[0]||'';
   document.body.classList.remove('home');
   app.innerHTML=`<section class="band ehead"><div class="wrap">
