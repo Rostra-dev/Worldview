@@ -1,1 +1,2587 @@
-{"walmart": {"cik": 104169, "tk": "WMT", "t": "Walmart Inc."}, "alphabet": {"cik": 1652044, "tk": "GOOGL", "t": "Alphabet Inc."}, "berkshire": {"cik": 1067983, "tk": "BRK-B", "t": "BERKSHIRE HATHAWAY INC"}, "kroger": {"cik": 56873, "tk": "KR", "t": "KROGER CO"}, "kraft": {"cik": 1637459, "tk": "KHC", "t": "Kraft Heinz Co"}, "apple": {"cik": 320193, "tk": "AAPL", "t": "Apple Inc."}, "unh": {"cik": 731766, "tk": "UNH", "t": "UNITEDHEALTH GROUP INC"}, "msft": {"cik": 789019, "tk": "MSFT", "t": "MICROSOFT CORP"}, "mckesson": {"cik": 927653, "tk": "MCK", "t": "MCKESSON CORP"}, "cvs": {"cik": 64803, "tk": "CVS", "t": "CVS HEALTH Corp"}, "cencora": {"cik": 1140859, "tk": "COR", "t": "Cencora, Inc."}, "shell": {"cik": 1306965, "tk": "SHEL", "t": "Shell plc"}, "cigna": {"cik": 1739940, "tk": "CI", "t": "Cigna Group"}, "pepsico": {"cik": 77476, "tk": "PEP", "t": "PEPSICO INC"}, "cocacola": {"cik": 21344, "tk": "KO", "t": "COCA COLA CO"}, "pg": {"cik": 80424, "tk": "PG", "t": "PROCTER & GAMBLE Co"}, "blackrock": {"cik": 2012383, "tk": "BLK", "t": "BlackRock, Inc."}, "unilever": {"cik": 217410, "tk": "UL", "t": "UNILEVER PLC"}, "generalmills": {"cik": 40704, "tk": "GIS", "t": "GENERAL MILLS INC"}, "meta": {"cik": 1326801, "tk": "META", "t": "Meta Platforms, Inc."}, "ford": {"cik": 37996, "tk": "F", "t": "FORD MOTOR CO"}, "comcast": {"cik": 1166691, "tk": "CMCSA", "t": "COMCAST CORP"}, "dell": {"cik": 1571996, "tk": "DELL", "t": "Dell Technologies Inc."}, "oracle": {"cik": 1341439, "tk": "ORCL", "t": "ORACLE CORP"}, "tyson": {"cik": 100493, "tk": "TSN", "t": "TYSON FOODS, INC."}, "nike": {"cik": 320187, "tk": "NKE", "t": "NIKE, Inc."}, "hershey": {"cik": 47111, "tk": "HSY", "t": "HERSHEY CO"}, "esteelauder": {"cik": 1001250, "tk": "EL", "t": "ESTEE LAUDER COMPANIES INC"}, "colgate": {"cik": 21665, "tk": "CL", "t": "COLGATE PALMOLIVE CO"}, "kimberlyclark": {"cik": 55785, "tk": "KMB", "t": "KIMBERLY CLARK CORP"}, "campbells": {"cik": 16732, "tk": "CPB", "t": "CAMPBELL'S Co"}, "smucker": {"cik": 91419, "tk": "SJM", "t": "J M SMUCKER Co"}, "kdp": {"cik": 1418135, "tk": "KDP", "t": "Keurig Dr Pepper Inc."}, "mcdonalds": {"cik": 63908, "tk": "MCD", "t": "MCDONALDS CORP"}, "amex": {"cik": 4962, "tk": "AXP", "t": "AMERICAN EXPRESS CO"}, "disney": {"cik": 1744489, "tk": "DIS", "t": "Walt Disney Co"}, "starbucks": {"cik": 829224, "tk": "SBUX", "t": "STARBUCKS CORP"}, "goldman": {"cik": 886982, "tk": "GS", "t": "GOLDMAN SACHS GROUP INC"}, "salesforce": {"cik": 1108524, "tk": "CRM", "t": "Salesforce, Inc."}, "jnj": {"cik": 200406, "tk": "JNJ", "t": "JOHNSON & JOHNSON"}, "gm": {"cik": 1467858, "tk": "GM", "t": "General Motors Co"}, "chevron": {"cik": 93410, "tk": "CVX", "t": "CHEVRON CORP"}, "morganstanley": {"cik": 895421, "tk": "MS", "t": "MORGAN STANLEY"}, "pfizer": {"cik": 78003, "tk": "PFE", "t": "PFIZER INC"}, "mufg": {"cik": 67088, "tk": "MUFG", "t": "MITSUBISHI UFJ FINANCIAL GROUP INC"}, "boeing": {"cik": 12927, "tk": "BA", "t": "BOEING CO"}, "caterpillar": {"cik": 18230, "tk": "CAT", "t": "CATERPILLAR INC"}, "mastercard": {"cik": 1141391, "tk": "MA", "t": "Mastercard Inc"}, "homedepot": {"cik": 354950, "tk": "HD", "t": "HOME DEPOT, INC."}, "target": {"cik": 27419, "tk": "TGT", "t": "TARGET CORP"}, "lockheed": {"cik": 936468, "tk": "LMT", "t": "LOCKHEED MARTIN CORP"}, "visa": {"cik": 1403161, "tk": "V", "t": "VISA INC."}, "fedex": {"cik": 1048911, "tk": "FDX", "t": "FEDEX CORP"}, "tesla": {"cik": 1318605, "tk": "TSLA", "t": "Tesla, Inc."}, "nvidia": {"cik": 1045810, "tk": "NVDA", "t": "NVIDIA CORP"}, "netflix": {"cik": 1065280, "tk": "NFLX", "t": "NETFLIX INC"}, "intel": {"cik": 50863, "tk": "INTC", "t": "INTEL CORP"}, "broadcom": {"cik": 1730168, "tk": "AVGO", "t": "Broadcom Inc."}, "qualcomm": {"cik": 804328, "tk": "QCOM", "t": "QUALCOMM INC/DE"}, "delta": {"cik": 27904, "tk": "DAL", "t": "DELTA AIR LINES, INC."}, "o-avery-dennison": {"cik": 8818, "tk": "AVY", "t": "Avery Dennison Corp"}, "o-tapestry": {"cik": 1116132, "tk": "TPR", "t": "TAPESTRY, INC."}, "o-international-flavors-fragrances": {"cik": 51253, "tk": "IFF", "t": "INTERNATIONAL FLAVORS & FRAGRANCES INC"}, "o-eaton": {"cik": 1551182, "tk": "ETN", "t": "Eaton Corp plc"}, "o-yum-brands": {"cik": 1041061, "tk": "YUM", "t": "YUM BRANDS INC"}, "o-diageo": {"cik": 835403, "tk": "DEO", "t": "DIAGEO PLC"}, "o-paypal": {"cik": 1633917, "tk": "PYPL", "t": "PayPal Holdings, Inc."}, "o-prudential-financial": {"cik": 1137774, "tk": "PRU", "t": "PRUDENTIAL FINANCIAL INC"}, "o-citigroup": {"cik": 831001, "tk": "C", "t": "CITIGROUP INC"}, "o-trinet": {"cik": 937098, "tk": "TNET", "t": "TRINET GROUP, INC."}, "o-amgen": {"cik": 318154, "tk": "AMGN", "t": "AMGEN INC"}, "o-phillips-66": {"cik": 1534701, "tk": "PSX", "t": "Phillips 66"}, "o-cisco-systems": {"cik": 858877, "tk": "CSCO", "t": "CISCO SYSTEMS, INC."}, "o-kyndryl": {"cik": 1867072, "tk": "KD", "t": "Kyndryl Holdings, Inc."}, "o-aptiv": {"cik": 1521332, "tk": "APTV", "t": "Aptiv PLC"}, "o-metlife": {"cik": 1099219, "tk": "MET", "t": "METLIFE INC"}, "o-graham-holdings": {"cik": 104889, "tk": "GHC", "t": "Graham Holdings Co"}, "o-medtronic": {"cik": 1613103, "tk": "MDT", "t": "Medtronic plc"}, "o-quantinuum": {"cik": 2110105, "tk": "QNT", "t": "Quantinuum Inc."}, "o-republic-services": {"cik": 1060391, "tk": "RSG", "t": "REPUBLIC SERVICES, INC."}, "o-duke-energy": {"cik": 1326160, "tk": "DUK", "t": "Duke Energy CORP"}, "o-waste-management": {"cik": 823768, "tk": "WM", "t": "WASTE MANAGEMENT INC"}, "o-baker-hughes": {"cik": 1701605, "tk": "BKR", "t": "Baker Hughes Co"}, "o-cdw": {"cik": 1402057, "tk": "CDW", "t": "CDW Corp"}, "o-abbott-laboratories": {"cik": 1800, "tk": "ABT", "t": "ABBOTT LABORATORIES"}, "o-ralph-lauren": {"cik": 1037038, "tk": "RL", "t": "RALPH LAUREN CORP"}, "o-brown-forman": {"cik": 14693, "tk": "BF-B", "t": "BROWN FORMAN CORP"}, "o-carrier-global": {"cik": 1783180, "tk": "CARR", "t": "CARRIER GLOBAL Corp"}, "o-cummins": {"cik": 26172, "tk": "CMI", "t": "CUMMINS INC"}, "o-american-airlines": {"cik": 6201, "tk": "AAL", "t": "American Airlines Group Inc."}, "o-at-t": {"cik": 732717, "tk": "T", "t": "AT&T INC."}, "o-northern-trust": {"cik": 73124, "tk": "NTRS", "t": "NORTHERN TRUST CORP"}, "o-s-p-global": {"cik": 64040, "tk": "SPGI", "t": "S&P Global Inc."}, "o-intuit": {"cik": 896878, "tk": "INTU", "t": "INTUIT INC."}, "o-illumina": {"cik": 1110803, "tk": "ILMN", "t": "ILLUMINA, INC."}, "o-williams-sonoma": {"cik": 719955, "tk": "WSM", "t": "WILLIAMS SONOMA INC"}, "o-elevance-health": {"cik": 1156039, "tk": "ELV", "t": "Elevance Health, Inc."}, "o-united-airlines": {"cik": 100517, "tk": "UAL", "t": "United Airlines Holdings, Inc."}, "o-chipotle-mexican-grill": {"cik": 1058090, "tk": "CMG", "t": "CHIPOTLE MEXICAN GRILL INC"}, "o-starwood-property-trust": {"cik": 1465128, "tk": "STWD", "t": "STARWOOD PROPERTY TRUST, INC."}, "o-w-w-grainger": {"cik": 277135, "tk": "GWW", "t": "W.W. GRAINGER, INC."}, "o-rtx": {"cik": 101829, "tk": "RTX", "t": "RTX Corp"}, "o-bristol-myers-squibb": {"cik": 14272, "tk": "BMY", "t": "BRISTOL MYERS SQUIBB CO"}, "o-ge-vernova": {"cik": 1996810, "tk": "GEV", "t": "GE Vernova Inc."}, "o-applovin": {"cik": 1751008, "tk": "APP", "t": "AppLovin Corp"}, "o-hp-inc": {"cik": 47217, "tk": "HPQ", "t": "HP INC"}, "o-dow": {"cik": 1751788, "tk": "DOW", "t": "DOW INC."}, "o-ebay": {"cik": 1065088, "tk": "EBAY", "t": "EBAY INC"}, "o-allstate": {"cik": 899051, "tk": "ALL", "t": "ALLSTATE CORP"}, "o-ecolab": {"cik": 31462, "tk": "ECL", "t": "ECOLAB INC."}, "o-bank-of-new-york-mellon": {"cik": 1390777, "tk": "BNY", "t": "Bank of New York Mellon Corp"}, "o-adobe": {"cik": 796343, "tk": "ADBE", "t": "ADOBE INC."}, "o-emerson-electric": {"cik": 32604, "tk": "EMR", "t": "EMERSON ELECTRIC CO"}, "o-abbvie": {"cik": 1551152, "tk": "ABBV", "t": "AbbVie Inc."}, "o-iqvia": {"cik": 1478242, "tk": "IQV", "t": "IQVIA HOLDINGS INC."}, "amazon": {"cik": 1018724, "tk": "AMZN", "t": "AMAZON COM INC"}, "exxon": {"cik": 2115436, "tk": "XOM", "t": "ExxonMobil Holdings Corp"}, "costco": {"cik": 909832, "tk": "COST", "t": "COSTCO WHOLESALE CORP /NEW"}, "jpm": {"cik": 19617, "tk": "JPM", "t": "JPMORGAN CHASE & CO"}, "mondelez": {"cik": 1103982, "tk": "MDLZ", "t": "Mondelez International, Inc."}, "hormel": {"cik": 48465, "tk": "HRL", "t": "HORMEL FOODS CORP /DE/"}, "molsoncoors": {"cik": 24545, "tk": "TAP", "t": "MOLSON COORS BEVERAGE CO"}, "wellsfargo": {"cik": 72971, "tk": "WFC", "t": "WELLS FARGO & COMPANY/MN"}, "ups": {"cik": 1090727, "tk": "UPS", "t": "UNITED PARCEL SERVICE INC"}, "merck": {"cik": 310158, "tk": "MRK", "t": "Merck & Co., Inc."}, "ibm": {"cik": 51143, "tk": "IBM", "t": "INTERNATIONAL BUSINESS MACHINES CORP"}, "bofa": {"cik": 70858, "tk": "BAC", "t": "BANK OF AMERICA CORP /DE/"}, "verizon": {"cik": 732712, "tk": "VZ", "t": "VERIZON COMMUNICATIONS INC"}, "lilly": {"cik": 59478, "tk": "LLY", "t": "ELI LILLY & Co"}, "northrop": {"cik": 1133421, "tk": "NOC", "t": "NORTHROP GRUMMAN CORP /DE/"}, "uber": {"cik": 1543151, "tk": "UBER", "t": "Uber Technologies, Inc"}, "spacex": {"cik": 1181412, "tk": "SPCX", "t": "Space Exploration Technologies"}, "anthropic": {"cik": 2130357, "tk": "ANT", "t": "Anthropic, PBC"}}
+{
+"walmart": {
+"cik": 104169,
+"tk": "WMT",
+"t": "Walmart Inc."
+},
+"alphabet": {
+"cik": 1652044,
+"tk": "GOOGL",
+"t": "Alphabet Inc."
+},
+"berkshire": {
+"cik": 1067983,
+"tk": "BRK-B",
+"t": "BERKSHIRE HATHAWAY INC"
+},
+"kroger": {
+"cik": 56873,
+"tk": "KR",
+"t": "KROGER CO"
+},
+"kraft": {
+"cik": 1637459,
+"tk": "KHC",
+"t": "Kraft Heinz Co"
+},
+"apple": {
+"cik": 320193,
+"tk": "AAPL",
+"t": "Apple Inc."
+},
+"unh": {
+"cik": 731766,
+"tk": "UNH",
+"t": "UNITEDHEALTH GROUP INC"
+},
+"msft": {
+"cik": 789019,
+"tk": "MSFT",
+"t": "MICROSOFT CORP"
+},
+"mckesson": {
+"cik": 927653,
+"tk": "MCK",
+"t": "MCKESSON CORP"
+},
+"cvs": {
+"cik": 64803,
+"tk": "CVS",
+"t": "CVS HEALTH Corp"
+},
+"cencora": {
+"cik": 1140859,
+"tk": "COR",
+"t": "Cencora, Inc."
+},
+"shell": {
+"cik": 1306965,
+"tk": "SHEL",
+"t": "Shell plc"
+},
+"cigna": {
+"cik": 1739940,
+"tk": "CI",
+"t": "Cigna Group"
+},
+"pepsico": {
+"cik": 77476,
+"tk": "PEP",
+"t": "PEPSICO INC"
+},
+"cocacola": {
+"cik": 21344,
+"tk": "KO",
+"t": "COCA COLA CO"
+},
+"pg": {
+"cik": 80424,
+"tk": "PG",
+"t": "PROCTER & GAMBLE Co"
+},
+"blackrock": {
+"cik": 2012383,
+"tk": "BLK",
+"t": "BlackRock, Inc."
+},
+"unilever": {
+"cik": 217410,
+"tk": "UL",
+"t": "UNILEVER PLC"
+},
+"generalmills": {
+"cik": 40704,
+"tk": "GIS",
+"t": "GENERAL MILLS INC"
+},
+"meta": {
+"cik": 1326801,
+"tk": "META",
+"t": "Meta Platforms, Inc."
+},
+"ford": {
+"cik": 37996,
+"tk": "F",
+"t": "FORD MOTOR CO"
+},
+"comcast": {
+"cik": 1166691,
+"tk": "CMCSA",
+"t": "COMCAST CORP"
+},
+"dell": {
+"cik": 1571996,
+"tk": "DELL",
+"t": "Dell Technologies Inc."
+},
+"oracle": {
+"cik": 1341439,
+"tk": "ORCL",
+"t": "ORACLE CORP"
+},
+"tyson": {
+"cik": 100493,
+"tk": "TSN",
+"t": "TYSON FOODS, INC."
+},
+"nike": {
+"cik": 320187,
+"tk": "NKE",
+"t": "NIKE, Inc."
+},
+"hershey": {
+"cik": 47111,
+"tk": "HSY",
+"t": "HERSHEY CO"
+},
+"esteelauder": {
+"cik": 1001250,
+"tk": "EL",
+"t": "ESTEE LAUDER COMPANIES INC"
+},
+"colgate": {
+"cik": 21665,
+"tk": "CL",
+"t": "COLGATE PALMOLIVE CO"
+},
+"kimberlyclark": {
+"cik": 55785,
+"tk": "KMB",
+"t": "KIMBERLY CLARK CORP"
+},
+"campbells": {
+"cik": 16732,
+"tk": "CPB",
+"t": "CAMPBELL'S Co"
+},
+"smucker": {
+"cik": 91419,
+"tk": "SJM",
+"t": "J M SMUCKER Co"
+},
+"kdp": {
+"cik": 1418135,
+"tk": "KDP",
+"t": "Keurig Dr Pepper Inc."
+},
+"mcdonalds": {
+"cik": 63908,
+"tk": "MCD",
+"t": "MCDONALDS CORP"
+},
+"amex": {
+"cik": 4962,
+"tk": "AXP",
+"t": "AMERICAN EXPRESS CO"
+},
+"disney": {
+"cik": 1744489,
+"tk": "DIS",
+"t": "Walt Disney Co"
+},
+"starbucks": {
+"cik": 829224,
+"tk": "SBUX",
+"t": "STARBUCKS CORP"
+},
+"goldman": {
+"cik": 886982,
+"tk": "GS",
+"t": "GOLDMAN SACHS GROUP INC"
+},
+"salesforce": {
+"cik": 1108524,
+"tk": "CRM",
+"t": "Salesforce, Inc."
+},
+"jnj": {
+"cik": 200406,
+"tk": "JNJ",
+"t": "JOHNSON & JOHNSON"
+},
+"gm": {
+"cik": 1467858,
+"tk": "GM",
+"t": "General Motors Co"
+},
+"chevron": {
+"cik": 93410,
+"tk": "CVX",
+"t": "CHEVRON CORP"
+},
+"morganstanley": {
+"cik": 895421,
+"tk": "MS",
+"t": "MORGAN STANLEY"
+},
+"pfizer": {
+"cik": 78003,
+"tk": "PFE",
+"t": "PFIZER INC"
+},
+"mufg": {
+"cik": 67088,
+"tk": "MUFG",
+"t": "MITSUBISHI UFJ FINANCIAL GROUP INC"
+},
+"boeing": {
+"cik": 12927,
+"tk": "BA",
+"t": "BOEING CO"
+},
+"caterpillar": {
+"cik": 18230,
+"tk": "CAT",
+"t": "CATERPILLAR INC"
+},
+"mastercard": {
+"cik": 1141391,
+"tk": "MA",
+"t": "Mastercard Inc"
+},
+"homedepot": {
+"cik": 354950,
+"tk": "HD",
+"t": "HOME DEPOT, INC."
+},
+"target": {
+"cik": 27419,
+"tk": "TGT",
+"t": "TARGET CORP"
+},
+"lockheed": {
+"cik": 936468,
+"tk": "LMT",
+"t": "LOCKHEED MARTIN CORP"
+},
+"visa": {
+"cik": 1403161,
+"tk": "V",
+"t": "VISA INC."
+},
+"fedex": {
+"cik": 1048911,
+"tk": "FDX",
+"t": "FEDEX CORP"
+},
+"tesla": {
+"cik": 1318605,
+"tk": "TSLA",
+"t": "Tesla, Inc."
+},
+"nvidia": {
+"cik": 1045810,
+"tk": "NVDA",
+"t": "NVIDIA CORP"
+},
+"netflix": {
+"cik": 1065280,
+"tk": "NFLX",
+"t": "NETFLIX INC"
+},
+"intel": {
+"cik": 50863,
+"tk": "INTC",
+"t": "INTEL CORP"
+},
+"broadcom": {
+"cik": 1730168,
+"tk": "AVGO",
+"t": "Broadcom Inc."
+},
+"qualcomm": {
+"cik": 804328,
+"tk": "QCOM",
+"t": "QUALCOMM INC/DE"
+},
+"delta": {
+"cik": 27904,
+"tk": "DAL",
+"t": "DELTA AIR LINES, INC."
+},
+"o-avery-dennison": {
+"cik": 8818,
+"tk": "AVY",
+"t": "Avery Dennison Corp"
+},
+"o-tapestry": {
+"cik": 1116132,
+"tk": "TPR",
+"t": "TAPESTRY, INC."
+},
+"o-international-flavors-fragrances": {
+"cik": 51253,
+"tk": "IFF",
+"t": "INTERNATIONAL FLAVORS & FRAGRANCES INC"
+},
+"o-eaton": {
+"cik": 1551182,
+"tk": "ETN",
+"t": "Eaton Corp plc"
+},
+"o-yum-brands": {
+"cik": 1041061,
+"tk": "YUM",
+"t": "YUM BRANDS INC"
+},
+"o-diageo": {
+"cik": 835403,
+"tk": "DEO",
+"t": "DIAGEO PLC"
+},
+"o-paypal": {
+"cik": 1633917,
+"tk": "PYPL",
+"t": "PayPal Holdings, Inc."
+},
+"o-prudential-financial": {
+"cik": 1137774,
+"tk": "PRU",
+"t": "PRUDENTIAL FINANCIAL INC"
+},
+"o-citigroup": {
+"cik": 831001,
+"tk": "C",
+"t": "CITIGROUP INC"
+},
+"o-trinet": {
+"cik": 937098,
+"tk": "TNET",
+"t": "TRINET GROUP, INC."
+},
+"o-amgen": {
+"cik": 318154,
+"tk": "AMGN",
+"t": "AMGEN INC"
+},
+"o-phillips-66": {
+"cik": 1534701,
+"tk": "PSX",
+"t": "Phillips 66"
+},
+"o-cisco-systems": {
+"cik": 858877,
+"tk": "CSCO",
+"t": "CISCO SYSTEMS, INC."
+},
+"o-kyndryl": {
+"cik": 1867072,
+"tk": "KD",
+"t": "Kyndryl Holdings, Inc."
+},
+"o-aptiv": {
+"cik": 1521332,
+"tk": "APTV",
+"t": "Aptiv PLC"
+},
+"o-metlife": {
+"cik": 1099219,
+"tk": "MET",
+"t": "METLIFE INC"
+},
+"o-graham-holdings": {
+"cik": 104889,
+"tk": "GHC",
+"t": "Graham Holdings Co"
+},
+"o-medtronic": {
+"cik": 1613103,
+"tk": "MDT",
+"t": "Medtronic plc"
+},
+"o-quantinuum": {
+"cik": 2110105,
+"tk": "QNT",
+"t": "Quantinuum Inc."
+},
+"o-republic-services": {
+"cik": 1060391,
+"tk": "RSG",
+"t": "REPUBLIC SERVICES, INC."
+},
+"o-duke-energy": {
+"cik": 1326160,
+"tk": "DUK",
+"t": "Duke Energy CORP"
+},
+"o-waste-management": {
+"cik": 823768,
+"tk": "WM",
+"t": "WASTE MANAGEMENT INC"
+},
+"o-baker-hughes": {
+"cik": 1701605,
+"tk": "BKR",
+"t": "Baker Hughes Co"
+},
+"o-cdw": {
+"cik": 1402057,
+"tk": "CDW",
+"t": "CDW Corp"
+},
+"o-abbott-laboratories": {
+"cik": 1800,
+"tk": "ABT",
+"t": "ABBOTT LABORATORIES"
+},
+"o-ralph-lauren": {
+"cik": 1037038,
+"tk": "RL",
+"t": "RALPH LAUREN CORP"
+},
+"o-brown-forman": {
+"cik": 14693,
+"tk": "BF-B",
+"t": "BROWN FORMAN CORP"
+},
+"o-carrier-global": {
+"cik": 1783180,
+"tk": "CARR",
+"t": "CARRIER GLOBAL Corp"
+},
+"o-cummins": {
+"cik": 26172,
+"tk": "CMI",
+"t": "CUMMINS INC"
+},
+"o-american-airlines": {
+"cik": 6201,
+"tk": "AAL",
+"t": "American Airlines Group Inc."
+},
+"o-at-t": {
+"cik": 732717,
+"tk": "T",
+"t": "AT&T INC."
+},
+"o-northern-trust": {
+"cik": 73124,
+"tk": "NTRS",
+"t": "NORTHERN TRUST CORP"
+},
+"o-s-p-global": {
+"cik": 64040,
+"tk": "SPGI",
+"t": "S&P Global Inc."
+},
+"o-intuit": {
+"cik": 896878,
+"tk": "INTU",
+"t": "INTUIT INC."
+},
+"o-illumina": {
+"cik": 1110803,
+"tk": "ILMN",
+"t": "ILLUMINA, INC."
+},
+"o-williams-sonoma": {
+"cik": 719955,
+"tk": "WSM",
+"t": "WILLIAMS SONOMA INC"
+},
+"o-elevance-health": {
+"cik": 1156039,
+"tk": "ELV",
+"t": "Elevance Health, Inc."
+},
+"o-united-airlines": {
+"cik": 100517,
+"tk": "UAL",
+"t": "United Airlines Holdings, Inc."
+},
+"o-chipotle-mexican-grill": {
+"cik": 1058090,
+"tk": "CMG",
+"t": "CHIPOTLE MEXICAN GRILL INC"
+},
+"o-starwood-property-trust": {
+"cik": 1465128,
+"tk": "STWD",
+"t": "STARWOOD PROPERTY TRUST, INC."
+},
+"o-w-w-grainger": {
+"cik": 277135,
+"tk": "GWW",
+"t": "W.W. GRAINGER, INC."
+},
+"o-rtx": {
+"cik": 101829,
+"tk": "RTX",
+"t": "RTX Corp"
+},
+"o-bristol-myers-squibb": {
+"cik": 14272,
+"tk": "BMY",
+"t": "BRISTOL MYERS SQUIBB CO"
+},
+"o-ge-vernova": {
+"cik": 1996810,
+"tk": "GEV",
+"t": "GE Vernova Inc."
+},
+"o-applovin": {
+"cik": 1751008,
+"tk": "APP",
+"t": "AppLovin Corp"
+},
+"o-hp-inc": {
+"cik": 47217,
+"tk": "HPQ",
+"t": "HP INC"
+},
+"o-dow": {
+"cik": 1751788,
+"tk": "DOW",
+"t": "DOW INC."
+},
+"o-ebay": {
+"cik": 1065088,
+"tk": "EBAY",
+"t": "EBAY INC"
+},
+"o-allstate": {
+"cik": 899051,
+"tk": "ALL",
+"t": "ALLSTATE CORP"
+},
+"o-ecolab": {
+"cik": 31462,
+"tk": "ECL",
+"t": "ECOLAB INC."
+},
+"o-bank-of-new-york-mellon": {
+"cik": 1390777,
+"tk": "BNY",
+"t": "Bank of New York Mellon Corp"
+},
+"o-adobe": {
+"cik": 796343,
+"tk": "ADBE",
+"t": "ADOBE INC."
+},
+"o-emerson-electric": {
+"cik": 32604,
+"tk": "EMR",
+"t": "EMERSON ELECTRIC CO"
+},
+"o-abbvie": {
+"cik": 1551152,
+"tk": "ABBV",
+"t": "AbbVie Inc."
+},
+"o-iqvia": {
+"cik": 1478242,
+"tk": "IQV",
+"t": "IQVIA HOLDINGS INC."
+},
+"amazon": {
+"cik": 1018724,
+"tk": "AMZN",
+"t": "AMAZON COM INC"
+},
+"exxon": {
+"cik": 2115436,
+"tk": "XOM",
+"t": "ExxonMobil Holdings Corp"
+},
+"costco": {
+"cik": 909832,
+"tk": "COST",
+"t": "COSTCO WHOLESALE CORP /NEW"
+},
+"jpm": {
+"cik": 19617,
+"tk": "JPM",
+"t": "JPMORGAN CHASE & CO"
+},
+"mondelez": {
+"cik": 1103982,
+"tk": "MDLZ",
+"t": "Mondelez International, Inc."
+},
+"hormel": {
+"cik": 48465,
+"tk": "HRL",
+"t": "HORMEL FOODS CORP /DE/"
+},
+"molsoncoors": {
+"cik": 24545,
+"tk": "TAP",
+"t": "MOLSON COORS BEVERAGE CO"
+},
+"wellsfargo": {
+"cik": 72971,
+"tk": "WFC",
+"t": "WELLS FARGO & COMPANY/MN"
+},
+"ups": {
+"cik": 1090727,
+"tk": "UPS",
+"t": "UNITED PARCEL SERVICE INC"
+},
+"merck": {
+"cik": 310158,
+"tk": "MRK",
+"t": "Merck & Co., Inc."
+},
+"ibm": {
+"cik": 51143,
+"tk": "IBM",
+"t": "INTERNATIONAL BUSINESS MACHINES CORP"
+},
+"bofa": {
+"cik": 70858,
+"tk": "BAC",
+"t": "BANK OF AMERICA CORP /DE/"
+},
+"verizon": {
+"cik": 732712,
+"tk": "VZ",
+"t": "VERIZON COMMUNICATIONS INC"
+},
+"lilly": {
+"cik": 59478,
+"tk": "LLY",
+"t": "ELI LILLY & Co"
+},
+"northrop": {
+"cik": 1133421,
+"tk": "NOC",
+"t": "NORTHROP GRUMMAN CORP /DE/"
+},
+"uber": {
+"cik": 1543151,
+"tk": "UBER",
+"t": "Uber Technologies, Inc"
+},
+"spacex": {
+"cik": 1181412,
+"tk": "SPCX",
+"t": "Space Exploration Technologies"
+},
+"anthropic": {
+"cik": 2130357,
+"tk": "ANT",
+"t": "Anthropic, PBC"
+},
+"cardinal-health": {
+"cik": 721371,
+"tk": "CAH",
+"t": "Cardinal Health"
+},
+"centene": {
+"cik": 1071739,
+"tk": "CNC",
+"t": "Centene"
+},
+"marathon-petroleum": {
+"cik": 1510295,
+"tk": "MPC",
+"t": "Marathon Petroleum"
+},
+"stonex": {
+"cik": 913760,
+"tk": "SNEX",
+"t": "StoneX"
+},
+"humana": {
+"cik": 49071,
+"tk": "HUM",
+"t": "Humana"
+},
+"o-valero-energy": {
+"cik": 1035002,
+"tk": "VLO",
+"t": "Valero Energy"
+},
+"t-mobile": {
+"cik": 1283699,
+"tk": "TMUS",
+"t": "T-Mobile"
+},
+"progressive": {
+"cik": 80661,
+"tk": "PGR",
+"t": "Progressive"
+},
+"o-lowe-s": {
+"cik": 60667,
+"tk": "LOW",
+"t": "Lowe\u2019s"
+},
+"sysco": {
+"cik": 96021,
+"tk": "SYY",
+"t": "Sysco"
+},
+"albertsons": {
+"cik": 1646972,
+"tk": "ACI",
+"t": "Albertsons"
+},
+"archer-daniels-midland": {
+"cik": 7084,
+"tk": "ADM",
+"t": "Archer Daniels Midland"
+},
+"hca-healthcare": {
+"cik": 860730,
+"tk": "HCA",
+"t": "HCA Healthcare"
+},
+"performance-food-group": {
+"cik": 1618673,
+"tk": "PFGC",
+"t": "Performance Food Group"
+},
+"td-synnex": {
+"cik": 1177394,
+"tk": "SNX",
+"t": "TD Synnex"
+},
+"galaxy-digital": {
+"cik": 1859392,
+"tk": "GLXY",
+"t": "Galaxy Digital"
+},
+"tjx": {
+"cik": 109198,
+"tk": "TJX",
+"t": "TJX"
+},
+"conocophillips": {
+"cik": 1163165,
+"tk": "COP",
+"t": "ConocoPhillips"
+},
+"charter-communications": {
+"cik": 1091667,
+"tk": "CHTR",
+"t": "Charter Communications"
+},
+"capital-one": {
+"cik": 927628,
+"tk": "COF",
+"t": "Capital One"
+},
+"enterprise-products": {
+"cik": 1061219,
+"tk": "EPD",
+"t": "Enterprise Products"
+},
+"ingram-micro": {
+"cik": 1897762,
+"tk": "INGM",
+"t": "Ingram Micro"
+},
+"general-dynamics": {
+"cik": 40533,
+"tk": "GD",
+"t": "General Dynamics"
+},
+"travelers": {
+"cik": 86312,
+"tk": "TRV",
+"t": "Travelers"
+},
+"o-ge-aerospace": {
+"cik": 40545,
+"tk": "GE",
+"t": "GE Aerospace"
+},
+"deere": {
+"cik": 315189,
+"tk": "DE",
+"t": "Deere"
+},
+"molina-healthcare": {
+"cik": 1179929,
+"tk": "MOH",
+"t": "Molina Healthcare"
+},
+"thermo-fisher": {
+"cik": 97745,
+"tk": "TMO",
+"t": "Thermo Fisher"
+},
+"plains-all-american": {
+"cik": 1070423,
+"tk": "PAA",
+"t": "Plains All American"
+},
+"dollar-general": {
+"cik": 29534,
+"tk": "DG",
+"t": "Dollar General"
+},
+"o-best-buy": {
+"cik": 764478,
+"tk": "BBY",
+"t": "Best Buy"
+},
+"philip-morris-international": {
+"cik": 1413329,
+"tk": "PM",
+"t": "Philip Morris International"
+},
+"cbre": {
+"cik": 1138118,
+"tk": "CBRE",
+"t": "CBRE"
+},
+"us-foods": {
+"cik": 1665918,
+"tk": "USFD",
+"t": "US Foods"
+},
+"lithia": {
+"cik": 1023128,
+"tk": "LAD",
+"t": "Lithia"
+},
+"honeywell": {
+"cik": 773840,
+"tk": "HON",
+"t": "Honeywell"
+},
+"micron-technology": {
+"cik": 723125,
+"tk": "MU",
+"t": "Micron Technology"
+},
+"world-kinect": {
+"cik": 789460,
+"tk": "WKC",
+"t": "World Kinect"
+},
+"slb": {
+"cik": 87347,
+"tk": "SLB",
+"t": "SLB"
+},
+"chs": {
+"cik": 823277,
+"tk": "CHSCL",
+"t": "CHS"
+},
+"amd": {
+"cik": 2488,
+"tk": "AMD",
+"t": "AMD"
+},
+"coupang": {
+"cik": 1834584,
+"tk": "CPNG",
+"t": "Coupang"
+},
+"hewlett-packard-enterprise": {
+"cik": 1645590,
+"tk": "HPE",
+"t": "Hewlett Packard Enterprise"
+},
+"d-r-horton": {
+"cik": 882184,
+"tk": "DHI",
+"t": "D.R. Horton"
+},
+"lennar": {
+"cik": 920760,
+"tk": "LEN",
+"t": "Lennar"
+},
+"oneok": {
+"cik": 1039684,
+"tk": "OKE",
+"t": "ONEOK"
+},
+"nucor": {
+"cik": 73309,
+"tk": "NUE",
+"t": "Nucor"
+},
+"apollo-global-management": {
+"cik": 1858681,
+"tk": "APO",
+"t": "Apollo Global Management"
+},
+"penske-automotive-group": {
+"cik": 1019849,
+"tk": "PAG",
+"t": "Penske Automotive Group"
+},
+"united-natural-foods": {
+"cik": 1020859,
+"tk": "UNFI",
+"t": "United Natural Foods"
+},
+"arrow-electronics": {
+"cik": 7536,
+"tk": "ARW",
+"t": "Arrow Electronics"
+},
+"ferguson": {
+"cik": 2011641,
+"tk": "FERG",
+"t": "Ferguson"
+},
+"nrg-energy": {
+"cik": 1013871,
+"tk": "NRG",
+"t": "NRG Energy"
+},
+"lyondellbasell": {
+"cik": 1489393,
+"tk": "LYB",
+"t": "LyondellBasell"
+},
+"jabil": {
+"cik": 898293,
+"tk": "JBL",
+"t": "Jabil"
+},
+"southern-company": {
+"cik": 92122,
+"tk": "SO",
+"t": "Southern Company"
+},
+"gilead-sciences": {
+"cik": 882095,
+"tk": "GILD",
+"t": "Gilead Sciences"
+},
+"pbf-energy": {
+"cik": 1534504,
+"tk": "PBF",
+"t": "PBF Energy"
+},
+"paramount-skydance": {
+"cik": 2041610,
+"tk": "SKYD",
+"t": "Paramount Skydance"
+},
+"u-s-bancorp": {
+"cik": 36104,
+"tk": "USB",
+"t": "U.S. Bancorp"
+},
+"quanta-services": {
+"cik": 1050915,
+"tk": "PWR",
+"t": "Quanta Services"
+},
+"paccar": {
+"cik": 75362,
+"tk": "PCAR",
+"t": "PACCAR"
+},
+"medline": {
+"cik": 2046386,
+"tk": "MDLN",
+"t": "Medline"
+},
+"the-hartford": {
+"cik": 874766,
+"tk": "HIG",
+"t": "The Hartford"
+},
+"applied-materials": {
+"cik": 6951,
+"tk": "AMAT",
+"t": "Applied Materials"
+},
+"southwest-airlines": {
+"cik": 92380,
+"tk": "LUV",
+"t": "Southwest Airlines"
+},
+"flex": {
+"cik": 866374,
+"tk": "FLEX",
+"t": "Flex"
+},
+"avnet": {
+"cik": 8858,
+"tk": "AVT",
+"t": "Avnet"
+},
+"autonation": {
+"cik": 350698,
+"tk": "AN",
+"t": "AutoNation"
+},
+"marsh-mclennan": {
+"cik": 62709,
+"tk": "MRSH",
+"t": "Marsh McLennan"
+},
+"booking-holdings": {
+"cik": 1075531,
+"tk": "BKNG",
+"t": "Booking Holdings"
+},
+"hf-sinclair": {
+"cik": 1915657,
+"tk": "DINO",
+"t": "HF Sinclair"
+},
+"aig": {
+"cik": 5272,
+"tk": "AIG",
+"t": "AIG"
+},
+"carnival": {
+"cik": 815097,
+"tk": "CCL",
+"t": "Carnival"
+},
+"o-marriott-international": {
+"cik": 1048286,
+"tk": "MAR",
+"t": "Marriott International"
+},
+"jll": {
+"cik": 1037976,
+"tk": "JLL",
+"t": "JLL"
+},
+"freeport-mcmoran": {
+"cik": 831259,
+"tk": "FCX",
+"t": "Freeport-McMoRan"
+},
+"carmax": {
+"cik": 1170010,
+"tk": "KMX",
+"t": "CarMax"
+},
+"nextera-energy": {
+"cik": 753308,
+"tk": "NEE",
+"t": "NextEra Energy"
+},
+"constellation-energy": {
+"cik": 1868275,
+"tk": "CEG",
+"t": "Constellation Energy"
+},
+"live-nation": {
+"cik": 1335258,
+"tk": "LYV",
+"t": "Live Nation"
+},
+"stryker": {
+"cik": 310764,
+"tk": "SYK",
+"t": "Stryker"
+},
+"3m": {
+"cik": 66740,
+"tk": "MMM",
+"t": "3M"
+},
+"pg-and-e": {
+"cik": 1004980,
+"tk": "PCG",
+"t": "PG&E"
+},
+"o-danaher": {
+"cik": 313616,
+"tk": "DHR",
+"t": "Danaher"
+},
+"union-pacific": {
+"cik": 100885,
+"tk": "UNP",
+"t": "Union Pacific"
+},
+"genuine-parts": {
+"cik": 40987,
+"tk": "GPC",
+"t": "Genuine Parts"
+},
+"exelon": {
+"cik": 1109357,
+"tk": "EXC",
+"t": "Exelon"
+},
+"block": {
+"cik": 1512673,
+"tk": "XYZ",
+"t": "Block"
+},
+"o-charles-schwab": {
+"cik": 316709,
+"tk": "SCHW",
+"t": "Charles Schwab"
+},
+"reinsurance-group-of-america": {
+"cik": 898174,
+"tk": "RGA",
+"t": "Reinsurance Group of America"
+},
+"international-paper": {
+"cik": 51434,
+"tk": "IP",
+"t": "International Paper"
+},
+"sherwin-williams": {
+"cik": 89800,
+"tk": "SHW",
+"t": "Sherwin-Williams"
+},
+"wesco-international": {
+"cik": 929008,
+"tk": "WCC",
+"t": "WESCO International"
+},
+"altria": {
+"cik": 764180,
+"tk": "MO",
+"t": "Altria"
+},
+"lear": {
+"cik": 842162,
+"tk": "LEA",
+"t": "Lear"
+},
+"lam-research": {
+"cik": 707549,
+"tk": "LRCX",
+"t": "Lam Research"
+},
+"pnc": {
+"cik": 713676,
+"tk": "PNC",
+"t": "PNC Financial Services"
+},
+"amphenol": {
+"cik": 820313,
+"tk": "APH",
+"t": "Amphenol"
+},
+"ross-stores": {
+"cik": 745732,
+"tk": "ROST",
+"t": "Ross Stores"
+},
+"newmont": {
+"cik": 1164727,
+"tk": "NEM",
+"t": "Newmont"
+},
+"eog-resources": {
+"cik": 821189,
+"tk": "EOG",
+"t": "EOG Resources"
+},
+"o-macy-s": {
+"cik": 794367,
+"tk": "M",
+"t": "Macy\u2019s"
+},
+"group-1-automotive": {
+"cik": 1031203,
+"tk": "GPI",
+"t": "Group 1 Automotive"
+},
+"halliburton": {
+"cik": 45012,
+"tk": "HAL",
+"t": "Halliburton"
+},
+"supermicro": {
+"cik": 1375365,
+"tk": "SMCI",
+"t": "Supermicro"
+},
+"american-electric-power": {
+"cik": 4904,
+"tk": "AEP",
+"t": "American Electric Power"
+},
+"occidental-petroleum": {
+"cik": 797468,
+"tk": "OXY",
+"t": "Occidental Petroleum"
+},
+"bjs-wholesale-club": {
+"cik": 1531152,
+"tk": "BJ",
+"t": "BJ's Wholesale Club"
+},
+"l3harris": {
+"cik": 202058,
+"tk": "LHX",
+"t": "L3Harris"
+},
+"tenet-healthcare": {
+"cik": 70318,
+"tk": "THC",
+"t": "Tenet Healthcare"
+},
+"fiserv": {
+"cik": 798354,
+"tk": "FISV",
+"t": "Fiserv"
+},
+"cognizant": {
+"cik": 1058290,
+"tk": "CTSH",
+"t": "Cognizant"
+},
+"ge-healthcare": {
+"cik": 1932393,
+"tk": "GEHC",
+"t": "GE HealthCare"
+},
+"adp": {
+"cik": 8670,
+"tk": "ADP",
+"t": "ADP"
+},
+"carvana": {
+"cik": 1690820,
+"tk": "CVNA",
+"t": "Carvana"
+},
+"boston-scientific": {
+"cik": 885725,
+"tk": "BSX",
+"t": "Boston Scientific"
+},
+"cheniere-energy": {
+"cik": 3570,
+"tk": "LNG",
+"t": "Cheniere Energy"
+},
+"parker-hannifin": {
+"cik": 76334,
+"tk": "PH",
+"t": "Parker-Hannifin"
+},
+"o-kkr": {
+"cik": 1404912,
+"tk": "KKR",
+"t": "KKR"
+},
+"dollar-tree": {
+"cik": 935703,
+"tk": "DLTR",
+"t": "Dollar Tree"
+},
+"murphy-usa": {
+"cik": 1573516,
+"tk": "MUSA",
+"t": "Murphy USA"
+},
+"edison-international": {
+"cik": 827052,
+"tk": "EIX",
+"t": "Edison International"
+},
+"autozone": {
+"cik": 866787,
+"tk": "AZO",
+"t": "AutoZone"
+},
+"ameriprise-financial": {
+"cik": 820027,
+"tk": "AMP",
+"t": "Ameriprise Financial"
+},
+"cleveland-cliffs": {
+"cik": 764065,
+"tk": "CLF",
+"t": "Cleveland-Cliffs"
+},
+"global-partners": {
+"cik": 1323468,
+"tk": "GLP",
+"t": "Global Partners"
+},
+"becton-dickinson": {
+"cik": 10795,
+"tk": "BDX",
+"t": "Becton Dickinson"
+},
+"aramark": {
+"cik": 1584509,
+"tk": "ARMK",
+"t": "Aramark"
+},
+"pilgrims-pride": {
+"cik": 802481,
+"tk": "PPC",
+"t": "Pilgrim's Pride"
+},
+"corebridge-financial": {
+"cik": 1889539,
+"tk": "CRBG",
+"t": "Corebridge Financial"
+},
+"loews": {
+"cik": 60086,
+"tk": "L",
+"t": "Loews"
+},
+"goodyear": {
+"cik": 42582,
+"tk": "GT",
+"t": "Goodyear"
+},
+"lincoln-national": {
+"cik": 59558,
+"tk": "LNC",
+"t": "Lincoln National"
+},
+"steel-dynamics": {
+"cik": 1022671,
+"tk": "STLD",
+"t": "Steel Dynamics"
+},
+"asbury-automotive-group": {
+"cik": 1144980,
+"tk": "ABG",
+"t": "Asbury Automotive Group"
+},
+"manpowergroup": {
+"cik": 871763,
+"tk": "MAN",
+"t": "ManpowerGroup"
+},
+"royal-caribbean": {
+"cik": 884887,
+"tk": "RCL",
+"t": "Royal Caribbean"
+},
+"oreilly-automotive": {
+"cik": 898173,
+"tk": "ORLY",
+"t": "O'Reilly Automotive"
+},
+"vistra": {
+"cik": 1692819,
+"tk": "VST",
+"t": "Vistra"
+},
+"texas-instruments": {
+"cik": 97476,
+"tk": "TXN",
+"t": "Texas Instruments"
+},
+"caseys": {
+"cik": 726958,
+"tk": "CASY",
+"t": "Casey's"
+},
+"mgm-resorts": {
+"cik": 789570,
+"tk": "MGM",
+"t": "MGM Resorts"
+},
+"corteva": {
+"cik": 1755672,
+"tk": "CTVA",
+"t": "Corteva"
+},
+"universal-health-services": {
+"cik": 352915,
+"tk": "UHS",
+"t": "Universal Health Services"
+},
+"pultegroup": {
+"cik": 822416,
+"tk": "PHM",
+"t": "PulteGroup"
+},
+"omnicom": {
+"cik": 29989,
+"tk": "OMC",
+"t": "Omnicom"
+},
+"dicks-sporting-goods": {
+"cik": 1089063,
+"tk": "DKS",
+"t": "Dick's Sporting Goods"
+},
+"devon-energy": {
+"cik": 1090012,
+"tk": "DVN",
+"t": "Devon Energy"
+},
+"leidos": {
+"cik": 1336920,
+"tk": "LDOS",
+"t": "Leidos"
+},
+"aflac": {
+"cik": 4977,
+"tk": "AFL",
+"t": "Aflac"
+},
+"consolidated-edison": {
+"cik": 1047862,
+"tk": "ED",
+"t": "Consolidated Edison"
+},
+"targa-resources": {
+"cik": 1389170,
+"tk": "TRGP",
+"t": "Targa Resources"
+},
+"lpl-financial": {
+"cik": 1397911,
+"tk": "LPLA",
+"t": "LPL Financial"
+},
+"emcor": {
+"cik": 105634,
+"tk": "EME",
+"t": "EMCOR"
+},
+"kinder-morgan": {
+"cik": 1506307,
+"tk": "KMI",
+"t": "Kinder Morgan"
+},
+"dominion-energy": {
+"cik": 715957,
+"tk": "D",
+"t": "Dominion Energy"
+},
+"flutter-entertainment": {
+"cik": 1635327,
+"tk": "FLUT",
+"t": "Flutter Entertainment"
+},
+"fox-corporation": {
+"cik": 1754301,
+"tk": "FOXA",
+"t": "Fox Corporation"
+},
+"o-c-h-robinson": {
+"cik": 1043277,
+"tk": "CHRW",
+"t": "C.H. Robinson"
+},
+"aecom": {
+"cik": 868857,
+"tk": "ACM",
+"t": "AECOM"
+},
+"united-rentals": {
+"cik": 1067701,
+"tk": "URI",
+"t": "United Rentals"
+},
+"illinois-tool-works": {
+"cik": 49826,
+"tk": "ITW",
+"t": "Illinois Tool Works"
+},
+"raymond-james-financial": {
+"cik": 720005,
+"tk": "RJF",
+"t": "Raymond James Financial"
+},
+"ppg-industries": {
+"cik": 79879,
+"tk": "PPG",
+"t": "PPG Industries"
+},
+"corning": {
+"cik": 24741,
+"tk": "GLW",
+"t": "Corning"
+},
+"principal-financial": {
+"cik": 1126328,
+"tk": "PFG",
+"t": "Principal Financial"
+},
+"smithfield-foods": {
+"cik": 91388,
+"tk": "SFD",
+"t": "Smithfield Foods"
+},
+"kohls": {
+"cik": 885639,
+"tk": "KSS",
+"t": "Kohl's"
+},
+"tractor-supply": {
+"cik": 916365,
+"tk": "TSCO",
+"t": "Tractor Supply"
+},
+"o-whirlpool": {
+"cik": 106640,
+"tk": "WHR",
+"t": "Whirlpool"
+},
+"markel": {
+"cik": 1096343,
+"tk": "MKL",
+"t": "Markel"
+},
+"fluor": {
+"cik": 1124198,
+"tk": "FLR",
+"t": "Fluor"
+},
+"gap-inc": {
+"cik": 39911,
+"tk": "GAP",
+"t": "Gap Inc."
+},
+"builders-firstsource": {
+"cik": 1316835,
+"tk": "BLDR",
+"t": "Builders FirstSource"
+},
+"sonic-automotive": {
+"cik": 1043509,
+"tk": "SAH",
+"t": "Sonic Automotive"
+},
+"stanley-black-and-decker": {
+"cik": 93556,
+"tk": "SWK",
+"t": "Stanley Black & Decker"
+},
+"firstenergy": {
+"cik": 1031296,
+"tk": "FE",
+"t": "FirstEnergy"
+},
+"diamondback-energy": {
+"cik": 1539838,
+"tk": "FANG",
+"t": "Diamondback Energy"
+},
+"echostar": {
+"cik": 1415404,
+"tk": "ECHO",
+"t": "EchoStar"
+},
+"cna-financial": {
+"cik": 21175,
+"tk": "CNA",
+"t": "CNA Financial"
+},
+"williams-companies": {
+"cik": 107263,
+"tk": "WMB",
+"t": "Williams Companies"
+},
+"textron": {
+"cik": 217346,
+"tk": "TXT",
+"t": "Textron"
+},
+"expedia": {
+"cik": 1324424,
+"tk": "EXPE",
+"t": "Expedia"
+},
+"w-r-berkley": {
+"cik": 11544,
+"tk": "WRB",
+"t": "W. R. Berkley"
+},
+"blackstone": {
+"cik": 1393818,
+"tk": "BX",
+"t": "Blackstone"
+},
+"fidelity-national-financial": {
+"cik": 1331875,
+"tk": "FNF",
+"t": "Fidelity National Financial"
+},
+"otis-worldwide": {
+"cik": 1781335,
+"tk": "OTIS",
+"t": "Otis Worldwide"
+},
+"amentum": {
+"cik": 2011286,
+"tk": "AMTM",
+"t": "Amentum"
+},
+"regeneron-pharmaceuticals": {
+"cik": 872589,
+"tk": "REGN",
+"t": "Regeneron Pharmaceuticals"
+},
+"borgwarner": {
+"cik": 908255,
+"tk": "BWA",
+"t": "BorgWarner"
+},
+"viatris": {
+"cik": 1792044,
+"tk": "VTRS",
+"t": "Viatris"
+},
+"mastec": {
+"cik": 15615,
+"tk": "MTZ",
+"t": "MasTec"
+},
+"reliance": {
+"cik": 861884,
+"tk": "RS",
+"t": "Reliance"
+},
+"alaska-air": {
+"cik": 766421,
+"tk": "ALK",
+"t": "Alaska Air"
+},
+"csx": {
+"cik": 277948,
+"tk": "CSX",
+"t": "CSX"
+},
+"labcorp": {
+"cik": 920148,
+"tk": "LH",
+"t": "Labcorp"
+},
+"statestreet": {
+"cik": 93751,
+"tk": "STT",
+"t": "State Street"
+},
+"arthur-j-gallagher": {
+"cik": 354190,
+"tk": "AJG",
+"t": "Arthur J. Gallagher"
+},
+"venture-global": {
+"cik": 2007855,
+"tk": "VG",
+"t": "Venture Global"
+},
+"doordash": {
+"cik": 1792789,
+"tk": "DASH",
+"t": "DoorDash"
+},
+"sempra": {
+"cik": 1032208,
+"tk": "SRE",
+"t": "Sempra"
+},
+"lkq": {
+"cik": 1065696,
+"tk": "LKQ",
+"t": "LKQ"
+},
+"davita": {
+"cik": 927066,
+"tk": "DVA",
+"t": "DaVita"
+},
+"eversource-energy": {
+"cik": 72741,
+"tk": "ES",
+"t": "Eversource Energy"
+},
+"southern-copper": {
+"cik": 1001838,
+"tk": "SCCO",
+"t": "Southern Copper"
+},
+"servicenow": {
+"cik": 1373715,
+"tk": "NOW",
+"t": "ServiceNow"
+},
+"darden-restaurants": {
+"cik": 940944,
+"tk": "DRI",
+"t": "Darden Restaurants"
+},
+"henry-schein": {
+"cik": 1000228,
+"tk": "HSIC",
+"t": "Henry Schein"
+},
+"gxo-logistics": {
+"cik": 1852244,
+"tk": "GXO",
+"t": "GXO Logistics"
+},
+"ball-corporation": {
+"cik": 9389,
+"tk": "BALL",
+"t": "Ball Corporation"
+},
+"unum": {
+"cik": 5513,
+"tk": "UNM",
+"t": "Unum"
+},
+"las-vegas-sands": {
+"cik": 1300514,
+"tk": "LVS",
+"t": "Las Vegas Sands"
+},
+"entergy": {
+"cik": 65984,
+"tk": "ETR",
+"t": "Entergy"
+},
+"brightspring-health-services": {
+"cik": 1865782,
+"tk": "BTSG",
+"t": "BrightSpring Health Services"
+},
+"alcoa": {
+"cik": 1675149,
+"tk": "AA",
+"t": "Alcoa"
+},
+"assurant": {
+"cik": 1267238,
+"tk": "AIZ",
+"t": "Assurant"
+},
+"ryder-system": {
+"cik": 85961,
+"tk": "R",
+"t": "Ryder System"
+},
+"dxc-technology": {
+"cik": 1688568,
+"tk": "DXC",
+"t": "DXC Technology"
+},
+"intercontinental-exchange": {
+"cik": 1571949,
+"tk": "ICE",
+"t": "Intercontinental Exchange"
+},
+"cincinnati-financial": {
+"cik": 20286,
+"tk": "CINF",
+"t": "Cincinnati Financial"
+},
+"chewy": {
+"cik": 1766502,
+"tk": "CHWY",
+"t": "Chewy"
+},
+"community-health-systems": {
+"cik": 1108109,
+"tk": "CYH",
+"t": "Community Health Systems"
+},
+"huntington-ingalls-industries": {
+"cik": 1501585,
+"tk": "HII",
+"t": "Huntington Ingalls Industries"
+},
+"wayfair": {
+"cik": 1616707,
+"tk": "W",
+"t": "Wayfair"
+},
+"lumen-technologies": {
+"cik": 18926,
+"tk": "LUMN",
+"t": "Lumen Technologies"
+},
+"ulta-beauty": {
+"cik": 1403568,
+"tk": "ULTA",
+"t": "Ulta Beauty"
+},
+"crown-holdings": {
+"cik": 1219601,
+"tk": "CCK",
+"t": "Crown Holdings"
+},
+"airbnb": {
+"cik": 1559720,
+"tk": "ABNB",
+"t": "Airbnb"
+},
+"norfolk-southern": {
+"cik": 702165,
+"tk": "NSC",
+"t": "Norfolk Southern"
+},
+"public-service-enterprise": {
+"cik": 788784,
+"tk": "PEG",
+"t": "Public Service Enterprise"
+},
+"kla": {
+"cik": 319201,
+"tk": "KLAC",
+"t": "KLA"
+},
+"expand-energy": {
+"cik": 895126,
+"tk": "EXE",
+"t": "Expand Energy"
+},
+"mosaic": {
+"cik": 1285785,
+"tk": "MOS",
+"t": "Mosaic"
+},
+"hilton": {
+"cik": 1585689,
+"tk": "HLT",
+"t": "Hilton"
+},
+"air-products": {
+"cik": 2969,
+"tk": "APD",
+"t": "Air Products"
+},
+"jacobs-solutions": {
+"cik": 52988,
+"tk": "J",
+"t": "Jacobs Solutions"
+},
+"vertex-pharmaceuticals": {
+"cik": 875320,
+"tk": "VRTX",
+"t": "Vertex Pharmaceuticals"
+},
+"j-b-hunt": {
+"cik": 728535,
+"tk": "JBHT",
+"t": "J.B. Hunt"
+},
+"yum-china": {
+"cik": 1673358,
+"tk": "YUMC",
+"t": "Yum China"
+},
+"oscar-health": {
+"cik": 1568651,
+"tk": "OSCR",
+"t": "Oscar Health"
+},
+"motorola-solutions": {
+"cik": 68505,
+"tk": "MSI",
+"t": "Motorola Solutions"
+},
+"equitable-holdings": {
+"cik": 1333986,
+"tk": "EQH",
+"t": "Equitable Holdings"
+},
+"avis-budget": {
+"cik": 723612,
+"tk": "CAR",
+"t": "Avis Budget"
+},
+"burlington-stores": {
+"cik": 1579298,
+"tk": "BURL",
+"t": "Burlington Stores"
+},
+"caesars-entertainment": {
+"cik": 1590895,
+"tk": "CZR",
+"t": "Caesars Entertainment"
+},
+"conagra-brands": {
+"cik": 23217,
+"tk": "CAG",
+"t": "Conagra Brands"
+},
+"cintas": {
+"cik": 723254,
+"tk": "CTAS",
+"t": "Cintas"
+},
+"baxter-international": {
+"cik": 10456,
+"tk": "BAX",
+"t": "Baxter International"
+},
+"booz-allen-hamilton": {
+"cik": 1443646,
+"tk": "BAH",
+"t": "Booz Allen Hamilton"
+},
+"westlake": {
+"cik": 1262823,
+"tk": "WLK",
+"t": "Westlake"
+},
+"wabtec": {
+"cik": 943452,
+"tk": "WAB",
+"t": "Wabtec"
+},
+"sunbelt-rentals": {
+"cik": 2083785,
+"tk": "SUNB",
+"t": "Sunbelt Rentals"
+},
+"expeditors": {
+"cik": 746515,
+"tk": "EXPD",
+"t": "Expeditors"
+},
+"quest-diagnostics": {
+"cik": 1022079,
+"tk": "DGX",
+"t": "Quest Diagnostics"
+},
+"analog-devices": {
+"cik": 6281,
+"tk": "ADI",
+"t": "Analog Devices"
+},
+"the-andersons": {
+"cik": 821026,
+"tk": "ANDE",
+"t": "The Andersons"
+},
+"gold-com": {
+"cik": 1591588,
+"tk": "GOLD",
+"t": "Gold.com"
+},
+"toll-brothers": {
+"cik": 794170,
+"tk": "TOL",
+"t": "Toll Brothers"
+},
+"welltower": {
+"cik": 766704,
+"tk": "WELL",
+"t": "Welltower"
+},
+"jefferies-financial": {
+"cik": 96223,
+"tk": "JEF",
+"t": "Jefferies Financial"
+},
+"autoliv": {
+"cik": 1034670,
+"tk": "ALV",
+"t": "Autoliv"
+},
+"mohawk-industries": {
+"cik": 851968,
+"tk": "MHK",
+"t": "Mohawk Industries"
+},
+"delek-us": {
+"cik": 1694426,
+"tk": "DK",
+"t": "Delek US"
+},
+"fidelity-national-information-services": {
+"cik": 1136893,
+"tk": "FIS",
+"t": "Fidelity National Information Services"
+},
+"american-tower": {
+"cik": 1053507,
+"tk": "AMT",
+"t": "American Tower"
+},
+"oshkosh": {
+"cik": 775158,
+"tk": "OSK",
+"t": "Oshkosh"
+},
+"nvr": {
+"cik": 906163,
+"tk": "NVR",
+"t": "NVR"
+},
+"vertiv": {
+"cik": 1674101,
+"tk": "VRT",
+"t": "Vertiv"
+},
+"owens-corning": {
+"cik": 1370946,
+"tk": "OC",
+"t": "Owens Corning"
+},
+"agco": {
+"cik": 880266,
+"tk": "AGCO",
+"t": "AGCO"
+},
+"intuitive-surgical": {
+"cik": 1035267,
+"tk": "ISRG",
+"t": "Intuitive Surgical"
+},
+"biogen": {
+"cik": 875045,
+"tk": "BIIB",
+"t": "Biogen"
+},
+"norwegian-cruise-line": {
+"cik": 1513761,
+"tk": "NCLH",
+"t": "Norwegian Cruise Line"
+},
+"concentrix": {
+"cik": 1803599,
+"tk": "CNXC",
+"t": "Concentrix"
+},
+"wec-energy": {
+"cik": 783325,
+"tk": "WEC",
+"t": "WEC Energy"
+},
+"constellation-brands": {
+"cik": 16918,
+"tk": "STZ",
+"t": "Constellation Brands"
+},
+"seaboard": {
+"cik": 88121,
+"tk": "SEB",
+"t": "Seaboard"
+},
+"icahn-enterprises": {
+"cik": 813762,
+"tk": "IEP",
+"t": "Icahn Enterprises"
+},
+"vf": {
+"cik": 103379,
+"tk": "VFC",
+"t": "VF"
+},
+"thor-industries": {
+"cik": 730263,
+"tk": "THO",
+"t": "Thor Industries"
+},
+"workday": {
+"cik": 1327811,
+"tk": "WDAY",
+"t": "Workday"
+},
+"celanese": {
+"cik": 1306830,
+"tk": "CE",
+"t": "Celanese"
+},
+"first-citizens-bancshares": {
+"cik": 798941,
+"tk": "FCNCA",
+"t": "First Citizens Bancshares"
+},
+"western-digital": {
+"cik": 106040,
+"tk": "WDC",
+"t": "Western Digital"
+},
+"zoetis": {
+"cik": 1555280,
+"tk": "ZTS",
+"t": "Zoetis"
+},
+"waste-connections": {
+"cik": 1318220,
+"tk": "WCN",
+"t": "Waste Connections"
+},
+"restaurant-brands-international": {
+"cik": 1618756,
+"tk": "QSR",
+"t": "Restaurant Brands International"
+},
+"centerpoint-energy": {
+"cik": 1130310,
+"tk": "CNP",
+"t": "CenterPoint Energy"
+},
+"palo-alto-networks": {
+"cik": 1327567,
+"tk": "PANW",
+"t": "Palo Alto Networks"
+},
+"equinix": {
+"cik": 1101239,
+"tk": "EQIX",
+"t": "Equinix"
+},
+"ppl": {
+"cik": 922224,
+"tk": "PPL",
+"t": "PPL"
+},
+"old-republic-international": {
+"cik": 74260,
+"tk": "ORI",
+"t": "Old Republic International"
+},
+"jetblue": {
+"cik": 1158463,
+"tk": "JBLU",
+"t": "JetBlue"
+},
+"xylem": {
+"cik": 1524472,
+"tk": "XYL",
+"t": "Xylem"
+},
+"arista-networks": {
+"cik": 1596532,
+"tk": "ANET",
+"t": "Arista Networks"
+},
+"packaging-corp-of-america": {
+"cik": 75677,
+"tk": "PKG",
+"t": "Packaging Corp of America"
+},
+"pvh": {
+"cik": 78239,
+"tk": "PVH",
+"t": "PVH"
+},
+"ovintiv": {
+"cik": 1792580,
+"tk": "OVV",
+"t": "Ovintiv"
+},
+"transdigm": {
+"cik": 1260221,
+"tk": "TDG",
+"t": "TransDigm"
+},
+"sprouts-farmers-market": {
+"cik": 1575515,
+"tk": "SFM",
+"t": "Sprouts Farmers Market"
+},
+"ameren": {
+"cik": 1002910,
+"tk": "AEE",
+"t": "Ameren"
+},
+"fedex-freight": {
+"cik": 2082247,
+"tk": "FDXF",
+"t": "FedEx Freight"
+},
+"prologis": {
+"cik": 1045609,
+"tk": "PLD",
+"t": "Prologis"
+},
+"franklin-templeton": {
+"cik": 38777,
+"tk": "BEN",
+"t": "Franklin Templeton"
+},
+"eastman-chemical": {
+"cik": 915389,
+"tk": "EMN",
+"t": "Eastman Chemical"
+},
+"abm-industries": {
+"cik": 771497,
+"tk": "ABM",
+"t": "ABM Industries"
+},
+"nov": {
+"cik": 1021860,
+"tk": "NOV",
+"t": "NOV"
+},
+"eqt": {
+"cik": 33213,
+"tk": "EQT",
+"t": "EQT"
+},
+"caci-international": {
+"cik": 16058,
+"tk": "CACI",
+"t": "CACI International"
+},
+"graphic-packaging": {
+"cik": 1408075,
+"tk": "GPK",
+"t": "Graphic Packaging"
+},
+"advance-auto-parts": {
+"cik": 1158449,
+"tk": "AAP",
+"t": "Advance Auto Parts"
+},
+"optimum-communications": {
+"cik": 1702780,
+"tk": "OPTU",
+"t": "Optimum Communications"
+},
+"sirius-xm": {
+"cik": 908937,
+"tk": "SIRI",
+"t": "Sirius XM"
+},
+"cms-energy": {
+"cik": 811156,
+"tk": "CMS",
+"t": "CMS Energy"
+},
+"hertz-global": {
+"cik": 1657853,
+"tk": "HTZ",
+"t": "Hertz Global"
+},
+"news-corp": {
+"cik": 1564708,
+"tk": "NWSA",
+"t": "News Corp"
+},
+"rockwell-automation": {
+"cik": 1024478,
+"tk": "ROK",
+"t": "Rockwell Automation"
+},
+"solventum": {
+"cik": 1964738,
+"tk": "SOLV",
+"t": "Solventum"
+},
+"monster-beverage": {
+"cik": 865752,
+"tk": "MNST",
+"t": "Monster Beverage"
+},
+"qvc": {
+"cik": 1254699,
+"tk": "QVCG",
+"t": "QVC"
+},
+"nasdaq": {
+"cik": 1120193,
+"tk": "NDAQ",
+"t": "Nasdaq"
+},
+"howmet-aerospace": {
+"cik": 4281,
+"tk": "HWM",
+"t": "Howmet Aerospace"
+},
+"insight-enterprises": {
+"cik": 932696,
+"tk": "NSIT",
+"t": "Insight Enterprises"
+},
+"citizens-financial": {
+"cik": 759944,
+"tk": "CFG",
+"t": "Citizens Financial"
+},
+"zimmer-biomet": {
+"cik": 1136869,
+"tk": "ZBH",
+"t": "Zimmer Biomet"
+},
+"fastenal": {
+"cik": 815556,
+"tk": "FAST",
+"t": "Fastenal"
+},
+"marvell-technology": {
+"cik": 1835632,
+"tk": "MRVL",
+"t": "Marvell Technology"
+},
+"voya-financial": {
+"cik": 1535929,
+"tk": "VOYA",
+"t": "Voya Financial"
+},
+"american-financial": {
+"cik": 1042046,
+"tk": "AFG",
+"t": "American Financial"
+},
+"post-holdings": {
+"cik": 1530950,
+"tk": "POST",
+"t": "Post Holdings"
+},
+"xpo": {
+"cik": 1166003,
+"tk": "XPO",
+"t": "XPO"
+},
+"sanmina": {
+"cik": 897723,
+"tk": "SANM",
+"t": "Sanmina"
+},
+"dover": {
+"cik": 29905,
+"tk": "DOV",
+"t": "Dover"
+},
+"vulcan-materials": {
+"cik": 1396009,
+"tk": "VMC",
+"t": "Vulcan Materials"
+},
+"ally-financial": {
+"cik": 40729,
+"tk": "ALLY",
+"t": "Ally Financial"
+},
+"api-group": {
+"cik": 1796209,
+"tk": "APG",
+"t": "APi Group"
+},
+"roper-technologies": {
+"cik": 882835,
+"tk": "ROP",
+"t": "Roper Technologies"
+},
+"rpm-international": {
+"cik": 110621,
+"tk": "RPM",
+"t": "RPM International"
+},
+"commercial-metals": {
+"cik": 22444,
+"tk": "CMC",
+"t": "Commercial Metals"
+},
+"kbr": {
+"cik": 1357615,
+"tk": "KBR",
+"t": "KBR"
+},
+"moodys": {
+"cik": 1059556,
+"tk": "MCO",
+"t": "Moody's"
+},
+"global-payments": {
+"cik": 1123360,
+"tk": "GPN",
+"t": "Global Payments"
+},
+"ingersoll-rand": {
+"cik": 1699150,
+"tk": "IR",
+"t": "Ingersoll Rand"
+},
+"core-and-main": {
+"cik": 1856525,
+"tk": "CNM",
+"t": "Core & Main"
+},
+"arko": {
+"cik": 1823794,
+"tk": "ARKO",
+"t": "ARKO"
+},
+"primoris-services": {
+"cik": 1361538,
+"tk": "PRIM",
+"t": "Primoris Services"
+},
+"masco": {
+"cik": 62996,
+"tk": "MAS",
+"t": "Masco"
+},
+"sonoco-products": {
+"cik": 91767,
+"tk": "SON",
+"t": "Sonoco Products"
+},
+"keycorp": {
+"cik": 91576,
+"tk": "KEY",
+"t": "KeyCorp"
+},
+"dana": {
+"cik": 26780,
+"tk": "DAN",
+"t": "Dana"
+},
+"american-national": {
+"cik": 1039828,
+"tk": "ANG-PD",
+"t": "American National"
+},
+"somnigroup-tempur-sealy": {
+"cik": 1206264,
+"tk": "SGI",
+"t": "Somnigroup (Tempur Sealy)"
+},
+"resideo-technologies": {
+"cik": 1740332,
+"tk": "REZI",
+"t": "Resideo Technologies"
+},
+"knight-swift-transportation": {
+"cik": 1492691,
+"tk": "KNX",
+"t": "Knight-Swift Transportation"
+},
+"par-pacific": {
+"cik": 821483,
+"tk": "PARR",
+"t": "Par Pacific"
+},
+"first-american-financial": {
+"cik": 1472787,
+"tk": "FAF",
+"t": "First American Financial"
+},
+"rush-enterprises": {
+"cik": 1012019,
+"tk": "RUSHA",
+"t": "Rush Enterprises"
+},
+"ametek": {
+"cik": 1037868,
+"tk": "AME",
+"t": "AMETEK"
+},
+"sandisk": {
+"cik": 2023554,
+"tk": "SNDK",
+"t": "Sandisk"
+},
+"t-rowe-price": {
+"cik": 1113169,
+"tk": "TROW",
+"t": "T. Rowe Price"
+},
+"genworth-financial": {
+"cik": 1276520,
+"tk": "GNW",
+"t": "Genworth Financial"
+},
+"bath-and-body-works": {
+"cik": 701985,
+"tk": "BBWI",
+"t": "Bath & Body Works"
+},
+"ugi": {
+"cik": 884614,
+"tk": "UGI",
+"t": "UGI"
+},
+"science-applications-international": {
+"cik": 1571123,
+"tk": "SAIC",
+"t": "Science Applications International"
+},
+"watsco": {
+"cik": 105016,
+"tk": "WSO",
+"t": "Watsco"
+},
+"coca-cola-consolidated": {
+"cik": 317540,
+"tk": "COKE",
+"t": "Coca-Cola Consolidated"
+},
+"ingredion": {
+"cik": 1046257,
+"tk": "INGR",
+"t": "Ingredion"
+},
+"autodesk": {
+"cik": 769397,
+"tk": "ADSK",
+"t": "Autodesk"
+},
+"newell-brands": {
+"cik": 814453,
+"tk": "NWL",
+"t": "Newell Brands"
+},
+"coinbase": {
+"cik": 1679788,
+"tk": "COIN",
+"t": "Coinbase"
+},
+"cvr-energy": {
+"cik": 1376139,
+"tk": "CVI",
+"t": "CVR Energy"
+},
+"polaris": {
+"cik": 931015,
+"tk": "PII",
+"t": "Polaris"
+},
+"wynn-resorts": {
+"cik": 1174922,
+"tk": "WYNN",
+"t": "Wynn Resorts"
+},
+"o-clorox": {
+"cik": 21076,
+"tk": "CLX",
+"t": "Clorox"
+},
+"hyatt-hotels": {
+"cik": 1468174,
+"tk": "H",
+"t": "Hyatt Hotels"
+},
+"cf-industries": {
+"cik": 1324404,
+"tk": "CF",
+"t": "CF Industries"
+},
+"synopsys": {
+"cik": 883241,
+"tk": "SNPS",
+"t": "Synopsys"
+},
+"xerox": {
+"cik": 1770450,
+"tk": "XRX",
+"t": "Xerox"
+},
+"compass": {
+"cik": 1563190,
+"tk": "COMP",
+"t": "Compass"
+},
+"penn-entertainment": {
+"cik": 921738,
+"tk": "PENN",
+"t": "PENN Entertainment"
+},
+"agilent-technologies": {
+"cik": 1090872,
+"tk": "A",
+"t": "Agilent Technologies"
+},
+"netapp": {
+"cik": 1002047,
+"tk": "NTAP",
+"t": "NetApp"
+},
+"weyerhaeuser": {
+"cik": 106535,
+"tk": "WY",
+"t": "Weyerhaeuser"
+}
+}

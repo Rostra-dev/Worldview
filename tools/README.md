@@ -11,6 +11,7 @@ Hand-curated data (ownership links, brands, boards, sources) is never changed by
 | Insider holdings | SEC Form 4 | `insiders.py` → `insmerge.py` |
 | CEO pay | Proxy statements' tagged pay tables | `pay.py` → `paymerge.py` (yearly) |
 | Fund stakes | SEC Schedule 13G/13D | `sec13g.py` (reviewed by hand) |
+| Company inventory (largest US-listed companies) | SEC XBRL revenue frames, submissions, 13G/13D | `own13.py` → `expmerge.py` (names in `expnames.py`, holder aliases in `expmerge.py`) |
 
 Run everything with checks:
 
