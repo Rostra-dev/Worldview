@@ -190,7 +190,7 @@ const SPECIAL = {
   council: ['The council · Worldview', 'If everyone who sits on the boards of two or more of the world’s biggest companies met in one room.', 'council'],
   map: ['The map · Worldview', 'Every company, owner and board tie in one moving picture, including the ownership nobody has named.', 'home'],
   about: ['How Worldview works', 'What control means, where every figure comes from, and what the labels mean.', 'home'],
-  owners: ['Who owns the most · Worldview', 'Who controls the world’s biggest companies, which investors turn up everywhere, and every brand grouped by owner.', 'home'],
+  owners: ['Ownership · Worldview', 'The families, governments, founders and foundations at the top of every chain, how they keep control, and the index funds that own a little of everything.', 'home'],
   lobbying: ['How Washington lobbying works · Worldview', 'Who lobbies for the companies on Worldview, the laws that govern lobbying, the grey areas, and the Third House of lobbyists.', 'home'],
   money: ['Follow the money · Worldview', 'Company lobbying, PAC donations to Congress, and the revolving door between government and business, from official filings.', 'home'],
 };
