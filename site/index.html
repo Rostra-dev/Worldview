@@ -813,17 +813,19 @@ function startMap(){const cv=document.getElementById('gx');if(!cv)return;const c
       const clay=(main,avoid)=>{const ys=[],xs=[];for(const n of nodes){if(!!n.lobnode===!main&&shown(n)&&!n.ghost){xs.push(t.x+k*(n.x*c-n.y*s2));ys.push(t.y+k*(n.x*s2+n.y*c))}}if(xs.length<6)return null;xs.sort((p,q)=>p-q);ys.sort((p,q)=>p-q);const q=(a,f)=>a[Math.floor((a.length-1)*f)];
         const X0=(q(xs,.05)+q(xs,.95))/2;if(X0<0||X0>W)return null;const narrow=W<700,tot=nodes.filter(n=>!!n.lobnode===!main&&!n.ghost).length;
         const T=main?'Who owns what':'Who pays Washington',SL=main?`${tot.toLocaleString()} owners, companies and brands, held together by shares and votes`:`${tot.toLocaleString()} lobbying firms and lobbyists, paid by the companies beside them`,SS=main?`${tot.toLocaleString()} owners, companies, brands`:`${tot.toLocaleString()} firms and lobbyists`;
-        const tf=`600 ${narrow?17:21}px Inter,system-ui,sans-serif`,sf=`400 ${narrow?11.5:13}px Inter,system-ui,sans-serif`;ctx.font=tf;const w1=ctx.measureText(T).width;ctx.font=sf;
-        const pad=narrow?28:40,bh=narrow?58:66,up=narrow?24:28,R=uiR().concat(avoid||[]);
-        const mk=(S,X,Y)=>{const bw=Math.max(w1,ctx.measureText(S).width)+pad;X=Math.min(Math.max(X,bw/2+12),W-bw/2-12);return {X,Y,T,S,tf,sf,bw,bh,main,r:{x:X-bw/2,y:Y-up,w:bw,h:bh}}};
+        const tf=`500 ${narrow?16:19}px Inter,system-ui,sans-serif`,sf=`400 ${narrow?11:12.5}px Inter,system-ui,sans-serif`;ctx.font=tf;const w1=ctx.measureText(T).width;ctx.font=sf;
+        const pad=16,bh=narrow?44:50,up=narrow?36:40,R=uiR().concat(avoid||[]);
+        const mk=(S,X,Y)=>{const bw=Math.max(w1,ctx.measureText(S).width)+pad;X=Math.min(Math.max(X,bw/2+12),W-bw/2-12);return {X,Y,T,S,tf,sf,bw,bh,main,w1,sw:ctx.measureText(S).width,arc:Y===Ya&&Math.abs(X-X0)<2?{cx:X0,cy:q(ys,.5)}:null,r:{x:X-bw/2,y:Y-up,w:bw,h:bh}}};
         const ok=L=>L.r.x>=0&&L.r.x+L.r.w<=W&&L.r.y>=56&&L.r.y+L.r.h<=H-40&&!R.some(b=>hit(L.r,b));
-        const Ya=Math.max(56+up,ys[0]-(main?48:44)),Yb=q(ys,.97)+up+30;let first=null;
+        const Ya=Math.max(56+up,ys[0]-16),Yb=q(ys,.97)+up+18;let first=null;
         const uiB=Math.max(0,...uiR().filter(b=>b.x<W*.6&&b.y<H*.6).map(b=>b.y+b.h))+up+10;for(const S of [SL,SS])for(const Y of [Ya,Yb,uiB]){let L=mk(S,X0,Y);first=first||L;if(ok(L))return L;const bl=R.filter(b=>hit(L.r,b));if(bl.length){const lim=Math.max(260,(xs[xs.length-1]-xs[0])*.5);for(const nx of [Math.max(...bl.map(b=>b.x+b.w))+L.bw/2+4,Math.min(...bl.map(b=>b.x))-L.bw/2-4]){const M=mk(S,nx,Y);if(Math.abs(M.X-X0)<lim&&ok(M))return M}}}
         return null};
-      const cdraw=L=>{const busy=st.sel||st.hover,fade=busy?.35:1,col=L.main?'#eef2f8':GXC.firm;ctx.save();ctx.textAlign='center';ctx.textBaseline='alphabetic';
-        ctx.globalAlpha=fade;ctx.fillStyle='rgba(8,11,22,.66)';ctx.beginPath();if(ctx.roundRect)ctx.roundRect(L.r.x,L.r.y,L.r.w,L.r.h,L.r.h/2.4);else ctx.rect(L.r.x,L.r.y,L.r.w,L.r.h);ctx.fill();ctx.strokeStyle=L.main?'rgba(255,255,255,.08)':'rgba(233,178,119,.18)';ctx.lineWidth=1;ctx.stroke();
-        ctx.globalAlpha=fade*(L.main?.92:(st.lobby?.98:.88));ctx.fillStyle=col;ctx.font=L.tf;ctx.fillText(L.T,L.X,L.Y);const w=Math.min(ctx.measureText(L.T).width*.5,80);ctx.globalAlpha=fade*.45;ctx.fillRect(L.X-w/2,L.Y+9,w,1);
-        ctx.globalAlpha=fade*.62;ctx.fillStyle=L.main?'#c4ccd8':col;ctx.font=L.sf;ctx.fillText(L.S,L.X,L.Y+(W<700?24:28));ctx.restore()};
+      const cdraw=L=>{const busy=st.sel||st.hover,fade=busy?.3:1,col=L.main?'#e8edf5':GXC.firm,sub=L.main?'#aeb7c6':GXC.firm;ctx.save();ctx.textAlign='center';ctx.textBaseline='alphabetic';ctx.lineJoin='round';
+        if(L.arc){const rr=L.arc.cy-(L.Y-4),g=(L.sw/2+14)/rr,sp=g+.38,a0=-Math.PI/2;if(rr>60&&sp<1.4){ctx.globalAlpha=fade*(L.main?.28:.4);ctx.strokeStyle=col;ctx.lineWidth=1;ctx.lineCap='round';
+          for(const [p,q2] of [[a0-sp,a0-g],[a0+g,a0+sp]]){const gr=ctx.createLinearGradient(L.arc.cx+rr*Math.cos(p),0,L.arc.cx+rr*Math.cos(q2),0);const outer=p<a0-g+1e-6&&q2<=a0;gr.addColorStop(0,outer?'rgba(0,0,0,0)':col);gr.addColorStop(1,outer?col:'rgba(0,0,0,0)');ctx.strokeStyle=gr;ctx.beginPath();ctx.arc(L.arc.cx,L.arc.cy,rr,p,q2);ctx.stroke()}}}
+        const halo=(txt,x,y)=>{ctx.globalAlpha*=1;ctx.strokeStyle='rgba(6,9,20,.92)';ctx.lineWidth=6;ctx.strokeText(txt,x,y)};
+        ctx.font=L.tf;ctx.globalAlpha=fade*.85;halo(L.T,L.X,L.Y-20);ctx.globalAlpha=fade*(L.main?.96:(st.lobby?1:.94));ctx.fillStyle=col;ctx.fillText(L.T,L.X,L.Y-20);
+        ctx.font=L.sf;ctx.globalAlpha=fade*.85;halo(L.S,L.X,L.Y);ctx.globalAlpha=fade*(L.main?.72:.82);ctx.fillStyle=sub;ctx.fillText(L.S,L.X,L.Y);ctx.restore()};
       {const Lm=(!st.tour||st.tour==='all')?clay(true):null,Ll=cn>5?clay(false,Lm?[{x:Lm.r.x-10,y:Lm.r.y-10,w:Lm.r.w+20,h:Lm.r.h+20}]:[]):null;if(Lm)cdraw(Lm);if(Ll)cdraw(Ll)}}
     if(st.sel)lab(st.sel,true);if(st.hover&&st.hover!==st.sel)lab(st.hover,true);
     const cand=nodes.filter(n=>shown(n)&&(!H2||H2.has(n.id))).sort((a,b)=>b.r-a.r);
