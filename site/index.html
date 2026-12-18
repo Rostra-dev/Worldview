@@ -217,6 +217,11 @@ footer{background:var(--bg);font-size:12px;line-height:1.5;border-top:1px solid 
 .toast{border-radius:14px;background:var(--ink);color:var(--paper)}
 .resn{border:1px dashed color-mix(in srgb,var(--acc) 60%,transparent);background:color-mix(in srgb,var(--acc) 5%,var(--card));border-radius:16px;text-align:left}
 .rsbar i{background:var(--acc)}
+.vis{margin:0 0 18px}.visb{display:flex;height:18px;border-radius:9px;overflow:hidden;gap:2px;background:var(--chip)}.visb a{display:block;min-width:3px}.visb i{display:block;background:radial-gradient(circle at 30% 50%,#3b2f6b 0%,#14101f 70%);position:relative;overflow:hidden}
+.visb i::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 6px,rgba(170,150,255,.18) 6px 7px);animation:dmflow 6s linear infinite}@keyframes dmflow{to{background-position:60px 0}}@media(prefers-reduced-motion:reduce){.visb i::after{animation:none}}
+.visk{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin:8px 0 0}.visk b{color:var(--ink);font-weight:600}.visk .dm b{color:light-dark(#4b3a8f,#b3a4ff)}
+.gxdm{background:rgba(30,22,60,.55);border:1px solid rgba(160,140,255,.25);border-radius:16px;padding:14px 16px;color:#d8d2ff;font-size:14px;line-height:1.45}.gxdm b{display:block;font-size:30px;color:#fff;letter-spacing:-.03em;font-weight:600;line-height:1.1}.gxdm p{margin:6px 0 0;color:#b9b2e6}
+.gxt button[data-tour=dark]{border-color:rgba(160,140,255,.45);color:#cfc6ff}.gxt button[data-tour=dark][aria-pressed=true]{background:#2a1f5c;color:#fff;border-color:#8f7cff;box-shadow:0 0 24px rgba(143,124,255,.45)}
 .mapteaser{background:radial-gradient(ellipse at 70% 40%,#22305a 0%,#0b0f1c 55%,#05060b 100%);color:#f5f5f7;text-align:center;padding-block:clamp(72px,10vw,140px);position:relative;overflow:hidden}
 .mapteaser::before{content:"";position:absolute;inset:0;background-image:radial-gradient(1px 1px at 20% 30%,#fff8,transparent),radial-gradient(1px 1px at 70% 60%,#fff6,transparent),radial-gradient(1.5px 1.5px at 40% 80%,#fff7,transparent),radial-gradient(1px 1px at 85% 20%,#fff8,transparent),radial-gradient(1px 1px at 10% 75%,#fff5,transparent),radial-gradient(1.5px 1.5px at 55% 15%,#fff6,transparent);background-size:340px 340px}
 .mapteaser .wrap{position:relative;pointer-events:none;text-shadow:0 2px 18px #05060b}.mapteaser .wrap .cta{pointer-events:auto}.mtimg{position:absolute;inset:0;display:block}.mtimg img{position:absolute;right:-6%;top:50%;transform:translateY(-50%);height:118%;width:auto;max-width:none;opacity:.95;mask-image:radial-gradient(closest-side,#000 70%,transparent);-webkit-mask-image:radial-gradient(closest-side,#000 70%,transparent);transition:transform 1.2s var(--ease)}.mtimg:hover img{transform:translateY(-50%) scale(1.03)}@media(min-width:900px){.mapteaser{text-align:left}.mapteaser .wrap p{margin-left:0;margin-right:0}.mapteaser .wrap>*{max-width:420px}.mtimg img{right:-14%}}@media(max-width:899px){.mtimg img{right:50%;transform:translate(50%,-50%);height:100%;opacity:.45}.mtimg:hover img{transform:translate(50%,-50%)}}.mapteaser h2{font-size:clamp(36px,6vw,64px);line-height:1.04;letter-spacing:-.04em;margin:6px 0 14px;color:#fff}.mapteaser p{color:#b8bcc8;max-width:40ch;margin:0 auto 26px;font-size:clamp(17px,2vw,21px)}.mapteaser .cta{background:#f5f5f7;color:#0b0f1c}
@@ -234,7 +239,7 @@ body.mapmode{background:#05060b}
 .gxtip{position:absolute;pointer-events:none;background:rgba(15,18,30,.9);border:1px solid rgba(255,255,255,.12);color:#fff;font-size:13px;padding:5px 10px;border-radius:8px;white-space:nowrap}
 .gxcard{position:absolute;right:max(24px,env(safe-area-inset-right,0px));top:24px;width:min(360px,calc(100% - 48px));max-height:calc(100% - 48px);overflow:auto;background:rgba(18,22,36,.78);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:22px 22px 20px;backdrop-filter:blur(24px) saturate(160%);-webkit-backdrop-filter:blur(24px) saturate(160%);box-shadow:0 20px 60px rgba(0,0,0,.45);animation:fade .3s ease-out}
 .gxcard h2{color:#fff;font-size:26px;margin:2px 0 10px;letter-spacing:-.03em}.gxct{margin:0;font-size:13px;font-weight:600}.gxcv{color:#c4c8d4;font-size:15px;line-height:1.45;margin:0 0 14px}.gxcv a{color:#fff}.gxcv .tie{background:rgba(255,255,255,.07)}
-.gxst{display:flex;gap:18px;margin:0 0 14px}.gxst span{display:flex;flex-direction:column;color:#8e93a3;font-size:12px}.gxst b{color:#fff;font-size:22px;font-weight:600;letter-spacing:-.02em}
+.gxst{display:flex;gap:18px;margin:0 0 14px}.gxst span{display:flex;flex-direction:column;color:#8e93a3;font-size:12px}.gxst .dmst b{color:#b3a4ff}.gxst b{color:#fff;font-size:22px;font-weight:600;letter-spacing:-.02em}
 .gxcu{color:#c4c8d4;font-size:14px;margin:0 0 14px}.gxcard .lnk{color:#79b8ff}.gxx{position:absolute;right:12px;top:12px;width:32px;height:32px;border-radius:50%;border:0;background:rgba(255,255,255,.1);color:#fff;font-size:18px;cursor:pointer}.gxcb .cta{background:#f5f5f7;color:#0b0f1c;font-size:15px}
 .gxload{position:absolute;inset:auto 0 40% 0;text-align:center;color:#a1a1a6}
 @media(max-width:760px){.gxui{top:14px;left:14px;width:calc(100% - 28px);gap:10px}.gxs,.gxleg{display:none}.gxui h1{font-size:26px}.gxt{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.gxt button{flex:none}
@@ -357,6 +362,12 @@ const PARTY={D:'Democrat',R:'Republican',I:'Independent'};
 const pcol=p=>p==='D'?'dem':p==='R'?'rep':'crowd';
 const dol=a=>a>=1e6?'$'+(a/1e6).toFixed(2)+' million':'$'+Math.round(a).toLocaleString('en-US');
 
+
+function seen(id){const xs=(IN[id]||[]).filter(l=>l.pct!=null&&l.kind!=='brand'&&l.kind!=='former');if(!xs.length)return null;
+  const sh=xs.filter(l=>l.kind==='shares'),use=sh.length?sh:xs;const k=Math.min(100,use.reduce((a,l)=>a+l.pct,0));return {xs:use.slice().sort((a,b)=>b.pct-a.pct),known:k,dark:Math.max(0,100-k)}}
+function visBar(id){const v=seen(id);if(!v||v.dark<1)return'';
+  return `<div class="vis"><div class="visb" role="img" aria-label="${esc(Math.round(v.known))}% of ownership named in filings, ${esc(Math.round(v.dark))}% unseen">${v.xs.map(l=>`<a href="#${esc(l.from)}" style="width:${l.pct}%;background:var(--${E[l.from].type==='company'?'company':E[l.from].type})" title="${esc(E[l.from].name)} ${esc(l.pct)}%"></a>`).join('')}<i style="width:${v.dark}%"></i></div>
+  <p class="visk"><span><b>${Math.round(v.known*10)/10}%</b> named in filings</span><span class="dm"><b>${Math.round(v.dark*10)/10}%</b> dark matter: holders too small to be named, or not yet traced</span></p></div>`}
 function moneyTrace(id){const xs=MR[id]||[],n=E[id];if(!xs.length)return'';let d=0;const tot=xs.reduce((s2,x)=>s2+x.a,0);
   return `<div class="trace" id="trace"><div class="tcol"><div class="tfan" style="--d:${(d++)*.42}s">${xs.slice(0,6).map(x=>`<a href="#${esc(x.c)}" class="tf"><b>${esc(E[x.c].name)}</b><small>${dol(x.a)}</small></a>`).join('')}${xs.length>6?`<span class="tf"><small>and ${xs.length-6} more</small></span>`:''}</div>
   <div class="tlink" style="--d:${(d++)*.42}s"><span>${xs.length===1?'its PAC gave':'their PACs gave'} ${dol(tot)} to the campaign of</span></div>
@@ -556,20 +567,22 @@ function leaveMap(){if(!GX)return;cancelAnimationFrame(GX.raf);GX.sim&&GX.sim.st
 function gxData(boards){const N=new Map(),L=[];const add=id=>{if(!N.has(id)&&E[id])N.set(id,{id,e:E[id],type:E[id].type==='crowd'?'crowd':E[id].type});return N.get(id)};
   D.links.forEach(l=>{if(l.kind==='former'||!E[l.from]||!E[l.to]||l.from.startsWith('o-')||l.to.startsWith('o-'))return;const a=add(l.from),b=add(l.to);if(a&&b)L.push({source:a.id,target:b.id,l,ctl:ctl(l),brand:l.kind==='brand'})});
   if(boards){const {M}=councilData();M.forEach(m=>{const pn=add(m.id);m.orgs.forEach(o=>{if(o.startsWith('o-'))return;add(o);L.push({source:m.id,target:o,board:true})})})}
+  const seenPair=new Set();Object.keys(RP).forEach(pid=>{const rs=(RP[pid]||[]).filter(r=>r.org&&E[r.org]);const hubs=rs.filter(r=>r.org.startsWith('o-')&&E[r.org].type==='company'),real=rs.filter(r=>!r.org.startsWith('o-')&&N.has(r.org));hubs.forEach(h=>real.forEach(c=>{const k=h.org+'|'+c.org;if(seenPair.has(k))return;seenPair.add(k);const g=add(h.org);g.ghost=true;L.push({source:h.org,target:c.org,ghost:true})}))});
   const out={};L.forEach(x=>{(out[x.source]=out[x.source]||[]).push(x)});
   N.forEach(n=>{const e=n.e,o=out[n.id]||[];
+    if(n.ghost){n.r=4.5;return}
     if(n.type==='brand')n.r=2.6;
     else if(n.type==='company'){const br=o.filter(x=>x.brand).length;n.r=3.4+Math.sqrt(e.rev||0)*0.5+Math.min(3,Math.sqrt(br)*.8)}
     else{const cr=o.filter(x=>x.ctl).reduce((s2,x)=>s2+(E[x.target].rev||40),0);n.r=Math.min(22,4.5+Math.sqrt(cr/10)+Math.sqrt(o.length)*1.1);if(n.type==='person'&&!o.some(x=>x.ctl))n.r=2.6}});
   return {nodes:[...N.values()],links:L}}
 function sprite(c){const cv=document.createElement('canvas');cv.width=cv.height=64;const g=cv.getContext('2d'),gr=g.createRadialGradient(32,32,0,32,32,32);gr.addColorStop(0,c+'cc');gr.addColorStop(.25,c+'55');gr.addColorStop(1,c+'00');g.fillStyle=gr;g.fillRect(0,0,64,64);return cv}
-const TOURS=[['all','Everything'],['family','Family empires'],['state','Governments'],['funds','The index funds'],['founders','Founders'],['council','Shared boardrooms']];
+const TOURS=[['all','Everything'],['family','Family empires'],['state','Governments'],['funds','The index funds'],['founders','Founders'],['council','Shared boardrooms'],['dark','Dark matter']];
 function mapPage(){leaveMap();document.title='The map · Worldview';document.body.classList.remove('home');document.body.classList.add('mapmode');
   app.innerHTML=`<section class="galaxy" aria-label="Map of every owner, company and brand"><canvas id="gx"></canvas>
   <div class="gxui"><p class="gxk">The map</p><h1 tabindex="-1">Everything, connected.</h1><p class="gxs">Every owner, company and brand on Worldview in one sky. Owners pull what they control into orbit around them. The funds that own a little of everything drift to the centre.</p>
   <div class="gxt" role="group" aria-label="Tours">${TOURS.map(([k,t])=>`<button type="button" data-tour="${k}"${k==='all'?' aria-pressed="true"':''}>${t}</button>`).join('')}</div>
   <div class="find gxf">${SV}<input id="gxq" placeholder="Find anything" autocomplete="off" aria-label="Find on the map"><ul class="hitl"></ul></div>
-  <div class="gxleg">${Object.entries(GXL).map(([k,t])=>`<button type="button" data-gxt="${k}" aria-pressed="true"><i style="background:${GXC[k]}"></i>${t}</button>`).join('')}</div></div>
+  <div class="gxdm" id="gxdm" hidden></div><div class="gxleg">${Object.entries(GXL).map(([k,t])=>`<button type="button" data-gxt="${k}" aria-pressed="true"><i style="background:${GXC[k]}"></i>${t}</button>`).join('')}</div></div>
   <div class="gxtip" id="gxtip" hidden></div><div class="gxcard" id="gxcard" hidden></div>
   <p class="gxload" id="gxload">Drawing the map…</p></section>`;
   loadD3().then(startMap,()=>{const g=document.getElementById('gxload');if(g)g.textContent='The map needs a drawing library that didn’t load. Check your connection and reload.'})}
@@ -581,20 +594,21 @@ function startMap(){const cv=document.getElementById('gx');if(!cv)return;const c
   const nb=new Map();links.forEach(l=>{const a=l.source.id||l.source,b=l.target.id||l.target;(nb.get(a)||nb.set(a,new Set()).get(a)).add(b);(nb.get(b)||nb.set(b,new Set()).get(b)).add(a)});st.nb=nb;
   const ang=Math.random()*6.28;nodes.forEach((n,i)=>{const r=60+Math.sqrt(i)*14;n.x=Math.cos(i*2.399+ang)*r;n.y=Math.sin(i*2.399+ang)*r});
   const sim=st.sim=d3.forceSimulation(nodes)
-    .force('link',d3.forceLink(links).id(d=>d.id).distance(l=>l.brand?14+l.source.r:l.board?70:l.ctl?28+l.source.r+l.target.r:110).strength(l=>l.brand?.9:l.board?.04:l.ctl?.6:.035))
+    .force('link',d3.forceLink(links).id(d=>d.id).distance(l=>l.brand?14+l.source.r:l.ghost?60:l.board?70:l.ctl?28+l.source.r+l.target.r:110).strength(l=>l.brand?.9:l.ghost?.05:l.board?.04:l.ctl?.6:.035))
     .force('charge',d3.forceManyBody().strength(d=>-14-d.r*d.r*.9).distanceMax(420))
     .force('collide',d3.forceCollide(d=>d.r+1.5))
     .force('x',d3.forceX(0).strength(.035)).force('y',d3.forceY(0).strength(.035)).alphaDecay(.028).stop();
   for(let i=0;i<160;i++)sim.tick();sim.alpha(.25).restart();
   nodes.forEach(n=>n.own=links.some(l=>!l.board&&((l.source.id||l.source)===n.id||(l.target.id||l.target)===n.id)));
-  function shown(n){return !st.hide.has(n.type)&&(n.own||st.boards)}
+  nodes.forEach(n=>{if(n.type==='company'&&!n.ghost){const v=seen(n.id);n.dark=v?v.dark:100}else n.dark=0});
+  function shown(n){if(n.ghost)return st.dark;return !st.hide.has(n.type)&&(n.own||st.boards)}
   const SP={};Object.entries(GXC).forEach(([k,c])=>SP[k]=sprite(c));
   let W=0,H=0,dpr=1,stars=[];
   const size=()=>{dpr=Math.min(2,devicePixelRatio||1);W=wrap.clientWidth;H=wrap.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cv.style.width=W+'px';cv.style.height=H+'px';stars=[...Array(Math.round(W*H/2600))].map(()=>[Math.random()*W,Math.random()*H,Math.random()*1.1+.2,Math.random()])};
   size();st.ro=new ResizeObserver(()=>{size();draw()});st.ro.observe(wrap);
   const zoom=d3.zoom().scaleExtent([.25,9]).on('zoom',ev=>{st.tr=ev.transform;draw()});st.zoom=zoom;
   const sel=d3.select(cv).call(zoom);sel.on('dblclick.zoom',null);
-  const fit=(ids,dur=1100)=>{const pts=(ids?nodes.filter(n=>ids.has(n.id)):nodes).filter(n=>!st.hide.has(n.type));if(!pts.length)return;const c=Math.cos(st.theta),s2=Math.sin(st.theta);let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;pts.forEach(n=>{const x=n.x*c-n.y*s2,y=n.x*s2+n.y*c;x0=Math.min(x0,x-n.r);y0=Math.min(y0,y-n.r);x1=Math.max(x1,x+n.r);y1=Math.max(y1,y+n.r)});
+  const fit=(ids,dur=1100)=>{const pts=(ids?nodes.filter(n=>ids.has(n.id)):nodes).filter(n=>shown(n));if(!pts.length)return;const c=Math.cos(st.theta),s2=Math.sin(st.theta);let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;pts.forEach(n=>{const x=n.x*c-n.y*s2,y=n.x*s2+n.y*c;x0=Math.min(x0,x-n.r);y0=Math.min(y0,y-n.r);x1=Math.max(x1,x+n.r);y1=Math.max(y1,y+n.r)});
     const ui=document.querySelector('.gxui'),pad=W<700?24:90,left=W>=900?360:0,top=W<900&&ui?ui.offsetHeight+24:0,k=Math.min(6,Math.max(.25,Math.min((W-left-pad*2)/(x1-x0||1),(H-top-pad*2)/(y1-y0||1))));const tx=left+(W-left)/2-k*(x0+x1)/2,ty=top+(H-top)/2-k*(y0+y1)/2;
     sel.transition().duration(reduce?0:dur).ease(d3.easeCubicInOut).call(zoom.transform,d3.zoomIdentity.translate(tx,ty).scale(k))};
   st.fit=fit;st.tr=d3.zoomIdentity.translate(W/2,H/2).scale(.8);sel.call(zoom.transform,st.tr);
@@ -604,15 +618,21 @@ function startMap(){const cv=document.getElementById('gx');if(!cv)return;const c
     for(const [x,y,r,p] of stars){ctx.globalAlpha=.25+.5*Math.abs(Math.sin(p*6+st.theta*40));ctx.fillStyle='#cfd8ff';ctx.fillRect(x,y,r,r)}
     ctx.setTransform(dpr*k*c,dpr*k*s2,-dpr*k*s2,dpr*k*c,dpr*t.x,dpr*t.y);
     const H2=st.hi,lw=1/k;
-    for(const l of links){const a=l.source,b=l.target;if(!shown(a)||!shown(b))continue;if(l.board&&!st.boards)continue;
+    const T=performance.now()/1000;
+    if(st.dark){ctx.save();ctx.setTransform(dpr,0,0,dpr,0,0);ctx.globalAlpha=.35;ctx.fillStyle='#000';ctx.fillRect(0,0,W,H);ctx.restore()}
+    if(st.dark){for(const n of nodes){if(!n.dark||!shown(n)||n.type!=='company')continue;const R=n.r+(n.dark/100)*(16+n.r*1.8),hl=H2&&H2.has(n.id);const gg=ctx.createRadialGradient(n.x,n.y,R*.78,n.x,n.y,R*1.22);gg.addColorStop(0,'rgba(120,90,255,0)');gg.addColorStop(.45,hl?'rgba(150,120,255,.55)':'rgba(140,110,255,.3)');gg.addColorStop(1,'rgba(120,90,255,0)');ctx.globalAlpha=1;ctx.fillStyle=gg;ctx.beginPath();ctx.arc(n.x,n.y,R*1.22,0,6.2832);ctx.fill();const g=ctx.createRadialGradient(n.x,n.y,n.r*.6,n.x,n.y,R);g.addColorStop(0,'rgba(0,0,0,.95)');g.addColorStop(.75,'rgba(12,6,30,.85)');g.addColorStop(1,'rgba(40,20,90,0)');ctx.globalAlpha=1;ctx.fillStyle=g;ctx.beginPath();ctx.arc(n.x,n.y,R,0,6.2832);ctx.fill();ctx.strokeStyle='rgba(160,140,255,.55)';ctx.lineWidth=1.1*lw;ctx.setLineDash([4*lw,6*lw]);ctx.lineDashOffset=-T*18*lw*(n.r%2?1:-1);ctx.beginPath();ctx.arc(n.x,n.y,R*.86,0,6.2832);ctx.stroke();ctx.setLineDash([])}}
+    for(const l of links){const a=l.source,b=l.target;if(!shown(a)||!shown(b))continue;if(l.board&&!st.boards)continue;if(l.ghost&&!st.dark)continue;
+      if(st.dark&&(l.ghost||(l.l&&l.l.flag))){ctx.globalAlpha=l.ghost?.35:.35+.35*Math.sin(T*3+a.x);ctx.strokeStyle=l.ghost?'#a99bff':'#f2c66c';ctx.lineWidth=.9*lw;ctx.setLineDash([3*lw,4*lw]);ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();ctx.setLineDash([]);continue}
       const on=H2&&H2.has(a.id)&&H2.has(b.id);if(H2&&!on){ctx.globalAlpha=.025}else{ctx.globalAlpha=l.ctl?(on?.95:.55):l.brand?(on?.8:.22):l.board?(on?.7:.12):(on?.6:.07)}
       ctx.strokeStyle=l.ctl?GXC[a.type]||'#fff':l.board?GXC.person:'#dfe7ff';ctx.lineWidth=(l.ctl?1.4:l.board?.6:.7)*lw*(on?1.6:1);ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke()}
     for(const n of nodes){if(!shown(n))continue;const on=!H2||H2.has(n.id);ctx.globalAlpha=on?1:.12;
+      if(n.ghost){ctx.globalAlpha=.75;ctx.strokeStyle='#b9adff';ctx.lineWidth=1.2*lw;ctx.setLineDash([2*lw,2.5*lw]);ctx.beginPath();ctx.arc(n.x,n.y,n.r,0,6.2832);ctx.stroke();ctx.setLineDash([]);ctx.fillStyle='rgba(20,12,50,.9)';ctx.fill();continue}
+      if(st.dark&&on)ctx.globalAlpha=n.type==='company'?.9:.45;
       if(n.r>5&&on){const g=n.r*(st.sel===n?7:4.2);ctx.globalAlpha=on?.55:.1;ctx.drawImage(SP[n.type]||SP.company,n.x-g,n.y-g,g*2,g*2);ctx.globalAlpha=on?1:.12}
       ctx.fillStyle=GXC[n.type]||'#fff';ctx.beginPath();ctx.arc(n.x,n.y,n.r,0,6.2832);ctx.fill();
       if(st.sel===n||st.hover===n){ctx.strokeStyle='#fff';ctx.lineWidth=2*lw;ctx.beginPath();ctx.arc(n.x,n.y,n.r+3*lw,0,6.2832);ctx.stroke()}}
     ctx.setTransform(dpr,0,0,dpr,0,0);ctx.textAlign='center';ctx.textBaseline='top';
-    const placed=[];const lab=(n,force)=>{const sx=t.x+k*(n.x*c-n.y*s2),sy=t.y+k*(n.x*s2+n.y*c);if(sx<-50||sx>W+50||sy<-20||sy>H+20)return;const big=n.r>=9;const fs=force?13:big?12:11;ctx.font=`${big||force?600:500} ${fs}px Inter,system-ui,sans-serif`;const w=ctx.measureText(n.e.name).width;const box=[sx-w/2-3,sy+n.r*k+3,w+6,fs+4];if(!force&&placed.some(b=>b[0]<box[0]+box[2]&&box[0]<b[0]+b[2]&&b[1]<box[1]+box[3]&&box[1]<b[1]+b[3]))return;placed.push(box);ctx.globalAlpha=force?1:.85;ctx.fillStyle='rgba(5,7,14,.55)';ctx.fillRect(box[0],box[1]-1,box[2],box[3]);ctx.fillStyle=force?'#fff':'#dfe6f5';ctx.fillText(n.e.name,sx,sy+n.r*k+4)};
+    const placed=[];const lab=(n,force)=>{const sx=t.x+k*(n.x*c-n.y*s2),sy=t.y+k*(n.x*s2+n.y*c);if(sx<-50||sx>W+50||sy<-20||sy>H+20)return;const big=n.r>=9;const fs=force?13:big?12:11;ctx.font=`${big||force?600:500} ${fs}px Inter,system-ui,sans-serif`;const w=ctx.measureText(n.e.name).width;const box=[sx-w/2-3,sy+n.r*k+3,w+6,fs+4];if(!force&&placed.some(b=>b[0]<box[0]+box[2]&&box[0]<b[0]+b[2]&&b[1]<box[1]+box[3]&&box[1]<b[1]+b[3]))return;placed.push(box);ctx.globalAlpha=force?1:.85;ctx.fillStyle='rgba(5,7,14,.55)';ctx.fillRect(box[0],box[1]-1,box[2],box[3]);ctx.fillStyle=force?'#fff':'#dfe6f5';ctx.fillText(n.ghost?n.e.name+' ?':n.e.name,sx,sy+n.r*k+4)};
     if(st.sel)lab(st.sel,true);if(st.hover&&st.hover!==st.sel)lab(st.hover,true);
     const cand=nodes.filter(n=>shown(n)&&(!H2||H2.has(n.id))).sort((a,b)=>b.r-a.r);
     for(const n of cand){const need=n.r*k;if(H2?true:(need>=(W<700?4.5:6.5)||(n.type!=='brand'&&k>2.4)||k>4.5))lab(n,false);if(placed.length>140)break}
@@ -632,19 +652,22 @@ function startMap(){const cv=document.getElementById('gx');if(!cv)return;const c
     if(k==='founders')nodes.filter(n=>n.type==='person'&&links.some(l=>l.source===n&&l.ctl)).forEach(n=>down(n.id));
     if(k==='funds'){['vanguard','blackrock','statestreet','fidelity','capitalworld','capresearch'].forEach(id=>{if(!byId.has(id))return;S.add(id);links.forEach(l=>{if(l.source.id===id&&!l.board)S.add(l.target.id)})})}
     if(k==='council'){links.forEach(l=>{if(l.board){S.add(l.source.id);S.add(l.target.id)}})}
+    if(k==='dark')return null;
     return S}
   st.tourSet=tourSet;
+  st.dmText=()=>{const cos=nodes.filter(n=>n.type==='company'&&!n.ghost&&n.dark<100&&seen(n.id)),avg=cos.reduce((a,n)=>a+n.dark,0)/(cos.length||1),gh=nodes.filter(n=>n.ghost).length,un=nodes.filter(n=>n.type==='company'&&!n.ghost&&n.dark>=100).length,fl=links.filter(l=>l.l&&l.l.flag).length;
+    return `<b>${Math.round(avg)}%</b>of a typical company’s shares here belong to holders no filing names: anyone under 5% stays anonymous.<p>Dark halos show each company’s unseen share. ${gh} hollow bodies are companies tied in by shared directors whose owners aren’t traced, and ${un} more have no named holders at all. ${fl} dashed amber threads are estimates, older filings or unchecked figures.</p>`};
   function selectNode(n){st.sel=n;const card=document.getElementById('gxcard');if(!n){card.hidden=true;st.hi=tourSet(st.tour);return}
     st.hi=new Set([n.id,...(nb.get(n.id)||[])]);const e=n.e,o=OUT[n.id]||[],i=IN[n.id]||[],cs=o.filter(l=>ctl(l)&&l.kind!=='brand'),bs=o.filter(l=>l.kind==='brand'),st2=o.filter(l=>!ctl(l)&&l.kind!=='brand'&&l.kind!=='former');
     const u=ult(n.id).filter(x=>x!==n.id);
     card.innerHTML=`<button type="button" class="gxx" data-gxclose aria-label="Close">×</button><p class="gxct" style="color:${GXC[n.type]}">${esc(TL[e.type])}</p><h2>${esc(e.name)}</h2>
-    <p class="gxcv">${verdict(n.id)}</p>
-    <div class="gxst">${[[cs.length,'controls'],[st2.length,'stakes'],[bs.length,'brands'],[(RO[n.id]||[]).length,'people']].filter(x=>x[0]).map(([v,t])=>`<span><b>${v}</b>${t}</span>`).join('')}</div>
+    <p class="gxcv">${n.ghost?'Untraced. People on this map tie it to the companies around it, but who owns it hasn’t been traced yet.':verdict(n.id)}</p>
+    <div class="gxst">${n.type==='company'&&!n.ghost&&n.dark>=1?`<span class="dmst"><b>${Math.round(n.dark)}%</b>unseen</span>`:''}${[[cs.length,'controls'],[st2.length,'stakes'],[bs.length,'brands'],[(RO[n.id]||[]).length,'people']].filter(x=>x[0]).map(([v,t])=>`<span><b>${v}</b>${t}</span>`).join('')}</div>
     ${u.length&&n.type!=='family'?`<p class="gxcu">Answers to ${u.map(x=>`<button type="button" class="lnk" data-gxgo="${esc(x)}">${esc(E[x].name)}</button>`).join(' & ')}</p>`:''}
     <div class="gxcb"><a class="cta" href="#${esc(n.id)}">Open the full page</a></div>`;card.hidden=false}
   st.selectNode=selectNode;
   setTimeout(()=>fit(null,1600),400)}
-document.addEventListener('click',e=>{if(!GX)return;const t=e.target.closest('[data-tour]');if(t){const k=t.dataset.tour;GX.tour=k;document.querySelectorAll('[data-tour]').forEach(b=>b.setAttribute('aria-pressed',b===t));GX.sel=null;document.getElementById('gxcard').hidden=true;GX.boards=k==='council';const S=GX.tourSet(k);GX.hi=S;GX.fit(S);return}
+document.addEventListener('click',e=>{if(!GX)return;const t=e.target.closest('[data-tour]');if(t){const k=t.dataset.tour;GX.tour=k;document.querySelectorAll('[data-tour]').forEach(b=>b.setAttribute('aria-pressed',b===t));GX.sel=null;document.getElementById('gxcard').hidden=true;GX.boards=k==='council';GX.dark=k==='dark';const dm=document.getElementById('gxdm');if(dm){dm.hidden=!GX.dark;if(GX.dark)dm.innerHTML=GX.dmText()}const S=GX.tourSet(k);GX.hi=S;GX.fit(S);return}
   const g=e.target.closest('[data-gxt]');if(g){const k=g.dataset.gxt,on=GX.hide.has(k);on?GX.hide.delete(k):GX.hide.add(k);g.setAttribute('aria-pressed',on);return}
   if(e.target.closest('[data-gxclose]')){GX.selectNode(null);return}
   const go=e.target.closest('[data-gxgo],[data-gxpick]');if(go){e.preventDefault();const n=GX.byId.get(go.dataset.gxgo||go.dataset.gxpick);if(n){if(n.type==='person'&&!n.own){GX.boards=true}GX.selectNode(n);GX.fit(new Set([n.id,...(GX.nb.get(n.id)||[])]),900)}const q=document.getElementById('gxq');if(go.dataset.gxpick&&q){q.value='';q.parentElement.querySelector('.hitl').innerHTML=''}}});
@@ -728,7 +751,7 @@ ${tier('Owned by',lim(up,'u1',l=>l.from,6))}
 ${tier('Owns or holds',lim(dn,'d1',l=>l.to,12))}
 ${tier(n.type==='person'?'Roles at':'Linked through people',pl.slice(0,10).map(ppill).join('')+(pl.length>10?`<button class="more" data-more="p1">Show all ${pl.length}</button>`:''))}
 </div>`:'';
-  const ownH=((n.type==='person'||n.type==='politician')&&!up.length?'':`<div><h2>Who owns ${esc(n.name)}</h2>${up.length?up.map(l=>item(l,l.from)).join(''):'<p class="empty">Nothing traced yet.</p>'}</div>`)+(dn.length?`<div><h2>What ${esc(n.name)} owns or holds</h2>${dn.map(l=>item(l,l.to)).join('')}</div>`:'');
+  const ownH=((n.type==='person'||n.type==='politician')&&!up.length?'':`<div><h2>Who owns ${esc(n.name)}</h2>${visBar(id)}${up.length?up.map(l=>item(l,l.from)).join(''):'<p class="empty">Nothing traced yet.</p>'}</div>`)+(dn.length?`<div><h2>What ${esc(n.name)} owns or holds</h2>${dn.map(l=>item(l,l.to)).join('')}</div>`:'');
   const tabs=[['map','Map',mapH],['own',n.type==='person'?'Holdings':'Ownership',ownH?`<div class="cols">${ownH}</div>`:''],['people',n.type==='person'?'Roles':'People',peopleSec(id)],['money','Money',n.type==='politician'?polSec(id):moneySec(id)]].filter(t=>t[2]);
   if(!tabs.some(t=>t[0]===TAB))TAB=tabs[0]?.[0]||'';
   document.body.classList.remove('home');
