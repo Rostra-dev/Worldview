@@ -217,6 +217,7 @@ footer{background:var(--bg);font-size:12px;line-height:1.5;border-top:1px solid 
 .toast{border-radius:14px;background:var(--ink);color:var(--paper)}
 .resn{border:1px dashed color-mix(in srgb,var(--acc) 60%,transparent);background:color-mix(in srgb,var(--acc) 5%,var(--card));border-radius:16px;text-align:left}
 .rsbar i{background:var(--acc)}
+.fixl{padding-block:22px 34px}.fixl p{margin:0;text-align:center;color:var(--mute);font-size:15px}.fixl a{color:var(--acc)}.fixl .em{white-space:nowrap}
 .sq{display:inline-block;margin-left:6px;font-size:11px;font-weight:600;line-height:1;padding:3px 6px;border-radius:6px;vertical-align:1px;white-space:nowrap;text-decoration:none}
 .sq-o{color:light-dark(#2f6b3f,#8fd3a0);background:light-dark(#e6f2e8,rgba(143,211,160,.12))}.sq-o::before{content:"✓ "}
 .sq-s{color:light-dark(#8a5a00,#f2c66c);background:light-dark(#fbf0d9,rgba(242,198,108,.12))}.sq-m{color:light-dark(#7a4a28,#e8b48c);background:light-dark(#f6e8dc,rgba(232,180,140,.12))}
@@ -286,7 +287,7 @@ body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style></head>
 <div class="find"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input id="q" class="qin" type="search" placeholder="Search" autocomplete="off" aria-label="Search a company, brand or person"><ul id="hits" class="hitl"></ul></div>
 </div></header>
 <main id="app"><section class="band"><div class="wrap"><p class="lede">Loading ownership data…</p></div></section></main>
-<footer class="band"><div class="wrap" id="foot"><p>Control means holding more than 25% of a company’s votes or shares, the line UK and EU beneficial-ownership rules use. Every figure links to its source, marked as an official filing or record, state media, or a secondary summary.</p><p class="copy">© 2026 Rostra Labs. Ownership facts come from public filings and are free to use. The site’s design, text and code are not; ask before copying them.</p></div></footer>
+<footer class="band"><div class="wrap" id="foot"><p>Control means holding more than 25% of a company’s votes or shares, the line UK and EU beneficial-ownership rules use. Every figure links to its source, marked as an official filing or record, state media, or a secondary summary.</p><p class="copy">Spot an error? Write to <a href="mailto:corrections@rostralabs.app">corrections@rostralabs.app</a>. © 2026 Rostra Labs. Ownership facts come from public filings and are free to use. The site’s design, text and code are not; ask before copying them.</p></div></footer>
 
 <script>
 {
@@ -375,6 +376,9 @@ function seen(id){const xs=(IN[id]||[]).filter(l=>l.pct!=null&&l.kind!=='brand'&
 function visBar(id){const v=seen(id);if(!v||v.dark<1)return'';
   return `<div class="vis"><div class="visb" role="img" aria-label="${esc(Math.round(v.known))}% of ownership named in filings, ${esc(Math.round(v.dark))}% unseen">${v.xs.map(l=>`<a href="#${esc(l.from)}" style="width:${l.pct}%;background:var(--${E[l.from].type==='company'?'company':E[l.from].type})" title="${esc(E[l.from].name)} ${esc(l.pct)}%"></a>`).join('')}<i style="width:${v.dark}%"></i></div>
   <p class="visk"><span><b>${Math.round(v.known*10)/10}%</b> named in filings</span><span class="dm"><b>${Math.round(v.dark*10)/10}%</b> dark matter: holders too small to be named, or not yet traced</span></p></div>`}
+const MAIL='corrections@rostralabs.app';
+function fixLine(n){const u='https://worldview.rostralabs.app/#'+encodeURIComponent(n.id),href=`mailto:${MAIL}?subject=${encodeURIComponent('Correction: '+n.name)}&body=${encodeURIComponent('Page: '+u+'\n\nWhat looks wrong, and a source if you have one:\n')}`;
+  return `<section class="band fixl"><div class="wrap"><p>See something wrong on this page? <a href="${href}">Report a correction</a> to <span class="em">${MAIL}</span>, with a source if you have one.</p></div></section>`}
 function moneyTrace(id){const xs=MR[id]||[],n=E[id];if(!xs.length)return'';let d=0;const tot=xs.reduce((s2,x)=>s2+x.a,0);
   return `<div class="trace" id="trace"><div class="tcol"><div class="tfan" style="--d:${(d++)*.42}s">${xs.slice(0,6).map(x=>`<a href="#${esc(x.c)}" class="tf"><b>${esc(E[x.c].name)}</b><small>${dol(x.a)}</small></a>`).join('')}${xs.length>6?`<span class="tf"><small>and ${xs.length-6} more</small></span>`:''}</div>
   <div class="tlink" style="--d:${(d++)*.42}s"><span>${xs.length===1?'its PAC gave':'their PACs gave'} ${dol(tot)} to the campaign of</span></div>
@@ -770,7 +774,7 @@ ${tier(n.type==='person'?'Roles at':'Linked through people',pl.slice(0,10).map(p
 <p class="verdict">${verdict(id)}</p>${n.res?`<div style="max-width:640px;margin:16px auto 0">${resNote(n)}</div>`:''}${n.note?`<p class="meta" style="max-width:62ch;margin-inline:auto">${esc(n.note)}${n.noteSrc?' '+sl(n.noteSrc):''}</p>`:''}${n.rev&&S[n.revSrc]?`<p class="meta" style="font-size:13px">Revenue: <a href="${esc(S[n.revSrc].url)}" target="_blank" rel="noopener">${esc(S[n.revSrc].title)}</a></p>`:''}
 ${n.type==='politician'?moneyTrace(id):traceHtml(id)||`<p style="margin:18px 0 clamp(28px,4vw,48px)"><button type="button" class="lnk" data-share="${esc(id)}">Share ↗</button></p>`}</div></section>
 ${tabs.length?`<div class="tabsbar band" style="padding-block:12px"><div class="seg" role="tablist" aria-label="Details">${tabs.map(t=>`<button type="button" role="tab" data-tab="${t[0]}" aria-selected="${t[0]===TAB}">${t[1]}</button>`).join('')}</div></div>
-<section class="band" style="padding-top:clamp(16px,3vw,28px)"><div class="wrap">${tabs.map(t=>`<div class="panel" data-panel="${t[0]}"${t[0]===TAB?'':' hidden'}>${t[2]}</div>`).join('')}</div></section>`:''}`;
+<section class="band" style="padding-top:clamp(16px,3vw,28px)"><div class="wrap">${tabs.map(t=>`<div class="panel" data-panel="${t[0]}"${t[0]===TAB?'':' hidden'}>${t[2]}</div>`).join('')}</div></section>`:''}${fixLine(n)}`;
   const map=document.getElementById('map');if(!map)return;
   map.addEventListener('click',e=>{const m=e.target.closest('[data-more]');if(!m)return;const k=m.dataset.more;if(k==='p1'){m.parentElement.innerHTML=pl.map(ppill).join('');wire();return}const a=k==='u1'?up:k==='u2'?owners(pr):dn,f=k==='d1'?l=>l.to:l=>l.from;m.parentElement.innerHTML=a.map(l=>pill(l,f(l),k)).join('');wire()});
   wire();new ResizeObserver(wire).observe(map)}
