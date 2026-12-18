@@ -832,14 +832,14 @@ ${foundSec()}${gridSec()}${cartSec()}
 </div></div></section>`}
 const PDK=[['roles','Jobs and board seats'],['map','Where those ties lead'],['gov','Government and public posts'],['give','Personal political giving'],['shares','Shares they own'],['pay','Pay'],['private','Private companies and trusts'],['family','Family and personal ties']];
 function pdark(id){const rs=RP[id]||[],orgs=new Map();rs.forEach(r=>orgs.set(r.org||r.orgName,r));const all=[...orgs.values()],inm=all.filter(r=>r.org&&E[r.org]),off=all.length-inm.length,
-  ofc=rs.filter(r=>S[r.src]&&srcQ(S[r.src].url||'')==='o').length,gv=govOf(id),g=(D.give||{})[id],h=OUT[id]||[],fam=rs.some(r=>r.org&&E[r.org]&&E[r.org].type==='family');
+  ofc=rs.filter(r=>S[r.src]&&srcQ(S[r.src].url||'')==='o').length,pay=((D.pay||{})[id]||[])[0],gv=govOf(id),g=(D.give||{})[id],h=OUT[id]||[],fam=rs.some(r=>r.org&&E[r.org]&&E[r.org].type==='family');
   const C={
    roles:rs.length?{st:'lit',n:rs.length,t:`${rs.length} role${rs.length>1?'s':''} on record, ${ofc===rs.length?'all':ofc} from the companies’ own filings or sites${ofc<rs.length?', the rest from secondary sources':''}.`}:{st:'dark',t:'No roles on record yet.'},
    map:!all.length?{st:'dark',t:'Nothing to follow yet.'}:off?{st:'part',n:inm.length+'/'+all.length,t:`${inm.length} of the ${all.length} organisations they’ve worked for are traced on Worldview. ${off} ${off>1?'are':'is'} outside the map: we know the title, not who owns the place.`}:{st:'lit',n:inm.length,t:`Every organisation on their record is traced on Worldview, up to its owners.`},
    gov:gv.length?{st:'lit',n:gv.length,t:`Has held ${gv.length} public post${gv.length>1?'s':''}: ${list(gv.map(r=>esc(r.title.replace(/^Former /,''))+', '+esc(r.orgName)))}.`}:{st:'checked',t:'No government posts in the records we’ve read. That covers their listed career, not every committee or advisory board.'},
    give:g&&g.t?{st:'lit',n:dol(g.t),t:`${dol(g.t)} in ${g.n} personal contribution${g.n>1?'s':''} reported to the Federal Election Commission since 2023. See the Money tab.`}:g?{st:'checked',t:`We searched FEC records since 2023 for this name with ${list(g.k.map(k=>'“'+esc(k)+'”'))} as employer and found nothing. Gifts filed under another employer or spelling would be missed.`}:{st:'dark',t:'Not searched yet.'},
    shares:h.length?{st:'part',n:h.length,t:`Holds ${list(h.map(l=>ln(l.to)))} on record. Smaller holdings in other companies aren’t traced.`}:{st:'dark',t:'Directors and officers report their shares in proxy statements and on SEC Form 4. We haven’t traced those yet.'},
-   pay:{st:'dark',t:'Executives’ and directors’ pay is published in each company’s proxy statement. Not traced here yet.'},
+   pay:pay?{st:'lit',n:big(pay[1]),t:`${big(pay[1])} as CEO of ${ln(pay[0])} for the year to ${esc(fdate(pay[3]))}, as reported in its proxy statement. See the Money tab.`}:{st:'dark',t:'Directors’ fees and most executives’ pay are published in each company’s proxy statement. Worldview reads CEO pay only so far.'},
    private:{st:'dark',dm:1,t:'Private companies, trusts and family offices mostly don’t have to say who owns them. Some of this may never be visible.'},
    family:fam?{st:'part',t:'Linked to a family group on Worldview. Wider family and personal ties aren’t traced.'}:{st:'dark',dm:1,t:'Marriages, relatives and friendships shape who sits where, but they aren’t in any filing.'}};
   return PDK.map(([k,h])=>({k,h,...C[k]}))}
@@ -855,6 +855,10 @@ function darkSec(id){const n=E[id],cs=pdark(id),lab={lit:'Seen',part:'Partly see
   return `<div class="pdark"><div class="pdv">${lightSvg(cs,n.name)}<p class="pdk"><span><i class="lit"></i>Seen</span><span><i class="part"></i>Partly seen</span><span><i class="checked"></i>Checked, nothing found</span><span><i class="dark"></i>Dark</span></p></div>
 <div class="pdl"><h2>What we can see of ${esc(n.name)}, and what we can’t.</h2><p class="lede2">A person’s power runs through more than board seats. Each slice is one kind of tie. The dark ones are where Worldview has no light yet, or where no public record exists.</p>
 ${cs.map(c=>`<div class="prow" data-lk="${c.k}"><i class="${c.st}"></i><div><h3>${esc(c.h)}<small>${lab[c.st]}${c.n!=null?' · '+esc(String(c.n)):''}</small></h3><p>${c.t}</p></div></div>`).join('')}</div></div>`}
+const big=a=>a>=1e9?'$'+(a/1e9).toFixed(1)+' billion':dol(a);
+const fdate=d=>{const x=new Date(d+'T12:00:00');return isNaN(x)?d:x.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})};
+function paySec(id){const xs=(D.pay||{})[id];if(!xs||!xs.length)return'';const n=E[id];
+  return `<div><h2>${esc(n.name)}’s pay</h2><p class="lede2">What the company reported paying its chief executive, from its latest proxy statement. The headline total counts stock awards at their value on the day they were granted. “Actually paid” is the SEC’s second measure, which follows what those awards were later worth.</p>${xs.map(x=>`<div class="item"><div class="ih">${ln(x[0])}<span class="pct">${big(x[1])}</span></div>${x[2]!=null?`<p>Actually paid: <b>${x[2]<0?'minus '+big(-x[2]):big(x[2])}</b></p>`:''}<p>As CEO, year to ${esc(fdate(x[3]))} · <a href="${esc(x[4])}" target="_blank" rel="noopener">Proxy statement (SEC)</a></p></div>`).join('')}</div>`}
 function giveSec(id){const g=(D.give||{})[id];if(!g||!g.t)return'';const n=E[id];
   const pty=x=>x[2]==='DEM'?'D':x[2]==='REP'?'R':'';const by={D:0,R:0,O:0};g.x.forEach(x=>{by[pty(x)||'O']+=x[4]});const tot=by.D+by.R+by.O||1;
   const nm=x=>{const c=(x[3]||[]).map(c=>'c-'+c).find(c=>E[c]);return c?ln(c):`<strong>${esc(x[0])}</strong>`};
@@ -877,7 +881,7 @@ ${tier('Owns or holds',lim(dn,'d1',l=>l.to,12))}
 ${tier(n.type==='person'?'Roles at':'Linked through people',pl.slice(0,10).map(ppill).join('')+(pl.length>10?`<button class="more" data-more="p1">Show all ${pl.length}</button>`:''))}
 </div>`:'';
   const ownH=((n.type==='person'||n.type==='politician')&&!up.length?'':`<div><h2>Who owns ${esc(n.name)}</h2>${visBar(id)}${up.length?up.map(l=>item(l,l.from)).join(''):'<p class="empty">Nothing traced yet.</p>'}</div>`)+(dn.length?`<div><h2>What ${esc(n.name)} owns or holds</h2>${dn.map(l=>item(l,l.to)).join('')}</div>`:'');
-  const tabs=[['map','Map',mapH],['own',n.type==='person'?'Holdings':'Ownership',ownH?`<div class="cols">${ownH}</div>`:''],['people',n.type==='person'?'Roles':'People',peopleSec(id)],['money','Money',n.type==='politician'?polSec(id):n.type==='person'?giveSec(id):moneySec(id)],['dark','Seen & unseen',n.type==='person'?darkSec(id):'']].filter(t=>t[2]);
+  const tabs=[['map','Map',mapH],['own',n.type==='person'?'Holdings':'Ownership',ownH?`<div class="cols">${ownH}</div>`:''],['people',n.type==='person'?'Roles':'People',peopleSec(id)],['money','Money',n.type==='politician'?polSec(id):n.type==='person'?paySec(id)+giveSec(id):moneySec(id)],['dark','Seen & unseen',n.type==='person'?darkSec(id):'']].filter(t=>t[2]);
   if(!tabs.some(t=>t[0]===TAB))TAB=tabs[0]?.[0]||'';
   document.body.classList.remove('home');
   app.innerHTML=`<section class="band ehead"><div class="wrap">
