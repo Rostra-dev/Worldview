@@ -230,6 +230,7 @@ footer{background:var(--bg);font-size:12px;line-height:1.5;border-top:1px solid 
 .visb i::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 6px,rgba(170,150,255,.18) 6px 7px);animation:dmflow 6s linear infinite}@keyframes dmflow{to{background-position:60px 0}}@media(prefers-reduced-motion:reduce){.visb i::after{animation:none}}
 .visk{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin:8px 0 0}.visk b{color:var(--ink);font-weight:600}.visk .dm b{color:light-dark(#4b3a8f,#b3a4ff)}
 .gxdm{background:rgba(30,22,60,.55);border:1px solid rgba(160,140,255,.25);border-radius:16px;padding:14px 16px;color:#d8d2ff;font-size:14px;line-height:1.45}.gxdm b{display:block;font-size:30px;color:#fff;letter-spacing:-.03em;font-weight:600;line-height:1.1}.gxdm p{margin:6px 0 0;color:#b9b2e6}
+.gxdm b.in{display:inline;font-size:inherit;color:#fff}
 .gxt button[data-tour=dark]{border-color:rgba(160,140,255,.45);color:#cfc6ff}.gxt button[data-tour=dark][aria-pressed=true]{background:#2a1f5c;color:#fff;border-color:#8f7cff;box-shadow:0 0 24px rgba(143,124,255,.45)}
 .mapteaser{background:radial-gradient(ellipse at 70% 40%,#22305a 0%,#0b0f1c 55%,#05060b 100%);color:#f5f5f7;text-align:center;padding-block:clamp(72px,10vw,140px);position:relative;overflow:hidden}
 .mapteaser::before{content:"";position:absolute;inset:0;background-image:radial-gradient(1px 1px at 20% 30%,#fff8,transparent),radial-gradient(1px 1px at 70% 60%,#fff6,transparent),radial-gradient(1.5px 1.5px at 40% 80%,#fff7,transparent),radial-gradient(1px 1px at 85% 20%,#fff8,transparent),radial-gradient(1px 1px at 10% 75%,#fff5,transparent),radial-gradient(1.5px 1.5px at 55% 15%,#fff6,transparent);background-size:340px 340px}
@@ -634,7 +635,7 @@ function startMap(){const cv=document.getElementById('gx');if(!cv)return;const c
     .force('x',d3.forceX(0).strength(.035)).force('y',d3.forceY(0).strength(.035)).alphaDecay(.028).stop();
   for(let i=0;i<160;i++)sim.tick();sim.alpha(.25).restart();
   nodes.forEach(n=>n.own=links.some(l=>!l.board&&((l.source.id||l.source)===n.id||(l.target.id||l.target)===n.id)));
-  nodes.forEach(n=>{if(n.type==='company'&&!n.ghost){const v=seen(n.id);n.dark=v?v.dark:100}else n.dark=0});
+  nodes.forEach(n=>{if(n.type==='company'&&!n.ghost){const v=seen(n.id);n.dark=v?v.dark:100}else if(n.type==='person'&&!n.ghost&&E[n.id])n.dark=pdarkPct(n.id);else n.dark=0});
   function shown(n){if(n.ghost)return st.dark;return !st.hide.has(n.type)&&(n.own||st.boards)}
   const SP={};Object.entries(GXC).forEach(([k,c])=>SP[k]=sprite(c));
   let W=0,H=0,dpr=1,stars=[];
@@ -654,7 +655,7 @@ function startMap(){const cv=document.getElementById('gx');if(!cv)return;const c
     const H2=st.hi,lw=1/k;
     const T=performance.now()/1000;
     if(st.dark){ctx.save();ctx.setTransform(dpr,0,0,dpr,0,0);ctx.globalAlpha=.35;ctx.fillStyle='#000';ctx.fillRect(0,0,W,H);ctx.restore()}
-    if(st.dark){for(const n of nodes){if(!n.dark||!shown(n)||n.type!=='company')continue;const R=n.r+(n.dark/100)*(16+n.r*1.8),hl=H2&&H2.has(n.id);const gg=ctx.createRadialGradient(n.x,n.y,R*.78,n.x,n.y,R*1.22);gg.addColorStop(0,'rgba(120,90,255,0)');gg.addColorStop(.45,hl?'rgba(150,120,255,.55)':'rgba(140,110,255,.3)');gg.addColorStop(1,'rgba(120,90,255,0)');ctx.globalAlpha=1;ctx.fillStyle=gg;ctx.beginPath();ctx.arc(n.x,n.y,R*1.22,0,6.2832);ctx.fill();const g=ctx.createRadialGradient(n.x,n.y,n.r*.6,n.x,n.y,R);g.addColorStop(0,'rgba(0,0,0,.95)');g.addColorStop(.75,'rgba(12,6,30,.85)');g.addColorStop(1,'rgba(40,20,90,0)');ctx.globalAlpha=1;ctx.fillStyle=g;ctx.beginPath();ctx.arc(n.x,n.y,R,0,6.2832);ctx.fill();ctx.strokeStyle='rgba(160,140,255,.55)';ctx.lineWidth=1.1*lw;ctx.setLineDash([4*lw,6*lw]);ctx.lineDashOffset=-T*18*lw*(n.r%2?1:-1);ctx.beginPath();ctx.arc(n.x,n.y,R*.86,0,6.2832);ctx.stroke();ctx.setLineDash([])}}
+    if(st.dark){for(const n of nodes){if(!n.dark||!shown(n)||(n.type!=='company'&&n.type!=='person'))continue;const R=n.r+(n.dark/100)*(16+n.r*1.8),hl=H2&&H2.has(n.id);const gg=ctx.createRadialGradient(n.x,n.y,R*.78,n.x,n.y,R*1.22);gg.addColorStop(0,'rgba(120,90,255,0)');gg.addColorStop(.45,hl?'rgba(150,120,255,.55)':'rgba(140,110,255,.3)');gg.addColorStop(1,'rgba(120,90,255,0)');ctx.globalAlpha=1;ctx.fillStyle=gg;ctx.beginPath();ctx.arc(n.x,n.y,R*1.22,0,6.2832);ctx.fill();const g=ctx.createRadialGradient(n.x,n.y,n.r*.6,n.x,n.y,R);g.addColorStop(0,'rgba(0,0,0,.95)');g.addColorStop(.75,'rgba(12,6,30,.85)');g.addColorStop(1,'rgba(40,20,90,0)');ctx.globalAlpha=1;ctx.fillStyle=g;ctx.beginPath();ctx.arc(n.x,n.y,R,0,6.2832);ctx.fill();ctx.strokeStyle='rgba(160,140,255,.55)';ctx.lineWidth=1.1*lw;ctx.setLineDash([4*lw,6*lw]);ctx.lineDashOffset=-T*18*lw*(n.r%2?1:-1);ctx.beginPath();ctx.arc(n.x,n.y,R*.86,0,6.2832);ctx.stroke();ctx.setLineDash([])}}
     for(const l of links){const a=l.source,b=l.target;if(!shown(a)||!shown(b))continue;if(l.board&&!st.boards)continue;if(l.ghost&&!st.dark)continue;
       if(st.dark&&(l.ghost||(l.l&&l.l.flag))){ctx.globalAlpha=l.ghost?.35:.35+.35*Math.sin(T*3+a.x);ctx.strokeStyle=l.ghost?'#a99bff':'#f2c66c';ctx.lineWidth=.9*lw;ctx.setLineDash([3*lw,4*lw]);ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();ctx.setLineDash([]);continue}
       const on=H2&&H2.has(a.id)&&H2.has(b.id);if(H2&&!on){ctx.globalAlpha=.025}else{ctx.globalAlpha=l.ctl?(on?.95:.55):l.brand?(on?.8:.22):l.board?(on?.7:.12):(on?.6:.07)}
@@ -690,13 +691,13 @@ function startMap(){const cv=document.getElementById('gx');if(!cv)return;const c
     return S}
   st.tourSet=tourSet;
   st.dmText=()=>{const cos=nodes.filter(n=>n.type==='company'&&!n.ghost&&n.dark<100&&seen(n.id)),avg=cos.reduce((a,n)=>a+n.dark,0)/(cos.length||1),gh=nodes.filter(n=>n.ghost).length,un=nodes.filter(n=>n.type==='company'&&!n.ghost&&n.dark>=100).length,fl=links.filter(l=>l.l&&l.l.flag).length;
-    return `<b>${Math.round(avg)}%</b>of a typical company’s shares here belong to holders no filing names: anyone under 5% stays anonymous.<p>Dark halos show each company’s unseen share. ${gh} hollow bodies are companies tied in by shared directors whose owners aren’t traced, and ${un} more have no named holders at all. ${fl} dashed amber threads are estimates, older filings or unchecked figures.</p>`};
+    return `<b>${Math.round(avg)}%</b>of a typical company’s shares here belong to holders no filing names: anyone under 5% stays anonymous.<p>Dark halos show each company’s unseen share. ${gh} hollow bodies are companies tied in by shared directors whose owners aren’t traced, and ${un} more have no named holders at all. ${fl} dashed amber threads are estimates, older filings or unchecked figures.${(()=>{const ps=nodes.filter(n=>n.type==='person'&&!n.ghost&&n.dark);return ps.length?` People glow too: the ${ps.length} here average <b class="in">${Math.round(ps.reduce((a,n)=>a+n.dark,0)/ps.length)}%</b> unseen, mostly their own shareholdings, private holdings and family ties.`:''})()}</p>`};
   function selectNode(n){st.sel=n;const card=document.getElementById('gxcard');if(!n){card.hidden=true;st.hi=tourSet(st.tour);return}
     st.hi=new Set([n.id,...(nb.get(n.id)||[])]);const e=n.e,o=OUT[n.id]||[],i=IN[n.id]||[],cs=o.filter(l=>ctl(l)&&l.kind!=='brand'),bs=o.filter(l=>l.kind==='brand'),st2=o.filter(l=>!ctl(l)&&l.kind!=='brand'&&l.kind!=='former');
     const u=ult(n.id).filter(x=>x!==n.id);
     card.innerHTML=`<button type="button" class="gxx" data-gxclose aria-label="Close">×</button><p class="gxct" style="color:${GXC[n.type]}">${esc(TL[e.type])}</p><h2>${esc(e.name)}</h2>
     <p class="gxcv">${n.ghost?'Untraced. People on this map tie it to the companies around it, but who owns it hasn’t been traced yet.':verdict(n.id)}</p>
-    <div class="gxst">${n.type==='company'&&!n.ghost&&n.dark>=1?`<span class="dmst"><b>${Math.round(n.dark)}%</b>unseen</span>`:''}${[[cs.length,'controls'],[st2.length,'stakes'],[bs.length,'brands'],[(RO[n.id]||[]).length,'people']].filter(x=>x[0]).map(([v,t])=>`<span><b>${v}</b>${t}</span>`).join('')}</div>
+    <div class="gxst">${(n.type==='company'||n.type==='person')&&!n.ghost&&n.dark>=1?`<span class="dmst"><b>${Math.round(n.dark)}%</b>unseen</span>`:''}${[[cs.length,'controls'],[st2.length,'stakes'],[bs.length,'brands'],[(RO[n.id]||[]).length,'people']].filter(x=>x[0]).map(([v,t])=>`<span><b>${v}</b>${t}</span>`).join('')}</div>
     ${u.length&&n.type!=='family'?`<p class="gxcu">Answers to ${u.map(x=>`<button type="button" class="lnk" data-gxgo="${esc(x)}">${esc(E[x].name)}</button>`).join(' & ')}</p>`:''}
     <div class="gxcb"><a class="cta" href="${esc(pth(n.id))}">Open the full page</a></div>`;card.hidden=false}
   st.selectNode=selectNode;
@@ -803,6 +804,7 @@ function pdark(id){const rs=RP[id]||[],orgs=new Map();rs.forEach(r=>orgs.set(r.o
    private:{st:'dark',dm:1,t:'Private companies, trusts and family offices mostly don’t have to say who owns them. Some of this may never be visible.'},
    family:fam?{st:'part',t:'Linked to a family group on Worldview. Wider family and personal ties aren’t traced.'}:{st:'dark',dm:1,t:'Marriages, relatives and friendships shape who sits where, but they aren’t in any filing.'}};
   return PDK.map(([k,h])=>({k,h,...C[k]}))}
+function pdarkPct(id){const cs=pdark(id);return Math.round(cs.reduce((a,c)=>a+(c.st==='dark'?1:c.st==='part'?.5:0),0)/cs.length*100)}
 function lightSvg(cs,nm){const N=cs.length,R1=58,R2=118,cx=130,cy=130,gap=.035;
   const arc=(i,ro,ri)=>{const a0=-Math.PI/2+i*2*Math.PI/N+gap,a1=-Math.PI/2+(i+1)*2*Math.PI/N-gap,p=(r,a)=>`${(cx+r*Math.cos(a)).toFixed(1)} ${(cy+r*Math.sin(a)).toFixed(1)}`;return `M${p(ro,a0)}A${ro} ${ro} 0 0 1 ${p(ro,a1)}L${p(ri,a1)}A${ri} ${ri} 0 0 0 ${p(ri,a0)}Z`};
   const ini=nm.split(/\s+/).filter(w=>/^[A-Z]/.test(w)).map(w=>w[0]).slice(0,2).join('')||nm[0];
