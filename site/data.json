@@ -857,6 +857,14 @@
 "cleg": {
 "title": "@unitedstates congress-legislators: current members of Congress",
 "url": "https://github.com/unitedstates/congress-legislators"
+},
+"lmtpx": {
+"title": "Lockheed Martin 2026 proxy statement",
+"url": "https://www.lockheedmartin.com/content/dam/lockheed-martin/eo/documents/annual-reports/2026-proxy-statement.pdf"
+},
+"mrkpx": {
+"title": "Merck 2026 proxy statement",
+"url": "https://www.merck.com/wp-content/uploads/sites/124/2026/04/2026-Merck-Proxy-Statement.pdf"
 }
 },
 "entities": [
@@ -5297,8 +5305,7 @@
 {
 "id": "merck",
 "name": "Merck",
-"type": "company",
-"note": "Its largest shareholders haven’t been added yet."
+"type": "company"
 },
 {
 "id": "mastercardfdn",
@@ -6098,540 +6105,6 @@
 "id": "p-richard-smith",
 "name": "Richard Smith",
 "type": "person"
-},
-{
-"id": "o-mckinsey-company",
-"name": "McKinsey & Company",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-avery-dennison",
-"name": "Avery Dennison",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-tapestry",
-"name": "Tapestry",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-macy-s",
-"name": "Macy’s",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-bayer",
-"name": "Bayer",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-international-flavors-fragrances",
-"name": "International Flavors & Fragrances",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-pwc",
-"name": "PwC",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-eaton",
-"name": "Eaton",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-yum-brands",
-"name": "Yum! Brands",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-diageo",
-"name": "Diageo",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-novartis",
-"name": "Novartis",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-ey",
-"name": "EY",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-paypal",
-"name": "PayPal",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-prudential-financial",
-"name": "Prudential Financial",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-danaher",
-"name": "Danaher",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-citigroup",
-"name": "Citigroup",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-u-s-department-of-commerce",
-"name": "U.S. Department of Commerce",
-"type": "state",
-"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-gsk",
-"name": "GSK",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-trinet",
-"name": "TriNet",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-amgen",
-"name": "Amgen",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-phillips-66",
-"name": "Phillips 66",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-cisco-systems",
-"name": "Cisco Systems",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-kyndryl",
-"name": "Kyndryl",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-aptiv",
-"name": "Aptiv",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-metlife",
-"name": "MetLife",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-graham-holdings",
-"name": "Graham Holdings",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-banco-santander",
-"name": "Banco Santander",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-kkr",
-"name": "KKR",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-medtronic",
-"name": "Medtronic",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-quantinuum",
-"name": "Quantinuum",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-american-enterprise-institute",
-"name": "American Enterprise Institute",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-u-s-senate",
-"name": "U.S. Senate",
-"type": "state",
-"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-yahoo",
-"name": "Yahoo!",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-gates-foundation",
-"name": "Gates Foundation",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-republic-services",
-"name": "Republic Services",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-duke-energy",
-"name": "Duke Energy",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-charles-schwab",
-"name": "Charles Schwab",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-waste-management",
-"name": "Waste Management",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-u-s-food-and-drug-administration",
-"name": "U.S. Food and Drug Administration",
-"type": "state",
-"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-baker-hughes",
-"name": "Baker Hughes",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-lowe-s",
-"name": "Lowe’s",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-cdw",
-"name": "CDW",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-abbott-laboratories",
-"name": "Abbott Laboratories",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-ralph-lauren",
-"name": "Ralph Lauren",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-brown-forman",
-"name": "Brown-Forman",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-carrier-global",
-"name": "Carrier Global",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-whirlpool",
-"name": "Whirlpool",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-executive-office-of-the-president",
-"name": "Executive Office of the President",
-"type": "state",
-"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-office-of-the-u-s-trade-representative",
-"name": "Office of the U.S. Trade Representative",
-"type": "state",
-"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-centers-for-medicare-medicaid-services",
-"name": "Centers for Medicare & Medicaid Services",
-"type": "state",
-"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-cummins",
-"name": "Cummins",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-american-airlines",
-"name": "American Airlines",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-at-t",
-"name": "AT&T",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-northern-trust",
-"name": "Northern Trust",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-s-p-global",
-"name": "S&P Global",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-corning",
-"name": "Corning",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-intuit",
-"name": "Intuit",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-illumina",
-"name": "Illumina",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-tiaa",
-"name": "TIAA",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-federal-reserve-board",
-"name": "Federal Reserve Board",
-"type": "state",
-"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-clorox",
-"name": "Clorox",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-williams-sonoma",
-"name": "Williams-Sonoma",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-elevance-health",
-"name": "Elevance Health",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-united-airlines",
-"name": "United Airlines",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-ge-aerospace",
-"name": "GE Aerospace",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-best-buy",
-"name": "Best Buy",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-chipotle-mexican-grill",
-"name": "Chipotle Mexican Grill",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-starwood-property-trust",
-"name": "Starwood Property Trust",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-land-o-lakes",
-"name": "Land O’Lakes",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-w-w-grainger",
-"name": "W.W. Grainger",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-c-h-robinson",
-"name": "C.H. Robinson",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-rtx",
-"name": "RTX",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-bristol-myers-squibb",
-"name": "Bristol-Myers Squibb",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-ge-vernova",
-"name": "GE Vernova",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-kenvue",
-"name": "Kenvue",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-marriott-international",
-"name": "Marriott International",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-applovin",
-"name": "AppLovin",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-valero-energy",
-"name": "Valero Energy",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-hp-inc",
-"name": "HP Inc.",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-dow",
-"name": "Dow",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-lululemon",
-"name": "Lululemon",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-ebay",
-"name": "eBay",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-allstate",
-"name": "Allstate",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-ecolab",
-"name": "Ecolab",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-bank-of-new-york-mellon",
-"name": "Bank of New York Mellon",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-adobe",
-"name": "Adobe",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-emerson-electric",
-"name": "Emerson Electric",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-abbvie",
-"name": "AbbVie",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
-},
-{
-"id": "o-iqvia",
-"name": "IQVIA",
-"type": "company",
-"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 },
 {
 "id": "c-H0AL01055",
@@ -13093,6 +12566,540 @@
 "now": "Senator from Tennessee",
 "m": 1
 }
+},
+{
+"id": "o-mckinsey-company",
+"name": "McKinsey & Company",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-avery-dennison",
+"name": "Avery Dennison",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-tapestry",
+"name": "Tapestry",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-macy-s",
+"name": "Macy’s",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-bayer",
+"name": "Bayer",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-international-flavors-fragrances",
+"name": "International Flavors & Fragrances",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-pwc",
+"name": "PwC",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-eaton",
+"name": "Eaton",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-yum-brands",
+"name": "Yum! Brands",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-diageo",
+"name": "Diageo",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-novartis",
+"name": "Novartis",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-ey",
+"name": "EY",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-paypal",
+"name": "PayPal",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-prudential-financial",
+"name": "Prudential Financial",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-danaher",
+"name": "Danaher",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-citigroup",
+"name": "Citigroup",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-u-s-department-of-commerce",
+"name": "U.S. Department of Commerce",
+"type": "state",
+"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-gsk",
+"name": "GSK",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-trinet",
+"name": "TriNet",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-amgen",
+"name": "Amgen",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-phillips-66",
+"name": "Phillips 66",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-cisco-systems",
+"name": "Cisco Systems",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-kyndryl",
+"name": "Kyndryl",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-aptiv",
+"name": "Aptiv",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-metlife",
+"name": "MetLife",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-graham-holdings",
+"name": "Graham Holdings",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-banco-santander",
+"name": "Banco Santander",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-kkr",
+"name": "KKR",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-medtronic",
+"name": "Medtronic",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-quantinuum",
+"name": "Quantinuum",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-american-enterprise-institute",
+"name": "American Enterprise Institute",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-u-s-senate",
+"name": "U.S. Senate",
+"type": "state",
+"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-yahoo",
+"name": "Yahoo!",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-gates-foundation",
+"name": "Gates Foundation",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-republic-services",
+"name": "Republic Services",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-duke-energy",
+"name": "Duke Energy",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-charles-schwab",
+"name": "Charles Schwab",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-waste-management",
+"name": "Waste Management",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-u-s-food-and-drug-administration",
+"name": "U.S. Food and Drug Administration",
+"type": "state",
+"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-baker-hughes",
+"name": "Baker Hughes",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-lowe-s",
+"name": "Lowe’s",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-cdw",
+"name": "CDW",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-abbott-laboratories",
+"name": "Abbott Laboratories",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-ralph-lauren",
+"name": "Ralph Lauren",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-brown-forman",
+"name": "Brown-Forman",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-carrier-global",
+"name": "Carrier Global",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-whirlpool",
+"name": "Whirlpool",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-executive-office-of-the-president",
+"name": "Executive Office of the President",
+"type": "state",
+"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-office-of-the-u-s-trade-representative",
+"name": "Office of the U.S. Trade Representative",
+"type": "state",
+"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-centers-for-medicare-medicaid-services",
+"name": "Centers for Medicare & Medicaid Services",
+"type": "state",
+"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-cummins",
+"name": "Cummins",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-american-airlines",
+"name": "American Airlines",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-at-t",
+"name": "AT&T",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-northern-trust",
+"name": "Northern Trust",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-s-p-global",
+"name": "S&P Global",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-corning",
+"name": "Corning",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-intuit",
+"name": "Intuit",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-illumina",
+"name": "Illumina",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-tiaa",
+"name": "TIAA",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-federal-reserve-board",
+"name": "Federal Reserve Board",
+"type": "state",
+"note": "A government body, so it has no shareholders. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-clorox",
+"name": "Clorox",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-williams-sonoma",
+"name": "Williams-Sonoma",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-elevance-health",
+"name": "Elevance Health",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-united-airlines",
+"name": "United Airlines",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-ge-aerospace",
+"name": "GE Aerospace",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-best-buy",
+"name": "Best Buy",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-chipotle-mexican-grill",
+"name": "Chipotle Mexican Grill",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-starwood-property-trust",
+"name": "Starwood Property Trust",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-land-o-lakes",
+"name": "Land O’Lakes",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-w-w-grainger",
+"name": "W.W. Grainger",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-c-h-robinson",
+"name": "C.H. Robinson",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-rtx",
+"name": "RTX",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-bristol-myers-squibb",
+"name": "Bristol-Myers Squibb",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-ge-vernova",
+"name": "GE Vernova",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-kenvue",
+"name": "Kenvue",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-marriott-international",
+"name": "Marriott International",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-applovin",
+"name": "AppLovin",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-valero-energy",
+"name": "Valero Energy",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-hp-inc",
+"name": "HP Inc.",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-dow",
+"name": "Dow",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-lululemon",
+"name": "Lululemon",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-ebay",
+"name": "eBay",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-allstate",
+"name": "Allstate",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-ecolab",
+"name": "Ecolab",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-bank-of-new-york-mellon",
+"name": "Bank of New York Mellon",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-adobe",
+"name": "Adobe",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-emerson-electric",
+"name": "Emerson Electric",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-abbvie",
+"name": "AbbVie",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "o-iqvia",
+"name": "IQVIA",
+"type": "company",
+"note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
 }
 ],
 "links": [
@@ -16494,6 +16501,46 @@
 "basis": "Latest 13F quarter, 2026",
 "src": "fdxm",
 "pct": 6.1
+},
+{
+"from": "statestreet",
+"to": "lockheed",
+"kind": "shares",
+"note": "37,056,708 shares. State Street is also trustee of Lockheed’s employee savings plan, so part of this is held for employees.",
+"basis": "Dec 31, 2023, filed Jan 30, 2024",
+"src": "lmtpx",
+"pct": 14.9,
+"flag": "dated"
+},
+{
+"from": "vanguard",
+"to": "lockheed",
+"kind": "shares",
+"note": "22,098,899 shares.",
+"basis": "Dec 31, 2023, filed Feb 13, 2024",
+"src": "lmtpx",
+"pct": 8.9,
+"flag": "dated"
+},
+{
+"from": "blackrock",
+"to": "lockheed",
+"kind": "shares",
+"note": "18,292,313 shares.",
+"basis": "Dec 31, 2023, filed Jan 26, 2024",
+"src": "lmtpx",
+"pct": 7.4,
+"flag": "dated"
+},
+{
+"from": "blackrock",
+"to": "merck",
+"kind": "shares",
+"note": "201,836,434 shares. The only holder above 5% named in Merck’s 2026 proxy.",
+"basis": "Dec 31, 2023, filed Jan 26, 2024",
+"src": "mrkpx",
+"pct": 8.17,
+"flag": "dated"
 }
 ],
 "roles": [
@@ -27782,6 +27829,74 @@
 "current": true,
 "src": "fdxm",
 "org": "fedex"
+},
+{
+"person": "p-david-burritt",
+"orgName": "United States Steel",
+"title": "President and CEO",
+"current": true,
+"src": "lmtpx"
+},
+{
+"person": "p-john-donovan",
+"orgName": "Palo Alto Networks",
+"title": "Director",
+"current": true,
+"src": "lmtpx"
+},
+{
+"person": "p-john-donovan",
+"orgName": "AT&T Communications",
+"title": "Former CEO",
+"current": false,
+"src": "lmtpx"
+},
+{
+"person": "p-thomas-falk",
+"orgName": "AbbVie",
+"title": "Director",
+"current": true,
+"src": "lmtpx",
+"org": "o-abbvie"
+},
+{
+"person": "p-thomas-falk",
+"orgName": "Kimberly-Clark",
+"title": "Former Chairman and CEO",
+"current": false,
+"src": "lmtpx",
+"org": "kimberlyclark"
+},
+{
+"person": "p-vicki-hollub",
+"orgName": "Occidental Petroleum",
+"title": "President and CEO",
+"current": true,
+"src": "lmtpx"
+},
+{
+"person": "p-heather-wilson",
+"orgName": "University of Texas at El Paso",
+"title": "President",
+"current": true,
+"src": "lmtpx",
+"sector": "nonprofit"
+},
+{
+"person": "p-patricia-yarrington",
+"orgName": "Chevron",
+"title": "Former CFO",
+"current": false,
+"src": "lmtpx",
+"org": "chevron"
+},
+{
+"person": "p-john-aquilino",
+"orgName": "U.S. Navy",
+"title": "Retired Admiral",
+"current": false,
+"src": "lmtpx",
+"sector": "gov"
 }
 ],
 "money": [
