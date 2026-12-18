@@ -849,6 +849,14 @@
 "fdxm": {
 "title": "Boardroom Alpha: FedEx 2026 annual meeting",
 "url": "https://www.boardroomalpha.com/meetings/fdx-2026-annual-meeting"
+},
+"fecb": {
+"title": "FEC: PAC contributions to federal candidates, 2025–26 cycle (Schedule B, line 23)",
+"url": "https://www.fec.gov/data/disbursements/?two_year_transaction_period=2026&line_number=F3X-23"
+},
+"cleg": {
+"title": "@unitedstates congress-legislators: current members of Congress",
+"url": "https://github.com/unitedstates/congress-legislators"
 }
 },
 "entities": [
@@ -6624,6 +6632,6467 @@
 "name": "IQVIA",
 "type": "company",
 "note": "Ownership not traced yet. It appears here because people tie it to companies on this site."
+},
+{
+"id": "c-H0AL01055",
+"name": "Jerry Carl Jr.",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "AL",
+"d": "01",
+"now": "Candidate for the House, AL-1",
+"m": 0
+}
+},
+{
+"id": "c-H0AL07086",
+"name": "Terri A. Sewell",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "AL",
+"d": 7,
+"now": "Representative, AL-7",
+"m": 1
+}
+},
+{
+"id": "c-H0AR01083",
+"name": "Eric A. \"Rick\" Crawford",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "AR",
+"d": 1,
+"now": "Representative, AR-1",
+"m": 1
+}
+},
+{
+"id": "c-H0AR03055",
+"name": "Steve Womack",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "AR",
+"d": 3,
+"now": "Representative, AR-3",
+"m": 1
+}
+},
+{
+"id": "c-H0CA03078",
+"name": "Ami Bera",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 6,
+"now": "Representative, CA-6",
+"m": 1
+}
+},
+{
+"id": "c-H0CA08135",
+"name": "Jay Obernolte",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "CA",
+"d": 23,
+"now": "Representative, CA-23",
+"m": 1
+}
+},
+{
+"id": "c-H0CA10149",
+"name": "John Garamendi",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 8,
+"now": "Representative, CA-8",
+"m": 1
+}
+},
+{
+"id": "c-H0CA32101",
+"name": "Judy Chu",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 28,
+"now": "Representative, CA-28",
+"m": 1
+}
+},
+{
+"id": "c-H0CA48024",
+"name": "Darrell Issa",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "CA",
+"d": 48,
+"now": "Representative, CA-48",
+"m": 1
+}
+},
+{
+"id": "c-H0CT03072",
+"name": "Rosa L. DeLauro",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CT",
+"d": 3,
+"now": "Representative, CT-3",
+"m": 1
+}
+},
+{
+"id": "c-H0FL03175",
+"name": "Kat Cammack",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "FL",
+"d": 3,
+"now": "Representative, FL-3",
+"m": 1
+}
+},
+{
+"id": "c-H0FL15104",
+"name": "Scott Franklin",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "FL",
+"d": 18,
+"now": "Representative, FL-18",
+"m": 1
+}
+},
+{
+"id": "c-H0FL17068",
+"name": "Frederica S. Wilson",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "FL",
+"d": 24,
+"now": "Representative, FL-24",
+"m": 1
+}
+},
+{
+"id": "c-H0FL26036",
+"name": "Carlos A. Gimenez",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "FL",
+"d": 28,
+"now": "Representative, FL-28",
+"m": 1
+}
+},
+{
+"id": "c-H0GA05301",
+"name": "Nikema Williams",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "GA",
+"d": 5,
+"now": "Representative, GA-5",
+"m": 1
+}
+},
+{
+"id": "c-H0GA07273",
+"name": "Richard McCormick",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "GA",
+"d": 7,
+"now": "Representative, GA-7",
+"m": 1
+}
+},
+{
+"id": "c-H0GA08099",
+"name": "Austin Scott",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "GA",
+"d": 8,
+"now": "Representative, GA-8",
+"m": 1
+}
+},
+{
+"id": "c-H0IA01174",
+"name": "Ashley Hinson",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "IA",
+"d": 2,
+"now": "Representative, IA-2",
+"m": 1
+}
+},
+{
+"id": "c-H0IA04145",
+"name": "Randy Feenstra",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "IA",
+"d": 4,
+"now": "Representative, IA-4",
+"m": 1
+}
+},
+{
+"id": "c-H0IL05096",
+"name": "Mike Quigley",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "IL",
+"d": 5,
+"now": "Representative, IL-5",
+"m": 1
+}
+},
+{
+"id": "c-H0IN01150",
+"name": "Frank J. Mrvan",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "IN",
+"d": 1,
+"now": "Representative, IN-1",
+"m": 1
+}
+},
+{
+"id": "c-H0IN03198",
+"name": "Marlin A. Stutzman",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "IN",
+"d": 3,
+"now": "Representative, IN-3",
+"m": 1
+}
+},
+{
+"id": "c-H0KS01123",
+"name": "Tracey Mann",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "KS",
+"d": 1,
+"now": "Representative, KS-1",
+"m": 1
+}
+},
+{
+"id": "c-H0KY05015",
+"name": "Harold Rogers",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "KY",
+"d": 5,
+"now": "Representative, KY-5",
+"m": 1
+}
+},
+{
+"id": "c-H0KY06104",
+"name": "Andy Barr",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "KY",
+"d": 6,
+"now": "Representative, KY-6",
+"m": 1
+}
+},
+{
+"id": "c-H0LA01087",
+"name": "Steve Scalise",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "LA",
+"d": 1,
+"now": "Representative, LA-1",
+"m": 1
+}
+},
+{
+"id": "c-H0MA04192",
+"name": "Jake Auchincloss",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MA",
+"d": 4,
+"now": "Representative, MA-4",
+"m": 1
+}
+},
+{
+"id": "c-H0MA10082",
+"name": "William R. Keating",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MA",
+"d": 9,
+"now": "Representative, MA-9",
+"m": 1
+}
+},
+{
+"id": "c-H0MI02094",
+"name": "Bill Huizenga",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MI",
+"d": 4,
+"now": "Representative, MI-4",
+"m": 1
+}
+},
+{
+"id": "c-H0MI03316",
+"name": "Hillary J. Scholten",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MI",
+"d": 3,
+"now": "Representative, MI-3",
+"m": 1
+}
+},
+{
+"id": "c-H0MI10287",
+"name": "Lisa C. McClain",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MI",
+"d": 9,
+"now": "Representative, MI-9",
+"m": 1
+}
+},
+{
+"id": "c-H0MN07091",
+"name": "Michelle Fischbach",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MN",
+"d": 7,
+"now": "Representative, MN-7",
+"m": 1
+}
+},
+{
+"id": "c-H0MO06073",
+"name": "Sam Graves",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MO",
+"d": 6,
+"now": "Representative, MO-6",
+"m": 1
+}
+},
+{
+"id": "c-H0NC02125",
+"name": "Deborah K. Ross",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NC",
+"d": 2,
+"now": "Representative, NC-2",
+"m": 1
+}
+},
+{
+"id": "c-H0NC03172",
+"name": "Gregory F. Murphy",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NC",
+"d": 3,
+"now": "Representative, NC-3",
+"m": 1
+}
+},
+{
+"id": "c-H0NJ07261",
+"name": "Thomas H. Kean, Jr.",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NJ",
+"d": 7,
+"now": "Representative, NJ-7",
+"m": 1
+}
+},
+{
+"id": "c-H0NM03102",
+"name": "Teresa Leger Fernandez",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NM",
+"d": 3,
+"now": "Representative, NM-3",
+"m": 1
+}
+},
+{
+"id": "c-H0NY02234",
+"name": "Andrew R. Garbarino",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NY",
+"d": 2,
+"now": "Representative, NY-2",
+"m": 1
+}
+},
+{
+"id": "c-H0NY11078",
+"name": "Nicole Malliotakis",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NY",
+"d": 11,
+"now": "Representative, NY-11",
+"m": 1
+}
+},
+{
+"id": "c-H0NY15160",
+"name": "Ritchie Torres",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NY",
+"d": 15,
+"now": "Representative, NY-15",
+"m": 1
+}
+},
+{
+"id": "c-H0OK05205",
+"name": "Stephanie I. Bice",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "OK",
+"d": 5,
+"now": "Representative, OK-5",
+"m": 1
+}
+},
+{
+"id": "c-H0OR02127",
+"name": "Cliff Bentz",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "OR",
+"d": 2,
+"now": "Representative, OR-2",
+"m": 1
+}
+},
+{
+"id": "c-H0PA03271",
+"name": "Mike Kelly",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "PA",
+"d": 16,
+"now": "Representative, PA-16",
+"m": 1
+}
+},
+{
+"id": "c-H0TN01118",
+"name": "Diana Harshbarger",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TN",
+"d": 1,
+"now": "Representative, TN-1",
+"m": 1
+}
+},
+{
+"id": "c-H0TN03254",
+"name": "Charles J. \"Chuck\" Fleischmann",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TN",
+"d": 3,
+"now": "Representative, TN-3",
+"m": 1
+}
+},
+{
+"id": "c-H0TX04219",
+"name": "Pat Fallon",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 4,
+"now": "Representative, TX-4",
+"m": 1
+}
+},
+{
+"id": "c-H0TX07170",
+"name": "Wesley Hunt",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 38,
+"now": "Representative, TX-38",
+"m": 1
+}
+},
+{
+"id": "c-H0TX11230",
+"name": "August Pfluger",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 11,
+"now": "Representative, TX-11",
+"m": 1
+}
+},
+{
+"id": "c-H0TX13228",
+"name": "Ronny Jackson",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 13,
+"now": "Representative, TX-13",
+"m": 1
+}
+},
+{
+"id": "c-H0TX15124",
+"name": "Monica De La Cruz",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 15,
+"now": "Representative, TX-15",
+"m": 1
+}
+},
+{
+"id": "c-H0TX22302",
+"name": "Troy E. Nehls",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 22,
+"now": "Representative, TX-22",
+"m": 1
+}
+},
+{
+"id": "c-H0TX24209",
+"name": "Beth Van Duyne",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 24,
+"now": "Representative, TX-24",
+"m": 1
+}
+},
+{
+"id": "c-H0TX35015",
+"name": "Ernest Gonzales II",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": "23",
+"now": "Candidate for the House, TX-23",
+"m": 0
+}
+},
+{
+"id": "c-H0UT01205",
+"name": "Blake D. Moore",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "UT",
+"d": 1,
+"now": "Representative, UT-1",
+"m": 1
+}
+},
+{
+"id": "c-H0VA07133",
+"name": "John J. McGuire III",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "VA",
+"d": 5,
+"now": "Representative, VA-5",
+"m": 1
+}
+},
+{
+"id": "c-H0VA09055",
+"name": "H. Morgan Griffith",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "VA",
+"d": 9,
+"now": "Representative, VA-9",
+"m": 1
+}
+},
+{
+"id": "c-H0WA02080",
+"name": "Rick Larsen",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "WA",
+"d": 2,
+"now": "Representative, WA-2",
+"m": 1
+}
+},
+{
+"id": "c-H0WA08046",
+"name": "Suzan K. DelBene",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "WA",
+"d": 1,
+"now": "Representative, WA-1",
+"m": 1
+}
+},
+{
+"id": "c-H0WA10034",
+"name": "Marilyn Strickland",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "WA",
+"d": 10,
+"now": "Representative, WA-10",
+"m": 1
+}
+},
+{
+"id": "c-H0WI03175",
+"name": "Derrick Van Orden",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "WI",
+"d": 3,
+"now": "Representative, WI-3",
+"m": 1
+}
+},
+{
+"id": "c-H0WI05113",
+"name": "Scott Fitzgerald",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "WI",
+"d": 5,
+"now": "Representative, WI-5",
+"m": 1
+}
+},
+{
+"id": "c-H2AK01083",
+"name": "Nicholas J. Begich III",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "AK",
+"d": 0,
+"now": "Representative, AK",
+"m": 1
+}
+},
+{
+"id": "c-H2AL03032",
+"name": "Mike Rogers",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "AL",
+"d": 3,
+"now": "Representative, AL-3",
+"m": 1
+}
+},
+{
+"id": "c-H2AL05102",
+"name": "Dale W. Strong",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "AL",
+"d": 5,
+"now": "Representative, AL-5",
+"m": 1
+}
+},
+{
+"id": "c-H2AZ02360",
+"name": "Juan Ciscomani",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "AZ",
+"d": 6,
+"now": "Representative, AZ-6",
+"m": 1
+}
+},
+{
+"id": "c-H2CA00120",
+"name": "Julia Brownley",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 26,
+"now": "Representative, CA-26",
+"m": 1
+}
+},
+{
+"id": "c-H2CA02142",
+"name": "Doug Lamalfa",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "CA",
+"d": "01",
+"now": "Candidate for the House, CA-1",
+"m": 0
+}
+},
+{
+"id": "c-H2CA03157",
+"name": "Kevin Kiley",
+"type": "politician",
+"pol": {
+"p": "I",
+"o": "H",
+"st": "CA",
+"d": 3,
+"now": "Representative, CA-3",
+"m": 1
+}
+},
+{
+"id": "c-H2CA06259",
+"name": "Jared Huffman",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 2,
+"now": "Representative, CA-2",
+"m": 1
+}
+},
+{
+"id": "c-H2CA13115",
+"name": "Adam Gray",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 13,
+"now": "Representative, CA-13",
+"m": 1
+}
+},
+{
+"id": "c-H2CA14162",
+"name": "Kevin Mullin",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 15,
+"now": "Representative, CA-15",
+"m": 1
+}
+},
+{
+"id": "c-H2CA15094",
+"name": "Eric Swalwell",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": "14",
+"now": "Candidate for the House, CA-14",
+"m": 0
+}
+},
+{
+"id": "c-H2CA20094",
+"name": "David G. Valadao",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "CA",
+"d": 22,
+"now": "Representative, CA-22",
+"m": 1
+}
+},
+{
+"id": "c-H2CA31125",
+"name": "Pete Aguilar",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 33,
+"now": "Representative, CA-33",
+"m": 1
+}
+},
+{
+"id": "c-H2CA36439",
+"name": "Raul Ruiz",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 25,
+"now": "Representative, CA-25",
+"m": 1
+}
+},
+{
+"id": "c-H2CA37023",
+"name": "Ken Calvert",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "CA",
+"d": 41,
+"now": "Representative, CA-41",
+"m": 1
+}
+},
+{
+"id": "c-H2CA37304",
+"name": "Sydney Kamlager-Dove",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 37,
+"now": "Representative, CA-37",
+"m": 1
+}
+},
+{
+"id": "c-H2CA39078",
+"name": "Linda T. Sánchez",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 38,
+"now": "Representative, CA-38",
+"m": 1
+}
+},
+{
+"id": "c-H2CA43245",
+"name": "Mark Takano",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 39,
+"now": "Representative, CA-39",
+"m": 1
+}
+},
+{
+"id": "c-H2CA47188",
+"name": "Robert Garcia",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 42,
+"now": "Representative, CA-42",
+"m": 1
+}
+},
+{
+"id": "c-H2CA50026",
+"name": "Juan Vargas",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 52,
+"now": "Representative, CA-52",
+"m": 1
+}
+},
+{
+"id": "c-H2CA52089",
+"name": "Scott H. Peters",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 50,
+"now": "Representative, CA-50",
+"m": 1
+}
+},
+{
+"id": "c-H2CT02112",
+"name": "Joe Courtney",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CT",
+"d": 2,
+"now": "Representative, CT-2",
+"m": 1
+}
+},
+{
+"id": "c-H2FL04211",
+"name": "Aaron Bean",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "FL",
+"d": 4,
+"now": "Representative, FL-4",
+"m": 1
+}
+},
+{
+"id": "c-H2FL07156",
+"name": "Cory Mills",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "FL",
+"d": 7,
+"now": "Representative, FL-7",
+"m": 1
+}
+},
+{
+"id": "c-H2FL14053",
+"name": "Lois Frankel",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "FL",
+"d": 22,
+"now": "Representative, FL-22",
+"m": 1
+}
+},
+{
+"id": "c-H2FL14186",
+"name": "Byron Donalds",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "FL",
+"d": 19,
+"now": "Representative, FL-19",
+"m": 1
+}
+},
+{
+"id": "c-H2FL15241",
+"name": "Laurel M. Lee",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "FL",
+"d": 15,
+"now": "Representative, FL-15",
+"m": 1
+}
+},
+{
+"id": "c-H2FL22171",
+"name": "Jared Moskowitz",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "FL",
+"d": 23,
+"now": "Representative, FL-23",
+"m": 1
+}
+},
+{
+"id": "c-H2FL25018",
+"name": "Mario Diaz-Balart",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "FL",
+"d": 26,
+"now": "Representative, FL-26",
+"m": 1
+}
+},
+{
+"id": "c-H2GA02031",
+"name": "Sanford D. Bishop, Jr.",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "GA",
+"d": 2,
+"now": "Representative, GA-2",
+"m": 1
+}
+},
+{
+"id": "c-H2GA12121",
+"name": "Rick W. Allen",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "GA",
+"d": 12,
+"now": "Representative, GA-12",
+"m": 1
+}
+},
+{
+"id": "c-H2GA13012",
+"name": "David Scott",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "GA",
+"d": "13",
+"now": "Candidate for the House, GA-13",
+"m": 0
+}
+},
+{
+"id": "c-H2HI02128",
+"name": "Ed Case",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "HI",
+"d": 1,
+"now": "Representative, HI-1",
+"m": 1
+}
+},
+{
+"id": "c-H2IA03119",
+"name": "Zachary Nunn",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "IA",
+"d": 3,
+"now": "Representative, IA-3",
+"m": 1
+}
+},
+{
+"id": "c-H2IL01349",
+"name": "Jonathan L. Jackson",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "IL",
+"d": 1,
+"now": "Representative, IL-1",
+"m": 1
+}
+},
+{
+"id": "c-H2IL02172",
+"name": "Robin L. Kelly",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "IL",
+"d": 2,
+"now": "Representative, IL-2",
+"m": 1
+}
+},
+{
+"id": "c-H2IL08088",
+"name": "Melissa Bean",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "IL",
+"d": "08",
+"now": "Candidate for the House, IL-8",
+"m": 0
+}
+},
+{
+"id": "c-H2IL10068",
+"name": "Bradley Scott Schneider",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "IL",
+"d": 10,
+"now": "Representative, IL-10",
+"m": 1
+}
+},
+{
+"id": "c-H2IL13153",
+"name": "Nikki Budzinski",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "IL",
+"d": 13,
+"now": "Representative, IL-13",
+"m": 1
+}
+},
+{
+"id": "c-H2IL17147",
+"name": "Eric Sorensen",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "IL",
+"d": 17,
+"now": "Representative, IL-17",
+"m": 1
+}
+},
+{
+"id": "c-H2IN02295",
+"name": "Rudy Yakym III",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "IN",
+"d": 2,
+"now": "Representative, IN-2",
+"m": 1
+}
+},
+{
+"id": "c-H2KY03206",
+"name": "Morgan McGarvey",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "KY",
+"d": 3,
+"now": "Representative, KY-3",
+"m": 1
+}
+},
+{
+"id": "c-H2KY04121",
+"name": "Thomas Massie",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "KY",
+"d": 4,
+"now": "Representative, KY-4",
+"m": 1
+}
+},
+{
+"id": "c-H2LA02149",
+"name": "Troy A. Carter",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "LA",
+"d": 2,
+"now": "Representative, LA-2",
+"m": 1
+}
+},
+{
+"id": "c-H2LA05126",
+"name": "Julia Letlow",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "LA",
+"d": 5,
+"now": "Representative, LA-5",
+"m": 1
+}
+},
+{
+"id": "c-H2MA09072",
+"name": "Stephen F. Lynch",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MA",
+"d": 8,
+"now": "Representative, MA-8",
+"m": 1
+}
+},
+{
+"id": "c-H2MD04232",
+"name": "Glenn Ivey",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MD",
+"d": 4,
+"now": "Representative, MD-4",
+"m": 1
+}
+},
+{
+"id": "c-H2MD04315",
+"name": "Glenn Ivey",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MD",
+"d": 4,
+"now": "Representative, MD-4",
+"m": 1
+}
+},
+{
+"id": "c-H2MD05155",
+"name": "Steny H. Hoyer",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MD",
+"d": 5,
+"now": "Representative, MD-5",
+"m": 1
+}
+},
+{
+"id": "c-H2MI07123",
+"name": "Tom Barrett",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MI",
+"d": 7,
+"now": "Representative, MI-7",
+"m": 1
+}
+},
+{
+"id": "c-H2MI10150",
+"name": "John James",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MI",
+"d": 10,
+"now": "Representative, MI-10",
+"m": 1
+}
+},
+{
+"id": "c-H2MN01223",
+"name": "Brad Finstad",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MN",
+"d": 1,
+"now": "Representative, MN-1",
+"m": 1
+}
+},
+{
+"id": "c-H2MO02102",
+"name": "Ann Wagner",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MO",
+"d": 2,
+"now": "Representative, MO-2",
+"m": 1
+}
+},
+{
+"id": "c-H2MO04207",
+"name": "Mark Alford",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MO",
+"d": 4,
+"now": "Representative, MO-4",
+"m": 1
+}
+},
+{
+"id": "c-H2MO07143",
+"name": "Eric Burlison",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MO",
+"d": 7,
+"now": "Representative, MO-7",
+"m": 1
+}
+},
+{
+"id": "c-H2MS04258",
+"name": "Mike Ezell",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MS",
+"d": 4,
+"now": "Representative, MS-4",
+"m": 1
+}
+},
+{
+"id": "c-H2NC02287",
+"name": "Donald G. Davis",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NC",
+"d": 1,
+"now": "Representative, NC-1",
+"m": 1
+}
+},
+{
+"id": "c-H2NC06114",
+"name": "Valerie P. Foushee",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NC",
+"d": 4,
+"now": "Representative, NC-4",
+"m": 1
+}
+},
+{
+"id": "c-H2NC07096",
+"name": "David Rouzer",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NC",
+"d": 7,
+"now": "Representative, NC-7",
+"m": 1
+}
+},
+{
+"id": "c-H2NC08185",
+"name": "Richard Hudson",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NC",
+"d": 9,
+"now": "Representative, NC-9",
+"m": 1
+}
+},
+{
+"id": "c-H2NC13243",
+"name": "Pat Harrigan",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NC",
+"d": 10,
+"now": "Representative, NC-10",
+"m": 1
+}
+},
+{
+"id": "c-H2NC14050",
+"name": "Chuck Edwards",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NC",
+"d": 11,
+"now": "Representative, NC-11",
+"m": 1
+}
+},
+{
+"id": "c-H2NE01118",
+"name": "Mike Flood",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NE",
+"d": 1,
+"now": "Representative, NE-1",
+"m": 1
+}
+},
+{
+"id": "c-H2NJ08232",
+"name": "Robert Menendez",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NJ",
+"d": 8,
+"now": "Representative, NJ-8",
+"m": 1
+}
+},
+{
+"id": "c-H2NJ13075",
+"name": "Robert Menendez",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NJ",
+"d": "08",
+"now": "Candidate for the House, NJ-8",
+"m": 0
+}
+},
+{
+"id": "c-H2NM01144",
+"name": "Melanie A. Stansbury",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NM",
+"d": 1,
+"now": "Representative, NM-1",
+"m": 1
+}
+},
+{
+"id": "c-H2NM02191",
+"name": "Gabe Vasquez",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NM",
+"d": 2,
+"now": "Representative, NM-2",
+"m": 1
+}
+},
+{
+"id": "c-H2NV02395",
+"name": "Mark E. Amodei",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NV",
+"d": 2,
+"now": "Representative, NV-2",
+"m": 1
+}
+},
+{
+"id": "c-H2NV04011",
+"name": "Steven Horsford",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NV",
+"d": 4,
+"now": "Representative, NV-4",
+"m": 1
+}
+},
+{
+"id": "c-H2NY00010",
+"name": "Nydia M. Velázquez",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NY",
+"d": 7,
+"now": "Representative, NY-7",
+"m": 1
+}
+},
+{
+"id": "c-H2NY01190",
+"name": "Nick LaLota",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NY",
+"d": 1,
+"now": "Representative, NY-1",
+"m": 1
+}
+},
+{
+"id": "c-H2NY04244",
+"name": "Laura Gillen",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NY",
+"d": 4,
+"now": "Representative, NY-4",
+"m": 1
+}
+},
+{
+"id": "c-H2NY06116",
+"name": "Grace Meng",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NY",
+"d": 6,
+"now": "Representative, NY-6",
+"m": 1
+}
+},
+{
+"id": "c-H2NY10092",
+"name": "Hakeem S. Jeffries",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NY",
+"d": 8,
+"now": "Representative, NY-8",
+"m": 1
+}
+},
+{
+"id": "c-H2NY10308",
+"name": "Daniel S. Goldman",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NY",
+"d": 10,
+"now": "Representative, NY-10",
+"m": 1
+}
+},
+{
+"id": "c-H2NY13096",
+"name": "Adriano Espaillat",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NY",
+"d": 13,
+"now": "Representative, NY-13",
+"m": 1
+}
+},
+{
+"id": "c-H2NY17071",
+"name": "Jerrold Nadler",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NY",
+"d": 12,
+"now": "Representative, NY-12",
+"m": 1
+}
+},
+{
+"id": "c-H2NY17162",
+"name": "Michael Lawler",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NY",
+"d": 17,
+"now": "Representative, NY-17",
+"m": 1
+}
+},
+{
+"id": "c-H2NY23228",
+"name": "Nicholas A. Langworthy",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NY",
+"d": 23,
+"now": "Representative, NY-23",
+"m": 1
+}
+},
+{
+"id": "c-H2OH01194",
+"name": "Greg Landsman",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "OH",
+"d": 1,
+"now": "Representative, OH-1",
+"m": 1
+}
+},
+{
+"id": "c-H2OH03067",
+"name": "Michael R. Turner",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "OH",
+"d": 10,
+"now": "Representative, OH-10",
+"m": 1
+}
+},
+{
+"id": "c-H2OH03125",
+"name": "Joyce Beatty",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "OH",
+"d": 3,
+"now": "Representative, OH-3",
+"m": 1
+}
+},
+{
+"id": "c-H2OH09031",
+"name": "Marcy Kaptur",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "OH",
+"d": 9,
+"now": "Representative, OH-9",
+"m": 1
+}
+},
+{
+"id": "c-H2OH11169",
+"name": "Shontel M. Brown",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "OH",
+"d": 11,
+"now": "Representative, OH-11",
+"m": 1
+}
+},
+{
+"id": "c-H2OH13264",
+"name": "Emilia Strong Sykes",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "OH",
+"d": 13,
+"now": "Representative, OH-13",
+"m": 1
+}
+},
+{
+"id": "c-H2OH14064",
+"name": "David P. Joyce",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "OH",
+"d": 14,
+"now": "Representative, OH-14",
+"m": 1
+}
+},
+{
+"id": "c-H2OH15228",
+"name": "Mike Carey",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "OH",
+"d": 15,
+"now": "Representative, OH-15",
+"m": 1
+}
+},
+{
+"id": "c-H2OH16051",
+"name": "Max L. Miller",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "OH",
+"d": 7,
+"now": "Representative, OH-7",
+"m": 1
+}
+},
+{
+"id": "c-H2OK02315",
+"name": "Josh Brecheen",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "OK",
+"d": 2,
+"now": "Representative, OK-2",
+"m": 1
+}
+},
+{
+"id": "c-H2OK04055",
+"name": "Tom Cole",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "OK",
+"d": 4,
+"now": "Representative, OK-4",
+"m": 1
+}
+},
+{
+"id": "c-H2OR01133",
+"name": "Suzanne Bonamici",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "OR",
+"d": 1,
+"now": "Representative, OR-1",
+"m": 1
+}
+},
+{
+"id": "c-H2OR04095",
+"name": "Val T. Hoyle",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "OR",
+"d": 4,
+"now": "Representative, OR-4",
+"m": 1
+}
+},
+{
+"id": "c-H2OR06066",
+"name": "Andrea Salinas",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "OR",
+"d": 6,
+"now": "Representative, OR-6",
+"m": 1
+}
+},
+{
+"id": "c-H2RI02184",
+"name": "Seth Magaziner",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "RI",
+"d": 2,
+"now": "Representative, RI-2",
+"m": 1
+}
+},
+{
+"id": "c-H2SC02042",
+"name": "James E. Clyburn",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "SC",
+"d": 6,
+"now": "Representative, SC-6",
+"m": 1
+}
+},
+{
+"id": "c-H2SC07280",
+"name": "Russell Fry",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "SC",
+"d": 7,
+"now": "Representative, SC-7",
+"m": 1
+}
+},
+{
+"id": "c-H2TN05446",
+"name": "Andrew Ogles",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TN",
+"d": 5,
+"now": "Representative, TN-5",
+"m": 1
+}
+},
+{
+"id": "c-H2TN07103",
+"name": "David Kustoff",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TN",
+"d": 8,
+"now": "Representative, TN-8",
+"m": 1
+}
+},
+{
+"id": "c-H2TX00064",
+"name": "Keith Self",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 3,
+"now": "Representative, TX-3",
+"m": 1
+}
+},
+{
+"id": "c-H2TX01112",
+"name": "Nathaniel Moran",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 1,
+"now": "Representative, TX-1",
+"m": 1
+}
+},
+{
+"id": "c-H2TX03126",
+"name": "Pete Sessions",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 17,
+"now": "Representative, TX-17",
+"m": 1
+}
+},
+{
+"id": "c-H2TX03290",
+"name": "Keith Self",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 3,
+"now": "Representative, TX-3",
+"m": 1
+}
+},
+{
+"id": "c-H2TX08182",
+"name": "Morgan Luttrell",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 8,
+"now": "Representative, TX-8",
+"m": 1
+}
+},
+{
+"id": "c-H2TX14149",
+"name": "Randy K. Weber, Sr.",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 14,
+"now": "Representative, TX-14",
+"m": 1
+}
+},
+{
+"id": "c-H2TX23082",
+"name": "Henry Cuellar",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "TX",
+"d": 28,
+"now": "Representative, TX-28",
+"m": 1
+}
+},
+{
+"id": "c-H2TX30178",
+"name": "Jasmine Crockett",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "TX",
+"d": 30,
+"now": "Representative, TX-30",
+"m": 1
+}
+},
+{
+"id": "c-H2TX33040",
+"name": "Roger Williams",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 25,
+"now": "Representative, TX-25",
+"m": 1
+}
+},
+{
+"id": "c-H2TX33073",
+"name": "Marc A. Veasey",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "TX",
+"d": 33,
+"now": "Representative, TX-33",
+"m": 1
+}
+},
+{
+"id": "c-H2TX35011",
+"name": "Joaquin Castro",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "TX",
+"d": 20,
+"now": "Representative, TX-20",
+"m": 1
+}
+},
+{
+"id": "c-H2VA02064",
+"name": "Jennifer A. Kiggans",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "VA",
+"d": 2,
+"now": "Representative, VA-2",
+"m": 1
+}
+},
+{
+"id": "c-H2VI00082",
+"name": "Stacey E. Plaskett",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "VI",
+"d": 0,
+"now": "Representative, VI",
+"m": 1
+}
+},
+{
+"id": "c-H4AL02170",
+"name": "Shomari Figures",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "AL",
+"d": 2,
+"now": "Representative, AL-2",
+"m": 1
+}
+},
+{
+"id": "c-H4AL06098",
+"name": "Gary J. Palmer",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "AL",
+"d": 6,
+"now": "Representative, AL-6",
+"m": 1
+}
+},
+{
+"id": "c-H4AR02141",
+"name": "J. French Hill",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "AR",
+"d": 2,
+"now": "Representative, AR-2",
+"m": 1
+}
+},
+{
+"id": "c-H4AR04048",
+"name": "Bruce Westerman",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "AR",
+"d": 4,
+"now": "Representative, AR-4",
+"m": 1
+}
+},
+{
+"id": "c-H4AZ06045",
+"name": "David Schweikert",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "AZ",
+"d": 1,
+"now": "Representative, AZ-1",
+"m": 1
+}
+},
+{
+"id": "c-H4CA16049",
+"name": "Zoe Lofgren",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 18,
+"now": "Representative, CA-18",
+"m": 1
+}
+},
+{
+"id": "c-H4CA16197",
+"name": "Sam T. Liccardo",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 16,
+"now": "Representative, CA-16",
+"m": 1
+}
+},
+{
+"id": "c-H4CA20082",
+"name": "Jim Costa",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 21,
+"now": "Representative, CA-21",
+"m": 1
+}
+},
+{
+"id": "c-H4CA20181",
+"name": "Vince Fong",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "CA",
+"d": 20,
+"now": "Representative, CA-20",
+"m": 1
+}
+},
+{
+"id": "c-H4CA23011",
+"name": "Maxine Waters",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 43,
+"now": "Representative, CA-43",
+"m": 1
+}
+},
+{
+"id": "c-H4CA27111",
+"name": "George Whitesides",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 27,
+"now": "Representative, CA-27",
+"m": 1
+}
+},
+{
+"id": "c-H4CA29141",
+"name": "Luz M. Rivas",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 29,
+"now": "Representative, CA-29",
+"m": 1
+}
+},
+{
+"id": "c-H4CA31170",
+"name": "Gilbert Ray Cisneros, Jr.",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 31,
+"now": "Representative, CA-31",
+"m": 1
+}
+},
+{
+"id": "c-H4CA33119",
+"name": "Ted Lieu",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 36,
+"now": "Representative, CA-36",
+"m": 1
+}
+},
+{
+"id": "c-H4CA35031",
+"name": "Norma J. Torres",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 35,
+"now": "Representative, CA-35",
+"m": 1
+}
+},
+{
+"id": "c-H4CA45170",
+"name": "Derek Tran",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 45,
+"now": "Representative, CA-45",
+"m": 1
+}
+},
+{
+"id": "c-H4CA47085",
+"name": "Dave Min",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 47,
+"now": "Representative, CA-47",
+"m": 1
+}
+},
+{
+"id": "c-H4CO03357",
+"name": "Jeff Hurd",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "CO",
+"d": 3,
+"now": "Representative, CO-3",
+"m": 1
+}
+},
+{
+"id": "c-H4CO08034",
+"name": "Gabe Evans",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "CO",
+"d": 8,
+"now": "Representative, CO-8",
+"m": 1
+}
+},
+{
+"id": "c-H4DE00045",
+"name": "Sarah McBride",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "DE",
+"d": 0,
+"now": "Representative, DE",
+"m": 1
+}
+},
+{
+"id": "c-H4FL08168",
+"name": "Mike Haridopolos",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "FL",
+"d": 8,
+"now": "Representative, FL-8",
+"m": 1
+}
+},
+{
+"id": "c-H4FL20023",
+"name": "Debbie Wasserman Schultz",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "FL",
+"d": 25,
+"now": "Representative, FL-25",
+"m": 1
+}
+},
+{
+"id": "c-H4GA01039",
+"name": "Earl L. \"Buddy\" Carter",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "GA",
+"d": 1,
+"now": "Representative, GA-1",
+"m": 1
+}
+},
+{
+"id": "c-H4GA03126",
+"name": "Brian Jack",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "GA",
+"d": 3,
+"now": "Representative, GA-3",
+"m": 1
+}
+},
+{
+"id": "c-H4GA10071",
+"name": "Mike Collins",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "GA",
+"d": 10,
+"now": "Representative, GA-10",
+"m": 1
+}
+},
+{
+"id": "c-H4GA11061",
+"name": "Barry Loudermilk",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "GA",
+"d": 11,
+"now": "Representative, GA-11",
+"m": 1
+}
+},
+{
+"id": "c-H4IL12060",
+"name": "Mike Bost",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "IL",
+"d": 12,
+"now": "Representative, IL-12",
+"m": 1
+}
+},
+{
+"id": "c-H4IN03174",
+"name": "Marlin Stutzman",
+"type": "politician",
+"pol": {
+"p": "?",
+"o": "H",
+"st": "IN",
+"d": "03",
+"now": "Candidate for the House, IN-3",
+"m": 0
+}
+},
+{
+"id": "c-H4IN06185",
+"name": "Jefferson Shreve",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "IN",
+"d": 6,
+"now": "Representative, IN-6",
+"m": 1
+}
+},
+{
+"id": "c-H4IN08249",
+"name": "Mark B. Messmer",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "IN",
+"d": 8,
+"now": "Representative, IN-8",
+"m": 1
+}
+},
+{
+"id": "c-H4KS02164",
+"name": "Derek Schmidt",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "KS",
+"d": 2,
+"now": "Representative, KS-2",
+"m": 1
+}
+},
+{
+"id": "c-H4LA06211",
+"name": "Cleo Fields",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "LA",
+"d": 6,
+"now": "Representative, LA-6",
+"m": 1
+}
+},
+{
+"id": "c-H4MA05084",
+"name": "Katherine M. Clark",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MA",
+"d": 5,
+"now": "Representative, MA-5",
+"m": 1
+}
+},
+{
+"id": "c-H4MA06090",
+"name": "Seth Moulton",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MA",
+"d": 6,
+"now": "Representative, MA-6",
+"m": 1
+}
+},
+{
+"id": "c-H4MD02232",
+"name": "Johnny Olszewski, Jr.",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MD",
+"d": 2,
+"now": "Representative, MD-2",
+"m": 1
+}
+},
+{
+"id": "c-H4MD03156",
+"name": "Sarah Elfreth",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MD",
+"d": 3,
+"now": "Representative, MD-3",
+"m": 1
+}
+},
+{
+"id": "c-H4MD06340",
+"name": "April McClain Delaney",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MD",
+"d": 6,
+"now": "Representative, MD-6",
+"m": 1
+}
+},
+{
+"id": "c-H4MI04126",
+"name": "John R. Moolenaar",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MI",
+"d": 2,
+"now": "Representative, MI-2",
+"m": 1
+}
+},
+{
+"id": "c-H4MI07103",
+"name": "Tim Walberg",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MI",
+"d": 5,
+"now": "Representative, MI-5",
+"m": 1
+}
+},
+{
+"id": "c-H4MI08218",
+"name": "Kristen McDonald Rivet",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MI",
+"d": 8,
+"now": "Representative, MI-8",
+"m": 1
+}
+},
+{
+"id": "c-H4MI12079",
+"name": "Debbie Dingell",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MI",
+"d": 6,
+"now": "Representative, MI-6",
+"m": 1
+}
+},
+{
+"id": "c-H4MN06087",
+"name": "Tom Emmer",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MN",
+"d": 6,
+"now": "Representative, MN-6",
+"m": 1
+}
+},
+{
+"id": "c-H4MO01134",
+"name": "Wesley Bell",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MO",
+"d": 1,
+"now": "Representative, MO-1",
+"m": 1
+}
+},
+{
+"id": "c-H4MO03221",
+"name": "Robert F. Onder, Jr.",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MO",
+"d": 3,
+"now": "Representative, MO-3",
+"m": 1
+}
+},
+{
+"id": "c-H4MO05234",
+"name": "Emanuel Cleaver",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MO",
+"d": 5,
+"now": "Representative, MO-5",
+"m": 1
+}
+},
+{
+"id": "c-H4MO08162",
+"name": "Jason Smith",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MO",
+"d": 8,
+"now": "Representative, MO-8",
+"m": 1
+}
+},
+{
+"id": "c-H4MS02068",
+"name": "Bennie G. Thompson",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MS",
+"d": 2,
+"now": "Representative, MS-2",
+"m": 1
+}
+},
+{
+"id": "c-H4MT01041",
+"name": "Ryan K. Zinke",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MT",
+"d": 1,
+"now": "Representative, MT-1",
+"m": 1
+}
+},
+{
+"id": "c-H4MT02098",
+"name": "Troy Downing",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MT",
+"d": 2,
+"now": "Representative, MT-2",
+"m": 1
+}
+},
+{
+"id": "c-H4NC05146",
+"name": "Virginia Foxx",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NC",
+"d": 5,
+"now": "Representative, NC-5",
+"m": 1
+}
+},
+{
+"id": "c-H4NC06177",
+"name": "Addison P. McDowell",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NC",
+"d": 6,
+"now": "Representative, NC-6",
+"m": 1
+}
+},
+{
+"id": "c-H4NC12100",
+"name": "Alma S. Adams",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NC",
+"d": 12,
+"now": "Representative, NC-12",
+"m": 1
+}
+},
+{
+"id": "c-H4NC13116",
+"name": "Brad Knott",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NC",
+"d": 13,
+"now": "Representative, NC-13",
+"m": 1
+}
+},
+{
+"id": "c-H4NC14015",
+"name": "Tim Moore",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NC",
+"d": 14,
+"now": "Representative, NC-14",
+"m": 1
+}
+},
+{
+"id": "c-H4ND00061",
+"name": "Julie Fedorchak",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "ND",
+"d": 0,
+"now": "Representative, ND",
+"m": 1
+}
+},
+{
+"id": "c-H4NH02399",
+"name": "Maggie Goodlander",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NH",
+"d": 2,
+"now": "Representative, NH-2",
+"m": 1
+}
+},
+{
+"id": "c-H4NJ01084",
+"name": "Donald Norcross",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NJ",
+"d": 1,
+"now": "Representative, NJ-1",
+"m": 1
+}
+},
+{
+"id": "c-H4NJ03080",
+"name": "Herbert C. Conaway, Jr.",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NJ",
+"d": 3,
+"now": "Representative, NJ-3",
+"m": 1
+}
+},
+{
+"id": "c-H4NJ09194",
+"name": "Nellie Pou",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NJ",
+"d": 9,
+"now": "Representative, NJ-9",
+"m": 1
+}
+},
+{
+"id": "c-H4NJ10176",
+"name": "LaMonica McIver",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NJ",
+"d": 10,
+"now": "Representative, NJ-10",
+"m": 1
+}
+},
+{
+"id": "c-H4NV04108",
+"name": "David Flippo",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NV",
+"d": "02",
+"now": "Candidate for the House, NV-2",
+"m": 0
+}
+},
+{
+"id": "c-H4NY04158",
+"name": "Laura Gillen",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NY",
+"d": 4,
+"now": "Representative, NY-4",
+"m": 1
+}
+},
+{
+"id": "c-H4NY11138",
+"name": "Yvette D. Clarke",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NY",
+"d": 9,
+"now": "Representative, NY-9",
+"m": 1
+}
+},
+{
+"id": "c-H4NY16087",
+"name": "George Latimer",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NY",
+"d": 16,
+"now": "Representative, NY-16",
+"m": 1
+}
+},
+{
+"id": "c-H4NY21079",
+"name": "Elise M. Stefanik",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NY",
+"d": 21,
+"now": "Representative, NY-21",
+"m": 1
+}
+},
+{
+"id": "c-H4NY22051",
+"name": "Claudia Tenney",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NY",
+"d": 24,
+"now": "Representative, NY-24",
+"m": 1
+}
+},
+{
+"id": "c-H4NY22085",
+"name": "John W. Mannion",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NY",
+"d": 22,
+"now": "Representative, NY-22",
+"m": 1
+}
+},
+{
+"id": "c-H4NY26078",
+"name": "Timothy M. Kennedy",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NY",
+"d": 26,
+"now": "Representative, NY-26",
+"m": 1
+}
+},
+{
+"id": "c-H4OH02248",
+"name": "David J. Taylor",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "OH",
+"d": 2,
+"now": "Representative, OH-2",
+"m": 1
+}
+},
+{
+"id": "c-H4OH06165",
+"name": "Michael A. Rulli",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "OH",
+"d": 6,
+"now": "Representative, OH-6",
+"m": 1
+}
+},
+{
+"id": "c-H4OK06056",
+"name": "Frank D. Lucas",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "OK",
+"d": 3,
+"now": "Representative, OK-3",
+"m": 1
+}
+},
+{
+"id": "c-H4OR03192",
+"name": "Maxine Dexter",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "OR",
+"d": 3,
+"now": "Representative, OR-3",
+"m": 1
+}
+},
+{
+"id": "c-H4OR05304",
+"name": "Janelle S. Bynum",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "OR",
+"d": 5,
+"now": "Representative, OR-5",
+"m": 1
+}
+},
+{
+"id": "c-H4PA08124",
+"name": "Robert P. Bresnahan, Jr.",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "PA",
+"d": 8,
+"now": "Representative, PA-8",
+"m": 1
+}
+},
+{
+"id": "c-H4PA13199",
+"name": "Brendan F. Boyle",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "PA",
+"d": 2,
+"now": "Representative, PA-2",
+"m": 1
+}
+},
+{
+"id": "c-H4PR01010",
+"name": "Pablo José Hernández",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "PR",
+"d": 0,
+"now": "Representative, PR",
+"m": 1
+}
+},
+{
+"id": "c-H4RI01265",
+"name": "Gabe Amo",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "RI",
+"d": 1,
+"now": "Representative, RI-1",
+"m": 1
+}
+},
+{
+"id": "c-H4SC01313",
+"name": "Sheri Biggs",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "SC",
+"d": 3,
+"now": "Representative, SC-3",
+"m": 1
+}
+},
+{
+"id": "c-H4TX10028",
+"name": "Lloyd Doggett",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "TX",
+"d": 37,
+"now": "Representative, TX-37",
+"m": 1
+}
+},
+{
+"id": "c-H4TX12065",
+"name": "Craig A. Goldman",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 12,
+"now": "Representative, TX-12",
+"m": 1
+}
+},
+{
+"id": "c-H4TX26149",
+"name": "Brandon Gill",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 26,
+"now": "Representative, TX-26",
+"m": 1
+}
+},
+{
+"id": "c-H4TX32089",
+"name": "Julie Johnson",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "TX",
+"d": 32,
+"now": "Representative, TX-32",
+"m": 1
+}
+},
+{
+"id": "c-H4UT02296",
+"name": "Celeste Maloy",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "UT",
+"d": 2,
+"now": "Representative, UT-2",
+"m": 1
+}
+},
+{
+"id": "c-H4UT03260",
+"name": "Mike Kennedy",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "UT",
+"d": 3,
+"now": "Representative, UT-3",
+"m": 1
+}
+},
+{
+"id": "c-H4VA04066",
+"name": "Jennifer L. McClellan",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "VA",
+"d": 4,
+"now": "Representative, VA-4",
+"m": 1
+}
+},
+{
+"id": "c-H4VA07234",
+"name": "Eugene Simon Vindman",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "VA",
+"d": 7,
+"now": "Representative, VA-7",
+"m": 1
+}
+},
+{
+"id": "c-H4VA08224",
+"name": "Donald S. Beyer, Jr.",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "VA",
+"d": 8,
+"now": "Representative, VA-8",
+"m": 1
+}
+},
+{
+"id": "c-H4VA10279",
+"name": "Suhas Subramanyam",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "VA",
+"d": 10,
+"now": "Representative, VA-10",
+"m": 1
+}
+},
+{
+"id": "c-H4WA04104",
+"name": "Dan Newhouse",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "WA",
+"d": 4,
+"now": "Representative, WA-4",
+"m": 1
+}
+},
+{
+"id": "c-H4WA05234",
+"name": "Michael Baumgartner",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "WA",
+"d": 5,
+"now": "Representative, WA-5",
+"m": 1
+}
+},
+{
+"id": "c-H4WA06117",
+"name": "Emily Randall",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "WA",
+"d": 6,
+"now": "Representative, WA-6",
+"m": 1
+}
+},
+{
+"id": "c-H4WI04183",
+"name": "Gwen Moore",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "WI",
+"d": 4,
+"now": "Representative, WI-4",
+"m": 1
+}
+},
+{
+"id": "c-H4WI06048",
+"name": "Glenn Grothman",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "WI",
+"d": 6,
+"now": "Representative, WI-6",
+"m": 1
+}
+},
+{
+"id": "c-H4WI08119",
+"name": "Tony Wied",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "WI",
+"d": 8,
+"now": "Representative, WI-8",
+"m": 1
+}
+},
+{
+"id": "c-H4WV02205",
+"name": "Riley M. Moore",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "WV",
+"d": 2,
+"now": "Representative, WV-2",
+"m": 1
+}
+},
+{
+"id": "c-H6AL04098",
+"name": "Robert B. Aderholt",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "AL",
+"d": 4,
+"now": "Representative, AL-4",
+"m": 1
+}
+},
+{
+"id": "c-H6CA05195",
+"name": "Doris O. Matsui",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 7,
+"now": "Representative, CA-7",
+"m": 1
+}
+},
+{
+"id": "c-H6CA20152",
+"name": "Jimmy Panetta",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 19,
+"now": "Representative, CA-19",
+"m": 1
+}
+},
+{
+"id": "c-H6CA24113",
+"name": "Brad Sherman",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 32,
+"now": "Representative, CA-32",
+"m": 1
+}
+},
+{
+"id": "c-H6CA24303",
+"name": "Salud O. Carbajal",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 24,
+"now": "Representative, CA-24",
+"m": 1
+}
+},
+{
+"id": "c-H6CA26266",
+"name": "Jacqui Irwin",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": "26",
+"now": "Candidate for the House, CA-26",
+"m": 0
+}
+},
+{
+"id": "c-H6CA44103",
+"name": "Nanette Diaz Barragán",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 44,
+"now": "Representative, CA-44",
+"m": 1
+}
+},
+{
+"id": "c-H6CA46116",
+"name": "J. Luis Correa",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 46,
+"now": "Representative, CA-46",
+"m": 1
+}
+},
+{
+"id": "c-H6CO01141",
+"name": "Diana DeGette",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CO",
+"d": 1,
+"now": "Representative, CO-1",
+"m": 1
+}
+},
+{
+"id": "c-H6CO05142",
+"name": "Jeff Crank",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "CO",
+"d": 5,
+"now": "Representative, CO-5",
+"m": 1
+}
+},
+{
+"id": "c-H6FL01390",
+"name": "Jimmy Patronis",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "FL",
+"d": 1,
+"now": "Representative, FL-1",
+"m": 1
+}
+},
+{
+"id": "c-H6FL04105",
+"name": "John H. Rutherford",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "FL",
+"d": 5,
+"now": "Representative, FL-5",
+"m": 1
+}
+},
+{
+"id": "c-H6FL06258",
+"name": "Randy Fine",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "FL",
+"d": 6,
+"now": "Representative, FL-6",
+"m": 1
+}
+},
+{
+"id": "c-H6FL09070",
+"name": "Gus M. Bilirakis",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "FL",
+"d": 12,
+"now": "Representative, FL-12",
+"m": 1
+}
+},
+{
+"id": "c-H6FL09179",
+"name": "Darren Soto",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "FL",
+"d": 9,
+"now": "Representative, FL-9",
+"m": 1
+}
+},
+{
+"id": "c-H6FL11126",
+"name": "Kathy Castor",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "FL",
+"d": 14,
+"now": "Representative, FL-14",
+"m": 1
+}
+},
+{
+"id": "c-H6FL13148",
+"name": "Vern Buchanan",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "FL",
+"d": 16,
+"now": "Representative, FL-16",
+"m": 1
+}
+},
+{
+"id": "c-H6FL16141",
+"name": "Sydney Gruters",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "FL",
+"d": "16",
+"now": "Candidate for the House, FL-16",
+"m": 0
+}
+},
+{
+"id": "c-H6FL18097",
+"name": "Brian J. Mast",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "FL",
+"d": 21,
+"now": "Representative, FL-21",
+"m": 1
+}
+},
+{
+"id": "c-H6FL19137",
+"name": "Jim Schwartzel",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "FL",
+"d": "19",
+"now": "Candidate for the House, FL-19",
+"m": 0
+}
+},
+{
+"id": "c-H6FL24095",
+"name": "Oliver Gilbert III",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "FL",
+"d": "24",
+"now": "Candidate for the House, FL-24",
+"m": 0
+}
+},
+{
+"id": "c-H6GA01109",
+"name": "James Kingston",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "GA",
+"d": "01",
+"now": "Candidate for the House, GA-1",
+"m": 0
+}
+},
+{
+"id": "c-H6GA04129",
+"name": "Henry C. \"Hank\" Johnson, Jr.",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "GA",
+"d": 4,
+"now": "Representative, GA-4",
+"m": 1
+}
+},
+{
+"id": "c-H6GA13070",
+"name": "Jasmine Clark",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "GA",
+"d": "13",
+"now": "Candidate for the House, GA-13",
+"m": 0
+}
+},
+{
+"id": "c-H6IA04167",
+"name": "Chris McGowan",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "IA",
+"d": "04",
+"now": "Candidate for the House, IA-4",
+"m": 0
+}
+},
+{
+"id": "c-H6IL02124",
+"name": "Jesse Jackson Jr.",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "IL",
+"d": "02",
+"now": "Candidate for the House, IL-2",
+"m": 0
+}
+},
+{
+"id": "c-H6IL02355",
+"name": "Donna Miller",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "IL",
+"d": "02",
+"now": "Candidate for the House, IL-2",
+"m": 0
+}
+},
+{
+"id": "c-H6IL02363",
+"name": "Willie Preston",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "IL",
+"d": "02",
+"now": "Candidate for the House, IL-2",
+"m": 0
+}
+},
+{
+"id": "c-H6IL04153",
+"name": "Patty Garcia",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "IL",
+"d": "04",
+"now": "Candidate for the House, IL-4",
+"m": 0
+}
+},
+{
+"id": "c-H6IL08147",
+"name": "Raja Krishnamoorthi",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "IL",
+"d": 8,
+"now": "Representative, IL-8",
+"m": 1
+}
+},
+{
+"id": "c-H6IL08329",
+"name": "Melissa Bean",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "IL",
+"d": "08",
+"now": "Candidate for the House, IL-8",
+"m": 0
+}
+},
+{
+"id": "c-H6IL18088",
+"name": "Darin LaHood",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "IL",
+"d": 16,
+"now": "Representative, IL-16",
+"m": 1
+}
+},
+{
+"id": "c-H6IN09143",
+"name": "Erin Houchin",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "IN",
+"d": 9,
+"now": "Representative, IN-9",
+"m": 1
+}
+},
+{
+"id": "c-H6KS01179",
+"name": "Roger Marshall",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "KS",
+"d": null,
+"now": "Senator from Kansas",
+"m": 1
+}
+},
+{
+"id": "c-H6KY01110",
+"name": "James Comer",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "KY",
+"d": 1,
+"now": "Representative, KY-1",
+"m": 1
+}
+},
+{
+"id": "c-H6KY06192",
+"name": "Ralph Alvarado",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "KY",
+"d": "06",
+"now": "Candidate for the House, KY-6",
+"m": 0
+}
+},
+{
+"id": "c-H6LA04138",
+"name": "Mike Johnson",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "LA",
+"d": 4,
+"now": "Representative, LA-4",
+"m": 1
+}
+},
+{
+"id": "c-H6MD05321",
+"name": "Adrian Boafo",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MD",
+"d": "05",
+"now": "Candidate for the House, MD-5",
+"m": 0
+}
+},
+{
+"id": "c-H6MD07020",
+"name": "Kweisi Mfume",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MD",
+"d": 7,
+"now": "Representative, MD-7",
+"m": 1
+}
+},
+{
+"id": "c-H6MD08457",
+"name": "Jamie Raskin",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MD",
+"d": 8,
+"now": "Representative, MD-8",
+"m": 1
+}
+},
+{
+"id": "c-H6MI01226",
+"name": "Jack Bergman",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MI",
+"d": 1,
+"now": "Representative, MI-1",
+"m": 1
+}
+},
+{
+"id": "c-H6MN02131",
+"name": "Angie Craig",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MN",
+"d": 2,
+"now": "Representative, MN-2",
+"m": 1
+}
+},
+{
+"id": "c-H6MS01131",
+"name": "Trent Kelly",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MS",
+"d": 1,
+"now": "Representative, MS-1",
+"m": 1
+}
+},
+{
+"id": "c-H6NC09200",
+"name": "Mark Harris",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NC",
+"d": 8,
+"now": "Representative, NC-8",
+"m": 1
+}
+},
+{
+"id": "c-H6NE02125",
+"name": "Don Bacon",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NE",
+"d": 2,
+"now": "Representative, NE-2",
+"m": 1
+}
+},
+{
+"id": "c-H6NE03115",
+"name": "Adrian Smith",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "NE",
+"d": 3,
+"now": "Representative, NE-3",
+"m": 1
+}
+},
+{
+"id": "c-H6NH01321",
+"name": "Stefany Shaheen",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NH",
+"d": "01",
+"now": "Candidate for the House, NH-1",
+"m": 0
+}
+},
+{
+"id": "c-H6NJ05171",
+"name": "Josh Gottheimer",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NJ",
+"d": 5,
+"now": "Representative, NJ-5",
+"m": 1
+}
+},
+{
+"id": "c-H6NV04020",
+"name": "Susie Lee",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NV",
+"d": 3,
+"now": "Representative, NV-3",
+"m": 1
+}
+},
+{
+"id": "c-H6NY03247",
+"name": "Thomas R. Suozzi",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NY",
+"d": 3,
+"now": "Representative, NY-3",
+"m": 1
+}
+},
+{
+"id": "c-H6OH04082",
+"name": "Jim Jordan",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "OH",
+"d": 4,
+"now": "Representative, OH-4",
+"m": 1
+}
+},
+{
+"id": "c-H6OH08315",
+"name": "Warren Davidson",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "OH",
+"d": 8,
+"now": "Representative, OH-8",
+"m": 1
+}
+},
+{
+"id": "c-H6OK01235",
+"name": "Mark Tedford",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "OK",
+"d": 1,
+"now": "Representative, OK-1",
+"m": 1
+}
+},
+{
+"id": "c-H6PA08277",
+"name": "Brian K. Fitzpatrick",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "PA",
+"d": 1,
+"now": "Representative, PA-1",
+"m": 1
+}
+},
+{
+"id": "c-H6PA16320",
+"name": "Lloyd Smucker",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "PA",
+"d": 11,
+"now": "Representative, PA-11",
+"m": 1
+}
+},
+{
+"id": "c-H6TN06205",
+"name": "William Hilleary",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TN",
+"d": "06",
+"now": "Candidate for the House, TN-6",
+"m": 0
+}
+},
+{
+"id": "c-H6TN06213",
+"name": "Johnny Garrett",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TN",
+"d": "06",
+"now": "Candidate for the House, TN-6",
+"m": 0
+}
+},
+{
+"id": "c-H6TN07161",
+"name": "Matt Van Epps",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TN",
+"d": 7,
+"now": "Representative, TN-7",
+"m": 1
+}
+},
+{
+"id": "c-H6TN09068",
+"name": "Steve Cohen",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "TN",
+"d": 9,
+"now": "Representative, TN-9",
+"m": 1
+}
+},
+{
+"id": "c-H6TN09464",
+"name": "Brent Taylor",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TN",
+"d": "09",
+"now": "Candidate for the House, TN-9",
+"m": 0
+}
+},
+{
+"id": "c-H6TX02079",
+"name": "Brian Babin",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 36,
+"now": "Representative, TX-36",
+"m": 1
+}
+},
+{
+"id": "c-H6TX02244",
+"name": "Jon Bonck",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": "38",
+"now": "Candidate for the House, TX-38",
+"m": 0
+}
+},
+{
+"id": "c-H6TX08209",
+"name": "Jessica Steinmann",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": "08",
+"now": "Candidate for the House, TX-8",
+"m": 0
+}
+},
+{
+"id": "c-H6TX10221",
+"name": "Chris Gober",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": "10",
+"now": "Candidate for the House, TX-10",
+"m": 0
+}
+},
+{
+"id": "c-H6TX15162",
+"name": "Vicente Gonzalez",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "TX",
+"d": 34,
+"now": "Representative, TX-34",
+"m": 1
+}
+},
+{
+"id": "c-H6TX19099",
+"name": "Jodey C. Arrington",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 19,
+"now": "Representative, TX-19",
+"m": 1
+}
+},
+{
+"id": "c-H6TX21301",
+"name": "Mark Teixeira",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": "21",
+"now": "Candidate for the House, TX-21",
+"m": 0
+}
+},
+{
+"id": "c-H6TX35087",
+"name": "Carlos De La Cruz Jr.",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": "35",
+"now": "Candidate for the House, TX-35",
+"m": 0
+}
+},
+{
+"id": "c-H6VA01117",
+"name": "Robert C. \"Bobby\" Scott",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "VA",
+"d": 3,
+"now": "Representative, VA-3",
+"m": 1
+}
+},
+{
+"id": "c-H6VA11066",
+"name": "James R. Walkinshaw",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "VA",
+"d": 11,
+"now": "Representative, VA-11",
+"m": 1
+}
+},
+{
+"id": "c-H6WA04216",
+"name": "Amanda McKinney",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "WA",
+"d": "04",
+"now": "Candidate for the House, WA-4",
+"m": 0
+}
+},
+{
+"id": "c-H6WA09025",
+"name": "Adam Smith",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "WA",
+"d": 9,
+"now": "Representative, WA-9",
+"m": 1
+}
+},
+{
+"id": "c-H8AL02171",
+"name": "Barry Moore",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "AL",
+"d": 1,
+"now": "Representative, AL-1",
+"m": 1
+}
+},
+{
+"id": "c-H8AZ09040",
+"name": "Greg Stanton",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "AZ",
+"d": 4,
+"now": "Representative, AZ-4",
+"m": 1
+}
+},
+{
+"id": "c-H8CA01109",
+"name": "Mike Thompson",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 4,
+"now": "Representative, CA-4",
+"m": 1
+}
+},
+{
+"id": "c-H8CA39174",
+"name": "Gilbert Ray Cisneros, Jr.",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CA",
+"d": 31,
+"now": "Representative, CA-31",
+"m": 1
+}
+},
+{
+"id": "c-H8CA39240",
+"name": "Young Kim",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "CA",
+"d": 40,
+"now": "Representative, CA-40",
+"m": 1
+}
+},
+{
+"id": "c-H8CO02160",
+"name": "Joe Neguse",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CO",
+"d": 2,
+"now": "Representative, CO-2",
+"m": 1
+}
+},
+{
+"id": "c-H8CO07045",
+"name": "Brittany Pettersen",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CO",
+"d": 7,
+"now": "Representative, CO-7",
+"m": 1
+}
+},
+{
+"id": "c-H8CT01046",
+"name": "John B. Larson",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CT",
+"d": 1,
+"now": "Representative, CT-1",
+"m": 1
+}
+},
+{
+"id": "c-H8CT04172",
+"name": "James A. Himes",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CT",
+"d": 4,
+"now": "Representative, CT-4",
+"m": 1
+}
+},
+{
+"id": "c-H8CT05245",
+"name": "Jahana Hayes",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "CT",
+"d": 5,
+"now": "Representative, CT-5",
+"m": 1
+}
+},
+{
+"id": "c-H8FL17053",
+"name": "W. Gregory Steube",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "FL",
+"d": 17,
+"now": "Representative, FL-17",
+"m": 1
+}
+},
+{
+"id": "c-H8FL20032",
+"name": "Sheila Cherfilus-McCormick",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "FL",
+"d": "20",
+"now": "Candidate for the House, FL-20",
+"m": 0
+}
+},
+{
+"id": "c-H8FL27185",
+"name": "Maria Elvira Salazar",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "FL",
+"d": 27,
+"now": "Representative, FL-27",
+"m": 1
+}
+},
+{
+"id": "c-H8GA06393",
+"name": "Lucy McBath",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "GA",
+"d": 6,
+"now": "Representative, GA-6",
+"m": 1
+}
+},
+{
+"id": "c-H8IA02043",
+"name": "Mariannette Miller-Meeks",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "IA",
+"d": 1,
+"now": "Representative, IA-1",
+"m": 1
+}
+},
+{
+"id": "c-H8ID01124",
+"name": "Russ Fulcher",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "ID",
+"d": 1,
+"now": "Representative, ID-1",
+"m": 1
+}
+},
+{
+"id": "c-H8ID02064",
+"name": "Michael K. Simpson",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "ID",
+"d": 2,
+"now": "Representative, ID-2",
+"m": 1
+}
+},
+{
+"id": "c-H8IL04134",
+"name": "Jesús G. \"Chuy\" García",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "IL",
+"d": 4,
+"now": "Representative, IL-4",
+"m": 1
+}
+},
+{
+"id": "c-H8IL06139",
+"name": "Sean Casten",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "IL",
+"d": 6,
+"now": "Representative, IL-6",
+"m": 1
+}
+},
+{
+"id": "c-H8IL14067",
+"name": "Bill Foster",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "IL",
+"d": 11,
+"now": "Representative, IL-11",
+"m": 1
+}
+},
+{
+"id": "c-H8IN04199",
+"name": "James R. Baird",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "IN",
+"d": 4,
+"now": "Representative, IN-4",
+"m": 1
+}
+},
+{
+"id": "c-H8IN07184",
+"name": "André Carson",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "IN",
+"d": 7,
+"now": "Representative, IN-7",
+"m": 1
+}
+},
+{
+"id": "c-H8KS03155",
+"name": "Sharice Davids",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "KS",
+"d": 3,
+"now": "Representative, KS-3",
+"m": 1
+}
+},
+{
+"id": "c-H8KS04112",
+"name": "Ron Estes",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "KS",
+"d": 4,
+"now": "Representative, KS-4",
+"m": 1
+}
+},
+{
+"id": "c-H8KY02031",
+"name": "Brett Guthrie",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "KY",
+"d": 2,
+"now": "Representative, KY-2",
+"m": 1
+}
+},
+{
+"id": "c-H8MA02041",
+"name": "Richard E. Neal",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MA",
+"d": 1,
+"now": "Representative, MA-1",
+"m": 1
+}
+},
+{
+"id": "c-H8MA03106",
+"name": "Lori Trahan",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MA",
+"d": 3,
+"now": "Representative, MA-3",
+"m": 1
+}
+},
+{
+"id": "c-H8MD01094",
+"name": "Andy Harris",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MD",
+"d": 1,
+"now": "Representative, MD-1",
+"m": 1
+}
+},
+{
+"id": "c-H8ME01120",
+"name": "Chellie Pingree",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "ME",
+"d": 1,
+"now": "Representative, ME-1",
+"m": 1
+}
+},
+{
+"id": "c-H8MI11254",
+"name": "Haley M. Stevens",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MI",
+"d": 11,
+"now": "Representative, MI-11",
+"m": 1
+}
+},
+{
+"id": "c-H8MN08043",
+"name": "Pete Stauber",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MN",
+"d": 8,
+"now": "Representative, MN-8",
+"m": 1
+}
+},
+{
+"id": "c-H8MO09146",
+"name": "Robert F. Onder, Jr.",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MO",
+"d": 3,
+"now": "Representative, MO-3",
+"m": 1
+}
+},
+{
+"id": "c-H8MS03125",
+"name": "Michael Guest",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "MS",
+"d": 3,
+"now": "Representative, MS-3",
+"m": 1
+}
+},
+{
+"id": "c-H8NJ03073",
+"name": "Frank Pallone, Jr.",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NJ",
+"d": 6,
+"now": "Representative, NJ-6",
+"m": 1
+}
+},
+{
+"id": "c-H8NV03036",
+"name": "Dina Titus",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NV",
+"d": 1,
+"now": "Representative, NV-1",
+"m": 1
+}
+},
+{
+"id": "c-H8NY06048",
+"name": "Gregory W. Meeks",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NY",
+"d": 5,
+"now": "Representative, NY-5",
+"m": 1
+}
+},
+{
+"id": "c-H8NY21203",
+"name": "Paul Tonko",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NY",
+"d": 20,
+"now": "Representative, NY-20",
+"m": 1
+}
+},
+{
+"id": "c-H8NY25105",
+"name": "Joseph D. Morelle",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "NY",
+"d": 25,
+"now": "Representative, NY-25",
+"m": 1
+}
+},
+{
+"id": "c-H8OH05036",
+"name": "Robert E. Latta",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "OH",
+"d": 5,
+"now": "Representative, OH-5",
+"m": 1
+}
+},
+{
+"id": "c-H8OH12180",
+"name": "Troy Balderson",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "OH",
+"d": 12,
+"now": "Representative, OH-12",
+"m": 1
+}
+},
+{
+"id": "c-H8OK01157",
+"name": "Kevin Hern",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "OK",
+"d": null,
+"now": "Senator from Oklahoma",
+"m": 1
+}
+},
+{
+"id": "c-H8PA04116",
+"name": "Madeleine Dean",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "PA",
+"d": 4,
+"now": "Representative, PA-4",
+"m": 1
+}
+},
+{
+"id": "c-H8PA05071",
+"name": "Glenn Thompson",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "PA",
+"d": 15,
+"now": "Representative, PA-15",
+"m": 1
+}
+},
+{
+"id": "c-H8PA06087",
+"name": "Chrissy Houlahan",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "PA",
+"d": 6,
+"now": "Representative, PA-6",
+"m": 1
+}
+},
+{
+"id": "c-H8PA07200",
+"name": "Mary Gay Scanlon",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "PA",
+"d": 5,
+"now": "Representative, PA-5",
+"m": 1
+}
+},
+{
+"id": "c-H8PA10147",
+"name": "Daniel Meuser",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "PA",
+"d": 9,
+"now": "Representative, PA-9",
+"m": 1
+}
+},
+{
+"id": "c-H8PA13125",
+"name": "John Joyce",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "PA",
+"d": 13,
+"now": "Representative, PA-13",
+"m": 1
+}
+},
+{
+"id": "c-H8PA15195",
+"name": "Ryan Mackenzie",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "PA",
+"d": 7,
+"now": "Representative, PA-7",
+"m": 1
+}
+},
+{
+"id": "c-H8PA18199",
+"name": "Guy Reschenthaler",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "PA",
+"d": 14,
+"now": "Representative, PA-14",
+"m": 1
+}
+},
+{
+"id": "c-H8SC04250",
+"name": "William R. Timmons IV",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "SC",
+"d": 4,
+"now": "Representative, SC-4",
+"m": 1
+}
+},
+{
+"id": "c-H8SD01055",
+"name": "Dusty Johnson",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "SD",
+"d": 0,
+"now": "Representative, SD",
+"m": 1
+}
+},
+{
+"id": "c-H8TN02119",
+"name": "Tim Burchett",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TN",
+"d": 2,
+"now": "Representative, TN-2",
+"m": 1
+}
+},
+{
+"id": "c-H8TX02166",
+"name": "Dan Crenshaw",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 2,
+"now": "Representative, TX-2",
+"m": 1
+}
+},
+{
+"id": "c-H8TX05144",
+"name": "Lance Gooden",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 5,
+"now": "Representative, TX-5",
+"m": 1
+}
+},
+{
+"id": "c-H8TX06266",
+"name": "Jake Ellzey",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 6,
+"now": "Representative, TX-6",
+"m": 1
+}
+},
+{
+"id": "c-H8TX07140",
+"name": "Lizzie Fletcher",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "TX",
+"d": 7,
+"now": "Representative, TX-7",
+"m": 1
+}
+},
+{
+"id": "c-H8TX10128",
+"name": "Madeline Eden",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "TX",
+"d": "10",
+"now": "Candidate for the House, TX-10",
+"m": 0
+}
+},
+{
+"id": "c-H8TX16109",
+"name": "Veronica Escobar",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "TX",
+"d": 16,
+"now": "Representative, TX-16",
+"m": 1
+}
+},
+{
+"id": "c-H8TX21307",
+"name": "Chip Roy",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 21,
+"now": "Representative, TX-21",
+"m": 1
+}
+},
+{
+"id": "c-H8TX27049",
+"name": "Michael Cloud",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 27,
+"now": "Representative, TX-27",
+"m": 1
+}
+},
+{
+"id": "c-H8TX29052",
+"name": "Sylvia R. Garcia",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "TX",
+"d": 29,
+"now": "Representative, TX-29",
+"m": 1
+}
+},
+{
+"id": "c-H8UT04053",
+"name": "Ben McAdams",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "UT",
+"d": "01",
+"now": "Candidate for the House, UT-1",
+"m": 0
+}
+},
+{
+"id": "c-H8VA01147",
+"name": "Robert J. Wittman",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "VA",
+"d": 1,
+"now": "Representative, VA-1",
+"m": 1
+}
+},
+{
+"id": "c-H8VA06104",
+"name": "Ben Cline",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "VA",
+"d": 6,
+"now": "Representative, VA-6",
+"m": 1
+}
+},
+{
+"id": "c-H8VA11062",
+"name": "Gerald Connolly",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "VA",
+"d": "11",
+"now": "Candidate for the House, VA-11",
+"m": 0
+}
+},
+{
+"id": "c-H8WA08189",
+"name": "Kim Schrier",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "WA",
+"d": 8,
+"now": "Representative, WA-8",
+"m": 1
+}
+},
+{
+"id": "c-H8WI01156",
+"name": "Bryan Steil",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "WI",
+"d": 1,
+"now": "Representative, WI-1",
+"m": 1
+}
+},
+{
+"id": "c-H8WV03097",
+"name": "Carol D. Miller",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "WV",
+"d": 1,
+"now": "Representative, WV-1",
+"m": 1
+}
+},
+{
+"id": "c-H8WY00148",
+"name": "Cynthia M. Lummis",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "WY",
+"d": null,
+"now": "Senator from Wyoming",
+"m": 1
+}
+},
+{
+"id": "c-S0AL00230",
+"name": "Tommy Tuberville",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "AL",
+"d": null,
+"now": "Senator from Alabama",
+"m": 1
+}
+},
+{
+"id": "c-S0AR00150",
+"name": "John Boozman",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "AR",
+"d": null,
+"now": "Senator from Arkansas",
+"m": 1
+}
+},
+{
+"id": "c-S0CT00177",
+"name": "Richard Blumenthal",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "CT",
+"d": null,
+"now": "Senator from Connecticut",
+"m": 1
+}
+},
+{
+"id": "c-S0DE00092",
+"name": "Christopher A. Coons",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "DE",
+"d": null,
+"now": "Senator from Delaware",
+"m": 1
+}
+},
+{
+"id": "c-S0KS00091",
+"name": "Jerry Moran",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "KS",
+"d": null,
+"now": "Senator from Kansas",
+"m": 1
+}
+},
+{
+"id": "c-S0KS00315",
+"name": "Roger Marshall",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "KS",
+"d": null,
+"now": "Senator from Kansas",
+"m": 1
+}
+},
+{
+"id": "c-S0KY00156",
+"name": "Rand Paul",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "KY",
+"d": null,
+"now": "Senator from Kentucky",
+"m": 1
+}
+},
+{
+"id": "c-S0ND00093",
+"name": "John Hoeven",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "ND",
+"d": null,
+"now": "Senator from North Dakota",
+"m": 1
+}
+},
+{
+"id": "c-S0NM00058",
+"name": "Ben Ray Luján",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "NM",
+"d": null,
+"now": "Senator from New Mexico",
+"m": 1
+}
+},
+{
+"id": "c-S0NY00410",
+"name": "Kirsten E. Gillibrand",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "NY",
+"d": null,
+"now": "Senator from New York",
+"m": 1
+}
+},
+{
+"id": "c-S0SC00149",
+"name": "Lindsey Graham",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "SC",
+"d": "00",
+"now": "Candidate for Senate, South Carolina",
+"m": 0
+}
+},
+{
+"id": "c-S0TN00169",
+"name": "Bill Hagerty",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "TN",
+"d": null,
+"now": "Senator from Tennessee",
+"m": 1
+}
+},
+{
+"id": "c-S0UT00165",
+"name": "Mike Lee",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "UT",
+"d": null,
+"now": "Senator from Utah",
+"m": 1
+}
+},
+{
+"id": "c-S0WY00137",
+"name": "Cynthia M. Lummis",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "WY",
+"d": null,
+"now": "Senator from Wyoming",
+"m": 1
+}
+},
+{
+"id": "c-S2AL00145",
+"name": "Katie Boyd Britt",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "AL",
+"d": null,
+"now": "Senator from Alabama",
+"m": 1
+}
+},
+{
+"id": "c-S2CA00955",
+"name": "Alex Padilla",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "CA",
+"d": null,
+"now": "Senator from California",
+"m": 1
+}
+},
+{
+"id": "c-S2MO00544",
+"name": "Eric Schmitt",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "MO",
+"d": null,
+"now": "Senator from Missouri",
+"m": 1
+}
+},
+{
+"id": "c-S2MT00096",
+"name": "Steve Daines",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "MT",
+"d": null,
+"now": "Senator from Montana",
+"m": 1
+}
+},
+{
+"id": "c-S2NC00505",
+"name": "Ted Budd",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "NC",
+"d": null,
+"now": "Senator from North Carolina",
+"m": 1
+}
+},
+{
+"id": "c-S2NE00094",
+"name": "Deb Fischer",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "NE",
+"d": null,
+"now": "Senator from Nebraska",
+"m": 1
+}
+},
+{
+"id": "c-S2NM00088",
+"name": "Martin Heinrich",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "NM",
+"d": null,
+"now": "Senator from New Mexico",
+"m": 1
+}
+},
+{
+"id": "c-S2OK00186",
+"name": "Markwayne Mullin",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "OK",
+"d": "00",
+"now": "Candidate for Senate, Oklahoma",
+"m": 0
+}
+},
+{
+"id": "c-S2PA00661",
+"name": "David McCormick",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "PA",
+"d": null,
+"now": "Senator from Pennsylvania",
+"m": 1
+}
+},
+{
+"id": "c-S2SD00068",
+"name": "John Thune",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "SD",
+"d": null,
+"now": "Senator from South Dakota",
+"m": 1
+}
+},
+{
+"id": "c-S2TX00106",
+"name": "John Cornyn",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "TX",
+"d": null,
+"now": "Senator from Texas",
+"m": 1
+}
+},
+{
+"id": "c-S2TX00312",
+"name": "Ted Cruz",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "TX",
+"d": null,
+"now": "Senator from Texas",
+"m": 1
+}
+},
+{
+"id": "c-S2VA00142",
+"name": "Tim Kaine",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "VA",
+"d": null,
+"now": "Senator from Virginia",
+"m": 1
+}
+},
+{
+"id": "c-S2WA00189",
+"name": "Patty Murray",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "WA",
+"d": null,
+"now": "Senator from Washington",
+"m": 1
+}
+},
+{
+"id": "c-S2WI00219",
+"name": "Tammy Baldwin",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "WI",
+"d": null,
+"now": "Senator from Wisconsin",
+"m": 1
+}
+},
+{
+"id": "c-S4AK00099",
+"name": "Lisa Murkowski",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "AK",
+"d": null,
+"now": "Senator from Alaska",
+"m": 1
+}
+},
+{
+"id": "c-S4AK00214",
+"name": "Dan Sullivan",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "AK",
+"d": null,
+"now": "Senator from Alaska",
+"m": 1
+}
+},
+{
+"id": "c-S4AR00103",
+"name": "Tom Cotton",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "AR",
+"d": null,
+"now": "Senator from Arkansas",
+"m": 1
+}
+},
+{
+"id": "c-S4AZ00139",
+"name": "Ruben Gallego",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "AZ",
+"d": null,
+"now": "Senator from Arizona",
+"m": 1
+}
+},
+{
+"id": "c-S4DE00060",
+"name": "Lisa Blunt Rochester",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "DE",
+"d": null,
+"now": "Senator from Delaware",
+"m": 1
+}
+},
+{
+"id": "c-S4HI00136",
+"name": "Brian Schatz",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "HI",
+"d": null,
+"now": "Senator from Hawaii",
+"m": 1
+}
+},
+{
+"id": "c-S4IA00129",
+"name": "Joni Ernst",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "IA",
+"d": null,
+"now": "Senator from Iowa",
+"m": 1
+}
+},
+{
+"id": "c-S4IN00196",
+"name": "Jim Banks",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "IN",
+"d": null,
+"now": "Senator from Indiana",
+"m": 1
+}
+},
+{
+"id": "c-S4LA00065",
+"name": "John Kennedy",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "LA",
+"d": null,
+"now": "Senator from Louisiana",
+"m": 1
+}
+},
+{
+"id": "c-S4LA00107",
+"name": "Bill Cassidy",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "LA",
+"d": null,
+"now": "Senator from Louisiana",
+"m": 1
+}
+},
+{
+"id": "c-S4MD00327",
+"name": "Angela D. Alsobrooks",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "MD",
+"d": null,
+"now": "Senator from Maryland",
+"m": 1
+}
+},
+{
+"id": "c-S4MI00470",
+"name": "Elissa Slotkin",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "MI",
+"d": null,
+"now": "Senator from Michigan",
+"m": 1
+}
+},
+{
+"id": "c-S4MI00595",
+"name": "Michael Rogers",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "MI",
+"d": "00",
+"now": "Candidate for Senate, Michigan",
+"m": 0
+}
+},
+{
+"id": "c-S4MT00183",
+"name": "Tim Sheehy",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "MT",
+"d": null,
+"now": "Senator from Montana",
+"m": 1
+}
+},
+{
+"id": "c-S4NC00162",
+"name": "Thom Tillis",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "NC",
+"d": null,
+"now": "Senator from North Carolina",
+"m": 1
+}
+},
+{
+"id": "c-S4NJ00185",
+"name": "Cory A. Booker",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "NJ",
+"d": null,
+"now": "Senator from New Jersey",
+"m": 1
+}
+},
+{
+"id": "c-S4OH00192",
+"name": "Bernie Moreno",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "OH",
+"d": null,
+"now": "Senator from Ohio",
+"m": 1
+}
+},
+{
+"id": "c-S4OK00232",
+"name": "James Lankford",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "OK",
+"d": null,
+"now": "Senator from Oklahoma",
+"m": 1
+}
+},
+{
+"id": "c-S4SC00240",
+"name": "Tim Scott",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "SC",
+"d": null,
+"now": "Senator from South Carolina",
+"m": 1
+}
+},
+{
+"id": "c-S4SD00049",
+"name": "Mike Rounds",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "SD",
+"d": null,
+"now": "Senator from South Dakota",
+"m": 1
+}
+},
+{
+"id": "c-S4UT00282",
+"name": "John R. Curtis",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "UT",
+"d": null,
+"now": "Senator from Utah",
+"m": 1
+}
+},
+{
+"id": "c-S4WV00159",
+"name": "Shelley Moore Capito",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "WV",
+"d": null,
+"now": "Senator from West Virginia",
+"m": 1
+}
+},
+{
+"id": "c-S6AL00476",
+"name": "Barry Moore",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "AL",
+"d": 1,
+"now": "Representative, AL-1",
+"m": 1
+}
+},
+{
+"id": "c-S6FL00640",
+"name": "Ashley Moody",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "FL",
+"d": null,
+"now": "Senator from Florida",
+"m": 1
+}
+},
+{
+"id": "c-S6GA00374",
+"name": "Earl L. \"Buddy\" Carter",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "GA",
+"d": 1,
+"now": "Representative, GA-1",
+"m": 1
+}
+},
+{
+"id": "c-S6IA00314",
+"name": "Ashley Arenholz",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "IA",
+"d": "00",
+"now": "Candidate for Senate, Iowa",
+"m": 0
+}
+},
+{
+"id": "c-S6IL00292",
+"name": "Tammy Duckworth",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "IL",
+"d": null,
+"now": "Senator from Illinois",
+"m": 1
+}
+},
+{
+"id": "c-S6IL00474",
+"name": "Robin L. Kelly",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "IL",
+"d": 2,
+"now": "Representative, IL-2",
+"m": 1
+}
+},
+{
+"id": "c-S6IN00191",
+"name": "Todd Young",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "IN",
+"d": null,
+"now": "Senator from Indiana",
+"m": 1
+}
+},
+{
+"id": "c-S6KY00286",
+"name": "Andy Barr",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "KY",
+"d": 6,
+"now": "Representative, KY-6",
+"m": 1
+}
+},
+{
+"id": "c-S6LA00664",
+"name": "Julia Letlow",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "LA",
+"d": 5,
+"now": "Representative, LA-5",
+"m": 1
+}
+},
+{
+"id": "c-S6MA00296",
+"name": "Seth Moulton",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MA",
+"d": 6,
+"now": "Representative, MA-6",
+"m": 1
+}
+},
+{
+"id": "c-S6ME00159",
+"name": "Susan M. Collins",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "ME",
+"d": null,
+"now": "Senator from Maine",
+"m": 1
+}
+},
+{
+"id": "c-S6MI00426",
+"name": "Haley M. Stevens",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MI",
+"d": 11,
+"now": "Representative, MI-11",
+"m": 1
+}
+},
+{
+"id": "c-S6MN00267",
+"name": "Amy Klobuchar",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "MN",
+"d": null,
+"now": "Senator from Minnesota",
+"m": 1
+}
+},
+{
+"id": "c-S6MN00499",
+"name": "Angie Craig",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "H",
+"st": "MN",
+"d": 2,
+"now": "Representative, MN-2",
+"m": 1
+}
+},
+{
+"id": "c-S6MT00295",
+"name": "Kurt Alme",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "MT",
+"d": "00",
+"now": "Candidate for Senate, Montana",
+"m": 0
+}
+},
+{
+"id": "c-S6NC00407",
+"name": "Roy Cooper",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "NC",
+"d": "00",
+"now": "Candidate for Senate, North Carolina",
+"m": 0
+}
+},
+{
+"id": "c-S6NE00129",
+"name": "Pete Ricketts",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "NE",
+"d": null,
+"now": "Senator from Nebraska",
+"m": 1
+}
+},
+{
+"id": "c-S6NH00091",
+"name": "Margaret Wood Hassan",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "NH",
+"d": null,
+"now": "Senator from New Hampshire",
+"m": 1
+}
+},
+{
+"id": "c-S6NH00208",
+"name": "John Sununu",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "NH",
+"d": "00",
+"now": "Candidate for Senate, New Hampshire",
+"m": 0
+}
+},
+{
+"id": "c-S6NV00200",
+"name": "Catherine Cortez Masto",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "NV",
+"d": null,
+"now": "Senator from Nevada",
+"m": 1
+}
+},
+{
+"id": "c-S6OH00304",
+"name": "Jon Husted",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "OH",
+"d": "00",
+"now": "Candidate for Senate, Ohio",
+"m": 0
+}
+},
+{
+"id": "c-S6OK04247",
+"name": "Kevin Hern",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "OK",
+"d": null,
+"now": "Senator from Oklahoma",
+"m": 1
+}
+},
+{
+"id": "c-S6OR00110",
+"name": "Ron Wyden",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "OR",
+"d": null,
+"now": "Senator from Oregon",
+"m": 1
+}
+},
+{
+"id": "c-S6RI00163",
+"name": "Jack Reed",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "RI",
+"d": null,
+"now": "Senator from Rhode Island",
+"m": 1
+}
+},
+{
+"id": "c-S6SC04437",
+"name": "Darline Graham",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "SC",
+"d": "00",
+"now": "Candidate for Senate, South Carolina",
+"m": 0
+}
+},
+{
+"id": "c-S6TX00388",
+"name": "Warren Paxton Jr.",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "TX",
+"d": "00",
+"now": "Candidate for Senate, Texas",
+"m": 0
+}
+},
+{
+"id": "c-S6TX00511",
+"name": "Wesley Hunt",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "TX",
+"d": 38,
+"now": "Representative, TX-38",
+"m": 1
+}
+},
+{
+"id": "c-S6VA00093",
+"name": "Mark R. Warner",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "VA",
+"d": null,
+"now": "Senator from Virginia",
+"m": 1
+}
+},
+{
+"id": "c-S6WY00068",
+"name": "John Barrasso",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "WY",
+"d": null,
+"now": "Senator from Wyoming",
+"m": 1
+}
+},
+{
+"id": "c-S6WY00209",
+"name": "Harriet M. Hageman",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "H",
+"st": "WY",
+"d": 0,
+"now": "Representative, WY",
+"m": 1
+}
+},
+{
+"id": "c-S8ID00027",
+"name": "Mike Crapo",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "ID",
+"d": null,
+"now": "Senator from Idaho",
+"m": 1
+}
+},
+{
+"id": "c-S8ID00092",
+"name": "James E. Risch",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "ID",
+"d": null,
+"now": "Senator from Idaho",
+"m": 1
+}
+},
+{
+"id": "c-S8MS00261",
+"name": "Cindy Hyde-Smith",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "MS",
+"d": null,
+"now": "Senator from Mississippi",
+"m": 1
+}
+},
+{
+"id": "c-S8ND00120",
+"name": "Kevin Cramer",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "ND",
+"d": null,
+"now": "Senator from North Dakota",
+"m": 1
+}
+},
+{
+"id": "c-S8NV00156",
+"name": "Jacky Rosen",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "NV",
+"d": null,
+"now": "Senator from Nevada",
+"m": 1
+}
+},
+{
+"id": "c-S8NY00082",
+"name": "Charles E. Schumer",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "NY",
+"d": null,
+"now": "Senator from New York",
+"m": 1
+}
+},
+{
+"id": "c-S8OR00207",
+"name": "Jeff Merkley",
+"type": "politician",
+"pol": {
+"p": "D",
+"o": "S",
+"st": "OR",
+"d": null,
+"now": "Senator from Oregon",
+"m": 1
+}
+},
+{
+"id": "c-S8TN00337",
+"name": "Marsha Blackburn",
+"type": "politician",
+"pol": {
+"p": "R",
+"o": "S",
+"st": "TN",
+"d": null,
+"now": "Senator from Tennessee",
+"m": 1
+}
 }
 ],
 "links": [
@@ -21314,5 +27783,13051 @@
 "src": "fdxm",
 "org": "fedex"
 }
+],
+"money": [
+[
+"amazon",
+"c-H6TX15162",
+3000,
+3
+],
+[
+"amazon",
+"c-H8NV03036",
+4000,
+3
+],
+[
+"amazon",
+"c-H0IN01150",
+2000,
+4
+],
+[
+"amazon",
+"c-H4MI08218",
+5000,
+4
+],
+[
+"amazon",
+"c-H4OR05304",
+4000,
+3
+],
+[
+"amazon",
+"c-H0MA04192",
+1000,
+1
+],
+[
+"amazon",
+"c-H4CA27111",
+6000,
+4
+],
+[
+"amazon",
+"c-H8CT05245",
+4000,
+3
+],
+[
+"amazon",
+"c-H4WA06117",
+2000,
+2
+],
+[
+"amazon",
+"c-H4AL02170",
+7000,
+5
+],
+[
+"amazon",
+"c-H2HI02128",
+3000,
+2
+],
+[
+"amazon",
+"c-H2CA13115",
+5000,
+5
+],
+[
+"amazon",
+"c-H4AR04048",
+2000,
+2
+],
+[
+"amazon",
+"c-H4CA20181",
+3000,
+3
+],
+[
+"amazon",
+"c-S2TX00312",
+10000,
+2
+],
+[
+"amazon",
+"c-S2NC00505",
+7500,
+3
+],
+[
+"amazon",
+"c-H6NV04020",
+4000,
+4
+],
+[
+"amazon",
+"c-H4IN06185",
+2000,
+2
+],
+[
+"amazon",
+"c-H4NJ09194",
+2000,
+2
+],
+[
+"amazon",
+"c-S6FL00640",
+8500,
+4
+],
+[
+"amazon",
+"c-H2FL25018",
+5000,
+2
+],
+[
+"amazon",
+"c-H0KS01123",
+1000,
+1
+],
+[
+"amazon",
+"c-H4CA20082",
+3000,
+3
+],
+[
+"amazon",
+"c-S6OH00304",
+9000,
+5
+],
+[
+"amazon",
+"c-H2OH14064",
+3000,
+3
+],
+[
+"amazon",
+"c-H2IL17147",
+2000,
+2
+],
+[
+"amazon",
+"c-H6FL04105",
+1000,
+1
+],
+[
+"amazon",
+"c-H2AZ02360",
+4000,
+4
+],
+[
+"amazon",
+"c-H0TN03254",
+2000,
+2
+],
+[
+"amazon",
+"c-H2AK01083",
+1000,
+1
+],
+[
+"amazon",
+"c-H6NY03247",
+7000,
+3
+],
+[
+"amazon",
+"c-H0MI03316",
+4000,
+4
+],
+[
+"amazon",
+"c-H8VA01147",
+10000,
+3
+],
+[
+"amazon",
+"c-H4MI04126",
+1000,
+1
+],
+[
+"amazon",
+"c-H2FL14053",
+1000,
+1
+],
+[
+"amazon",
+"c-H2FL15241",
+4000,
+3
+],
+[
+"amazon",
+"c-H2NY23228",
+3000,
+2
+],
+[
+"amazon",
+"c-H2VA02064",
+3000,
+2
+],
+[
+"amazon",
+"c-H4CO03357",
+2500,
+1
+],
+[
+"amazon",
+"c-H2IA03119",
+4000,
+3
+],
+[
+"amazon",
+"c-H2NM02191",
+8000,
+6
+],
+[
+"amazon",
+"c-H4CA45170",
+5000,
+3
+],
+[
+"amazon",
+"c-H4NC13116",
+1000,
+1
+],
+[
+"amazon",
+"c-H2OR01133",
+2000,
+2
+],
+[
+"amazon",
+"c-H6FL09070",
+2000,
+2
+],
+[
+"amazon",
+"c-H8VA06104",
+7000,
+5
+],
+[
+"amazon",
+"c-H2NY04244",
+3000,
+3
+],
+[
+"amazon",
+"c-H4NC05146",
+2000,
+2
+],
+[
+"amazon",
+"c-H8WI01156",
+4500,
+2
+],
+[
+"amazon",
+"c-H2CA39078",
+2000,
+2
+],
+[
+"amazon",
+"c-H8KS03155",
+6000,
+3
+],
+[
+"amazon",
+"c-H2CA52089",
+1000,
+1
+],
+[
+"amazon",
+"c-H2IL10068",
+5000,
+2
+],
+[
+"amazon",
+"c-H8KS04112",
+5000,
+2
+],
+[
+"amazon",
+"c-H2CA47188",
+2000,
+1
+],
+[
+"amazon",
+"c-H6FL18097",
+2000,
+2
+],
+[
+"amazon",
+"c-S6NH00091",
+2500,
+1
+],
+[
+"amazon",
+"c-H4CA16049",
+10000,
+5
+],
+[
+"amazon",
+"c-H8OH05036",
+5000,
+2
+],
+[
+"amazon",
+"c-H4MA05084",
+10000,
+5
+],
+[
+"amazon",
+"c-H8CO02160",
+9000,
+2
+],
+[
+"amazon",
+"c-H2NY10092",
+10000,
+2
+],
+[
+"amazon",
+"c-H8TX06266",
+2000,
+2
+],
+[
+"amazon",
+"c-H4RI01265",
+9000,
+4
+],
+[
+"amazon",
+"c-H8MS03125",
+4500,
+3
+],
+[
+"amazon",
+"c-H4VA08224",
+4000,
+1
+],
+[
+"amazon",
+"c-H8TX07140",
+1000,
+1
+],
+[
+"amazon",
+"c-H4MD03156",
+4000,
+3
+],
+[
+"amazon",
+"c-H2CA36439",
+5000,
+2
+],
+[
+"amazon",
+"c-H6CO01141",
+1000,
+1
+],
+[
+"amazon",
+"c-H0NC02125",
+6000,
+3
+],
+[
+"amazon",
+"c-H6KY01110",
+10000,
+3
+],
+[
+"amazon",
+"c-S6ME00159",
+7500,
+3
+],
+[
+"amazon",
+"c-S8MS00261",
+5000,
+2
+],
+[
+"amazon",
+"c-S0DE00092",
+5000,
+1
+],
+[
+"amazon",
+"c-H8WV03097",
+1000,
+1
+],
+[
+"amazon",
+"c-H0UT01205",
+2500,
+1
+],
+[
+"amazon",
+"c-H0TX24209",
+2500,
+1
+],
+[
+"amazon",
+"c-H0TX11230",
+3000,
+2
+],
+[
+"amazon",
+"c-H2OR06066",
+5000,
+2
+],
+[
+"amazon",
+"c-H2FL04211",
+3000,
+3
+],
+[
+"amazon",
+"c-H8AZ09040",
+3500,
+2
+],
+[
+"amazon",
+"c-H0VA07133",
+1000,
+1
+],
+[
+"amazon",
+"c-H4VA04066",
+9000,
+5
+],
+[
+"amazon",
+"c-H0MI10287",
+7500,
+3
+],
+[
+"amazon",
+"c-H4CA16197",
+2500,
+1
+],
+[
+"amazon",
+"c-H6IL18088",
+10000,
+2
+],
+[
+"amazon",
+"c-H6MD07020",
+1000,
+1
+],
+[
+"amazon",
+"c-H0FL03175",
+2000,
+2
+],
+[
+"amazon",
+"c-H0CA08135",
+4000,
+3
+],
+[
+"amazon",
+"c-H4ND00061",
+3500,
+2
+],
+[
+"amazon",
+"c-H0TX04219",
+4000,
+2
+],
+[
+"amazon",
+"c-H0OR02127",
+2000,
+2
+],
+[
+"amazon",
+"c-H0WA02080",
+10000,
+3
+],
+[
+"amazon",
+"c-H2OH15228",
+3000,
+3
+],
+[
+"amazon",
+"c-H6MI01226",
+2500,
+1
+],
+[
+"amazon",
+"c-S4IN00196",
+1500,
+1
+],
+[
+"amazon",
+"c-H4MI07103",
+8500,
+3
+],
+[
+"amazon",
+"c-H4WA05234",
+2000,
+2
+],
+[
+"amazon",
+"c-H4WI08119",
+1000,
+1
+],
+[
+"amazon",
+"c-H2NC13243",
+1000,
+1
+],
+[
+"amazon",
+"c-H4OH06165",
+2000,
+2
+],
+[
+"amazon",
+"c-S6NE00129",
+6500,
+2
+],
+[
+"amazon",
+"c-H4MD02232",
+2000,
+2
+],
+[
+"amazon",
+"c-H6IN09143",
+7500,
+3
+],
+[
+"amazon",
+"c-H0NY02234",
+10000,
+4
+],
+[
+"amazon",
+"c-H2SC02042",
+8000,
+3
+],
+[
+"amazon",
+"c-H8PA05071",
+5000,
+2
+],
+[
+"amazon",
+"c-H6TX02079",
+3500,
+2
+],
+[
+"amazon",
+"c-H2AL05102",
+2000,
+2
+],
+[
+"amazon",
+"c-H2CA20094",
+5000,
+2
+],
+[
+"amazon",
+"c-H6CA05195",
+4000,
+1
+],
+[
+"amazon",
+"c-H2IN02295",
+10000,
+3
+],
+[
+"amazon",
+"c-H2TN07103",
+6000,
+4
+],
+[
+"amazon",
+"c-H6CO05142",
+1000,
+1
+],
+[
+"amazon",
+"c-H4MO08162",
+8000,
+4
+],
+[
+"amazon",
+"c-H2NC08185",
+10000,
+3
+],
+[
+"amazon",
+"c-H4NY16087",
+2000,
+2
+],
+[
+"amazon",
+"c-H2SC07280",
+10000,
+4
+],
+[
+"amazon",
+"c-H8PA13125",
+10000,
+4
+],
+[
+"amazon",
+"c-H8CA39174",
+1000,
+1
+],
+[
+"amazon",
+"c-H8CO07045",
+2000,
+2
+],
+[
+"amazon",
+"c-H8OH12180",
+10000,
+3
+],
+[
+"amazon",
+"c-H6PA16320",
+3500,
+2
+],
+[
+"amazon",
+"c-H8PA10147",
+2000,
+2
+],
+[
+"amazon",
+"c-H4OR03192",
+1000,
+1
+],
+[
+"amazon",
+"c-H8NY25105",
+4500,
+3
+],
+[
+"amazon",
+"c-H0CA03078",
+1000,
+1
+],
+[
+"amazon",
+"c-H6NE03115",
+4000,
+2
+],
+[
+"amazon",
+"c-H4CA33119",
+10000,
+3
+],
+[
+"amazon",
+"c-H8CA01109",
+4500,
+2
+],
+[
+"amazon",
+"c-H0WA10034",
+7500,
+3
+],
+[
+"amazon",
+"c-H2CA31125",
+10000,
+2
+],
+[
+"amazon",
+"c-H2NV04011",
+5000,
+3
+],
+[
+"amazon",
+"c-H8IA02043",
+4000,
+3
+],
+[
+"amazon",
+"c-H0OK05205",
+10000,
+2
+],
+[
+"amazon",
+"c-H0AL07086",
+5500,
+3
+],
+[
+"amazon",
+"c-H0WI05113",
+10000,
+2
+],
+[
+"amazon",
+"c-H2OH16051",
+1000,
+1
+],
+[
+"amazon",
+"c-H6CA20152",
+6000,
+3
+],
+[
+"amazon",
+"c-H8PA18199",
+7500,
+3
+],
+[
+"amazon",
+"c-H0WA08046",
+10000,
+2
+],
+[
+"amazon",
+"c-H2OH03125",
+2000,
+1
+],
+[
+"amazon",
+"c-H8NJ03073",
+10000,
+2
+],
+[
+"amazon",
+"c-H2CA14162",
+1000,
+1
+],
+[
+"amazon",
+"c-H6MD08457",
+8000,
+3
+],
+[
+"amazon",
+"c-H0MO06073",
+7500,
+2
+],
+[
+"amazon",
+"c-H8NY06048",
+7500,
+4
+],
+[
+"amazon",
+"c-H4MN06087",
+10000,
+2
+],
+[
+"amazon",
+"c-H6VA11066",
+5000,
+1
+],
+[
+"amazon",
+"c-H2CA37304",
+10000,
+4
+],
+[
+"amazon",
+"c-H6CA24303",
+3500,
+2
+],
+[
+"amazon",
+"c-H8MN08043",
+2500,
+1
+],
+[
+"amazon",
+"c-H8IL14067",
+1000,
+1
+],
+[
+"amazon",
+"c-H6CA44103",
+1000,
+1
+],
+[
+"amazon",
+"c-H4VA07234",
+2000,
+1
+],
+[
+"amazon",
+"c-H6CA46116",
+1000,
+1
+],
+[
+"amazon",
+"c-H2NC07096",
+5000,
+1
+],
+[
+"amazon",
+"c-H2LA02149",
+5000,
+2
+],
+[
+"amazon",
+"c-H4IL12060",
+1000,
+1
+],
+[
+"amazon",
+"c-H8PA15195",
+2000,
+2
+],
+[
+"amazon",
+"c-H6NJ05171",
+1000,
+1
+],
+[
+"amazon",
+"c-H6TN09068",
+1000,
+1
+],
+[
+"amazon",
+"c-H0AR01083",
+1000,
+1
+],
+[
+"amazon",
+"c-H2MO02102",
+1000,
+1
+],
+[
+"amazon",
+"c-S6RI00163",
+4000,
+1
+],
+[
+"amazon",
+"c-H4VA10279",
+2000,
+1
+],
+[
+"amazon",
+"c-H0CA32101",
+1000,
+1
+],
+[
+"amazon",
+"c-S4WV00159",
+5000,
+1
+],
+[
+"amazon",
+"c-H0TX35015",
+2500,
+1
+],
+[
+"amazon",
+"c-H4FL08168",
+1000,
+1
+],
+[
+"amazon",
+"c-H8OK01157",
+1000,
+1
+],
+[
+"amazon",
+"c-H2NV02395",
+1000,
+1
+],
+[
+"amazon",
+"c-H4MO03221",
+1000,
+1
+],
+[
+"amazon",
+"c-H2CA00120",
+1000,
+1
+],
+[
+"amazon",
+"c-H0CA48024",
+5000,
+2
+],
+[
+"amazon",
+"c-H6GA04129",
+1000,
+1
+],
+[
+"amazon",
+"c-H8IL06139",
+1000,
+1
+],
+[
+"amazon",
+"c-H8KY02031",
+10000,
+2
+],
+[
+"amazon",
+"c-S6NV00200",
+2500,
+1
+],
+[
+"amazon",
+"c-H0GA05301",
+1500,
+1
+],
+[
+"amazon",
+"c-H2NC02287",
+2000,
+1
+],
+[
+"amazon",
+"c-S2OK00186",
+2500,
+1
+],
+[
+"amazon",
+"c-H2NE01118",
+1000,
+1
+],
+[
+"amazon",
+"c-S8ID00092",
+2500,
+1
+],
+[
+"amazon",
+"c-S6VA00093",
+10000,
+2
+],
+[
+"amazon",
+"c-H6WA09025",
+10000,
+2
+],
+[
+"amazon",
+"c-S2MT00096",
+5000,
+2
+],
+[
+"amazon",
+"c-S4IA00129",
+2500,
+1
+],
+[
+"amazon",
+"c-H2FL22171",
+1000,
+1
+],
+[
+"amazon",
+"c-H4AZ06045",
+1000,
+1
+],
+[
+"amazon",
+"c-H2OH13264",
+2000,
+1
+],
+[
+"amazon",
+"c-H4CA31170",
+1000,
+1
+],
+[
+"amazon",
+"c-H2MI07123",
+1000,
+1
+],
+[
+"amazon",
+"c-H0NJ07261",
+1000,
+1
+],
+[
+"amazon",
+"c-H4CO08034",
+1000,
+1
+],
+[
+"amazon",
+"c-H6NE02125",
+1000,
+1
+],
+[
+"amazon",
+"c-H2TX08182",
+1000,
+1
+],
+[
+"amazon",
+"c-S0WY00137",
+5000,
+2
+],
+[
+"amazon",
+"c-H4TX32089",
+1500,
+1
+],
+[
+"amazon",
+"c-H0MA10082",
+1000,
+1
+],
+[
+"amazon",
+"c-H0IL05096",
+2500,
+1
+],
+[
+"amazon",
+"c-H4CA35031",
+1000,
+1
+],
+[
+"amazon",
+"c-H2KY03206",
+1000,
+1
+],
+[
+"amazon",
+"c-S2TX00106",
+5000,
+2
+],
+[
+"amazon",
+"c-S0TN00169",
+5000,
+2
+],
+[
+"amazon",
+"c-H4MS02068",
+2000,
+1
+],
+[
+"amazon",
+"c-H0IA04145",
+2000,
+1
+],
+[
+"amazon",
+"c-S4AK00214",
+5000,
+2
+],
+[
+"amazon",
+"c-H2IL02172",
+3000,
+1
+],
+[
+"amazon",
+"c-H4NY11138",
+4000,
+1
+],
+[
+"amazon",
+"c-H4NY22051",
+1000,
+1
+],
+[
+"amazon",
+"c-S4LA00107",
+2500,
+1
+],
+[
+"amazon",
+"c-H2NY13096",
+4000,
+1
+],
+[
+"amazon",
+"c-H0LA01087",
+10000,
+2
+],
+[
+"amazon",
+"c-H6LA04138",
+10000,
+2
+],
+[
+"amazon",
+"c-H2CA37023",
+5000,
+1
+],
+[
+"amazon",
+"c-S2NE00094",
+2500,
+1
+],
+[
+"walmart",
+"c-H0TX15124",
+7000,
+4
+],
+[
+"walmart",
+"c-H4MI08218",
+5500,
+4
+],
+[
+"walmart",
+"c-H4AR02141",
+5000,
+2
+],
+[
+"walmart",
+"c-S2MT00096",
+4000,
+4
+],
+[
+"walmart",
+"c-H0GA05301",
+2500,
+3
+],
+[
+"walmart",
+"c-H2RI02184",
+2000,
+4
+],
+[
+"walmart",
+"c-H2GA13012",
+1000,
+3
+],
+[
+"walmart",
+"c-H4NC05146",
+6500,
+3
+],
+[
+"walmart",
+"c-H6TX15162",
+4500,
+3
+],
+[
+"walmart",
+"c-H2TX23082",
+6500,
+5
+],
+[
+"walmart",
+"c-H0IN03198",
+1000,
+1
+],
+[
+"walmart",
+"c-H8WI01156",
+3000,
+3
+],
+[
+"walmart",
+"c-H8AZ09040",
+2500,
+2
+],
+[
+"walmart",
+"c-H6PA16320",
+6000,
+6
+],
+[
+"walmart",
+"c-H8KS03155",
+5000,
+5
+],
+[
+"walmart",
+"c-H2IL10068",
+4000,
+3
+],
+[
+"walmart",
+"c-H8PA07200",
+6000,
+5
+],
+[
+"walmart",
+"c-H2IN02295",
+6500,
+5
+],
+[
+"walmart",
+"c-H8VA01147",
+3000,
+3
+],
+[
+"walmart",
+"c-H0IL05096",
+3000,
+3
+],
+[
+"walmart",
+"c-H8NY21203",
+2000,
+2
+],
+[
+"walmart",
+"c-H8CA01109",
+6500,
+4
+],
+[
+"walmart",
+"c-H4VA04066",
+6500,
+3
+],
+[
+"walmart",
+"c-H4OR03192",
+2000,
+2
+],
+[
+"walmart",
+"c-H6TN07161",
+1000,
+1
+],
+[
+"walmart",
+"c-H4NY22085",
+6000,
+3
+],
+[
+"walmart",
+"c-H4CA16197",
+3000,
+3
+],
+[
+"walmart",
+"c-H2FL15241",
+4000,
+4
+],
+[
+"walmart",
+"c-H4NJ10176",
+7000,
+5
+],
+[
+"walmart",
+"c-H2TN07103",
+5000,
+4
+],
+[
+"walmart",
+"c-H4NY26078",
+4500,
+3
+],
+[
+"walmart",
+"c-H4MD02232",
+4000,
+4
+],
+[
+"walmart",
+"c-H6CA20152",
+9500,
+5
+],
+[
+"walmart",
+"c-H4CA20082",
+7500,
+3
+],
+[
+"walmart",
+"c-H0MA04192",
+5000,
+2
+],
+[
+"walmart",
+"c-H0MI02094",
+4000,
+2
+],
+[
+"walmart",
+"c-H2CA06259",
+9500,
+4
+],
+[
+"walmart",
+"c-H8PA18199",
+6000,
+4
+],
+[
+"walmart",
+"c-H2MD04232",
+2000,
+2
+],
+[
+"walmart",
+"c-H2NM02191",
+5500,
+4
+],
+[
+"walmart",
+"c-H0CT03072",
+4500,
+3
+],
+[
+"walmart",
+"c-H2SC02042",
+5000,
+2
+],
+[
+"walmart",
+"c-H8PA05071",
+8000,
+6
+],
+[
+"walmart",
+"c-H4VA08224",
+4500,
+3
+],
+[
+"walmart",
+"c-H4MS02068",
+6500,
+5
+],
+[
+"walmart",
+"c-H0MN07091",
+5000,
+5
+],
+[
+"walmart",
+"c-H2IL17147",
+8000,
+4
+],
+[
+"walmart",
+"c-H4MD03156",
+4500,
+4
+],
+[
+"walmart",
+"c-H8PA13125",
+7500,
+3
+],
+[
+"walmart",
+"c-H4AL02170",
+6000,
+3
+],
+[
+"walmart",
+"c-H2OK04055",
+5500,
+4
+],
+[
+"walmart",
+"c-H4NY22051",
+6000,
+6
+],
+[
+"walmart",
+"c-H0WA02080",
+5000,
+3
+],
+[
+"walmart",
+"c-H4PA13199",
+8000,
+4
+],
+[
+"walmart",
+"c-H0TX24209",
+5500,
+4
+],
+[
+"walmart",
+"c-H4NC12100",
+3000,
+3
+],
+[
+"walmart",
+"c-H2AK01083",
+4500,
+3
+],
+[
+"walmart",
+"c-H4VA07234",
+4500,
+3
+],
+[
+"walmart",
+"c-H8NV03036",
+6000,
+4
+],
+[
+"walmart",
+"c-H4NJ09194",
+5500,
+4
+],
+[
+"walmart",
+"c-H2FL22171",
+7000,
+4
+],
+[
+"walmart",
+"c-H6FL09179",
+10000,
+4
+],
+[
+"walmart",
+"c-H2GA12121",
+4500,
+3
+],
+[
+"walmart",
+"c-H8OH05036",
+6000,
+3
+],
+[
+"walmart",
+"c-H0FL03175",
+3500,
+2
+],
+[
+"walmart",
+"c-H2NC08185",
+8000,
+4
+],
+[
+"walmart",
+"c-H6IN09143",
+6500,
+5
+],
+[
+"walmart",
+"c-H4ND00061",
+5500,
+4
+],
+[
+"walmart",
+"c-H4TX12065",
+3500,
+2
+],
+[
+"walmart",
+"c-H6NV04020",
+3000,
+3
+],
+[
+"walmart",
+"c-H6NY03247",
+6000,
+4
+],
+[
+"walmart",
+"c-H4VA10279",
+2000,
+2
+],
+[
+"walmart",
+"c-H0WA10034",
+9000,
+3
+],
+[
+"walmart",
+"c-H2CA39078",
+9000,
+5
+],
+[
+"walmart",
+"c-H0MI03316",
+7000,
+4
+],
+[
+"walmart",
+"c-H2GA02031",
+8000,
+6
+],
+[
+"walmart",
+"c-H8KS04112",
+7000,
+6
+],
+[
+"walmart",
+"c-S0NM00058",
+5000,
+2
+],
+[
+"walmart",
+"c-H0IN01150",
+5500,
+4
+],
+[
+"walmart",
+"c-H4NC06177",
+2000,
+2
+],
+[
+"walmart",
+"c-H6CA05195",
+9000,
+5
+],
+[
+"walmart",
+"c-H8PA15195",
+6000,
+4
+],
+[
+"walmart",
+"c-H2OH09031",
+4500,
+3
+],
+[
+"walmart",
+"c-H8CO02160",
+7500,
+2
+],
+[
+"walmart",
+"c-H2IA03119",
+6000,
+4
+],
+[
+"walmart",
+"c-H4WI06048",
+5000,
+2
+],
+[
+"walmart",
+"c-H8CT05245",
+9500,
+5
+],
+[
+"walmart",
+"c-H0TN01118",
+2000,
+2
+],
+[
+"walmart",
+"c-H4OH02248",
+2000,
+2
+],
+[
+"walmart",
+"c-H8CA39174",
+2000,
+2
+],
+[
+"walmart",
+"c-H6FL11126",
+9000,
+3
+],
+[
+"walmart",
+"c-H4GA03126",
+5000,
+4
+],
+[
+"walmart",
+"c-H4TX26149",
+2000,
+2
+],
+[
+"walmart",
+"c-H4MO01134",
+6000,
+3
+],
+[
+"walmart",
+"c-H0TX11230",
+6500,
+5
+],
+[
+"walmart",
+"c-S4AK00214",
+10000,
+5
+],
+[
+"walmart",
+"c-H2CA31125",
+7000,
+5
+],
+[
+"walmart",
+"c-H6NE03115",
+10000,
+7
+],
+[
+"walmart",
+"c-H8CT01046",
+4000,
+2
+],
+[
+"walmart",
+"c-H4MI12079",
+5000,
+3
+],
+[
+"walmart",
+"c-H4MI07103",
+8000,
+5
+],
+[
+"walmart",
+"c-H2SC07280",
+8500,
+6
+],
+[
+"walmart",
+"c-H4CA20181",
+5000,
+5
+],
+[
+"walmart",
+"c-H2CA20094",
+6000,
+4
+],
+[
+"walmart",
+"c-H0VA09055",
+4000,
+4
+],
+[
+"walmart",
+"c-H8MA03106",
+3500,
+2
+],
+[
+"walmart",
+"c-H0MI10287",
+4500,
+3
+],
+[
+"walmart",
+"c-H2VA02064",
+7000,
+4
+],
+[
+"walmart",
+"c-H4CO03357",
+2000,
+1
+],
+[
+"walmart",
+"c-H2NY04244",
+2000,
+2
+],
+[
+"walmart",
+"c-H4CO08034",
+3500,
+2
+],
+[
+"walmart",
+"c-H2MO02102",
+3000,
+2
+],
+[
+"walmart",
+"c-H2OR06066",
+6000,
+4
+],
+[
+"walmart",
+"c-H2VI00082",
+3000,
+4
+],
+[
+"walmart",
+"c-H2OH11169",
+4000,
+4
+],
+[
+"walmart",
+"c-H8MA02041",
+7500,
+5
+],
+[
+"walmart",
+"c-H8PA04116",
+7000,
+4
+],
+[
+"walmart",
+"c-H6IL18088",
+8000,
+6
+],
+[
+"walmart",
+"c-S0KS00315",
+9000,
+6
+],
+[
+"walmart",
+"c-H8CT04172",
+4000,
+1
+],
+[
+"walmart",
+"c-H0CA10149",
+1000,
+1
+],
+[
+"walmart",
+"c-H8GA06393",
+6000,
+3
+],
+[
+"walmart",
+"c-S6ME00159",
+10000,
+5
+],
+[
+"walmart",
+"c-H6TN09068",
+2000,
+4
+],
+[
+"walmart",
+"c-H4MO05234",
+5000,
+3
+],
+[
+"walmart",
+"c-H8IL06139",
+2500,
+2
+],
+[
+"walmart",
+"c-H2HI02128",
+1000,
+1
+],
+[
+"walmart",
+"c-H2OR04095",
+4500,
+3
+],
+[
+"walmart",
+"c-H0NY15160",
+4000,
+3
+],
+[
+"walmart",
+"c-H0WI05113",
+2000,
+2
+],
+[
+"walmart",
+"c-S6NE00129",
+7500,
+5
+],
+[
+"walmart",
+"c-H0PA03271",
+3000,
+3
+],
+[
+"walmart",
+"c-H2NE01118",
+2000,
+2
+],
+[
+"walmart",
+"c-H4DE00045",
+3000,
+2
+],
+[
+"walmart",
+"c-H2MO04207",
+1000,
+1
+],
+[
+"walmart",
+"c-H0KS01123",
+4500,
+3
+],
+[
+"walmart",
+"c-H4OK06056",
+3000,
+3
+],
+[
+"walmart",
+"c-H2NY17162",
+6000,
+5
+],
+[
+"walmart",
+"c-H2NY01190",
+3000,
+3
+],
+[
+"walmart",
+"c-H8NY25105",
+2500,
+2
+],
+[
+"walmart",
+"c-S8ID00092",
+2000,
+2
+],
+[
+"walmart",
+"c-H8MS03125",
+2000,
+2
+],
+[
+"walmart",
+"c-H6FL04105",
+2000,
+2
+],
+[
+"walmart",
+"c-H8VA06104",
+4000,
+4
+],
+[
+"walmart",
+"c-H8MD01094",
+7000,
+4
+],
+[
+"walmart",
+"c-H4AR04048",
+4500,
+3
+],
+[
+"walmart",
+"c-H2MI07123",
+6000,
+5
+],
+[
+"walmart",
+"c-S6FL00640",
+10000,
+5
+],
+[
+"walmart",
+"c-H0NY02234",
+3000,
+3
+],
+[
+"walmart",
+"c-H4WA06117",
+5000,
+3
+],
+[
+"walmart",
+"c-H8TX07140",
+2500,
+1
+],
+[
+"walmart",
+"c-H8WA08189",
+5000,
+3
+],
+[
+"walmart",
+"c-H6WA09025",
+5000,
+2
+],
+[
+"walmart",
+"c-H8IA02043",
+5000,
+3
+],
+[
+"walmart",
+"c-H2NJ13075",
+1000,
+1
+],
+[
+"walmart",
+"c-H2CA43245",
+3000,
+2
+],
+[
+"walmart",
+"c-H4CA16049",
+7000,
+6
+],
+[
+"walmart",
+"c-H0CA03078",
+2000,
+2
+],
+[
+"walmart",
+"c-H2LA02149",
+5500,
+6
+],
+[
+"walmart",
+"c-S2TX00106",
+10000,
+5
+],
+[
+"walmart",
+"c-H4CA33119",
+1000,
+1
+],
+[
+"walmart",
+"c-S0TN00169",
+10000,
+5
+],
+[
+"walmart",
+"c-S4SD00049",
+5000,
+3
+],
+[
+"walmart",
+"c-H4PA08124",
+5000,
+3
+],
+[
+"walmart",
+"c-H6CA46116",
+5000,
+4
+],
+[
+"walmart",
+"c-H4MA05084",
+10000,
+3
+],
+[
+"walmart",
+"c-H4TX32089",
+4500,
+3
+],
+[
+"walmart",
+"c-H6MD08457",
+3500,
+2
+],
+[
+"walmart",
+"c-H0KY05015",
+1000,
+1
+],
+[
+"walmart",
+"c-H4AL06098",
+1000,
+1
+],
+[
+"walmart",
+"c-H2OH14064",
+5500,
+4
+],
+[
+"walmart",
+"c-H2OH13264",
+5000,
+3
+],
+[
+"walmart",
+"c-H0NC02125",
+2500,
+1
+],
+[
+"walmart",
+"c-S0DE00092",
+10000,
+3
+],
+[
+"walmart",
+"c-H8CO07045",
+2000,
+2
+],
+[
+"walmart",
+"c-H6PA08277",
+5000,
+4
+],
+[
+"walmart",
+"c-H8OH12180",
+3000,
+3
+],
+[
+"walmart",
+"c-H8IN07184",
+4500,
+3
+],
+[
+"walmart",
+"c-H0AR03055",
+10000,
+3
+],
+[
+"walmart",
+"c-H2KY03206",
+2500,
+1
+],
+[
+"walmart",
+"c-H4MO08162",
+10000,
+4
+],
+[
+"walmart",
+"c-H2OH15228",
+4000,
+3
+],
+[
+"walmart",
+"c-H0OK05205",
+7000,
+4
+],
+[
+"walmart",
+"c-H6VA11066",
+7000,
+4
+],
+[
+"walmart",
+"c-H4MD06340",
+7000,
+4
+],
+[
+"walmart",
+"c-H0WI03175",
+5000,
+2
+],
+[
+"walmart",
+"c-H4WI08119",
+7000,
+5
+],
+[
+"walmart",
+"c-H6CA24303",
+8500,
+5
+],
+[
+"walmart",
+"c-H2NJ08232",
+4500,
+3
+],
+[
+"walmart",
+"c-H6FL18097",
+1000,
+1
+],
+[
+"walmart",
+"c-H8TX05144",
+6500,
+4
+],
+[
+"walmart",
+"c-H2NY10092",
+5000,
+1
+],
+[
+"walmart",
+"c-H0CA08135",
+2000,
+1
+],
+[
+"walmart",
+"c-S6OH00304",
+10000,
+6
+],
+[
+"walmart",
+"c-H2MN01223",
+5000,
+3
+],
+[
+"walmart",
+"c-H2NC02287",
+7500,
+5
+],
+[
+"walmart",
+"c-H0FL15104",
+2000,
+2
+],
+[
+"walmart",
+"c-H8KY02031",
+5000,
+4
+],
+[
+"walmart",
+"c-H0WA08046",
+10000,
+3
+],
+[
+"walmart",
+"c-H4NC13116",
+7500,
+3
+],
+[
+"walmart",
+"c-H2OR01133",
+7000,
+5
+],
+[
+"walmart",
+"c-H8OK01157",
+10000,
+5
+],
+[
+"walmart",
+"c-H2CA50026",
+1500,
+1
+],
+[
+"walmart",
+"c-H8ID02064",
+3000,
+3
+],
+[
+"walmart",
+"c-H0NY11078",
+2000,
+2
+],
+[
+"walmart",
+"c-H4IL12060",
+4000,
+4
+],
+[
+"walmart",
+"c-H2FL25018",
+5500,
+3
+],
+[
+"walmart",
+"c-H2IL01349",
+1000,
+3
+],
+[
+"walmart",
+"c-H4OR05304",
+2500,
+2
+],
+[
+"walmart",
+"c-H4MN06087",
+10000,
+2
+],
+[
+"walmart",
+"c-H2CA36439",
+1000,
+1
+],
+[
+"walmart",
+"c-H4FL20023",
+2500,
+1
+],
+[
+"walmart",
+"c-H4NY11138",
+1000,
+1
+],
+[
+"walmart",
+"c-H8WV03097",
+3000,
+3
+],
+[
+"walmart",
+"c-H2NC13243",
+2500,
+2
+],
+[
+"walmart",
+"c-H4WV02205",
+2000,
+2
+],
+[
+"walmart",
+"c-H2NY23228",
+4000,
+3
+],
+[
+"walmart",
+"c-H4RI01265",
+6500,
+4
+],
+[
+"walmart",
+"c-H8NY06048",
+3000,
+3
+],
+[
+"walmart",
+"c-H2NC06114",
+2000,
+2
+],
+[
+"walmart",
+"c-H2AL05102",
+1000,
+1
+],
+[
+"walmart",
+"c-H2TX35011",
+3500,
+2
+],
+[
+"walmart",
+"c-H0TX22302",
+1000,
+3
+],
+[
+"walmart",
+"c-H0IA04145",
+2500,
+3
+],
+[
+"walmart",
+"c-H2NY00010",
+3500,
+4
+],
+[
+"walmart",
+"c-H4PR01010",
+3000,
+4
+],
+[
+"walmart",
+"c-H4WA05234",
+1000,
+1
+],
+[
+"walmart",
+"c-H6AL04098",
+2000,
+1
+],
+[
+"walmart",
+"c-H2NV04011",
+4000,
+4
+],
+[
+"walmart",
+"c-H4MI04126",
+2000,
+2
+],
+[
+"walmart",
+"c-H2FL14053",
+2000,
+2
+],
+[
+"walmart",
+"c-H6MS01131",
+1000,
+1
+],
+[
+"walmart",
+"c-H2MD05155",
+2500,
+1
+],
+[
+"walmart",
+"c-H0MO06073",
+5000,
+2
+],
+[
+"walmart",
+"c-H2MD04315",
+1500,
+1
+],
+[
+"walmart",
+"c-H0NC03172",
+1000,
+1
+],
+[
+"walmart",
+"c-H4CA45170",
+2000,
+2
+],
+[
+"walmart",
+"c-H0AR01083",
+1000,
+1
+],
+[
+"walmart",
+"c-H6KY01110",
+2000,
+2
+],
+[
+"walmart",
+"c-H8IL14067",
+2000,
+2
+],
+[
+"walmart",
+"c-H6VA01117",
+2500,
+1
+],
+[
+"walmart",
+"c-H4WI04183",
+3500,
+2
+],
+[
+"walmart",
+"c-H0NJ07261",
+2500,
+1
+],
+[
+"walmart",
+"c-H4LA06211",
+2500,
+1
+],
+[
+"walmart",
+"c-H4OH06165",
+1000,
+1
+],
+[
+"walmart",
+"c-H4MT01041",
+2000,
+2
+],
+[
+"walmart",
+"c-H0TX13228",
+3500,
+3
+],
+[
+"walmart",
+"c-H0AL07086",
+5000,
+2
+],
+[
+"walmart",
+"c-H0NM03102",
+1000,
+1
+],
+[
+"walmart",
+"c-H8ME01120",
+4500,
+3
+],
+[
+"walmart",
+"c-H2TX33073",
+3500,
+2
+],
+[
+"walmart",
+"c-H6NJ05171",
+1000,
+1
+],
+[
+"walmart",
+"c-H8FL17053",
+3000,
+3
+],
+[
+"walmart",
+"c-S6VA00093",
+2500,
+1
+],
+[
+"walmart",
+"c-H4KS02164",
+2000,
+2
+],
+[
+"walmart",
+"c-H2NC07096",
+3000,
+3
+],
+[
+"walmart",
+"c-H0TN03254",
+1000,
+1
+],
+[
+"walmart",
+"c-H0UT01205",
+3000,
+3
+],
+[
+"walmart",
+"c-H2FL04211",
+7500,
+6
+],
+[
+"walmart",
+"c-H8IN04199",
+2000,
+2
+],
+[
+"walmart",
+"c-H2CA15094",
+1000,
+1
+],
+[
+"walmart",
+"c-H6LA04138",
+10000,
+2
+],
+[
+"walmart",
+"c-S4UT00282",
+1000,
+1
+],
+[
+"walmart",
+"c-H6OH04082",
+1000,
+1
+],
+[
+"walmart",
+"c-S4AR00103",
+10000,
+2
+],
+[
+"walmart",
+"c-H0LA01087",
+10000,
+2
+],
+[
+"walmart",
+"c-H2CA14162",
+1000,
+1
+],
+[
+"walmart",
+"c-H6CO01141",
+1000,
+1
+],
+[
+"walmart",
+"c-H2CT02112",
+1000,
+1
+],
+[
+"walmart",
+"c-H2TX01112",
+3500,
+2
+],
+[
+"walmart",
+"c-H0CA48024",
+1500,
+1
+],
+[
+"walmart",
+"c-H8TX29052",
+2000,
+2
+],
+[
+"walmart",
+"c-H8TX06266",
+2500,
+1
+],
+[
+"walmart",
+"c-H4NY04158",
+1500,
+1
+],
+[
+"walmart",
+"c-H2CA13115",
+6000,
+4
+],
+[
+"walmart",
+"c-H6FL13148",
+1000,
+1
+],
+[
+"walmart",
+"c-H6MD07020",
+1000,
+1
+],
+[
+"walmart",
+"c-H2CA03157",
+2000,
+2
+],
+[
+"walmart",
+"c-S6RI00163",
+2500,
+1
+],
+[
+"walmart",
+"c-H4FL08168",
+1000,
+1
+],
+[
+"walmart",
+"c-S6WY00068",
+2500,
+1
+],
+[
+"walmart",
+"c-H4WA04104",
+2500,
+1
+],
+[
+"walmart",
+"c-H6TX19099",
+3000,
+3
+],
+[
+"walmart",
+"c-H4NY21079",
+2000,
+1
+],
+[
+"walmart",
+"c-H8IL04134",
+1000,
+1
+],
+[
+"walmart",
+"c-H8PA06087",
+1000,
+1
+],
+[
+"walmart",
+"c-S4WV00159",
+2000,
+2
+],
+[
+"walmart",
+"c-H2OH03125",
+7500,
+3
+],
+[
+"walmart",
+"c-H0GA08099",
+3500,
+2
+],
+[
+"walmart",
+"c-H4NJ03080",
+1000,
+1
+],
+[
+"walmart",
+"c-S2OK00186",
+3500,
+1
+],
+[
+"walmart",
+"c-H2OH16051",
+2000,
+2
+],
+[
+"walmart",
+"c-H2CA37023",
+1000,
+1
+],
+[
+"walmart",
+"c-H2LA05126",
+1000,
+1
+],
+[
+"walmart",
+"c-H2NC14050",
+1000,
+1
+],
+[
+"walmart",
+"c-H0IA01174",
+2000,
+2
+],
+[
+"walmart",
+"c-H2AZ02360",
+3500,
+2
+],
+[
+"walmart",
+"c-H8TX16109",
+2500,
+1
+],
+[
+"walmart",
+"c-H6NE02125",
+2500,
+1
+],
+[
+"walmart",
+"c-H2IL02172",
+2500,
+1
+],
+[
+"walmart",
+"c-H6MN02131",
+2000,
+2
+],
+[
+"walmart",
+"c-H8MI11254",
+5000,
+1
+],
+[
+"walmart",
+"c-H8TX27049",
+1000,
+1
+],
+[
+"walmart",
+"c-S4LA00107",
+5000,
+2
+],
+[
+"walmart",
+"c-H0FL17068",
+1000,
+1
+],
+[
+"walmart",
+"c-H2CA02142",
+1000,
+1
+],
+[
+"walmart",
+"c-H8VA11062",
+1000,
+1
+],
+[
+"walmart",
+"c-H8SD01055",
+2500,
+1
+],
+[
+"walmart",
+"c-H4AZ06045",
+1000,
+1
+],
+[
+"walmart",
+"c-H4CA23011",
+2500,
+1
+],
+[
+"walmart",
+"c-S0WY00137",
+1500,
+1
+],
+[
+"walmart",
+"c-S2SD00068",
+5000,
+1
+],
+[
+"walmart",
+"c-H4GA01039",
+1000,
+1
+],
+[
+"walmart",
+"c-S4NC00162",
+5000,
+1
+],
+[
+"walmart",
+"c-S4IA00129",
+2000,
+1
+],
+[
+"alphabet",
+"c-H2NC13243",
+1000,
+1
+],
+[
+"alphabet",
+"c-H2CA39078",
+6000,
+4
+],
+[
+"alphabet",
+"c-H2NJ08232",
+5000,
+4
+],
+[
+"alphabet",
+"c-H8NY06048",
+4000,
+3
+],
+[
+"alphabet",
+"c-H6VA11066",
+4000,
+2
+],
+[
+"alphabet",
+"c-H6PA16320",
+8000,
+5
+],
+[
+"alphabet",
+"c-H2CA52089",
+5000,
+3
+],
+[
+"alphabet",
+"c-H0WI05113",
+5000,
+2
+],
+[
+"alphabet",
+"c-H0IL05096",
+2000,
+1
+],
+[
+"alphabet",
+"c-H8NJ03073",
+10000,
+4
+],
+[
+"alphabet",
+"c-H8CA01109",
+5000,
+5
+],
+[
+"alphabet",
+"c-H2FL15241",
+5000,
+3
+],
+[
+"alphabet",
+"c-H2NY10092",
+5000,
+2
+],
+[
+"alphabet",
+"c-H2CA06259",
+3000,
+2
+],
+[
+"alphabet",
+"c-H4CA27111",
+4000,
+4
+],
+[
+"alphabet",
+"c-H8TX07140",
+5000,
+3
+],
+[
+"alphabet",
+"c-H4MI12079",
+5000,
+4
+],
+[
+"alphabet",
+"c-H0TX24209",
+4500,
+3
+],
+[
+"alphabet",
+"c-H0CA03078",
+4000,
+2
+],
+[
+"alphabet",
+"c-H2MN01223",
+5000,
+1
+],
+[
+"alphabet",
+"c-H2NC07096",
+5000,
+2
+],
+[
+"alphabet",
+"c-S6ME00159",
+5000,
+2
+],
+[
+"alphabet",
+"c-S0DE00092",
+5500,
+3
+],
+[
+"alphabet",
+"c-H4CA20181",
+3500,
+2
+],
+[
+"alphabet",
+"c-H0MN07091",
+5500,
+3
+],
+[
+"alphabet",
+"c-H4NC13116",
+5000,
+1
+],
+[
+"alphabet",
+"c-S8NV00156",
+3000,
+1
+],
+[
+"alphabet",
+"c-H2FL14053",
+1000,
+1
+],
+[
+"alphabet",
+"c-H0OR02127",
+5000,
+1
+],
+[
+"alphabet",
+"c-H8VA06104",
+4000,
+2
+],
+[
+"alphabet",
+"c-H6TN07161",
+2500,
+1
+],
+[
+"alphabet",
+"c-H8WA08189",
+4000,
+3
+],
+[
+"alphabet",
+"c-H2OH15228",
+8500,
+3
+],
+[
+"alphabet",
+"c-H0WI03175",
+8000,
+5
+],
+[
+"alphabet",
+"c-H4VA10279",
+1000,
+1
+],
+[
+"alphabet",
+"c-H6IL08329",
+2500,
+1
+],
+[
+"alphabet",
+"c-H6TX02244",
+2500,
+1
+],
+[
+"alphabet",
+"c-H6TX08209",
+2500,
+1
+],
+[
+"alphabet",
+"c-H2IL17147",
+1000,
+1
+],
+[
+"alphabet",
+"c-H4FL20023",
+5000,
+3
+],
+[
+"alphabet",
+"c-H6FL09179",
+5000,
+4
+],
+[
+"alphabet",
+"c-H4TX12065",
+4500,
+2
+],
+[
+"alphabet",
+"c-H2OR01133",
+3000,
+3
+],
+[
+"alphabet",
+"c-H6CA44103",
+5000,
+3
+],
+[
+"alphabet",
+"c-H6WA09025",
+2000,
+2
+],
+[
+"alphabet",
+"c-H8CT01046",
+3500,
+3
+],
+[
+"alphabet",
+"c-S8ID00092",
+5000,
+2
+],
+[
+"alphabet",
+"c-H0MI02094",
+4500,
+2
+],
+[
+"alphabet",
+"c-H6CA20152",
+6000,
+5
+],
+[
+"alphabet",
+"c-H2CA20094",
+6000,
+3
+],
+[
+"alphabet",
+"c-H2MI07123",
+6000,
+4
+],
+[
+"alphabet",
+"c-H8WI01156",
+4000,
+2
+],
+[
+"alphabet",
+"c-H0LA01087",
+10000,
+2
+],
+[
+"alphabet",
+"c-H4PA08124",
+6000,
+3
+],
+[
+"alphabet",
+"c-H8IA02043",
+6000,
+3
+],
+[
+"alphabet",
+"c-H2NY17162",
+6000,
+3
+],
+[
+"alphabet",
+"c-H2VA02064",
+6000,
+4
+],
+[
+"alphabet",
+"c-H2CA14162",
+4000,
+3
+],
+[
+"alphabet",
+"c-H0NJ07261",
+6000,
+3
+],
+[
+"alphabet",
+"c-H2NC08185",
+7500,
+2
+],
+[
+"alphabet",
+"c-H8PA18199",
+2500,
+1
+],
+[
+"alphabet",
+"c-H2AZ02360",
+4000,
+2
+],
+[
+"alphabet",
+"c-H2AK01083",
+6000,
+4
+],
+[
+"alphabet",
+"c-H0GA05301",
+3000,
+2
+],
+[
+"alphabet",
+"c-H2FL22171",
+3000,
+3
+],
+[
+"alphabet",
+"c-S6IN00191",
+5000,
+2
+],
+[
+"alphabet",
+"c-H8PA06087",
+2000,
+2
+],
+[
+"alphabet",
+"c-H8CO07045",
+2000,
+2
+],
+[
+"alphabet",
+"c-S6OH00304",
+10000,
+5
+],
+[
+"alphabet",
+"c-H2OH14064",
+3000,
+2
+],
+[
+"alphabet",
+"c-H4ND00061",
+5500,
+5
+],
+[
+"alphabet",
+"c-H0WA02080",
+4000,
+2
+],
+[
+"alphabet",
+"c-H4GA03126",
+4000,
+2
+],
+[
+"alphabet",
+"c-S6RI00163",
+7000,
+2
+],
+[
+"alphabet",
+"c-H4CA33119",
+10000,
+7
+],
+[
+"alphabet",
+"c-H6CA46116",
+7500,
+5
+],
+[
+"alphabet",
+"c-H2OH13264",
+2000,
+2
+],
+[
+"alphabet",
+"c-H4NY11138",
+5000,
+1
+],
+[
+"alphabet",
+"c-H4MD06340",
+1000,
+1
+],
+[
+"alphabet",
+"c-H8OH12180",
+5000,
+2
+],
+[
+"alphabet",
+"c-H6NY03247",
+4500,
+3
+],
+[
+"alphabet",
+"c-H2CA47188",
+2000,
+2
+],
+[
+"alphabet",
+"c-H4CA35031",
+2000,
+2
+],
+[
+"alphabet",
+"c-H2NV04011",
+3000,
+2
+],
+[
+"alphabet",
+"c-H0IN01150",
+1000,
+1
+],
+[
+"alphabet",
+"c-H2RI02184",
+1000,
+1
+],
+[
+"alphabet",
+"c-H6MD08457",
+6500,
+5
+],
+[
+"alphabet",
+"c-H2NM02191",
+1000,
+1
+],
+[
+"alphabet",
+"c-H2CA36439",
+3000,
+2
+],
+[
+"alphabet",
+"c-H2CA13115",
+3000,
+3
+],
+[
+"alphabet",
+"c-H0PA03271",
+2500,
+1
+],
+[
+"alphabet",
+"c-H6FL18097",
+5000,
+1
+],
+[
+"alphabet",
+"c-H4VA08224",
+2000,
+2
+],
+[
+"alphabet",
+"c-H6IN09143",
+6000,
+2
+],
+[
+"alphabet",
+"c-H4PA13199",
+5000,
+3
+],
+[
+"alphabet",
+"c-S2TX00106",
+12500,
+3
+],
+[
+"alphabet",
+"c-S0TN00169",
+7500,
+3
+],
+[
+"alphabet",
+"c-H6CA05195",
+5000,
+2
+],
+[
+"alphabet",
+"c-H4CA16197",
+5000,
+3
+],
+[
+"alphabet",
+"c-H8CT04172",
+5000,
+3
+],
+[
+"alphabet",
+"c-S6OK04247",
+2000,
+2
+],
+[
+"alphabet",
+"c-S6VA00093",
+7500,
+4
+],
+[
+"alphabet",
+"c-H2LA02149",
+4500,
+5
+],
+[
+"alphabet",
+"c-H6NJ05171",
+4500,
+3
+],
+[
+"alphabet",
+"c-H4RI01265",
+4000,
+3
+],
+[
+"alphabet",
+"c-H4MS02068",
+2000,
+2
+],
+[
+"alphabet",
+"c-S6IA00314",
+2000,
+1
+],
+[
+"alphabet",
+"c-H6NV04020",
+3000,
+3
+],
+[
+"alphabet",
+"c-H8KS03155",
+1000,
+1
+],
+[
+"alphabet",
+"c-H4OR05304",
+2000,
+2
+],
+[
+"alphabet",
+"c-H4MO05234",
+2000,
+2
+],
+[
+"alphabet",
+"c-H0AL07086",
+2500,
+1
+],
+[
+"alphabet",
+"c-H0WA10034",
+4500,
+2
+],
+[
+"alphabet",
+"c-S2NM00088",
+2000,
+1
+],
+[
+"alphabet",
+"c-H6IL18088",
+10000,
+2
+],
+[
+"alphabet",
+"c-H2HI02128",
+2000,
+2
+],
+[
+"alphabet",
+"c-H8WV03097",
+2000,
+2
+],
+[
+"alphabet",
+"c-H0OK05205",
+4000,
+2
+],
+[
+"alphabet",
+"c-S4AK00214",
+9000,
+3
+],
+[
+"alphabet",
+"c-H8TX29052",
+1000,
+1
+],
+[
+"alphabet",
+"c-S4AZ00139",
+2500,
+1
+],
+[
+"alphabet",
+"c-H4MN06087",
+10000,
+2
+],
+[
+"alphabet",
+"c-S4WV00159",
+5000,
+2
+],
+[
+"alphabet",
+"c-S6NE00129",
+10000,
+2
+],
+[
+"alphabet",
+"c-H8NY25105",
+2000,
+2
+],
+[
+"alphabet",
+"c-H8NV03036",
+1000,
+1
+],
+[
+"alphabet",
+"c-H2CA37304",
+3000,
+2
+],
+[
+"alphabet",
+"c-H2IL13153",
+2000,
+1
+],
+[
+"alphabet",
+"c-H2KY03206",
+1000,
+1
+],
+[
+"alphabet",
+"c-H4MI08218",
+2000,
+1
+],
+[
+"alphabet",
+"c-H4NY26078",
+1000,
+1
+],
+[
+"alphabet",
+"c-H2NC06114",
+5000,
+3
+],
+[
+"alphabet",
+"c-H0NC02125",
+3000,
+2
+],
+[
+"alphabet",
+"c-H6TN09068",
+2000,
+2
+],
+[
+"alphabet",
+"c-H2OR06066",
+1000,
+1
+],
+[
+"alphabet",
+"c-H2VI00082",
+2500,
+1
+],
+[
+"alphabet",
+"c-H2CA31125",
+10000,
+2
+],
+[
+"alphabet",
+"c-S2OK00186",
+10000,
+3
+],
+[
+"alphabet",
+"c-H0MA04192",
+1500,
+1
+],
+[
+"alphabet",
+"c-H8IL06139",
+2500,
+2
+],
+[
+"alphabet",
+"c-H2IL10068",
+6000,
+3
+],
+[
+"alphabet",
+"c-H2NY13096",
+4000,
+3
+],
+[
+"alphabet",
+"c-H2SC02042",
+1884,
+2
+],
+[
+"alphabet",
+"c-H0NY02234",
+5000,
+1
+],
+[
+"alphabet",
+"c-S4AR00103",
+10000,
+3
+],
+[
+"alphabet",
+"c-H6CO01141",
+5000,
+2
+],
+[
+"alphabet",
+"c-H0WA08046",
+5000,
+4
+],
+[
+"alphabet",
+"c-H2SC07280",
+2000,
+1
+],
+[
+"alphabet",
+"c-H4NJ01084",
+1000,
+1
+],
+[
+"alphabet",
+"c-H2IN02295",
+1000,
+1
+],
+[
+"alphabet",
+"c-H2TX01112",
+4000,
+3
+],
+[
+"alphabet",
+"c-H8CO02160",
+4000,
+3
+],
+[
+"alphabet",
+"c-H8OK01157",
+1000,
+1
+],
+[
+"alphabet",
+"c-H8KS04112",
+10000,
+3
+],
+[
+"alphabet",
+"c-H8NY21203",
+3000,
+3
+],
+[
+"alphabet",
+"c-H0NY11078",
+2500,
+1
+],
+[
+"alphabet",
+"c-H0CA08135",
+6000,
+2
+],
+[
+"alphabet",
+"c-H8TX06266",
+2000,
+1
+],
+[
+"alphabet",
+"c-S0UT00165",
+2500,
+1
+],
+[
+"alphabet",
+"c-H0MI03316",
+1000,
+1
+],
+[
+"alphabet",
+"c-S4SD00049",
+10000,
+2
+],
+[
+"alphabet",
+"c-H8PA13125",
+5000,
+1
+],
+[
+"alphabet",
+"c-S2MT00096",
+6500,
+4
+],
+[
+"alphabet",
+"c-H2TX33073",
+3500,
+2
+],
+[
+"alphabet",
+"c-H2LA05126",
+5000,
+2
+],
+[
+"alphabet",
+"c-H2FL14186",
+5000,
+1
+],
+[
+"alphabet",
+"c-H6CA24303",
+4000,
+2
+],
+[
+"alphabet",
+"c-H8AZ09040",
+3000,
+2
+],
+[
+"alphabet",
+"c-H4TX32089",
+1000,
+1
+],
+[
+"alphabet",
+"c-H2IA03119",
+10000,
+4
+],
+[
+"alphabet",
+"c-H4WA06117",
+1000,
+1
+],
+[
+"alphabet",
+"c-H4CO08034",
+6000,
+4
+],
+[
+"alphabet",
+"c-H2NY06116",
+5000,
+3
+],
+[
+"alphabet",
+"c-H6PA08277",
+4000,
+2
+],
+[
+"alphabet",
+"c-H2MI10150",
+2000,
+3
+],
+[
+"alphabet",
+"c-H8PA04116",
+2000,
+2
+],
+[
+"alphabet",
+"c-H8IN07184",
+1000,
+1
+],
+[
+"alphabet",
+"c-H4CA45170",
+2000,
+2
+],
+[
+"alphabet",
+"c-H4MT01041",
+4000,
+2
+],
+[
+"alphabet",
+"c-S4NC00162",
+3500,
+2
+],
+[
+"alphabet",
+"c-H8VA01147",
+4000,
+2
+],
+[
+"alphabet",
+"c-H8PA15195",
+4000,
+2
+],
+[
+"alphabet",
+"c-H8OH05036",
+3500,
+2
+],
+[
+"alphabet",
+"c-H2NY01190",
+4000,
+2
+],
+[
+"alphabet",
+"c-H2CA37023",
+4000,
+2
+],
+[
+"alphabet",
+"c-H4CO03357",
+4000,
+2
+],
+[
+"alphabet",
+"c-H8PA10147",
+1000,
+1
+],
+[
+"alphabet",
+"c-H2OH16051",
+1000,
+1
+],
+[
+"alphabet",
+"c-S0WY00137",
+1500,
+1
+],
+[
+"alphabet",
+"c-H2CA03157",
+10000,
+2
+],
+[
+"alphabet",
+"c-H4MA05084",
+10000,
+2
+],
+[
+"alphabet",
+"c-H4VA07234",
+1000,
+1
+],
+[
+"alphabet",
+"c-H4NY21079",
+2500,
+1
+],
+[
+"alphabet",
+"c-H6KY01110",
+2500,
+1
+],
+[
+"alphabet",
+"c-H6NE03115",
+3000,
+1
+],
+[
+"alphabet",
+"c-H2CA15094",
+2000,
+2
+],
+[
+"alphabet",
+"c-H2NY17071",
+1000,
+1
+],
+[
+"alphabet",
+"c-S6NH00091",
+2500,
+1
+],
+[
+"alphabet",
+"c-H8KY02031",
+10000,
+2
+],
+[
+"alphabet",
+"c-H8GA06393",
+1000,
+1
+],
+[
+"alphabet",
+"c-H4AZ06045",
+3000,
+2
+],
+[
+"alphabet",
+"c-H6GA04129",
+1000,
+1
+],
+[
+"alphabet",
+"c-H4CA16049",
+10000,
+2
+],
+[
+"alphabet",
+"c-H8SD01055",
+1000,
+1
+],
+[
+"alphabet",
+"c-H2IL02172",
+2000,
+1
+],
+[
+"alphabet",
+"c-H4CA29141",
+2000,
+1
+],
+[
+"alphabet",
+"c-H8MA03106",
+5000,
+1
+],
+[
+"alphabet",
+"c-S4IA00129",
+5000,
+2
+],
+[
+"alphabet",
+"c-H8MI11254",
+5000,
+2
+],
+[
+"alphabet",
+"c-H0IA04145",
+5000,
+1
+],
+[
+"alphabet",
+"c-H0TX15124",
+2000,
+1
+],
+[
+"alphabet",
+"c-H4MO08162",
+10000,
+6
+],
+[
+"alphabet",
+"c-H8CA39240",
+2000,
+1
+],
+[
+"alphabet",
+"c-H6IL08147",
+1000,
+1
+],
+[
+"alphabet",
+"c-H6NE02125",
+2000,
+1
+],
+[
+"alphabet",
+"c-H4MA06090",
+1000,
+1
+],
+[
+"alphabet",
+"c-H6LA04138",
+5000,
+1
+],
+[
+"alphabet",
+"c-H0MI10287",
+5000,
+1
+],
+[
+"alphabet",
+"c-H0TX07170",
+3500,
+1
+],
+[
+"alphabet",
+"c-H4KS02164",
+1000,
+1
+],
+[
+"alphabet",
+"c-H0CA48024",
+5000,
+1
+],
+[
+"alphabet",
+"c-H8VA11062",
+1000,
+1
+],
+[
+"alphabet",
+"c-H6FL11126",
+5000,
+1
+],
+[
+"alphabet",
+"c-H2OH03125",
+2000,
+1
+],
+[
+"alphabet",
+"c-H8MA02041",
+10000,
+2
+],
+[
+"kroger",
+"c-H2CA31125",
+5000,
+2
+],
+[
+"kroger",
+"c-H2CA52089",
+5000,
+2
+],
+[
+"kroger",
+"c-H0CA03078",
+5000,
+2
+],
+[
+"kroger",
+"c-H8OH12180",
+6000,
+3
+],
+[
+"kroger",
+"c-H8WV03097",
+3500,
+3
+],
+[
+"kroger",
+"c-H6IL18088",
+1000,
+1
+],
+[
+"kroger",
+"c-H0TN01118",
+4000,
+2
+],
+[
+"kroger",
+"c-H6FL09070",
+1000,
+1
+],
+[
+"kroger",
+"c-H2IL13153",
+1000,
+1
+],
+[
+"kroger",
+"c-H2IL10068",
+4000,
+2
+],
+[
+"kroger",
+"c-H4CA20082",
+1000,
+1
+],
+[
+"kroger",
+"c-H8PA13125",
+1000,
+1
+],
+[
+"kroger",
+"c-H6CA05195",
+1000,
+3
+],
+[
+"kroger",
+"c-H8KY02031",
+4000,
+3
+],
+[
+"kroger",
+"c-H6PA16320",
+1000,
+1
+],
+[
+"kroger",
+"c-H8AZ09040",
+1000,
+1
+],
+[
+"kroger",
+"c-H8CO02160",
+2000,
+2
+],
+[
+"kroger",
+"c-H4MI07103",
+2500,
+1
+],
+[
+"kroger",
+"c-H8OH05036",
+2000,
+2
+],
+[
+"kroger",
+"c-H6CO05142",
+1000,
+1
+],
+[
+"kroger",
+"c-S6OH00304",
+10000,
+3
+],
+[
+"kroger",
+"c-H2OH11169",
+1000,
+1
+],
+[
+"kroger",
+"c-S6VA00093",
+4000,
+3
+],
+[
+"kroger",
+"c-H4OH06165",
+1000,
+1
+],
+[
+"kroger",
+"c-H2VA02064",
+3500,
+2
+],
+[
+"kroger",
+"c-H2OH14064",
+1000,
+1
+],
+[
+"kroger",
+"c-H4MN06087",
+7000,
+3
+],
+[
+"kroger",
+"c-H0TX15124",
+1000,
+1
+],
+[
+"kroger",
+"c-S6NH00091",
+1000,
+1
+],
+[
+"kroger",
+"c-H4WI08119",
+1000,
+1
+],
+[
+"kroger",
+"c-H8TX05144",
+1000,
+1
+],
+[
+"kroger",
+"c-H4CO08034",
+2500,
+1
+],
+[
+"kroger",
+"c-H2OH15228",
+2000,
+2
+],
+[
+"kroger",
+"c-H4NC12100",
+2000,
+4
+],
+[
+"kroger",
+"c-H6NE03115",
+2000,
+2
+],
+[
+"kroger",
+"c-H8TX02166",
+1000,
+1
+],
+[
+"kroger",
+"c-S4AK00214",
+1500,
+1
+],
+[
+"kroger",
+"c-H4OH02248",
+1000,
+1
+],
+[
+"kroger",
+"c-H2CA14162",
+1000,
+1
+],
+[
+"kroger",
+"c-S2MT00096",
+1500,
+1
+],
+[
+"kroger",
+"c-S2TX00312",
+2000,
+1
+],
+[
+"kroger",
+"c-H0VA09055",
+2500,
+1
+],
+[
+"kroger",
+"c-H2LA02149",
+1000,
+1
+],
+[
+"kroger",
+"c-H8PA05071",
+2500,
+1
+],
+[
+"kroger",
+"c-S4OH00192",
+2500,
+2
+],
+[
+"kroger",
+"c-H0TX11230",
+1000,
+1
+],
+[
+"kroger",
+"c-H6MD08457",
+1000,
+1
+],
+[
+"kroger",
+"c-H2GA02031",
+1000,
+1
+],
+[
+"kroger",
+"c-H8NJ03073",
+2500,
+1
+],
+[
+"kroger",
+"c-H8FL17053",
+1000,
+1
+],
+[
+"kroger",
+"c-H4GA01039",
+4500,
+3
+],
+[
+"kroger",
+"c-H6CA20152",
+2500,
+1
+],
+[
+"kroger",
+"c-H6OH08315",
+500,
+1
+],
+[
+"kroger",
+"c-H2OH16051",
+3500,
+2
+],
+[
+"unh",
+"c-H4ND00061",
+5000,
+4
+],
+[
+"unh",
+"c-S6SC04437",
+2500,
+1
+],
+[
+"unh",
+"c-H6MI01226",
+1000,
+1
+],
+[
+"unh",
+"c-H4NV04108",
+1000,
+1
+],
+[
+"unh",
+"c-H6TX10221",
+2000,
+1
+],
+[
+"unh",
+"c-H6TX21301",
+2000,
+1
+],
+[
+"unh",
+"c-H6NC09200",
+1000,
+1
+],
+[
+"unh",
+"c-H2CA39078",
+6500,
+3
+],
+[
+"unh",
+"c-H2CA50026",
+2500,
+1
+],
+[
+"unh",
+"c-H2LA02149",
+5500,
+4
+],
+[
+"unh",
+"c-H2OR06066",
+4500,
+3
+],
+[
+"unh",
+"c-H0MI02094",
+3000,
+2
+],
+[
+"unh",
+"c-H8PA18199",
+4000,
+3
+],
+[
+"unh",
+"c-H0TX11230",
+7500,
+3
+],
+[
+"unh",
+"c-H0PA03271",
+6000,
+3
+],
+[
+"unh",
+"c-H8CA39240",
+2000,
+1
+],
+[
+"unh",
+"c-H8ID01124",
+2000,
+2
+],
+[
+"unh",
+"c-H4FL08168",
+2000,
+1
+],
+[
+"unh",
+"c-H6OK01235",
+2000,
+1
+],
+[
+"unh",
+"c-H2AK01083",
+4500,
+2
+],
+[
+"unh",
+"c-H4OH06165",
+2000,
+2
+],
+[
+"unh",
+"c-H0NY11078",
+1000,
+1
+],
+[
+"unh",
+"c-H2MO07143",
+5500,
+2
+],
+[
+"unh",
+"c-H4MI07103",
+5000,
+2
+],
+[
+"unh",
+"c-H4NC05146",
+5000,
+2
+],
+[
+"unh",
+"c-S2SD00068",
+10000,
+2
+],
+[
+"unh",
+"c-H6WA04216",
+2000,
+1
+],
+[
+"unh",
+"c-H6IA04167",
+2000,
+1
+],
+[
+"unh",
+"c-H6TX08209",
+2000,
+1
+],
+[
+"unh",
+"c-H4VA08224",
+4000,
+3
+],
+[
+"unh",
+"c-S6VA00093",
+6500,
+3
+],
+[
+"unh",
+"c-H0WA08046",
+10000,
+3
+],
+[
+"unh",
+"c-H6NH01321",
+2500,
+1
+],
+[
+"unh",
+"c-H2CA36439",
+7500,
+3
+],
+[
+"unh",
+"c-H8MA02041",
+10000,
+3
+],
+[
+"unh",
+"c-H6NY03247",
+10000,
+4
+],
+[
+"unh",
+"c-H8PA06087",
+7500,
+3
+],
+[
+"unh",
+"c-H6VA11066",
+5000,
+2
+],
+[
+"unh",
+"c-H8CT04172",
+2000,
+1
+],
+[
+"unh",
+"c-H8UT04053",
+5000,
+1
+],
+[
+"unh",
+"c-H8NJ03073",
+10000,
+4
+],
+[
+"unh",
+"c-H0AL07086",
+10000,
+3
+],
+[
+"unh",
+"c-H2IL13153",
+6000,
+3
+],
+[
+"unh",
+"c-H4PA13199",
+6000,
+3
+],
+[
+"unh",
+"c-H8AZ09040",
+6000,
+3
+],
+[
+"unh",
+"c-H8KS03155",
+7500,
+3
+],
+[
+"unh",
+"c-H2IL08088",
+5000,
+1
+],
+[
+"unh",
+"c-H0WA10034",
+3500,
+2
+],
+[
+"unh",
+"c-H8CO07045",
+4000,
+2
+],
+[
+"unh",
+"c-H6NJ05171",
+10000,
+3
+],
+[
+"unh",
+"c-H8TX07140",
+6000,
+3
+],
+[
+"unh",
+"c-H4MA05084",
+10000,
+3
+],
+[
+"unh",
+"c-H6CA26266",
+2500,
+1
+],
+[
+"unh",
+"c-H2NM02191",
+3000,
+2
+],
+[
+"unh",
+"c-H4NJ09194",
+3000,
+2
+],
+[
+"unh",
+"c-H6FL24095",
+2500,
+1
+],
+[
+"unh",
+"c-H6GA13070",
+2500,
+1
+],
+[
+"unh",
+"c-H6IL02355",
+2500,
+1
+],
+[
+"unh",
+"c-H6MD05321",
+2500,
+1
+],
+[
+"unh",
+"c-H4AR02141",
+4000,
+1
+],
+[
+"unh",
+"c-H6IL18088",
+10000,
+3
+],
+[
+"unh",
+"c-H2NC08185",
+10000,
+3
+],
+[
+"unh",
+"c-H8WV03097",
+6000,
+4
+],
+[
+"unh",
+"c-H6PA08277",
+5000,
+1
+],
+[
+"unh",
+"c-H6PA16320",
+3500,
+2
+],
+[
+"unh",
+"c-H8KS04112",
+6000,
+3
+],
+[
+"unh",
+"c-H8PA13125",
+6000,
+2
+],
+[
+"unh",
+"c-H2TX01112",
+7000,
+3
+],
+[
+"unh",
+"c-H4NC13116",
+2000,
+1
+],
+[
+"unh",
+"c-H6IN09143",
+4000,
+2
+],
+[
+"unh",
+"c-H2MN01223",
+4000,
+2
+],
+[
+"unh",
+"c-H2IN02295",
+7000,
+3
+],
+[
+"unh",
+"c-H2MO02102",
+8500,
+3
+],
+[
+"unh",
+"c-H4MO08162",
+10000,
+4
+],
+[
+"unh",
+"c-H6FL19137",
+2000,
+1
+],
+[
+"unh",
+"c-H0NY02234",
+5000,
+1
+],
+[
+"unh",
+"c-H0TX24209",
+3000,
+1
+],
+[
+"unh",
+"c-S6OK04247",
+5000,
+1
+],
+[
+"unh",
+"c-H2NY17162",
+2000,
+1
+],
+[
+"unh",
+"c-S4MI00595",
+5000,
+1
+],
+[
+"unh",
+"c-H0MN07091",
+8000,
+5
+],
+[
+"unh",
+"c-H2FL04211",
+7500,
+5
+],
+[
+"unh",
+"c-H2KY03206",
+3500,
+3
+],
+[
+"unh",
+"c-H4RI01265",
+6000,
+3
+],
+[
+"unh",
+"c-H4NJ03080",
+4000,
+3
+],
+[
+"unh",
+"c-H2NV04011",
+10000,
+5
+],
+[
+"unh",
+"c-H4AL02170",
+3000,
+4
+],
+[
+"unh",
+"c-H8GA06393",
+2500,
+1
+],
+[
+"unh",
+"c-H6TX15162",
+3500,
+2
+],
+[
+"unh",
+"c-H4NY04158",
+5500,
+9
+],
+[
+"unh",
+"c-H2TX23082",
+3500,
+2
+],
+[
+"unh",
+"c-H2FL15241",
+3000,
+2
+],
+[
+"unh",
+"c-H2CA20094",
+2000,
+2
+],
+[
+"unh",
+"c-H0MI10287",
+5000,
+1
+],
+[
+"unh",
+"c-H0OR02127",
+3000,
+2
+],
+[
+"unh",
+"c-H8MN08043",
+4000,
+2
+],
+[
+"unh",
+"c-H2NY01190",
+3000,
+2
+],
+[
+"unh",
+"c-H6CA05195",
+5000,
+3
+],
+[
+"unh",
+"c-H6FL09179",
+10000,
+4
+],
+[
+"unh",
+"c-H8FL17053",
+4000,
+2
+],
+[
+"unh",
+"c-H8FL27185",
+3500,
+2
+],
+[
+"unh",
+"c-H6FL09070",
+3000,
+1
+],
+[
+"unh",
+"c-H0TX15124",
+2000,
+1
+],
+[
+"unh",
+"c-H2AZ02360",
+3000,
+3
+],
+[
+"unh",
+"c-H2OH13264",
+1000,
+1
+],
+[
+"unh",
+"c-H4VA04066",
+5000,
+2
+],
+[
+"unh",
+"c-H2IL10068",
+7500,
+3
+],
+[
+"unh",
+"c-H0IN01150",
+4500,
+3
+],
+[
+"unh",
+"c-H2CA31125",
+10000,
+4
+],
+[
+"unh",
+"c-H2IL17147",
+4500,
+3
+],
+[
+"unh",
+"c-H2CA52089",
+2000,
+1
+],
+[
+"unh",
+"c-S8NV00156",
+7500,
+2
+],
+[
+"unh",
+"c-H4PA08124",
+4000,
+2
+],
+[
+"unh",
+"c-H2SC07280",
+4500,
+2
+],
+[
+"unh",
+"c-H4NC06177",
+3500,
+2
+],
+[
+"unh",
+"c-H2HI02128",
+4500,
+2
+],
+[
+"unh",
+"c-H0CA03078",
+2500,
+1
+],
+[
+"unh",
+"c-H8CT01046",
+5000,
+2
+],
+[
+"unh",
+"c-H6KY01110",
+1000,
+1
+],
+[
+"unh",
+"c-H8CO02160",
+4000,
+2
+],
+[
+"unh",
+"c-H4NY26078",
+2500,
+1
+],
+[
+"unh",
+"c-H2NC02287",
+2000,
+2
+],
+[
+"unh",
+"c-H4NY22085",
+2000,
+2
+],
+[
+"unh",
+"c-H4MI08218",
+5500,
+5
+],
+[
+"unh",
+"c-S6IN00191",
+5000,
+1
+],
+[
+"unh",
+"c-H6NE03115",
+7000,
+3
+],
+[
+"unh",
+"c-S4WV00159",
+10000,
+3
+],
+[
+"unh",
+"c-H4CA16197",
+1000,
+1
+],
+[
+"unh",
+"c-H4MO01134",
+3000,
+3
+],
+[
+"unh",
+"c-H4MD02232",
+4500,
+3
+],
+[
+"unh",
+"c-S4AR00103",
+5000,
+2
+],
+[
+"unh",
+"c-H2FL25018",
+1000,
+1
+],
+[
+"unh",
+"c-H2OH03125",
+2000,
+2
+],
+[
+"unh",
+"c-H2CA47188",
+5000,
+2
+],
+[
+"unh",
+"c-H4CA33119",
+2500,
+2
+],
+[
+"unh",
+"c-H4MI12079",
+1500,
+1
+],
+[
+"unh",
+"c-H4MD03156",
+1000,
+1
+],
+[
+"unh",
+"c-H0MI03316",
+3500,
+2
+],
+[
+"unh",
+"c-H2NY23228",
+6000,
+3
+],
+[
+"unh",
+"c-S8ID00092",
+1000,
+1
+],
+[
+"unh",
+"c-H6NV04020",
+5000,
+2
+],
+[
+"unh",
+"c-H2CA13115",
+2000,
+2
+],
+[
+"unh",
+"c-H8OH12180",
+5000,
+1
+],
+[
+"unh",
+"c-H6CO01141",
+5000,
+2
+],
+[
+"unh",
+"c-H8KY02031",
+10000,
+3
+],
+[
+"unh",
+"c-H0OK05205",
+2000,
+2
+],
+[
+"unh",
+"c-H0FL26036",
+2000,
+2
+],
+[
+"unh",
+"c-H4TX12065",
+1500,
+1
+],
+[
+"unh",
+"c-H6OH04082",
+2500,
+1
+],
+[
+"unh",
+"c-H0VA09055",
+5000,
+2
+],
+[
+"unh",
+"c-H4CA20181",
+4000,
+2
+],
+[
+"unh",
+"c-S6FL00640",
+5000,
+2
+],
+[
+"unh",
+"c-H6FL11126",
+2500,
+1
+],
+[
+"unh",
+"c-H4WV02205",
+1000,
+1
+],
+[
+"unh",
+"c-H4AL06098",
+1500,
+1
+],
+[
+"unh",
+"c-H0CA08135",
+6500,
+3
+],
+[
+"unh",
+"c-H4DE00045",
+2500,
+1
+],
+[
+"unh",
+"c-S6NV00200",
+7500,
+2
+],
+[
+"unh",
+"c-H2TX14149",
+1000,
+1
+],
+[
+"unh",
+"c-S0NM00058",
+2500,
+1
+],
+[
+"unh",
+"c-H4CO08034",
+7500,
+3
+],
+[
+"unh",
+"c-S2PA00661",
+5000,
+1
+],
+[
+"unh",
+"c-H4GA03126",
+2000,
+1
+],
+[
+"unh",
+"c-S2AL00145",
+6500,
+3
+],
+[
+"unh",
+"c-H2TN07103",
+6000,
+4
+],
+[
+"unh",
+"c-H4CO03357",
+3500,
+2
+],
+[
+"unh",
+"c-S2MO00544",
+2500,
+1
+],
+[
+"unh",
+"c-H4FL20023",
+10000,
+2
+],
+[
+"unh",
+"c-H8NY25105",
+6000,
+4
+],
+[
+"unh",
+"c-H2NY06116",
+2500,
+1
+],
+[
+"unh",
+"c-H0LA01087",
+20000,
+4
+],
+[
+"unh",
+"c-S4MT00183",
+1500,
+1
+],
+[
+"unh",
+"c-H0UT01205",
+8500,
+3
+],
+[
+"unh",
+"c-H4NY22051",
+2500,
+1
+],
+[
+"unh",
+"c-H2OH15228",
+7500,
+3
+],
+[
+"unh",
+"c-H8WI01156",
+4000,
+2
+],
+[
+"unh",
+"c-H2RI02184",
+1000,
+1
+],
+[
+"unh",
+"c-S2TX00106",
+10000,
+2
+],
+[
+"unh",
+"c-H2NY10092",
+10000,
+2
+],
+[
+"unh",
+"c-S6OH00304",
+3000,
+2
+],
+[
+"unh",
+"c-H4UT03260",
+1000,
+1
+],
+[
+"unh",
+"c-H8TX02166",
+1000,
+1
+],
+[
+"unh",
+"c-H8OH05036",
+1000,
+1
+],
+[
+"unh",
+"c-H4IL12060",
+3000,
+2
+],
+[
+"unh",
+"c-H0FL03175",
+4500,
+2
+],
+[
+"unh",
+"c-S0KY00156",
+2500,
+3
+],
+[
+"unh",
+"c-H2NJ08232",
+5000,
+2
+],
+[
+"unh",
+"c-S4HI00136",
+2500,
+1
+],
+[
+"unh",
+"c-H2TX33073",
+2500,
+1
+],
+[
+"unh",
+"c-H4MN06087",
+10000,
+2
+],
+[
+"unh",
+"c-H6FL13148",
+10000,
+2
+],
+[
+"unh",
+"c-H4CA20082",
+1000,
+1
+],
+[
+"unh",
+"c-H8CA01109",
+2500,
+1
+],
+[
+"unh",
+"c-H2OH11169",
+1000,
+1
+],
+[
+"unh",
+"c-H8CT05245",
+1000,
+1
+],
+[
+"unh",
+"c-H2MI07123",
+1000,
+1
+],
+[
+"unh",
+"c-S4NC00162",
+1500,
+1
+],
+[
+"unh",
+"c-H8SD01055",
+1000,
+1
+],
+[
+"unh",
+"c-H2OH16051",
+2000,
+1
+],
+[
+"unh",
+"c-H6MN02131",
+5000,
+1
+],
+[
+"unh",
+"c-H8MI11254",
+5000,
+2
+],
+[
+"unh",
+"c-H2IL02172",
+1000,
+1
+],
+[
+"unh",
+"c-H8OK01157",
+5000,
+1
+],
+[
+"unh",
+"c-H2VA02064",
+5000,
+1
+],
+[
+"unh",
+"c-S2MT00096",
+2500,
+1
+],
+[
+"unh",
+"c-H2GA13012",
+1000,
+1
+],
+[
+"unh",
+"c-H2CA14162",
+1000,
+1
+],
+[
+"unh",
+"c-H0KY06104",
+5000,
+1
+],
+[
+"unh",
+"c-S6ME00159",
+5000,
+1
+],
+[
+"msft",
+"c-H8MA03106",
+1000,
+1
+],
+[
+"msft",
+"c-H8NY25105",
+5000,
+2
+],
+[
+"msft",
+"c-H4OR05304",
+1000,
+1
+],
+[
+"msft",
+"c-S0DE00092",
+5000,
+1
+],
+[
+"msft",
+"c-H6NY03247",
+1000,
+1
+],
+[
+"msft",
+"c-S4AK00214",
+10000,
+4
+],
+[
+"msft",
+"c-H4AR04048",
+2000,
+2
+],
+[
+"msft",
+"c-H4WA05234",
+5000,
+2
+],
+[
+"msft",
+"c-H4CA20181",
+3500,
+2
+],
+[
+"msft",
+"c-H8WI01156",
+10000,
+3
+],
+[
+"msft",
+"c-H0WI05113",
+3500,
+2
+],
+[
+"msft",
+"c-H2MO04207",
+8000,
+2
+],
+[
+"msft",
+"c-H2NY01190",
+1000,
+1
+],
+[
+"msft",
+"c-H4MS02068",
+7500,
+4
+],
+[
+"msft",
+"c-H4ND00061",
+10000,
+2
+],
+[
+"msft",
+"c-H8WV03097",
+5000,
+2
+],
+[
+"msft",
+"c-H6PA08277",
+10000,
+2
+],
+[
+"msft",
+"c-H4NC13116",
+2500,
+1
+],
+[
+"msft",
+"c-H6FL18097",
+10000,
+2
+],
+[
+"msft",
+"c-H6FL11126",
+3500,
+4
+],
+[
+"msft",
+"c-H4CA29141",
+1000,
+1
+],
+[
+"msft",
+"c-H0WA02080",
+2500,
+1
+],
+[
+"msft",
+"c-H2NM02191",
+2000,
+2
+],
+[
+"msft",
+"c-S6FL00640",
+8500,
+3
+],
+[
+"msft",
+"c-H2NJ13075",
+1000,
+1
+],
+[
+"msft",
+"c-H4CA16197",
+2500,
+2
+],
+[
+"msft",
+"c-H2NY06116",
+1500,
+1
+],
+[
+"msft",
+"c-H4AL06098",
+1500,
+1
+],
+[
+"msft",
+"c-H8NY06048",
+5000,
+2
+],
+[
+"msft",
+"c-H4CA45170",
+2000,
+2
+],
+[
+"msft",
+"c-S8ND00120",
+2500,
+1
+],
+[
+"msft",
+"c-S6ME00159",
+10000,
+2
+],
+[
+"msft",
+"c-H6VA11066",
+2000,
+2
+],
+[
+"msft",
+"c-H4CA33119",
+8500,
+3
+],
+[
+"msft",
+"c-S0SC00149",
+10000,
+2
+],
+[
+"msft",
+"c-H2CA37304",
+2000,
+2
+],
+[
+"msft",
+"c-H8PA07200",
+2000,
+2
+],
+[
+"msft",
+"c-H8NJ03073",
+10000,
+2
+],
+[
+"msft",
+"c-H8PA04116",
+2000,
+2
+],
+[
+"msft",
+"c-H4CA16049",
+2000,
+4
+],
+[
+"msft",
+"c-H6NJ05171",
+2500,
+1
+],
+[
+"msft",
+"c-H2NY10092",
+10000,
+2
+],
+[
+"msft",
+"c-H0CA08135",
+3000,
+2
+],
+[
+"msft",
+"c-H4CA27111",
+2000,
+2
+],
+[
+"msft",
+"c-H4RI01265",
+3500,
+2
+],
+[
+"msft",
+"c-H0NC02125",
+2000,
+2
+],
+[
+"msft",
+"c-H6GA04129",
+1000,
+1
+],
+[
+"msft",
+"c-H4NY11138",
+6500,
+2
+],
+[
+"msft",
+"c-H2OR01133",
+1000,
+1
+],
+[
+"msft",
+"c-H2NY13096",
+3000,
+2
+],
+[
+"msft",
+"c-H6WA09025",
+7500,
+2
+],
+[
+"msft",
+"c-H8KS04112",
+1000,
+1
+],
+[
+"msft",
+"c-H8PA10147",
+10000,
+2
+],
+[
+"msft",
+"c-H2CA20094",
+2500,
+1
+],
+[
+"msft",
+"c-H2LA02149",
+5000,
+2
+],
+[
+"msft",
+"c-H2CA39078",
+5000,
+2
+],
+[
+"msft",
+"c-H4IN06185",
+1500,
+2
+],
+[
+"msft",
+"c-S0NM00058",
+10000,
+2
+],
+[
+"msft",
+"c-H8NY21203",
+2000,
+2
+],
+[
+"msft",
+"c-H2IL13153",
+2500,
+1
+],
+[
+"msft",
+"c-H0MI10287",
+10000,
+2
+],
+[
+"msft",
+"c-H0NY02234",
+10000,
+3
+],
+[
+"msft",
+"c-H2SC07280",
+8500,
+4
+],
+[
+"msft",
+"c-H2NC06114",
+2500,
+1
+],
+[
+"msft",
+"c-H6FL09179",
+4000,
+3
+],
+[
+"msft",
+"c-H6TN09068",
+1000,
+1
+],
+[
+"msft",
+"c-H8IL14067",
+1000,
+1
+],
+[
+"msft",
+"c-H6CA44103",
+2500,
+1
+],
+[
+"msft",
+"c-S4SD00049",
+5000,
+2
+],
+[
+"msft",
+"c-S6NE00129",
+7500,
+3
+],
+[
+"msft",
+"c-H8OK01157",
+5000,
+2
+],
+[
+"msft",
+"c-S0KS00315",
+5000,
+3
+],
+[
+"msft",
+"c-H4VA07234",
+1000,
+1
+],
+[
+"msft",
+"c-H4PA08124",
+2500,
+1
+],
+[
+"msft",
+"c-H4IL12060",
+2500,
+1
+],
+[
+"msft",
+"c-H4NC06177",
+1000,
+1
+],
+[
+"msft",
+"c-S6NH00091",
+5000,
+1
+],
+[
+"msft",
+"c-H6CA46116",
+1500,
+1
+],
+[
+"msft",
+"c-H8TX05144",
+5000,
+1
+],
+[
+"msft",
+"c-H4MI08218",
+1000,
+1
+],
+[
+"msft",
+"c-H2LA05126",
+5000,
+1
+],
+[
+"msft",
+"c-H8CT04172",
+2500,
+1
+],
+[
+"msft",
+"c-H4VA08224",
+1000,
+1
+],
+[
+"msft",
+"c-H6TX02079",
+2500,
+1
+],
+[
+"msft",
+"c-H8WA08189",
+1500,
+1
+],
+[
+"msft",
+"c-H0TN03254",
+1000,
+1
+],
+[
+"msft",
+"c-H2AK01083",
+5000,
+1
+],
+[
+"msft",
+"c-H2OK02315",
+2500,
+3
+],
+[
+"msft",
+"c-H2IN02295",
+1000,
+1
+],
+[
+"msft",
+"c-H0NY11078",
+5000,
+1
+],
+[
+"msft",
+"c-H8OH05036",
+2000,
+1
+],
+[
+"msft",
+"c-H2TN07103",
+1500,
+1
+],
+[
+"msft",
+"c-S2VA00142",
+1000,
+1
+],
+[
+"msft",
+"c-H6OH04082",
+2500,
+1
+],
+[
+"msft",
+"c-H8PA18199",
+5000,
+1
+],
+[
+"msft",
+"c-H2SC02042",
+5000,
+1
+],
+[
+"msft",
+"c-H2OH14064",
+1000,
+1
+],
+[
+"msft",
+"c-H8PA13125",
+2500,
+1
+],
+[
+"msft",
+"c-H0OK05205",
+1000,
+1
+],
+[
+"msft",
+"c-H6MI01226",
+2500,
+1
+],
+[
+"msft",
+"c-H0TX11230",
+1000,
+1
+],
+[
+"msft",
+"c-H6NE03115",
+3500,
+1
+],
+[
+"msft",
+"c-H0AL07086",
+1000,
+1
+],
+[
+"msft",
+"c-H6MD08457",
+2000,
+2
+],
+[
+"msft",
+"c-H8PA06087",
+1000,
+1
+],
+[
+"msft",
+"c-H8KS03155",
+1000,
+3
+],
+[
+"msft",
+"c-H2CA47188",
+2500,
+3
+],
+[
+"msft",
+"c-H2NJ08232",
+2500,
+3
+],
+[
+"msft",
+"c-H4MA05084",
+5000,
+3
+],
+[
+"msft",
+"c-H4NJ09194",
+1000,
+1
+],
+[
+"msft",
+"c-H8WY00148",
+2500,
+1
+],
+[
+"msft",
+"c-H2OH09031",
+1000,
+1
+],
+[
+"msft",
+"c-S6OH00304",
+3500,
+1
+],
+[
+"msft",
+"c-S0ND00093",
+2500,
+1
+],
+[
+"msft",
+"c-S4WV00159",
+5000,
+1
+],
+[
+"msft",
+"c-H2CA13115",
+1000,
+1
+],
+[
+"msft",
+"c-S2TX00106",
+10000,
+2
+],
+[
+"msft",
+"c-H4NY04158",
+1000,
+3
+],
+[
+"msft",
+"c-H2NV04011",
+7500,
+3
+],
+[
+"msft",
+"c-H4VA04066",
+2500,
+1
+],
+[
+"msft",
+"c-H4NY26078",
+2000,
+2
+],
+[
+"msft",
+"c-H8CO02160",
+2000,
+1
+],
+[
+"msft",
+"c-H0WA08046",
+5000,
+1
+],
+[
+"msft",
+"c-H2TX35011",
+1000,
+1
+],
+[
+"msft",
+"c-H4MO01134",
+1000,
+1
+],
+[
+"msft",
+"c-H4MD06340",
+1000,
+1
+],
+[
+"msft",
+"c-H6FL13148",
+5000,
+1
+],
+[
+"msft",
+"c-H2MI07123",
+5000,
+1
+],
+[
+"msft",
+"c-H8GA06393",
+1000,
+1
+],
+[
+"msft",
+"c-H0TN01118",
+2500,
+1
+],
+[
+"msft",
+"c-H2NC07096",
+1000,
+1
+],
+[
+"msft",
+"c-H0CA48024",
+2500,
+1
+],
+[
+"msft",
+"c-H2FL04211",
+1000,
+1
+],
+[
+"msft",
+"c-S6KY00286",
+5000,
+1
+],
+[
+"msft",
+"c-H8TX16109",
+2500,
+1
+],
+[
+"msft",
+"c-S6RI00163",
+10000,
+2
+],
+[
+"msft",
+"c-H0WA10034",
+5000,
+1
+],
+[
+"msft",
+"c-H2OH11169",
+1000,
+1
+],
+[
+"msft",
+"c-H2GA02031",
+2500,
+1
+],
+[
+"msft",
+"c-H6CA24303",
+1000,
+1
+],
+[
+"msft",
+"c-H2CA31125",
+5000,
+1
+],
+[
+"msft",
+"c-H4CA35031",
+1000,
+1
+],
+[
+"msft",
+"c-H6LA04138",
+10000,
+2
+],
+[
+"msft",
+"c-H2TX33073",
+1000,
+1
+],
+[
+"msft",
+"c-H8MI11254",
+2500,
+1
+],
+[
+"msft",
+"c-H8KY02031",
+5000,
+1
+],
+[
+"msft",
+"c-S6VA00093",
+5000,
+1
+],
+[
+"msft",
+"c-H0IA01174",
+5000,
+1
+],
+[
+"toyota",
+"c-S6NC00407",
+5000,
+1
+],
+[
+"toyota",
+"c-S8ND00120",
+5500,
+5
+],
+[
+"toyota",
+"c-H8PA13125",
+10000,
+7
+],
+[
+"toyota",
+"c-S6OK04247",
+5000,
+2
+],
+[
+"toyota",
+"c-S4AK00214",
+2500,
+1
+],
+[
+"toyota",
+"c-H6PA16320",
+3000,
+3
+],
+[
+"toyota",
+"c-H8WV03097",
+4000,
+4
+],
+[
+"toyota",
+"c-H0VA09055",
+4000,
+4
+],
+[
+"toyota",
+"c-H6FL09070",
+4500,
+3
+],
+[
+"toyota",
+"c-H4IN08249",
+3000,
+3
+],
+[
+"toyota",
+"c-H8KY02031",
+10000,
+5
+],
+[
+"toyota",
+"c-S4AK00099",
+3500,
+3
+],
+[
+"toyota",
+"c-S6OH00304",
+5000,
+2
+],
+[
+"toyota",
+"c-H6TN09464",
+1000,
+1
+],
+[
+"toyota",
+"c-H4CA33119",
+4500,
+4
+],
+[
+"toyota",
+"c-H4AR04048",
+5000,
+5
+],
+[
+"toyota",
+"c-H8KS03155",
+2000,
+2
+],
+[
+"toyota",
+"c-H8IL06139",
+5000,
+4
+],
+[
+"toyota",
+"c-H0AL01055",
+1000,
+1
+],
+[
+"toyota",
+"c-H6TN06213",
+1000,
+1
+],
+[
+"toyota",
+"c-H6FL01390",
+1000,
+1
+],
+[
+"toyota",
+"c-H2TN07103",
+9500,
+6
+],
+[
+"toyota",
+"c-H0NY02234",
+1000,
+1
+],
+[
+"toyota",
+"c-H2NM02191",
+4000,
+4
+],
+[
+"toyota",
+"c-H4MI04126",
+7500,
+5
+],
+[
+"toyota",
+"c-H8PA07200",
+8000,
+6
+],
+[
+"toyota",
+"c-H4PA13199",
+6000,
+3
+],
+[
+"toyota",
+"c-H2OR04095",
+1000,
+1
+],
+[
+"toyota",
+"c-H6KY01110",
+4000,
+4
+],
+[
+"toyota",
+"c-H8MA03106",
+2500,
+2
+],
+[
+"toyota",
+"c-H2IA03119",
+4000,
+3
+],
+[
+"toyota",
+"c-H6KY06192",
+1000,
+1
+],
+[
+"toyota",
+"c-S8MS00261",
+5000,
+3
+],
+[
+"toyota",
+"c-S4AZ00139",
+1000,
+1
+],
+[
+"toyota",
+"c-H0TX24209",
+10000,
+5
+],
+[
+"toyota",
+"c-H4TX26149",
+9500,
+7
+],
+[
+"toyota",
+"c-H2NV04011",
+6000,
+5
+],
+[
+"toyota",
+"c-H0NC02125",
+3000,
+3
+],
+[
+"toyota",
+"c-H8OH12180",
+6000,
+3
+],
+[
+"toyota",
+"c-H2AL05102",
+5000,
+4
+],
+[
+"toyota",
+"c-H2FL15241",
+3000,
+3
+],
+[
+"toyota",
+"c-S2NC00505",
+5000,
+3
+],
+[
+"toyota",
+"c-H2OH15228",
+6000,
+6
+],
+[
+"toyota",
+"c-H2NC02287",
+5000,
+4
+],
+[
+"toyota",
+"c-H4CA45170",
+2000,
+2
+],
+[
+"toyota",
+"c-H2LA02149",
+6000,
+3
+],
+[
+"toyota",
+"c-H2FL14053",
+1000,
+1
+],
+[
+"toyota",
+"c-H2IL08088",
+1000,
+1
+],
+[
+"toyota",
+"c-H8TX29052",
+5000,
+5
+],
+[
+"toyota",
+"c-H4NY26078",
+2000,
+2
+],
+[
+"toyota",
+"c-H6CA46116",
+1000,
+1
+],
+[
+"toyota",
+"c-H0OK05205",
+2000,
+2
+],
+[
+"toyota",
+"c-H6TN07161",
+7000,
+4
+],
+[
+"toyota",
+"c-H2OR06066",
+2500,
+2
+],
+[
+"toyota",
+"c-H4CA16197",
+2000,
+2
+],
+[
+"toyota",
+"c-H4NJ01084",
+5000,
+3
+],
+[
+"toyota",
+"c-H6NV04020",
+3000,
+3
+],
+[
+"toyota",
+"c-H8AL02171",
+3500,
+2
+],
+[
+"toyota",
+"c-H8MS03125",
+1000,
+1
+],
+[
+"toyota",
+"c-H2CA20094",
+4000,
+3
+],
+[
+"toyota",
+"c-H8NY21203",
+6000,
+5
+],
+[
+"toyota",
+"c-H4MI07103",
+4000,
+4
+],
+[
+"toyota",
+"c-H4CA31170",
+2000,
+2
+],
+[
+"toyota",
+"c-H4IN03174",
+1000,
+1
+],
+[
+"toyota",
+"c-H6FL16141",
+1000,
+1
+],
+[
+"toyota",
+"c-H2NY10092",
+7000,
+3
+],
+[
+"toyota",
+"c-H4MS02068",
+4000,
+2
+],
+[
+"toyota",
+"c-H6FL09179",
+4000,
+4
+],
+[
+"toyota",
+"c-H2KY03206",
+2000,
+2
+],
+[
+"toyota",
+"c-H6MS01131",
+2000,
+2
+],
+[
+"toyota",
+"c-H8PA04116",
+9000,
+6
+],
+[
+"toyota",
+"c-H6TN06205",
+1000,
+1
+],
+[
+"toyota",
+"c-S2VA00142",
+1000,
+1
+],
+[
+"toyota",
+"c-H2NC08185",
+7000,
+6
+],
+[
+"toyota",
+"c-H2TX33040",
+6500,
+5
+],
+[
+"toyota",
+"c-H2TX03290",
+6000,
+4
+],
+[
+"toyota",
+"c-H8OH05036",
+5500,
+4
+],
+[
+"toyota",
+"c-H8PA18199",
+4000,
+4
+],
+[
+"toyota",
+"c-H8TX07140",
+3000,
+3
+],
+[
+"toyota",
+"c-S0CT00177",
+1000,
+1
+],
+[
+"toyota",
+"c-S6AL00476",
+1000,
+1
+],
+[
+"toyota",
+"c-H4IL12060",
+1000,
+1
+],
+[
+"toyota",
+"c-H2CA47188",
+2000,
+2
+],
+[
+"toyota",
+"c-H4MO01134",
+3000,
+1
+],
+[
+"toyota",
+"c-H6TX35087",
+1000,
+1
+],
+[
+"toyota",
+"c-H8VA06104",
+4500,
+4
+],
+[
+"toyota",
+"c-H6IL04153",
+1000,
+1
+],
+[
+"toyota",
+"c-H8NY06048",
+2500,
+1
+],
+[
+"toyota",
+"c-S4MD00327",
+5000,
+1
+],
+[
+"toyota",
+"c-H6CA44103",
+5000,
+4
+],
+[
+"toyota",
+"c-H0CA32101",
+2000,
+2
+],
+[
+"toyota",
+"c-H8TN02119",
+3000,
+3
+],
+[
+"toyota",
+"c-H0MI10287",
+10000,
+4
+],
+[
+"toyota",
+"c-H6MI01226",
+10000,
+3
+],
+[
+"toyota",
+"c-H0TX11230",
+6000,
+3
+],
+[
+"toyota",
+"c-H2NC07096",
+3000,
+2
+],
+[
+"toyota",
+"c-H0FL03175",
+5000,
+5
+],
+[
+"toyota",
+"c-H2VA02064",
+3500,
+4
+],
+[
+"toyota",
+"c-H2MO07143",
+5000,
+5
+],
+[
+"toyota",
+"c-H0IA01174",
+3000,
+2
+],
+[
+"toyota",
+"c-S6NH00091",
+1000,
+1
+],
+[
+"toyota",
+"c-H8NV03036",
+2000,
+2
+],
+[
+"toyota",
+"c-S4HI00136",
+2000,
+2
+],
+[
+"toyota",
+"c-H8CT01046",
+4500,
+4
+],
+[
+"toyota",
+"c-H4CA29141",
+3000,
+2
+],
+[
+"toyota",
+"c-H4NY04158",
+3000,
+3
+],
+[
+"toyota",
+"c-H0UT01205",
+3500,
+2
+],
+[
+"toyota",
+"c-H0AR01083",
+3000,
+3
+],
+[
+"toyota",
+"c-H6CA20152",
+5000,
+3
+],
+[
+"toyota",
+"c-H0CA08135",
+2000,
+2
+],
+[
+"toyota",
+"c-H8CO02160",
+5000,
+3
+],
+[
+"toyota",
+"c-H4MO03221",
+3000,
+1
+],
+[
+"toyota",
+"c-H4MI08218",
+5000,
+5
+],
+[
+"toyota",
+"c-H4TX32089",
+4500,
+2
+],
+[
+"toyota",
+"c-H6TX15162",
+4500,
+3
+],
+[
+"toyota",
+"c-H6NY03247",
+3000,
+2
+],
+[
+"toyota",
+"c-H2CA13115",
+1000,
+1
+],
+[
+"toyota",
+"c-H2TX00064",
+2000,
+1
+],
+[
+"toyota",
+"c-H4OR05304",
+2000,
+2
+],
+[
+"toyota",
+"c-H2IL01349",
+4000,
+3
+],
+[
+"toyota",
+"c-H2NY06116",
+9000,
+3
+],
+[
+"toyota",
+"c-S2SD00068",
+2500,
+1
+],
+[
+"toyota",
+"c-H8PA06087",
+2000,
+2
+],
+[
+"toyota",
+"c-H4NC05146",
+3000,
+3
+],
+[
+"toyota",
+"c-H8KS04112",
+3500,
+3
+],
+[
+"toyota",
+"c-S4UT00282",
+1000,
+1
+],
+[
+"toyota",
+"c-H6IN09143",
+7500,
+7
+],
+[
+"toyota",
+"c-H0WA08046",
+5000,
+3
+],
+[
+"toyota",
+"c-H8TX10128",
+1000,
+1
+],
+[
+"toyota",
+"c-H8FL17053",
+4000,
+4
+],
+[
+"toyota",
+"c-H6CA05195",
+2000,
+2
+],
+[
+"toyota",
+"c-S2NM00088",
+5000,
+1
+],
+[
+"toyota",
+"c-H0MN07091",
+2000,
+2
+],
+[
+"toyota",
+"c-H2FL04211",
+2000,
+2
+],
+[
+"toyota",
+"c-H8TX16109",
+5500,
+3
+],
+[
+"toyota",
+"c-S4SC00240",
+1500,
+1
+],
+[
+"toyota",
+"c-H2TX23082",
+3000,
+1
+],
+[
+"toyota",
+"c-H4CA35031",
+3000,
+3
+],
+[
+"toyota",
+"c-H4NJ09194",
+3000,
+3
+],
+[
+"toyota",
+"c-H0TN03254",
+3000,
+3
+],
+[
+"toyota",
+"c-H2TX35011",
+5000,
+4
+],
+[
+"toyota",
+"c-H0CA03078",
+3000,
+2
+],
+[
+"toyota",
+"c-H8NJ03073",
+10000,
+2
+],
+[
+"toyota",
+"c-S0NM00058",
+3000,
+2
+],
+[
+"toyota",
+"c-H8CA01109",
+5000,
+1
+],
+[
+"toyota",
+"c-H2SC02042",
+1000,
+1
+],
+[
+"toyota",
+"c-H8CA39174",
+1000,
+1
+],
+[
+"toyota",
+"c-S2CA00955",
+3000,
+1
+],
+[
+"toyota",
+"c-H2TX03126",
+2000,
+1
+],
+[
+"toyota",
+"c-H2CA31125",
+10000,
+2
+],
+[
+"toyota",
+"c-H4NC06177",
+3500,
+2
+],
+[
+"toyota",
+"c-H8TX05144",
+5000,
+2
+],
+[
+"toyota",
+"c-H4MA05084",
+10000,
+3
+],
+[
+"toyota",
+"c-H8TX06266",
+5000,
+2
+],
+[
+"toyota",
+"c-H2SC07280",
+2000,
+2
+],
+[
+"toyota",
+"c-H4VA08224",
+2500,
+1
+],
+[
+"toyota",
+"c-H0MI03316",
+4500,
+4
+],
+[
+"toyota",
+"c-H4NY16087",
+1000,
+1
+],
+[
+"toyota",
+"c-H0NC03172",
+4000,
+2
+],
+[
+"toyota",
+"c-H0TX04219",
+5000,
+1
+],
+[
+"toyota",
+"c-H4MI12079",
+10000,
+3
+],
+[
+"toyota",
+"c-H8TX02166",
+3000,
+3
+],
+[
+"toyota",
+"c-S4WV00159",
+6000,
+5
+],
+[
+"toyota",
+"c-S6OR00110",
+1000,
+1
+],
+[
+"toyota",
+"c-H0IN03198",
+3000,
+3
+],
+[
+"toyota",
+"c-H2IL10068",
+1000,
+1
+],
+[
+"toyota",
+"c-H2IN02295",
+2000,
+1
+],
+[
+"toyota",
+"c-H4WV02205",
+6000,
+2
+],
+[
+"toyota",
+"c-H8NY25105",
+10000,
+2
+],
+[
+"toyota",
+"c-H0GA07273",
+2000,
+2
+],
+[
+"toyota",
+"c-H2HI02128",
+1000,
+1
+],
+[
+"toyota",
+"c-S6IA00314",
+4000,
+3
+],
+[
+"toyota",
+"c-H6IL02124",
+1000,
+3
+],
+[
+"toyota",
+"c-H2TX14149",
+1000,
+1
+],
+[
+"toyota",
+"c-H4IN06185",
+3000,
+3
+],
+[
+"toyota",
+"c-H8SC04250",
+2500,
+3
+],
+[
+"toyota",
+"c-H0AL07086",
+5000,
+1
+],
+[
+"toyota",
+"c-H0WA10034",
+5000,
+2
+],
+[
+"toyota",
+"c-H4SC01313",
+2000,
+2
+],
+[
+"toyota",
+"c-H6AL04098",
+2000,
+2
+],
+[
+"toyota",
+"c-S0KS00091",
+2500,
+1
+],
+[
+"toyota",
+"c-H4UT03260",
+3000,
+3
+],
+[
+"toyota",
+"c-H6LA04138",
+2500,
+1
+],
+[
+"toyota",
+"c-S0UT00165",
+2000,
+2
+],
+[
+"toyota",
+"c-S6WY00068",
+3000,
+3
+],
+[
+"toyota",
+"c-H4ND00061",
+2000,
+2
+],
+[
+"toyota",
+"c-H4MN06087",
+3500,
+2
+],
+[
+"toyota",
+"c-H4TX12065",
+8000,
+6
+],
+[
+"toyota",
+"c-H2MS04258",
+1000,
+1
+],
+[
+"toyota",
+"c-H4NY11138",
+6500,
+3
+],
+[
+"toyota",
+"c-S0AR00150",
+1000,
+1
+],
+[
+"toyota",
+"c-S4IN00196",
+2000,
+2
+],
+[
+"toyota",
+"c-H2AK01083",
+1500,
+2
+],
+[
+"toyota",
+"c-S4MI00595",
+1000,
+1
+],
+[
+"toyota",
+"c-S0KY00156",
+1000,
+1
+],
+[
+"toyota",
+"c-H6GA01109",
+1000,
+1
+],
+[
+"toyota",
+"c-H4CO08034",
+3000,
+2
+],
+[
+"toyota",
+"c-H4CA20181",
+2000,
+2
+],
+[
+"toyota",
+"c-S4MT00183",
+1000,
+1
+],
+[
+"toyota",
+"c-S2TX00312",
+6000,
+3
+],
+[
+"toyota",
+"c-H8MA02041",
+2500,
+1
+],
+[
+"toyota",
+"c-H2TX33073",
+5000,
+2
+],
+[
+"toyota",
+"c-H2MD04315",
+5000,
+2
+],
+[
+"toyota",
+"c-H0OR02127",
+4000,
+2
+],
+[
+"toyota",
+"c-H4LA06211",
+2500,
+1
+],
+[
+"toyota",
+"c-H4UT02296",
+1000,
+1
+],
+[
+"toyota",
+"c-H8CO07045",
+1500,
+1
+],
+[
+"toyota",
+"c-H2OH03125",
+2500,
+1
+],
+[
+"toyota",
+"c-H8IN07184",
+5000,
+2
+],
+[
+"toyota",
+"c-S0SC00149",
+1000,
+1
+],
+[
+"toyota",
+"c-S6FL00640",
+6000,
+2
+],
+[
+"toyota",
+"c-H6IL08329",
+1000,
+1
+],
+[
+"toyota",
+"c-S6NV00200",
+3500,
+2
+],
+[
+"toyota",
+"c-H2CA52089",
+6000,
+5
+],
+[
+"toyota",
+"c-H6TX21301",
+1000,
+1
+],
+[
+"toyota",
+"c-H6CO01141",
+1000,
+1
+],
+[
+"toyota",
+"c-H4GA03126",
+1000,
+1
+],
+[
+"toyota",
+"c-H8AZ09040",
+2500,
+1
+],
+[
+"toyota",
+"c-H2NY01190",
+1500,
+2
+],
+[
+"toyota",
+"c-H0NJ07261",
+2000,
+1
+],
+[
+"toyota",
+"c-H0MO06073",
+2500,
+1
+],
+[
+"toyota",
+"c-H6NE03115",
+1000,
+1
+],
+[
+"toyota",
+"c-H8IA02043",
+2500,
+1
+],
+[
+"toyota",
+"c-H4AR02141",
+7000,
+4
+],
+[
+"toyota",
+"c-S4DE00060",
+5000,
+1
+],
+[
+"toyota",
+"c-H4AL02170",
+5000,
+3
+],
+[
+"toyota",
+"c-H2NJ08232",
+1000,
+1
+],
+[
+"toyota",
+"c-H0CA48024",
+1500,
+1
+],
+[
+"toyota",
+"c-H2NY23228",
+3000,
+3
+],
+[
+"toyota",
+"c-H6IL18088",
+1000,
+1
+],
+[
+"toyota",
+"c-H4AL06098",
+1000,
+1
+],
+[
+"toyota",
+"c-H0TN01118",
+1000,
+1
+],
+[
+"toyota",
+"c-H6FL13148",
+2000,
+1
+],
+[
+"toyota",
+"c-H2CA37304",
+2000,
+2
+],
+[
+"toyota",
+"c-H2CA15094",
+2000,
+1
+],
+[
+"toyota",
+"c-H8FL20032",
+4000,
+2
+],
+[
+"toyota",
+"c-H4VA04066",
+2000,
+2
+],
+[
+"toyota",
+"c-H4MO08162",
+6000,
+3
+],
+[
+"toyota",
+"c-H4RI01265",
+3000,
+1
+],
+[
+"toyota",
+"c-H2MN01223",
+1000,
+1
+],
+[
+"toyota",
+"c-H4MO05234",
+1000,
+1
+],
+[
+"toyota",
+"c-H2VI00082",
+5000,
+2
+],
+[
+"toyota",
+"c-S4NC00162",
+5000,
+3
+],
+[
+"toyota",
+"c-S6MA00296",
+1000,
+1
+],
+[
+"toyota",
+"c-H4GA11061",
+2000,
+2
+],
+[
+"toyota",
+"c-H4NC14015",
+1000,
+1
+],
+[
+"toyota",
+"c-S2TX00106",
+5000,
+1
+],
+[
+"toyota",
+"c-H6TX19099",
+2000,
+2
+],
+[
+"toyota",
+"c-H8VA01147",
+2000,
+2
+],
+[
+"toyota",
+"c-H4FL08168",
+1000,
+1
+],
+[
+"toyota",
+"c-S8TN00337",
+2000,
+2
+],
+[
+"toyota",
+"c-H0MI02094",
+7500,
+3
+],
+[
+"toyota",
+"c-H2NC06114",
+1000,
+1
+],
+[
+"toyota",
+"c-H4OH02248",
+1000,
+1
+],
+[
+"toyota",
+"c-H8TX27049",
+1000,
+1
+],
+[
+"toyota",
+"c-S6GA00374",
+5000,
+1
+],
+[
+"toyota",
+"c-H2KY04121",
+1000,
+1
+],
+[
+"toyota",
+"c-H0LA01087",
+1000,
+1
+],
+[
+"toyota",
+"c-H2CA43245",
+2000,
+1
+],
+[
+"toyota",
+"c-H4NJ10176",
+1500,
+1
+],
+[
+"toyota",
+"c-S6TX00511",
+1000,
+1
+],
+[
+"toyota",
+"c-H8OK01157",
+2500,
+1
+],
+[
+"toyota",
+"c-H2OH14064",
+2500,
+1
+],
+[
+"toyota",
+"c-H0TX35015",
+1000,
+1
+],
+[
+"toyota",
+"c-S4IA00129",
+3500,
+2
+],
+[
+"toyota",
+"c-H2FL07156",
+1000,
+1
+],
+[
+"toyota",
+"c-H8TX21307",
+1000,
+1
+],
+[
+"toyota",
+"c-S2MT00096",
+2000,
+2
+],
+[
+"toyota",
+"c-H6FL06258",
+1000,
+1
+],
+[
+"toyota",
+"c-S0WY00137",
+1000,
+1
+],
+[
+"toyota",
+"c-H0IA04145",
+2500,
+1
+],
+[
+"toyota",
+"c-H4TX10028",
+1000,
+1
+],
+[
+"toyota",
+"c-H4NY22051",
+1000,
+1
+],
+[
+"toyota",
+"c-H2FL14186",
+2000,
+1
+],
+[
+"toyota",
+"c-H8CA39240",
+5000,
+1
+],
+[
+"toyota",
+"c-H2TX08182",
+1000,
+1
+],
+[
+"toyota",
+"c-S6NE00129",
+5000,
+1
+],
+[
+"toyota",
+"c-H2FL25018",
+1000,
+1
+],
+[
+"toyota",
+"c-S4OH00192",
+5000,
+1
+],
+[
+"toyota",
+"c-H0KY06104",
+8500,
+2
+],
+[
+"exxon",
+"c-H4CA20082",
+2000,
+2
+],
+[
+"exxon",
+"c-S6NH00208",
+7500,
+2
+],
+[
+"exxon",
+"c-S4MI00595",
+5000,
+1
+],
+[
+"exxon",
+"c-S6IA00314",
+5000,
+1
+],
+[
+"exxon",
+"c-S6WY00209",
+7500,
+2
+],
+[
+"exxon",
+"c-S6ME00159",
+8500,
+3
+],
+[
+"exxon",
+"c-H2NY23228",
+10000,
+3
+],
+[
+"exxon",
+"c-S6LA00664",
+7500,
+2
+],
+[
+"exxon",
+"c-H8OK01157",
+1000,
+3
+],
+[
+"exxon",
+"c-H2CA13115",
+5000,
+1
+],
+[
+"exxon",
+"c-S6TX00388",
+5000,
+1
+],
+[
+"exxon",
+"c-H4CO08034",
+5000,
+2
+],
+[
+"exxon",
+"c-H4TX12065",
+3500,
+2
+],
+[
+"exxon",
+"c-H4GA03126",
+1000,
+1
+],
+[
+"exxon",
+"c-H6FL09070",
+3500,
+2
+],
+[
+"exxon",
+"c-S4AK00214",
+10000,
+3
+],
+[
+"exxon",
+"c-H2CA31125",
+10000,
+3
+],
+[
+"exxon",
+"c-H2NY17162",
+2500,
+1
+],
+[
+"exxon",
+"c-H8OH12180",
+2500,
+1
+],
+[
+"exxon",
+"c-H4AL06098",
+5000,
+2
+],
+[
+"exxon",
+"c-S6MT00295",
+2500,
+1
+],
+[
+"exxon",
+"c-H2TX01112",
+1500,
+1
+],
+[
+"exxon",
+"c-H8WV03097",
+1500,
+1
+],
+[
+"exxon",
+"c-H8TX29052",
+10000,
+3
+],
+[
+"exxon",
+"c-H6KY01110",
+5000,
+2
+],
+[
+"exxon",
+"c-S6AL00476",
+1000,
+1
+],
+[
+"exxon",
+"c-H8IA02043",
+7500,
+2
+],
+[
+"exxon",
+"c-H0TN03254",
+1500,
+1
+],
+[
+"exxon",
+"c-H8TX27049",
+1500,
+1
+],
+[
+"exxon",
+"c-H4MN06087",
+5000,
+2
+],
+[
+"exxon",
+"c-H4MS02068",
+4000,
+2
+],
+[
+"exxon",
+"c-H2TX23082",
+5000,
+1
+],
+[
+"exxon",
+"c-S4LA00107",
+2500,
+1
+],
+[
+"exxon",
+"c-H6OH04082",
+2500,
+1
+],
+[
+"exxon",
+"c-S2TX00106",
+11000,
+5
+],
+[
+"exxon",
+"c-H4PA13199",
+1000,
+1
+],
+[
+"exxon",
+"c-H2OK04055",
+2500,
+1
+],
+[
+"exxon",
+"c-H0WI05113",
+10000,
+4
+],
+[
+"exxon",
+"c-S0KS00315",
+10000,
+4
+],
+[
+"exxon",
+"c-H4AR02141",
+1000,
+1
+],
+[
+"exxon",
+"c-H4AR04048",
+5000,
+1
+],
+[
+"exxon",
+"c-H2NC08185",
+5000,
+4
+],
+[
+"exxon",
+"c-H8TX02166",
+5000,
+3
+],
+[
+"exxon",
+"c-H2IL01349",
+2500,
+1
+],
+[
+"exxon",
+"c-H6IL02363",
+2500,
+1
+],
+[
+"exxon",
+"c-S0DE00092",
+1000,
+1
+],
+[
+"exxon",
+"c-S2TX00312",
+10000,
+2
+],
+[
+"exxon",
+"c-H6LA04138",
+10000,
+6
+],
+[
+"exxon",
+"c-H2TX14149",
+7000,
+4
+],
+[
+"exxon",
+"c-H0WA02080",
+4000,
+2
+],
+[
+"exxon",
+"c-H0LA01087",
+10000,
+4
+],
+[
+"exxon",
+"c-H0TX11230",
+5000,
+2
+],
+[
+"exxon",
+"c-H8KY02031",
+10000,
+3
+],
+[
+"exxon",
+"c-H2IL10068",
+5000,
+1
+],
+[
+"exxon",
+"c-H6TX08209",
+2500,
+1
+],
+[
+"exxon",
+"c-S8MS00261",
+2000,
+2
+],
+[
+"exxon",
+"c-S6IN00191",
+1500,
+1
+],
+[
+"exxon",
+"c-H0AL07086",
+3500,
+2
+],
+[
+"exxon",
+"c-S6OH00304",
+10000,
+4
+],
+[
+"exxon",
+"c-H4OH06165",
+1000,
+1
+],
+[
+"exxon",
+"c-H2TX33073",
+10000,
+8
+],
+[
+"exxon",
+"c-S0SC00149",
+5000,
+1
+],
+[
+"exxon",
+"c-S6VA00093",
+7500,
+3
+],
+[
+"exxon",
+"c-H0MI10287",
+2500,
+1
+],
+[
+"exxon",
+"c-S4NC00162",
+7500,
+2
+],
+[
+"exxon",
+"c-H4GA01039",
+2500,
+1
+],
+[
+"exxon",
+"c-S8ND00120",
+1000,
+1
+],
+[
+"exxon",
+"c-H2TX08182",
+1000,
+1
+],
+[
+"exxon",
+"c-H4ND00061",
+1000,
+1
+],
+[
+"exxon",
+"c-H2NC02287",
+2500,
+1
+],
+[
+"exxon",
+"c-H2OH16051",
+1000,
+1
+],
+[
+"exxon",
+"c-H6TX15162",
+10000,
+2
+],
+[
+"exxon",
+"c-H8TX07140",
+10000,
+2
+],
+[
+"exxon",
+"c-H0VA09055",
+5000,
+2
+],
+[
+"exxon",
+"c-H2LA05126",
+2500,
+1
+],
+[
+"exxon",
+"c-S4LA00065",
+2500,
+1
+],
+[
+"exxon",
+"c-S6WY00068",
+1000,
+1
+],
+[
+"exxon",
+"c-S8ID00092",
+2500,
+1
+],
+[
+"exxon",
+"c-H0OK05205",
+1000,
+1
+],
+[
+"exxon",
+"c-H0PA03271",
+1000,
+1
+],
+[
+"exxon",
+"c-H6IL18088",
+1000,
+1
+],
+[
+"exxon",
+"c-S4AR00103",
+5000,
+2
+],
+[
+"exxon",
+"c-S2PA00661",
+5000,
+1
+],
+[
+"exxon",
+"c-H6CA46116",
+1000,
+1
+],
+[
+"exxon",
+"c-S0AL00230",
+2500,
+2
+],
+[
+"exxon",
+"c-H2NJ08232",
+1000,
+1
+],
+[
+"exxon",
+"c-S2OK00186",
+3500,
+2
+],
+[
+"exxon",
+"c-H4FL08168",
+2000,
+1
+],
+[
+"exxon",
+"c-H0CA08135",
+2000,
+1
+],
+[
+"exxon",
+"c-H0GA07273",
+2000,
+1
+],
+[
+"exxon",
+"c-H0FL15104",
+2000,
+1
+],
+[
+"exxon",
+"c-H6TX02079",
+5000,
+1
+],
+[
+"exxon",
+"c-S0TN00169",
+5000,
+2
+],
+[
+"mckesson",
+"c-H8TX29052",
+2500,
+1
+],
+[
+"mckesson",
+"c-H8AZ09040",
+6250,
+4
+],
+[
+"mckesson",
+"c-H2NJ08232",
+2500,
+1
+],
+[
+"mckesson",
+"c-H4NY26078",
+5000,
+1
+],
+[
+"mckesson",
+"c-H4NJ03080",
+3000,
+1
+],
+[
+"mckesson",
+"c-H4RI01265",
+2500,
+1
+],
+[
+"mckesson",
+"c-S8ID00027",
+5000,
+1
+],
+[
+"mckesson",
+"c-H2MI07123",
+2000,
+4
+],
+[
+"mckesson",
+"c-H8NY21203",
+2500,
+1
+],
+[
+"mckesson",
+"c-H2IL13153",
+2500,
+1
+],
+[
+"mckesson",
+"c-H4VA08224",
+2500,
+1
+],
+[
+"mckesson",
+"c-H0WA08046",
+6250,
+5
+],
+[
+"mckesson",
+"c-H0PA03271",
+1000,
+1
+],
+[
+"mckesson",
+"c-S6OH00304",
+5000,
+2
+],
+[
+"mckesson",
+"c-H0LA01087",
+5000,
+1
+],
+[
+"mckesson",
+"c-H0CA08135",
+3000,
+1
+],
+[
+"mckesson",
+"c-H0TX24209",
+9000,
+2
+],
+[
+"mckesson",
+"c-S6IA00314",
+5000,
+1
+],
+[
+"mckesson",
+"c-H8NJ03073",
+5000,
+1
+],
+[
+"mckesson",
+"c-H4VA04066",
+5000,
+1
+],
+[
+"mckesson",
+"c-H8TX06266",
+2500,
+1
+],
+[
+"mckesson",
+"c-H0MA04192",
+5000,
+1
+],
+[
+"mckesson",
+"c-H2SC07280",
+2000,
+1
+],
+[
+"mckesson",
+"c-H4CA45170",
+5000,
+2
+],
+[
+"mckesson",
+"c-H4MI12079",
+2500,
+1
+],
+[
+"mckesson",
+"c-S0DE00092",
+2500,
+1
+],
+[
+"mckesson",
+"c-H2FL04211",
+2500,
+1
+],
+[
+"mckesson",
+"c-H2OH11169",
+2500,
+1
+],
+[
+"mckesson",
+"c-H4OH06165",
+5000,
+3
+],
+[
+"mckesson",
+"c-H2GA12121",
+2500,
+1
+],
+[
+"mckesson",
+"c-H8GA06393",
+2500,
+1
+],
+[
+"mckesson",
+"c-H6FL09070",
+2000,
+1
+],
+[
+"mckesson",
+"c-H2OH03125",
+2500,
+1
+],
+[
+"mckesson",
+"c-H6NE03115",
+5000,
+2
+],
+[
+"mckesson",
+"c-H6CA20152",
+5000,
+4
+],
+[
+"mckesson",
+"c-H2CA36439",
+3750,
+6
+],
+[
+"mckesson",
+"c-H4VA07234",
+2500,
+1
+],
+[
+"mckesson",
+"c-H2NV04011",
+2500,
+1
+],
+[
+"mckesson",
+"c-S6VA00093",
+10000,
+3
+],
+[
+"mckesson",
+"c-H4PA13199",
+5000,
+2
+],
+[
+"mckesson",
+"c-H0TX11230",
+5000,
+1
+],
+[
+"mckesson",
+"c-H2OR06066",
+5000,
+2
+],
+[
+"mckesson",
+"c-S4MD00327",
+2500,
+1
+],
+[
+"mckesson",
+"c-H0AL07086",
+2500,
+1
+],
+[
+"mckesson",
+"c-H6NV04020",
+2500,
+1
+],
+[
+"mckesson",
+"c-H2CA39078",
+2500,
+1
+],
+[
+"mckesson",
+"c-H2NJ13075",
+2500,
+1
+],
+[
+"mckesson",
+"c-H2OH13264",
+2500,
+1
+],
+[
+"mckesson",
+"c-H0MN07091",
+5000,
+1
+],
+[
+"mckesson",
+"c-S2TX00106",
+2500,
+1
+],
+[
+"mckesson",
+"c-H8OH12180",
+7500,
+3
+],
+[
+"mckesson",
+"c-H2TX01112",
+2500,
+1
+],
+[
+"mckesson",
+"c-H2KY03206",
+5000,
+1
+],
+[
+"mckesson",
+"c-H8IA02043",
+4000,
+3
+],
+[
+"mckesson",
+"c-H8PA15195",
+2000,
+2
+],
+[
+"mckesson",
+"c-H6IN09143",
+5000,
+2
+],
+[
+"mckesson",
+"c-H4AL06098",
+2000,
+1
+],
+[
+"mckesson",
+"c-H4ND00061",
+5000,
+4
+],
+[
+"mckesson",
+"c-H0UT01205",
+5000,
+2
+],
+[
+"mckesson",
+"c-H2OH15228",
+10000,
+3
+],
+[
+"mckesson",
+"c-S0KS00315",
+2500,
+1
+],
+[
+"mckesson",
+"c-S6FL00640",
+2500,
+1
+],
+[
+"mckesson",
+"c-H2NC08185",
+5000,
+4
+],
+[
+"mckesson",
+"c-H8MA02041",
+5000,
+1
+],
+[
+"mckesson",
+"c-H2TN07103",
+2000,
+1
+],
+[
+"mckesson",
+"c-S2SD00068",
+5000,
+1
+],
+[
+"mckesson",
+"c-H2IL02172",
+1250,
+3
+],
+[
+"mckesson",
+"c-H2CA31125",
+2500,
+3
+],
+[
+"mckesson",
+"c-H6CA44103",
+1250,
+5
+],
+[
+"mckesson",
+"c-H8MA03106",
+5000,
+1
+],
+[
+"mckesson",
+"c-H0TN01118",
+7500,
+4
+],
+[
+"mckesson",
+"c-H0OR02127",
+2000,
+3
+],
+[
+"mckesson",
+"c-H2IL10068",
+2500,
+1
+],
+[
+"mckesson",
+"c-H4GA03126",
+1000,
+1
+],
+[
+"mckesson",
+"c-S2PA00661",
+2500,
+1
+],
+[
+"mckesson",
+"c-H2NY23228",
+2000,
+1
+],
+[
+"mckesson",
+"c-H4TX12065",
+2000,
+1
+],
+[
+"mckesson",
+"c-H4NC13116",
+2000,
+1
+],
+[
+"mckesson",
+"c-S6GA00374",
+5000,
+2
+],
+[
+"mckesson",
+"c-S6MN00499",
+1250,
+1
+],
+[
+"mckesson",
+"c-H2FL15241",
+5000,
+1
+],
+[
+"mckesson",
+"c-H2VA02064",
+5000,
+1
+],
+[
+"mckesson",
+"c-H4MA05084",
+5000,
+1
+],
+[
+"mckesson",
+"c-H6LA04138",
+5000,
+1
+],
+[
+"mckesson",
+"c-H8KY02031",
+5000,
+1
+],
+[
+"jpm",
+"c-H2LA02149",
+2000,
+2
+],
+[
+"jpm",
+"c-H2CA37304",
+1500,
+1
+],
+[
+"jpm",
+"c-H6NV04020",
+8500,
+3
+],
+[
+"jpm",
+"c-H6VA01117",
+1000,
+1
+],
+[
+"jpm",
+"c-H8PA07200",
+1000,
+1
+],
+[
+"jpm",
+"c-H2GA02031",
+2500,
+2
+],
+[
+"jpm",
+"c-H4NH02399",
+1000,
+1
+],
+[
+"jpm",
+"c-H2IL01349",
+1000,
+1
+],
+[
+"jpm",
+"c-H8CO02160",
+1000,
+1
+],
+[
+"jpm",
+"c-H2MD04232",
+1000,
+1
+],
+[
+"jpm",
+"c-H8GA06393",
+1000,
+1
+],
+[
+"jpm",
+"c-H4NY11138",
+1000,
+1
+],
+[
+"jpm",
+"c-H0WA02080",
+3000,
+2
+],
+[
+"jpm",
+"c-H2HI02128",
+4500,
+3
+],
+[
+"jpm",
+"c-H2AK01083",
+2000,
+2
+],
+[
+"jpm",
+"c-H6TX15162",
+7500,
+3
+],
+[
+"jpm",
+"c-H0WI05113",
+6500,
+2
+],
+[
+"jpm",
+"c-H8NJ03073",
+1500,
+1
+],
+[
+"jpm",
+"c-H0IN01150",
+2000,
+2
+],
+[
+"jpm",
+"c-H4DE00045",
+3000,
+2
+],
+[
+"jpm",
+"c-H4MA05084",
+10000,
+4
+],
+[
+"jpm",
+"c-H2IA03119",
+6500,
+3
+],
+[
+"jpm",
+"c-S8ND00120",
+2000,
+1
+],
+[
+"jpm",
+"c-H2OH03125",
+5000,
+3
+],
+[
+"jpm",
+"c-H0TX11230",
+5000,
+1
+],
+[
+"jpm",
+"c-H0WA10034",
+2500,
+1
+],
+[
+"jpm",
+"c-H8AZ09040",
+1000,
+1
+],
+[
+"jpm",
+"c-S6NE00129",
+9500,
+4
+],
+[
+"jpm",
+"c-H0TX15124",
+3000,
+2
+],
+[
+"jpm",
+"c-H6IL08329",
+5000,
+1
+],
+[
+"jpm",
+"c-H2NY17162",
+5000,
+1
+],
+[
+"jpm",
+"c-H4MI08218",
+2000,
+2
+],
+[
+"jpm",
+"c-H2SC02042",
+7000,
+3
+],
+[
+"jpm",
+"c-H8NY06048",
+4500,
+2
+],
+[
+"jpm",
+"c-H4MO05234",
+5000,
+4
+],
+[
+"jpm",
+"c-S2AL00145",
+5000,
+1
+],
+[
+"jpm",
+"c-S4MD00327",
+6500,
+2
+],
+[
+"jpm",
+"c-H8SC04250",
+4000,
+2
+],
+[
+"jpm",
+"c-H8WI01156",
+9500,
+3
+],
+[
+"jpm",
+"c-H6CA24113",
+4000,
+3
+],
+[
+"jpm",
+"c-S6FL00640",
+10000,
+4
+],
+[
+"jpm",
+"c-H4UT03260",
+2000,
+2
+],
+[
+"jpm",
+"c-H4OK06056",
+4500,
+2
+],
+[
+"jpm",
+"c-H8IL14067",
+8500,
+4
+],
+[
+"jpm",
+"c-H6NE03115",
+3000,
+1
+],
+[
+"jpm",
+"c-H0NY15160",
+5000,
+2
+],
+[
+"jpm",
+"c-S4SD00049",
+7500,
+2
+],
+[
+"jpm",
+"c-S0NM00058",
+8500,
+5
+],
+[
+"jpm",
+"c-H2NV04011",
+10000,
+3
+],
+[
+"jpm",
+"c-S6OH00304",
+10000,
+5
+],
+[
+"jpm",
+"c-H8CT04172",
+8500,
+4
+],
+[
+"jpm",
+"c-S6OK04247",
+5000,
+1
+],
+[
+"jpm",
+"c-H8KY02031",
+6500,
+4
+],
+[
+"jpm",
+"c-H0NY02234",
+10000,
+4
+],
+[
+"jpm",
+"c-H4MD06340",
+1000,
+1
+],
+[
+"jpm",
+"c-S6MT00295",
+1000,
+1
+],
+[
+"jpm",
+"c-H0IN03198",
+1000,
+3
+],
+[
+"jpm",
+"c-S2NC00505",
+1500,
+1
+],
+[
+"jpm",
+"c-H6NY03247",
+5000,
+2
+],
+[
+"jpm",
+"c-H2CA39078",
+5000,
+2
+],
+[
+"jpm",
+"c-H0MI03316",
+1000,
+1
+],
+[
+"jpm",
+"c-H2IL10068",
+10000,
+2
+],
+[
+"jpm",
+"c-H8MA02041",
+10000,
+3
+],
+[
+"jpm",
+"c-H4WI04183",
+2000,
+1
+],
+[
+"jpm",
+"c-H2AL03032",
+2000,
+1
+],
+[
+"jpm",
+"c-H2NE01118",
+3500,
+2
+],
+[
+"jpm",
+"c-H8PA10147",
+8500,
+3
+],
+[
+"jpm",
+"c-H2NJ13075",
+1000,
+1
+],
+[
+"jpm",
+"c-H4NY26078",
+2000,
+1
+],
+[
+"jpm",
+"c-H2NY10092",
+10000,
+3
+],
+[
+"jpm",
+"c-H4OR05304",
+4000,
+3
+],
+[
+"jpm",
+"c-H2NY06116",
+2000,
+2
+],
+[
+"jpm",
+"c-H2NY04244",
+3500,
+3
+],
+[
+"jpm",
+"c-H2OH13264",
+2000,
+1
+],
+[
+"jpm",
+"c-H2NC02287",
+1000,
+1
+],
+[
+"jpm",
+"c-H4PA13199",
+2000,
+1
+],
+[
+"jpm",
+"c-S0DE00092",
+10000,
+3
+],
+[
+"jpm",
+"c-H8CA39240",
+7500,
+2
+],
+[
+"jpm",
+"c-S2TX00106",
+2500,
+1
+],
+[
+"jpm",
+"c-H0LA01087",
+10000,
+2
+],
+[
+"jpm",
+"c-H2TX33040",
+3000,
+2
+],
+[
+"jpm",
+"c-H2FL15241",
+2000,
+2
+],
+[
+"jpm",
+"c-H6IL18088",
+2500,
+1
+],
+[
+"jpm",
+"c-H0MI02094",
+10000,
+2
+],
+[
+"jpm",
+"c-H4MN06087",
+10000,
+2
+],
+[
+"jpm",
+"c-S6ME00159",
+10000,
+2
+],
+[
+"jpm",
+"c-H2OH15228",
+1000,
+1
+],
+[
+"jpm",
+"c-H6FL09070",
+3500,
+2
+],
+[
+"jpm",
+"c-S6IA00314",
+5000,
+1
+],
+[
+"jpm",
+"c-H2MO02102",
+10000,
+2
+],
+[
+"jpm",
+"c-S4AK00214",
+10000,
+2
+],
+[
+"jpm",
+"c-H6LA04138",
+10000,
+2
+],
+[
+"jpm",
+"c-H4FL08168",
+2000,
+2
+],
+[
+"jpm",
+"c-H6CA20152",
+2500,
+1
+],
+[
+"jpm",
+"c-H0WA08046",
+3000,
+2
+],
+[
+"jpm",
+"c-H8IN07184",
+2000,
+1
+],
+[
+"jpm",
+"c-H8FL27185",
+4000,
+2
+],
+[
+"jpm",
+"c-H2MO04207",
+2000,
+2
+],
+[
+"jpm",
+"c-H8CT01046",
+2000,
+1
+],
+[
+"jpm",
+"c-H0AR03055",
+2000,
+1
+],
+[
+"jpm",
+"c-H8TX29052",
+1000,
+1
+],
+[
+"jpm",
+"c-H2CA52089",
+1000,
+1
+],
+[
+"jpm",
+"c-H8CA01109",
+2500,
+1
+],
+[
+"jpm",
+"c-H2RI02184",
+1000,
+1
+],
+[
+"jpm",
+"c-H4CA16197",
+2000,
+1
+],
+[
+"jpm",
+"c-H0FL03175",
+1000,
+1
+],
+[
+"jpm",
+"c-H8NY25105",
+2000,
+1
+],
+[
+"jpm",
+"c-H2MD05155",
+3000,
+1
+],
+[
+"jpm",
+"c-H4NC14015",
+2000,
+2
+],
+[
+"jpm",
+"c-H6FL09179",
+1000,
+1
+],
+[
+"jpm",
+"c-H4NY22051",
+1000,
+1
+],
+[
+"jpm",
+"c-H8IL06139",
+2500,
+1
+],
+[
+"jpm",
+"c-H8CO07045",
+1000,
+1
+],
+[
+"jpm",
+"c-H6TX19099",
+2000,
+1
+],
+[
+"jpm",
+"c-H0KS01123",
+1000,
+1
+],
+[
+"jpm",
+"c-H2NC08185",
+2500,
+1
+],
+[
+"jpm",
+"c-H4NJ03080",
+1000,
+1
+],
+[
+"jpm",
+"c-H6FL13148",
+1000,
+1
+],
+[
+"jpm",
+"c-H0AL07086",
+1000,
+1
+],
+[
+"jpm",
+"c-H4NC06177",
+2000,
+2
+],
+[
+"jpm",
+"c-H6NJ05171",
+10000,
+2
+],
+[
+"jpm",
+"c-H6CO05142",
+1000,
+1
+],
+[
+"jpm",
+"c-H4MO08162",
+10000,
+2
+],
+[
+"jpm",
+"c-H0MO06073",
+2500,
+1
+],
+[
+"jpm",
+"c-H4NY04158",
+1000,
+1
+],
+[
+"jpm",
+"c-S2PA00661",
+2500,
+2
+],
+[
+"jpm",
+"c-H0TX24209",
+1000,
+1
+],
+[
+"jpm",
+"c-S0TN00169",
+7500,
+2
+],
+[
+"jpm",
+"c-H2CA31125",
+10000,
+2
+],
+[
+"jpm",
+"c-S0WY00137",
+5000,
+2
+],
+[
+"jpm",
+"c-S6VA00093",
+10000,
+3
+],
+[
+"jpm",
+"c-S4LA00107",
+2500,
+1
+],
+[
+"jpm",
+"c-H4MT02098",
+2000,
+2
+],
+[
+"jpm",
+"c-S0SC00149",
+2000,
+2
+],
+[
+"jpm",
+"c-H0TX22302",
+1000,
+1
+],
+[
+"jpm",
+"c-S2OK00186",
+1000,
+1
+],
+[
+"jpm",
+"c-H0MA04192",
+1000,
+1
+],
+[
+"jpm",
+"c-S4AR00103",
+5000,
+2
+],
+[
+"jpm",
+"c-H8NV03036",
+1000,
+1
+],
+[
+"jpm",
+"c-S2MT00096",
+2500,
+1
+],
+[
+"jpm",
+"c-H4GA11061",
+2000,
+1
+],
+[
+"jpm",
+"c-S4IA00129",
+5000,
+1
+],
+[
+"jpm",
+"c-S8ID00092",
+1000,
+1
+],
+[
+"jpm",
+"c-H2GA13012",
+1000,
+1
+],
+[
+"jpm",
+"c-H4GA03126",
+1000,
+1
+],
+[
+"jpm",
+"c-H0OK05205",
+1500,
+1
+],
+[
+"jpm",
+"c-H8SD01055",
+2000,
+2
+],
+[
+"jpm",
+"c-H4AZ06045",
+1000,
+1
+],
+[
+"jpm",
+"c-H2OH14064",
+1000,
+1
+],
+[
+"jpm",
+"c-H2CA50026",
+1500,
+1
+],
+[
+"jpm",
+"c-S4NC00162",
+4500,
+1
+],
+[
+"jpm",
+"c-H8KS04112",
+2500,
+1
+],
+[
+"jpm",
+"c-H0MI10287",
+2500,
+1
+],
+[
+"jpm",
+"c-H8OK01157",
+2500,
+1
+],
+[
+"jpm",
+"c-H6IL08147",
+2000,
+1
+],
+[
+"jpm",
+"c-H4AR02141",
+10000,
+2
+],
+[
+"jpm",
+"c-H4KS02164",
+2000,
+2
+],
+[
+"jpm",
+"c-H6OH08315",
+2500,
+1
+],
+[
+"jpm",
+"c-H0KY06104",
+10000,
+2
+],
+[
+"jpm",
+"c-S8MS00261",
+2500,
+1
+],
+[
+"jpm",
+"c-S4WV00159",
+2500,
+1
+],
+[
+"cigna",
+"c-H2MO07143",
+10000,
+5
+],
+[
+"cigna",
+"c-H8WA08189",
+1000,
+3
+],
+[
+"cigna",
+"c-H6VA11066",
+2000,
+2
+],
+[
+"cigna",
+"c-H2OR04095",
+1000,
+1
+],
+[
+"cigna",
+"c-S0TN00169",
+7500,
+3
+],
+[
+"cigna",
+"c-H2CA37304",
+1000,
+1
+],
+[
+"cigna",
+"c-H8MA02041",
+10000,
+4
+],
+[
+"cigna",
+"c-H6FL06258",
+8500,
+5
+],
+[
+"cigna",
+"c-S0KY00156",
+2500,
+1
+],
+[
+"cigna",
+"c-S6NE00129",
+7500,
+2
+],
+[
+"cigna",
+"c-H2CA31125",
+10000,
+3
+],
+[
+"cigna",
+"c-H2IL13153",
+3500,
+2
+],
+[
+"cigna",
+"c-H2NV04011",
+8000,
+4
+],
+[
+"cigna",
+"c-H2AL03032",
+10000,
+2
+],
+[
+"cigna",
+"c-H4IL12060",
+5000,
+4
+],
+[
+"cigna",
+"c-H4MA05084",
+10000,
+6
+],
+[
+"cigna",
+"c-H6CO05142",
+3500,
+2
+],
+[
+"cigna",
+"c-H4MO08162",
+7500,
+2
+],
+[
+"cigna",
+"c-H8CT05245",
+1000,
+1
+],
+[
+"cigna",
+"c-H4VA08224",
+2500,
+1
+],
+[
+"cigna",
+"c-H0MN07091",
+7500,
+3
+],
+[
+"cigna",
+"c-H2MN01223",
+2500,
+1
+],
+[
+"cigna",
+"c-H4NJ01084",
+2000,
+2
+],
+[
+"cigna",
+"c-S6NV00200",
+2500,
+1
+],
+[
+"cigna",
+"c-H4GA03126",
+7500,
+3
+],
+[
+"cigna",
+"c-H2FL04211",
+5000,
+3
+],
+[
+"cigna",
+"c-H2IN02295",
+5000,
+2
+],
+[
+"cigna",
+"c-S4MI00595",
+5000,
+1
+],
+[
+"cigna",
+"c-H8MN08043",
+1000,
+1
+],
+[
+"cigna",
+"c-H6IL18088",
+2500,
+1
+],
+[
+"cigna",
+"c-H2OH14064",
+1000,
+1
+],
+[
+"cigna",
+"c-H0TX04219",
+2500,
+1
+],
+[
+"cigna",
+"c-S6IL00292",
+2500,
+1
+],
+[
+"cigna",
+"c-H2KY03206",
+2000,
+2
+],
+[
+"cigna",
+"c-H6NC09200",
+2500,
+1
+],
+[
+"cigna",
+"c-H6CA46116",
+1500,
+1
+],
+[
+"cigna",
+"c-H4WA06117",
+1000,
+1
+],
+[
+"cigna",
+"c-S6KY00286",
+4000,
+1
+],
+[
+"cigna",
+"c-H4OR03192",
+1000,
+1
+],
+[
+"cigna",
+"c-H8MA03106",
+1000,
+1
+],
+[
+"cigna",
+"c-H8CT01046",
+20000,
+5
+],
+[
+"cigna",
+"c-S0NM00058",
+2500,
+3
+],
+[
+"cigna",
+"c-H8CA01109",
+7500,
+3
+],
+[
+"cigna",
+"c-H2NY04244",
+1000,
+1
+],
+[
+"cigna",
+"c-H6FL09179",
+10000,
+5
+],
+[
+"cigna",
+"c-H4MD02232",
+1000,
+3
+],
+[
+"cigna",
+"c-H4MI07103",
+10000,
+2
+],
+[
+"cigna",
+"c-H4NC05146",
+10000,
+2
+],
+[
+"cigna",
+"c-H2TX01112",
+6000,
+3
+],
+[
+"cigna",
+"c-H0PA03271",
+2500,
+1
+],
+[
+"cigna",
+"c-H4NC06177",
+6000,
+3
+],
+[
+"cigna",
+"c-S2NM00088",
+2500,
+1
+],
+[
+"cigna",
+"c-H2MO04207",
+3500,
+2
+],
+[
+"cigna",
+"c-S6LA00664",
+5000,
+1
+],
+[
+"cigna",
+"c-H6OH04082",
+7500,
+4
+],
+[
+"cigna",
+"c-H6IN09143",
+1000,
+1
+],
+[
+"cigna",
+"c-H4MD03156",
+1000,
+1
+],
+[
+"cigna",
+"c-H6CO01141",
+10000,
+4
+],
+[
+"cigna",
+"c-H0WA08046",
+6000,
+3
+],
+[
+"cigna",
+"c-H4PA13199",
+6000,
+3
+],
+[
+"cigna",
+"c-H8OH12180",
+6000,
+3
+],
+[
+"cigna",
+"c-H0LA01087",
+10000,
+4
+],
+[
+"cigna",
+"c-H8MO09146",
+2500,
+1
+],
+[
+"cigna",
+"c-H8CA39174",
+2500,
+1
+],
+[
+"cigna",
+"c-H2OH15228",
+7500,
+4
+],
+[
+"cigna",
+"c-H2LA02149",
+8500,
+4
+],
+[
+"cigna",
+"c-H0AL07086",
+2500,
+1
+],
+[
+"cigna",
+"c-H0WA10034",
+10000,
+4
+],
+[
+"cigna",
+"c-H2CA52089",
+5000,
+2
+],
+[
+"cigna",
+"c-H6VA01117",
+2500,
+1
+],
+[
+"cigna",
+"c-H2NJ13075",
+2000,
+1
+],
+[
+"cigna",
+"c-S6NH00091",
+2500,
+3
+],
+[
+"cigna",
+"c-S4UT00282",
+1000,
+1
+],
+[
+"cigna",
+"c-H4MO01134",
+10000,
+4
+],
+[
+"cigna",
+"c-H6WA09025",
+5000,
+1
+],
+[
+"cigna",
+"c-H4OH06165",
+3000,
+2
+],
+[
+"cigna",
+"c-H2TN07103",
+10000,
+3
+],
+[
+"cigna",
+"c-H0UT01205",
+2000,
+2
+],
+[
+"cigna",
+"c-H2MO02102",
+10000,
+4
+],
+[
+"cigna",
+"c-S2TX00106",
+10000,
+3
+],
+[
+"cigna",
+"c-H4NJ09194",
+1000,
+1
+],
+[
+"cigna",
+"c-S6FL00640",
+6500,
+2
+],
+[
+"cigna",
+"c-H6LA04138",
+10000,
+2
+],
+[
+"cigna",
+"c-H6CA24303",
+2500,
+1
+],
+[
+"cigna",
+"c-H2IL10068",
+3500,
+2
+],
+[
+"cigna",
+"c-S4HI00136",
+2500,
+1
+],
+[
+"cigna",
+"c-H8NY21203",
+5000,
+2
+],
+[
+"cigna",
+"c-H8NJ03073",
+10000,
+2
+],
+[
+"cigna",
+"c-H2OH16051",
+1000,
+1
+],
+[
+"cigna",
+"c-H8OH05036",
+7500,
+3
+],
+[
+"cigna",
+"c-S2MO00544",
+5000,
+3
+],
+[
+"cigna",
+"c-H2RI02184",
+1000,
+1
+],
+[
+"cigna",
+"c-H4CA20082",
+1500,
+1
+],
+[
+"cigna",
+"c-S6OH00304",
+10000,
+3
+],
+[
+"cigna",
+"c-H2NY06116",
+1000,
+1
+],
+[
+"cigna",
+"c-H4MN06087",
+7500,
+2
+],
+[
+"cigna",
+"c-H8TX07140",
+2500,
+1
+],
+[
+"cigna",
+"c-H8CO07045",
+2500,
+2
+],
+[
+"cigna",
+"c-H0CA03078",
+2500,
+1
+],
+[
+"cigna",
+"c-H6NV04020",
+1000,
+1
+],
+[
+"cigna",
+"c-H2NJ08232",
+3000,
+3
+],
+[
+"cigna",
+"c-H8PA13125",
+1000,
+1
+],
+[
+"cigna",
+"c-H8CA39240",
+2500,
+3
+],
+[
+"cigna",
+"c-H8WI01156",
+1500,
+3
+],
+[
+"cigna",
+"c-H2CA39078",
+5000,
+3
+],
+[
+"cigna",
+"c-H4WI04183",
+2500,
+1
+],
+[
+"cigna",
+"c-H4OR05304",
+1000,
+1
+],
+[
+"cigna",
+"c-H6PA08277",
+6000,
+4
+],
+[
+"cigna",
+"c-H8KS03155",
+5000,
+2
+],
+[
+"cigna",
+"c-H4MI08218",
+1000,
+1
+],
+[
+"cigna",
+"c-H4NJ03080",
+2500,
+1
+],
+[
+"cigna",
+"c-S2SD00068",
+2500,
+1
+],
+[
+"cigna",
+"c-H0MI03316",
+2500,
+1
+],
+[
+"cigna",
+"c-H2CA47188",
+2500,
+1
+],
+[
+"cigna",
+"c-S2WA00189",
+2000,
+1
+],
+[
+"cigna",
+"c-H0VA09055",
+2500,
+1
+],
+[
+"cigna",
+"c-H2TX33073",
+1000,
+1
+],
+[
+"cigna",
+"c-H4NY26078",
+1000,
+1
+],
+[
+"cigna",
+"c-H6NJ05171",
+5000,
+2
+],
+[
+"cigna",
+"c-S6MI00426",
+5000,
+1
+],
+[
+"cigna",
+"c-H4ND00061",
+1000,
+1
+],
+[
+"cigna",
+"c-H2HI02128",
+1000,
+1
+],
+[
+"cigna",
+"c-S6MN00499",
+10000,
+2
+],
+[
+"cigna",
+"c-H0IN01150",
+5000,
+1
+],
+[
+"cigna",
+"c-H4VA04066",
+6000,
+3
+],
+[
+"cigna",
+"c-H6CA20152",
+5000,
+1
+],
+[
+"cigna",
+"c-H2NY10092",
+10000,
+2
+],
+[
+"cigna",
+"c-H4TX32089",
+1000,
+1
+],
+[
+"cigna",
+"c-H2OH13264",
+1000,
+1
+],
+[
+"cigna",
+"c-H6FL13148",
+2500,
+3
+],
+[
+"cigna",
+"c-H4CA33119",
+2500,
+1
+],
+[
+"cigna",
+"c-H8AZ09040",
+2500,
+1
+],
+[
+"cigna",
+"c-H8PA07200",
+2500,
+1
+],
+[
+"cigna",
+"c-H4MO03221",
+2500,
+1
+],
+[
+"cigna",
+"c-H8PA15195",
+2500,
+1
+],
+[
+"cigna",
+"c-H2IL17147",
+1000,
+1
+],
+[
+"cigna",
+"c-H2OR01133",
+1000,
+1
+],
+[
+"cigna",
+"c-H2OR06066",
+2500,
+1
+],
+[
+"cigna",
+"c-H2AK01083",
+2500,
+1
+],
+[
+"cigna",
+"c-H6NE03115",
+1000,
+1
+],
+[
+"cigna",
+"c-S6RI00163",
+2500,
+1
+],
+[
+"cigna",
+"c-H8CO02160",
+2500,
+1
+],
+[
+"cigna",
+"c-H4CA45170",
+1000,
+1
+],
+[
+"cigna",
+"c-S4LA00107",
+2500,
+1
+],
+[
+"cigna",
+"c-H2CA13115",
+1000,
+1
+],
+[
+"cigna",
+"c-H6TX19099",
+2500,
+1
+],
+[
+"cigna",
+"c-H0OR02127",
+1000,
+1
+],
+[
+"cigna",
+"c-H2VI00082",
+2500,
+1
+],
+[
+"cigna",
+"c-H4NY22085",
+2000,
+1
+],
+[
+"cigna",
+"c-H8CT04172",
+2500,
+1
+],
+[
+"cigna",
+"c-H2NM02191",
+2500,
+1
+],
+[
+"cigna",
+"c-S2AL00145",
+2500,
+1
+],
+[
+"cigna",
+"c-S4NC00162",
+2500,
+1
+],
+[
+"cigna",
+"c-H8KY02031",
+7500,
+2
+],
+[
+"cigna",
+"c-H0MO06073",
+2500,
+1
+],
+[
+"cigna",
+"c-H0MI10287",
+2500,
+1
+],
+[
+"cigna",
+"c-H2TX30178",
+2500,
+1
+],
+[
+"cigna",
+"c-H2CT02112",
+5000,
+1
+],
+[
+"cigna",
+"c-H4MO05234",
+1000,
+1
+],
+[
+"cigna",
+"c-H8PA06087",
+5000,
+1
+],
+[
+"cigna",
+"c-S4AZ00139",
+2500,
+1
+],
+[
+"cigna",
+"c-S6VA00093",
+2500,
+1
+],
+[
+"cigna",
+"c-H8OK01157",
+10000,
+2
+],
+[
+"cigna",
+"c-H8MI11254",
+5000,
+1
+],
+[
+"cigna",
+"c-H6FL09070",
+2500,
+1
+],
+[
+"cigna",
+"c-H0KY06104",
+6000,
+2
+],
+[
+"cigna",
+"c-H6NY03247",
+2500,
+1
+],
+[
+"cigna",
+"c-H2IL02172",
+1000,
+1
+],
+[
+"cigna",
+"c-S4AK00099",
+2500,
+1
+],
+[
+"cigna",
+"c-H2CA14162",
+1000,
+1
+],
+[
+"cigna",
+"c-H4RI01265",
+1000,
+1
+],
+[
+"cigna",
+"c-S2PA00661",
+5000,
+1
+],
+[
+"cigna",
+"c-S6ME00159",
+2500,
+1
+],
+[
+"cigna",
+"c-S4OH00192",
+2500,
+1
+],
+[
+"cigna",
+"c-H2OH03125",
+1000,
+1
+],
+[
+"cigna",
+"c-S4IN00196",
+5000,
+1
+],
+[
+"cigna",
+"c-S0AL00230",
+5000,
+1
+],
+[
+"cigna",
+"c-S2MT00096",
+2500,
+1
+],
+[
+"cigna",
+"c-H0FL03175",
+3000,
+1
+],
+[
+"cigna",
+"c-H0NY02234",
+5000,
+1
+],
+[
+"cigna",
+"c-H4AZ06045",
+2500,
+1
+],
+[
+"cigna",
+"c-H0IA04145",
+2500,
+1
+],
+[
+"pepsico",
+"c-H0WI03175",
+1000,
+1
+],
+[
+"pepsico",
+"c-H2CA13115",
+1000,
+1
+],
+[
+"pepsico",
+"c-H8NJ03073",
+6000,
+2
+],
+[
+"pepsico",
+"c-H2OH11169",
+1000,
+1
+],
+[
+"pepsico",
+"c-H2NC02287",
+2000,
+2
+],
+[
+"pepsico",
+"c-H4RI01265",
+1000,
+1
+],
+[
+"pepsico",
+"c-H0FL03175",
+1000,
+1
+],
+[
+"pepsico",
+"c-H0WA02080",
+2000,
+2
+],
+[
+"pepsico",
+"c-H2NY23228",
+1000,
+1
+],
+[
+"pepsico",
+"c-S4IN00196",
+1500,
+1
+],
+[
+"pepsico",
+"c-H4WI08119",
+1000,
+1
+],
+[
+"pepsico",
+"c-H0VA09055",
+1000,
+1
+],
+[
+"pepsico",
+"c-S0AR00150",
+7500,
+3
+],
+[
+"pepsico",
+"c-H0TN01118",
+1000,
+1
+],
+[
+"pepsico",
+"c-S6NC00407",
+3000,
+1
+],
+[
+"pepsico",
+"c-H2AZ02360",
+3000,
+1
+],
+[
+"pepsico",
+"c-H4CA20082",
+1000,
+1
+],
+[
+"pepsico",
+"c-H8NY21203",
+1000,
+1
+],
+[
+"pepsico",
+"c-H4NY16087",
+1000,
+1
+],
+[
+"pepsico",
+"c-H6FL09179",
+1000,
+1
+],
+[
+"pepsico",
+"c-H2MN01223",
+1000,
+1
+],
+[
+"pepsico",
+"c-H4MD06340",
+1000,
+1
+],
+[
+"pepsico",
+"c-S2TX00312",
+2500,
+1
+],
+[
+"pepsico",
+"c-H2OH16051",
+1000,
+1
+],
+[
+"pepsico",
+"c-H6KS01179",
+2500,
+1
+],
+[
+"pepsico",
+"c-H6IN09143",
+1000,
+1
+],
+[
+"pepsico",
+"c-H8KY02031",
+2500,
+1
+],
+[
+"pepsico",
+"c-S2TX00106",
+2500,
+1
+],
+[
+"pepsico",
+"c-H2IL13153",
+2500,
+1
+],
+[
+"pepsico",
+"c-H8MI11254",
+2500,
+1
+],
+[
+"pepsico",
+"c-H2NC07096",
+1000,
+1
+],
+[
+"pepsico",
+"c-H8PA05071",
+2500,
+1
+],
+[
+"pepsico",
+"c-H8SD01055",
+2500,
+2
+],
+[
+"pepsico",
+"c-S0ND00093",
+2500,
+1
+],
+[
+"pepsico",
+"c-H6CA44103",
+2500,
+1
+],
+[
+"cocacola",
+"c-H2OH11169",
+2000,
+1
+],
+[
+"cocacola",
+"c-H8GA06393",
+5000,
+3
+],
+[
+"cocacola",
+"c-H6IN09143",
+2500,
+1
+],
+[
+"cocacola",
+"c-H0OR02127",
+1000,
+1
+],
+[
+"cocacola",
+"c-H0OK05205",
+2500,
+1
+],
+[
+"cocacola",
+"c-H0WI03175",
+1000,
+1
+],
+[
+"cocacola",
+"c-H2GA12121",
+3000,
+2
+],
+[
+"cocacola",
+"c-H4GA03126",
+7500,
+6
+],
+[
+"cocacola",
+"c-H6NE03115",
+2000,
+2
+],
+[
+"cocacola",
+"c-H2CA52089",
+2500,
+1
+],
+[
+"cocacola",
+"c-H2TX01112",
+2500,
+2
+],
+[
+"cocacola",
+"c-H6IL18088",
+3500,
+2
+],
+[
+"cocacola",
+"c-S0AR00150",
+2500,
+1
+],
+[
+"cocacola",
+"c-H6FL01390",
+1500,
+1
+],
+[
+"cocacola",
+"c-H4RI01265",
+1000,
+1
+],
+[
+"cocacola",
+"c-H2OH15228",
+2000,
+2
+],
+[
+"cocacola",
+"c-H4MO08162",
+8500,
+4
+],
+[
+"cocacola",
+"c-S0ND00093",
+3500,
+2
+],
+[
+"cocacola",
+"c-H6CA20152",
+5000,
+2
+],
+[
+"cocacola",
+"c-H8KY02031",
+1500,
+1
+],
+[
+"cocacola",
+"c-H0TN01118",
+1000,
+3
+],
+[
+"cocacola",
+"c-H0VA09055",
+1000,
+1
+],
+[
+"cocacola",
+"c-S4LA00107",
+1000,
+1
+],
+[
+"cocacola",
+"c-H8MA02041",
+5000,
+1
+],
+[
+"cocacola",
+"c-H2IL10068",
+3500,
+1
+],
+[
+"cocacola",
+"c-H8KS04112",
+5000,
+2
+],
+[
+"cocacola",
+"c-H2GA13012",
+5000,
+2
+],
+[
+"cocacola",
+"c-H0GA05301",
+5000,
+2
+],
+[
+"cocacola",
+"c-H0GA07273",
+1500,
+1
+],
+[
+"cocacola",
+"c-H8WV03097",
+1000,
+1
+],
+[
+"cocacola",
+"c-H4GA10071",
+5000,
+1
+],
+[
+"cocacola",
+"c-H2GA02031",
+6000,
+3
+],
+[
+"cocacola",
+"c-H4GA11061",
+1500,
+1
+],
+[
+"cocacola",
+"c-S6GA00374",
+5000,
+1
+],
+[
+"cocacola",
+"c-S2MT00096",
+5000,
+2
+],
+[
+"cocacola",
+"c-H2IN02295",
+1000,
+1
+],
+[
+"cocacola",
+"c-H8OK01157",
+2500,
+1
+],
+[
+"cocacola",
+"c-H0IA04145",
+2500,
+1
+],
+[
+"cocacola",
+"c-H4MN06087",
+1000,
+1
+],
+[
+"cocacola",
+"c-H6GA04129",
+1000,
+1
+],
+[
+"cocacola",
+"c-H0GA08099",
+5000,
+1
+],
+[
+"pg",
+"c-H2LA02149",
+1000,
+1
+],
+[
+"pg",
+"c-S6IL00292",
+1500,
+1
+],
+[
+"pg",
+"c-S2WA00189",
+3000,
+3
+],
+[
+"pg",
+"c-S0KS00315",
+3000,
+2
+],
+[
+"pg",
+"c-H2OH15228",
+5000,
+5
+],
+[
+"pg",
+"c-H2MA09072",
+1000,
+2
+],
+[
+"pg",
+"c-H8NJ03073",
+7500,
+3
+],
+[
+"pg",
+"c-H0NY11078",
+1000,
+1
+],
+[
+"pg",
+"c-H4DE00045",
+2000,
+1
+],
+[
+"pg",
+"c-H6CA05195",
+2000,
+2
+],
+[
+"pg",
+"c-H8OH05036",
+3000,
+3
+],
+[
+"pg",
+"c-H2NC08185",
+2000,
+1
+],
+[
+"pg",
+"c-H2OH14064",
+1000,
+1
+],
+[
+"pg",
+"c-S0DE00092",
+5000,
+3
+],
+[
+"pg",
+"c-H6FL09070",
+2000,
+2
+],
+[
+"pg",
+"c-H4VA04066",
+1000,
+1
+],
+[
+"pg",
+"c-H4MO08162",
+7500,
+3
+],
+[
+"pg",
+"c-H4RI01265",
+2000,
+2
+],
+[
+"pg",
+"c-H0WA02080",
+2000,
+2
+],
+[
+"pg",
+"c-H2NY06116",
+1000,
+2
+],
+[
+"pg",
+"c-S6IN00191",
+2000,
+1
+],
+[
+"pg",
+"c-S6WY00068",
+5500,
+4
+],
+[
+"pg",
+"c-S4WV00159",
+1500,
+2
+],
+[
+"pg",
+"c-S4DE00060",
+6000,
+3
+],
+[
+"pg",
+"c-H6CA20152",
+3500,
+2
+],
+[
+"pg",
+"c-S8ID00092",
+1500,
+2
+],
+[
+"pg",
+"c-H4KS02164",
+1000,
+1
+],
+[
+"pg",
+"c-S6OR00110",
+2500,
+1
+],
+[
+"pg",
+"c-H2IL10068",
+4000,
+3
+],
+[
+"pg",
+"c-H8MA02041",
+5000,
+2
+],
+[
+"pg",
+"c-S6VA00093",
+2500,
+1
+],
+[
+"pg",
+"c-H4NY11138",
+3000,
+1
+],
+[
+"pg",
+"c-H0UT01205",
+5000,
+3
+],
+[
+"pg",
+"c-H2OH11169",
+2000,
+1
+],
+[
+"pg",
+"c-H8KS03155",
+2000,
+1
+],
+[
+"pg",
+"c-H0LA01087",
+5000,
+1
+],
+[
+"pg",
+"c-H2GA02031",
+1000,
+1
+],
+[
+"pg",
+"c-H2TX01112",
+1000,
+1
+],
+[
+"pg",
+"c-H8IA02043",
+2000,
+2
+],
+[
+"pg",
+"c-H6LA04138",
+7500,
+3
+],
+[
+"pg",
+"c-H4NC06177",
+2000,
+1
+],
+[
+"pg",
+"c-S6NH00091",
+2500,
+1
+],
+[
+"pg",
+"c-H2NY23228",
+1000,
+1
+],
+[
+"pg",
+"c-H4MI08218",
+1000,
+1
+],
+[
+"pg",
+"c-H2CA03157",
+1000,
+1
+],
+[
+"pg",
+"c-S4UT00282",
+2500,
+1
+],
+[
+"pg",
+"c-H4CA20082",
+2000,
+1
+],
+[
+"pg",
+"c-H2NY10092",
+10000,
+3
+],
+[
+"pg",
+"c-H0MA04192",
+1000,
+1
+],
+[
+"pg",
+"c-S6OH00304",
+3500,
+1
+],
+[
+"pg",
+"c-H8KY02031",
+5000,
+2
+],
+[
+"pg",
+"c-S8NY00082",
+7500,
+3
+],
+[
+"pg",
+"c-S2SD00068",
+5000,
+1
+],
+[
+"pg",
+"c-H8NY06048",
+3000,
+1
+],
+[
+"pg",
+"c-S4OK00232",
+2500,
+1
+],
+[
+"pg",
+"c-H4MN06087",
+3000,
+1
+],
+[
+"pg",
+"c-H2OH13264",
+3000,
+1
+],
+[
+"pg",
+"c-H8PA13125",
+5000,
+1
+],
+[
+"pg",
+"c-H0WA08046",
+5000,
+1
+],
+[
+"pg",
+"c-H6FL09179",
+2000,
+1
+],
+[
+"pg",
+"c-H8PA06087",
+3000,
+2
+],
+[
+"pg",
+"c-S4OH00192",
+3500,
+2
+],
+[
+"pg",
+"c-H2OH03125",
+4000,
+1
+],
+[
+"pg",
+"c-H6CA44103",
+2000,
+1
+],
+[
+"pg",
+"c-H8OH12180",
+2500,
+1
+],
+[
+"pg",
+"c-H6NE03115",
+2000,
+2
+],
+[
+"pg",
+"c-S6ME00159",
+5000,
+4
+],
+[
+"pg",
+"c-H8KS04112",
+2000,
+2
+],
+[
+"pg",
+"c-H2LA05126",
+2000,
+4
+],
+[
+"pg",
+"c-H2OH03067",
+1000,
+1
+],
+[
+"pg",
+"c-H2CA52089",
+2000,
+1
+],
+[
+"pg",
+"c-S0KS00091",
+3000,
+1
+],
+[
+"pg",
+"c-H6IL18088",
+2500,
+1
+],
+[
+"pg",
+"c-H0FL03175",
+2000,
+1
+],
+[
+"pg",
+"c-H2NV04011",
+2000,
+1
+],
+[
+"pg",
+"c-H4MI12079",
+2000,
+1
+],
+[
+"pg",
+"c-H4WI08119",
+1000,
+1
+],
+[
+"pg",
+"c-H4WV02205",
+1000,
+2
+],
+[
+"pg",
+"c-S2TX00106",
+3500,
+3
+],
+[
+"pg",
+"c-H2CA31125",
+3000,
+1
+],
+[
+"pg",
+"c-H4MA05084",
+5000,
+1
+],
+[
+"pg",
+"c-H2SC02042",
+2000,
+2
+],
+[
+"pg",
+"c-S4LA00107",
+1000,
+1
+],
+[
+"pg",
+"c-H8OK01157",
+2000,
+2
+],
+[
+"pg",
+"c-H4OH02248",
+500,
+1
+],
+[
+"pg",
+"c-H0AL07086",
+1000,
+1
+],
+[
+"pg",
+"c-H6PA08277",
+1000,
+1
+],
+[
+"pg",
+"c-H0OK05205",
+2000,
+2
+],
+[
+"pg",
+"c-H8WV03097",
+1000,
+1
+],
+[
+"pg",
+"c-S2MT00096",
+2000,
+1
+],
+[
+"pg",
+"c-H8SD01055",
+1000,
+1
+],
+[
+"pg",
+"c-H0IA04145",
+1000,
+1
+],
+[
+"mondelez",
+"c-S2WI00219",
+1500,
+1
+],
+[
+"mondelez",
+"c-S8NY00082",
+5000,
+4
+],
+[
+"mondelez",
+"c-S4MI00470",
+1500,
+1
+],
+[
+"mondelez",
+"c-H6IN09143",
+1000,
+3
+],
+[
+"mondelez",
+"c-H8KY02031",
+5000,
+4
+],
+[
+"mondelez",
+"c-H2CA13115",
+1000,
+1
+],
+[
+"mondelez",
+"c-S4IN00196",
+2500,
+4
+],
+[
+"mondelez",
+"c-S8ID00027",
+5000,
+4
+],
+[
+"mondelez",
+"c-S0AR00150",
+1500,
+7
+],
+[
+"mondelez",
+"c-H0NY02234",
+1000,
+1
+],
+[
+"mondelez",
+"c-H8ID02064",
+500,
+3
+],
+[
+"mondelez",
+"c-H4VA04066",
+500,
+3
+],
+[
+"mondelez",
+"c-S2SD00068",
+2500,
+3
+],
+[
+"mondelez",
+"c-S0NY00410",
+1000,
+3
+],
+[
+"mondelez",
+"c-H8PA05071",
+1500,
+3
+],
+[
+"mondelez",
+"c-H0CA03078",
+1000,
+3
+],
+[
+"mondelez",
+"c-H8NJ03073",
+2000,
+3
+],
+[
+"mondelez",
+"c-S6OR00110",
+1500,
+3
+],
+[
+"mondelez",
+"c-H4MO08162",
+1500,
+3
+],
+[
+"mondelez",
+"c-S6VA00093",
+1000,
+3
+],
+[
+"mondelez",
+"c-H2CA52089",
+1500,
+3
+],
+[
+"mondelez",
+"c-S4LA00107",
+2500,
+3
+],
+[
+"mondelez",
+"c-H0LA01087",
+2500,
+3
+],
+[
+"mondelez",
+"c-S6IL00292",
+1000,
+3
+],
+[
+"mondelez",
+"c-H4MN06087",
+1500,
+3
+],
+[
+"mondelez",
+"c-H4CA20082",
+500,
+3
+],
+[
+"mondelez",
+"c-H2CA31125",
+2500,
+3
+],
+[
+"mondelez",
+"c-H8IN07184",
+500,
+3
+],
+[
+"mondelez",
+"c-H4OR03192",
+500,
+3
+],
+[
+"mondelez",
+"c-H8MA02041",
+1000,
+3
+],
+[
+"mondelez",
+"c-H2NY01190",
+500,
+3
+],
+[
+"mondelez",
+"c-S0KS00315",
+1500,
+3
+],
+[
+"mondelez",
+"c-H6LA04138",
+2500,
+3
+],
+[
+"mondelez",
+"c-H8IL14067",
+500,
+3
+],
+[
+"mondelez",
+"c-S8ID00092",
+1500,
+3
+],
+[
+"mondelez",
+"c-S6IN00191",
+1500,
+3
+]
 ]
 }
