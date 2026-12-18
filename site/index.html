@@ -303,6 +303,17 @@ i.lit{background:var(--acc)}i.checked{background:color-mix(in srgb,var(--acc) 35
 .gsplit{display:flex;height:18px;border-radius:9px;overflow:hidden;gap:2px;background:var(--chip)}.gsplit i{display:block}
 @media(max-width:760px){.pdark{grid-template-columns:minmax(0,1fr)}.pdv{position:static}.lsvg{max-width:260px}}
 @media(prefers-reduced-motion:reduce){.ls.dark{animation:none}}
+
+.seat{fill:var(--bc)!important;opacity:.62}.seat.s3{opacity:.84}.seat.s4{opacity:1}.seat.on{opacity:1}
+.wedge{fill:color-mix(in srgb,var(--bc) 9%,transparent);stroke:color-mix(in srgb,var(--bc) 30%,transparent);stroke-width:1.5;cursor:pointer;transition:opacity .3s}.wedge.dim{opacity:.3}
+#hemi .bl{font:600 19px Inter,system-ui,sans-serif;letter-spacing:-.01em}#hemi .bl tspan{font-weight:500;opacity:.6}
+#hlinks path{fill:none;stroke:var(--bc);stroke-width:2.2;opacity:.55;stroke-linecap:round;pointer-events:none;animation:drawl .7s ease-out both;stroke-dasharray:1400;stroke-dashoffset:1400}@keyframes drawl{to{stroke-dashoffset:0}}
+.seat.mate{opacity:1;stroke:var(--paper)}
+.blocs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:16px 0 0}.blocs .dot{background:var(--bc)}.blocs .pill[aria-pressed=true]{box-shadow:0 0 0 2px var(--bc)}
+.ckey{display:block!important;text-align:center;max-width:62ch;margin:12px auto 0!important;font-size:14px;line-height:1.5}
+.mbloc{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--mute);margin:0 0 10px}.mbloc .dot{background:var(--bc)}
+@media(max-width:640px){#hemi .bl{display:none}.chamber{overflow:hidden}#hemi{width:124%;max-width:none;margin:-4% -12% 0}.blocs .pill{font-size:14px;padding:6px 10px}}
+@media(prefers-reduced-motion:reduce){#hlinks path{animation:none;stroke-dashoffset:0}}
 </style></head><body>
 
 <header class="top band"><div class="wrap">
@@ -559,25 +570,49 @@ document.addEventListener('click',e=>{const a=e.target.closest('[data-cadd]');if
   redrawCart()});
 
 let CSEL=null,CCO=null;
-function councilData(){const P=new Map();
+let CDC=null;function councilData(){if(CDC&&CDC.b===BASE&&CDC.r===(BASE.roles||[]).length)return CDC.v;const v=councilData0();CDC={b:BASE,r:(BASE.roles||[]).length,v};return v}
+const BLOC={fin:['Finance','#3b6fd8'],tech:['Tech','#7b5cd6'],media:['Media','#d0568f'],cons:['Consumer goods','#e0883a'],retail:['Retail','#c9a227'],health:['Health','#2f9e83'],ind:['Industry','#6f7f8f'],energy:['Energy','#b5533c'],move:['Transport','#3f9fc6'],other:['Other','#9a9aa0']};
+function councilData0(){const P=new Map();
   (BASE.roles||[]).forEach(r=>{const o=r.org;if(!r.current||!o||!E[o]||!E[r.person]||!['company','financial'].includes(E[o].type)||r.sector==='gov'||r.sector==='nonprofit')return;if(!P.has(r.person))P.set(r.person,new Map());const m=P.get(r.person);if(!m.has(o))m.set(o,r)});
   const M=[...P].filter(([,m])=>m.size>=2).map(([id,m])=>({id,orgs:[...m.keys()],roles:[...m.values()]}));
   const cc={};M.forEach(x=>x.orgs.forEach(o=>cc[o]=(cc[o]||0)+1));
   M.forEach(x=>{x.home=x.orgs.slice().sort((a,b)=>cc[b]-cc[a]||(E[b].rev||0)-(E[a].rev||0))[0]});
-  const homes=Object.keys(cc).sort((a,b)=>cc[b]-cc[a]);M.sort((a,b)=>homes.indexOf(a.home)-homes.indexOf(b.home)||b.orgs.length-a.orgs.length);
-  return {M,cc}}
+  const homes=Object.keys(cc).sort((a,b)=>cc[b]-cc[a]),sec=o=>E[o].sec||'other';
+  M.forEach(x=>{const c={};x.orgs.forEach(o=>c[sec(o)]=(c[sec(o)]||0)+1);x.sc=c;const hs=sec(x.home);x.bloc=Object.keys(c).sort((a,b)=>c[b]-c[a]||(b===hs)-(a===hs))[0]});
+  const bl=[...new Set(M.map(x=>x.bloc))],A={};bl.forEach(a=>{A[a]={};bl.forEach(b=>A[a][b]=0)});
+  M.forEach(x=>{const ks=Object.keys(x.sc);ks.forEach(a=>ks.forEach(b=>{if(a!==b&&A[a]&&b in A[a])A[a][b]+=Math.min(x.sc[a],x.sc[b])}))});
+  let best=bl.slice(),bs=-1;const n=bl.length;
+  if(n<=9){const p=bl.slice(),cnt=Array(n).fill(0),sc=q=>{let t=0;for(let i=0;i<q.length-1;i++)t+=A[q[i]][q[i+1]];return t};bs=sc(p);let i=0;
+    while(i<n){if(cnt[i]<i){const j=i%2?cnt[i]:0;[p[j],p[i]]=[p[i],p[j]];const v=sc(p);if(v>bs){bs=v;best=p.slice()}cnt[i]++;i=0}else{cnt[i]=0;i++}}}
+  const size=k=>M.filter(x=>x.bloc===k).length;if(size(best[0])<size(best[n-1]))best.reverse();
+  const out=[];best.forEach((k,i)=>{const L=best[i-1],R=best[i+1];out.push(...M.filter(x=>x.bloc===k).map(x=>({x,t:(R?x.sc[R]||0:0)-(L?x.sc[L]||0:0)})).sort((a,b)=>a.t-b.t||homes.indexOf(a.x.home)-homes.indexOf(b.x.home)||b.x.orgs.length-a.x.orgs.length).map(o=>o.x))});
+  M.splice(0,M.length,...out);
+  const blocs=best.map(k=>({k,n:size(k),bridge:M.filter(x=>x.bloc===k&&Object.keys(x.sc).length>1).length}));
+  return {M,cc,blocs,A}}
 function seats(N){const rows=Math.max(3,Math.round(Math.sqrt(N/2.2))),rs=[...Array(rows)].map((_,i)=>.42+.58*i/(rows-1)),sum=rs.reduce((a,b)=>a+b,0);
   let ns=rs.map(r=>Math.max(3,Math.round(N*r/sum)));ns[rows-1]+=N-ns.reduce((a,b)=>a+b,0);
   const pts=[];rs.forEach((r,i)=>{const n=ns[i];for(let j=0;j<n;j++){const a=Math.PI*(1-(j+.5)/n);pts.push({x:500+460*r*Math.cos(a),y:500-460*r*Math.sin(a),a,r})}});
   return pts.sort((p,q)=>q.a-p.a||p.r-q.r)}
-function councilPage(){document.title='The council · Worldview';document.body.classList.remove('home');const {M,cc}=councilData();const N=M.length,pts=seats(N),rows=Math.max(3,Math.round(Math.sqrt(N/2.2))),sr=Math.min(18,0.42*460*0.58/(rows-1),Math.max(8,260/Math.sqrt(N)));
+function seatsB(N,sizes){const rows=Math.max(3,Math.round(Math.sqrt(N/2.2))),rs=[...Array(rows)].map((_,i)=>.42+.58*i/(rows-1)),sum=rs.reduce((a,b)=>a+b,0);
+  let ns=rs.map(r=>Math.max(3,Math.round(N*r/sum)));ns[rows-1]+=N-ns.reduce((a,b)=>a+b,0);
+  const K=sizes.length,cum=[0];sizes.forEach(z=>cum.push(cum[cum.length-1]+z));
+  const B=ns.map(n=>cum.map(c=>Math.round(c/N*n)));
+  for(let k=1;k<K;k++){const other=B.slice(0,-1).reduce((a,row)=>a+row[k],0);B[rows-1][k]=Math.max(B[rows-1][k-1],Math.min(ns[rows-1],cum[k]-other))}
+  B.forEach((row,r)=>{row[K]=ns[r]});
+  const out=[];for(let k=0;k<K;k++){const ps=[];ns.forEach((n,r)=>{for(let j=B[r][k];j<B[r][k+1];j++){const a=Math.PI*(1-(j+.5)/n);ps.push({x:500+460*rs[r]*Math.cos(a),y:500-460*rs[r]*Math.sin(a),a,r:rs[r]})}});
+    ps.sort((p,q)=>q.a-p.a||p.r-q.r);out.push(...ps.slice(0,sizes[k]));while(ps.length<sizes[k]&&out.length<N){out.push(ps[ps.length-1]||{x:500,y:500,a:0,r:1});ps.push(0)}}
+  return out}
+function councilPage(){document.title='The council · Worldview';document.body.classList.remove('home');const {M,cc,blocs}=councilData();const N=M.length,pts=seatsB(N,blocs.map(b=>b.n)),rows=Math.max(3,Math.round(Math.sqrt(N/2.2))),sr=Math.min(18,0.42*460*0.58/(rows-1),Math.max(8,260/Math.sqrt(N)));
   if(!CSEL||!M.find(m=>m.id===CSEL))CSEL=M.slice().sort((a,b)=>b.orgs.length-a.orgs.length)[0]?.id;
   const nS=M.reduce((a,m)=>a+m.orgs.length,0),cos=Object.keys(cc).sort((a,b)=>cc[b]-cc[a]);
   app.innerHTML=`<section class="band ehead council"><div class="wrap"><a class="crumb" href="/">‹ Worldview</a><p class="eyebrow">The council</p><h1 tabindex="-1">If they all met in one room.</h1>
-  <p class="verdict">${N} people each sit on the board of, or help run, two or more of the companies on Worldview. Between them they hold ${nS} seats across ${cos.length} companies. This is their imaginary council.</p>
-  <div class="chamber"><svg viewBox="0 0 1000 520" id="hemi" role="group" aria-label="Council seats, one per person">${M.map((m,i)=>{const p=pts[i];return `<circle class="seat s${Math.min(m.orgs.length,4)}" style="--i:${i}" data-p="${esc(m.id)}" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${sr.toFixed(1)}" tabindex="0" role="button" aria-label="${esc(E[m.id].name)}, ${m.orgs.length} companies"><title>${esc(E[m.id].name)}: ${esc(m.orgs.map(o=>E[o].name).join(', '))}</title></circle>`}).join('')}
+  <p class="verdict">${N} people each sit on the board of, or help run, two or more of the companies on Worldview. Between them they hold ${nS} seats across ${cos.length} companies. This is their imaginary council, seated by industry.</p>
+  <div class="chamber"><svg viewBox="-120 -50 1240 570" id="hemi" role="group" aria-label="Council seats, one per person, grouped into industry blocs">${(()=>{let i0=0;const R0=460*.42-sr-10,R1=460+sr+10,P=(r,a)=>`${(500+r*Math.cos(a)).toFixed(1)} ${(500-r*Math.sin(a)).toFixed(1)}`;return blocs.map((b,bi)=>{const i1=i0+b.n-1;
+    const aL=bi?(pts[i0].a+pts[i0-1].a)/2:Math.PI,aR=bi<blocs.length-1?(pts[i1].a+pts[i1+1].a)/2:0;i0=i1+1;const am=(aL+aR)/2,lx=500+(R1+18)*Math.cos(am),ly=500-(R1+18)*Math.sin(am),c=(BLOC[b.k]||BLOC.other)[1];
+    return `<path class="wedge" data-bloc="${b.k}" d="M${P(R1,aL)}A${R1} ${R1} 0 0 1 ${P(R1,aR)}L${P(R0,aR)}A${R0} ${R0} 0 0 0 ${P(R0,aL)}Z" style="--bc:${c}"/><text class="bl" x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="${Math.cos(am)>.25?'start':Math.cos(am)<-.25?'end':'middle'}" style="fill:${c}">${esc((BLOC[b.k]||BLOC.other)[0])} <tspan>${b.n}</tspan></text>`}).join('')})()}<g id="hlinks"></g>${M.map((m,i)=>{const p=pts[i];return `<circle class="seat s${Math.min(m.orgs.length,4)}" style="--i:${i};--bc:${(BLOC[m.bloc]||BLOC.other)[1]}" data-p="${esc(m.id)}" data-x="${p.x.toFixed(1)}" data-y="${p.y.toFixed(1)}" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${sr.toFixed(1)}" tabindex="0" role="button" aria-label="${esc(E[m.id].name)}, ${m.orgs.length} companies"><title>${esc(E[m.id].name)}: ${esc(m.orgs.map(o=>E[o].name).join(', '))}</title></circle>`}).join('')}
   <text x="500" y="470" text-anchor="middle" class="hc">${N}</text><text x="500" y="502" text-anchor="middle" class="hl">members</text></svg>
-  <p class="ckey"><span><i class="seat-k s2"></i>2 companies</span><span><i class="seat-k s3"></i>3</span><span><i class="seat-k s4"></i>4 or more</span></p></div>
+  <div class="blocs">${blocs.map(b=>`<button type="button" class="pill" data-bloc="${b.k}" style="--bc:${(BLOC[b.k]||BLOC.other)[1]}"><i class="dot"></i><span>${esc((BLOC[b.k]||BLOC.other)[0])}</span><b>${b.n}</b></button>`).join('')}</div>
+  <p class="ckey">Members sit in the bloc where most of their seats are. Neighbouring blocs share the most people, and members who bridge two blocs sit at the border. Deeper colour: more companies. Tap anyone to see who they share a boardroom with.</p></div>
   <p style="margin-top:18px"><button type="button" class="lnk" data-share="council">Share the council ↗</button></p><div class="member" id="member" aria-live="polite"></div></div></section>
   <section class="band chap paper"><div class="wrap"><div class="sec-h"><h2>Which boards meet here.</h2><p>Tap a company to light up its people in the chamber.</p></div><div class="chips cco" style="justify-content:center">${cos.map(o=>`<button type="button" class="pill" data-cco="${esc(o)}"><span>${esc(E[o].name)}</span><b>${cc[o]}</b></button>`).join('')}</div></div></section>
   <section class="band chap" id="roll"><div class="wrap"><div class="sec-h"><h2>Roll call.</h2><p>Every member and the companies they connect. Roles come from company proxy statements and filings.</p></div>
@@ -586,12 +621,16 @@ function councilPage(){document.title='The council · Worldview';document.body.c
 function showMember(id){CSEL=id;const {M}=councilData(),m=M.find(x=>x.id===id),o=document.getElementById('member');if(!m||!o)return;
   document.querySelectorAll('#hemi .seat').forEach(c=>c.classList.toggle('on',c.dataset.p===id));
   const mates=M.filter(x=>x.id!==id&&x.orgs.some(g=>m.orgs.includes(g)));
+  const g=document.getElementById('hlinks'),me=document.querySelector(`#hemi .seat[data-p="${CSS.escape(id)}"]`);
+  if(g&&me){const x0=+me.dataset.x,y0=+me.dataset.y;g.innerHTML=mates.map(t=>{const s2=document.querySelector(`#hemi .seat[data-p="${CSS.escape(t.id)}"]`);if(!s2)return'';const x1=+s2.dataset.x,y1=+s2.dataset.y,mx=(x0+x1)/2,my=(y0+y1)/2,cx=mx+(500-mx)*.45,cy=my+(500-my)*.45;return `<path d="M${x0} ${y0}Q${cx.toFixed(1)} ${cy.toFixed(1)} ${x1} ${y1}" style="--bc:${(BLOC[t.bloc]||BLOC.other)[1]}"/>`}).join('');
+    document.querySelectorAll('#hemi .seat').forEach(c=>c.classList.toggle('mate',mates.some(t=>t.id===c.dataset.p)))}
   o.innerHTML=`<div class="mcard"><p class="mk">${m.orgs.length} companies</p><h2><a href="${esc(pth(id))}">${esc(E[id].name)}</a></h2>
-  <ul class="mroles">${m.roles.map(r=>`<li><span>${esc(r.title)}</span>${ln(r.org)}</li>`).join('')}</ul>
+  <p class="mbloc" style="--bc:${(BLOC[m.bloc]||BLOC.other)[1]}"><i class="dot"></i>${esc((BLOC[m.bloc]||BLOC.other)[0])} bloc${Object.keys(m.sc).length>1?` · bridges to ${list(Object.keys(m.sc).filter(k=>k!==m.bloc).map(k=>esc((BLOC[k]||BLOC.other)[0])))}`:''}</p><ul class="mroles">${m.roles.map(r=>`<li><span>${esc(r.title)}</span>${ln(r.org)}</li>`).join('')}</ul>
   ${mates.length?`<p class="mm">Shares a boardroom with ${mates.length} other ${mates.length===1?'member':'members'}</p><div class="chips">${mates.map(x=>`<button type="button" class="pill" data-p="${esc(x.id)}"><span>${esc(E[x.id].name)}</span></button>`).join('')}</div>`:''}</div>`}
-function hiCo(){document.querySelectorAll('#hemi .seat').forEach(c=>{const {M}=councilData();const m=M.find(x=>x.id===c.dataset.p);c.classList.toggle('dim',!!CCO&&!m.orgs.includes(CCO))});document.querySelectorAll('[data-cco]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cco===CCO))}
+let CBL=null;function hiCo(){const {M}=councilData();document.querySelectorAll('#hemi .seat').forEach(c=>{const m=M.find(x=>x.id===c.dataset.p);c.classList.toggle('dim',(!!CCO&&!m.orgs.includes(CCO))||(!!CBL&&m.bloc!==CBL&&!m.sc[CBL]))});document.querySelectorAll('[data-cco]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cco===CCO));document.querySelectorAll('.blocs [data-bloc]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.bloc===CBL));document.querySelectorAll('#hemi .wedge').forEach(w=>w.classList.toggle('dim',!!CBL&&w.dataset.bloc!==CBL))}
 document.addEventListener('click',e=>{const s=e.target.closest('[data-p]');if(s&&document.getElementById('hemi')){showMember(s.dataset.p);if(!e.target.closest('#hemi'))document.getElementById('hemi').scrollIntoView({block:'center',behavior:'smooth'});return}
-  const c=e.target.closest('[data-cco]');if(c){CCO=CCO===c.dataset.cco?null:c.dataset.cco;hiCo();document.getElementById('hemi').scrollIntoView({block:'center',behavior:'smooth'})}});
+  const bb=e.target.closest('.blocs [data-bloc],#hemi .wedge');if(bb){CBL=CBL===bb.dataset.bloc?null:bb.dataset.bloc;CCO=null;hiCo();return}
+  const c=e.target.closest('[data-cco]');if(c){CCO=CCO===c.dataset.cco?null:c.dataset.cco;CBL=null;hiCo();document.getElementById('hemi').scrollIntoView({block:'center',behavior:'smooth'})}});
 document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('#hemi .seat')){e.preventDefault();showMember(e.target.dataset.p)}});
 
 let GX=null;
