@@ -230,7 +230,7 @@ async function page(request, env, id) {
     .on(drop, { element(el) { el.remove(); } })
     .on('head', { element(el) { el.append(tags, { html: true }); } })
     .transform(page);
-  const h = new Headers(out.headers); h.set('cache-control', 'public, max-age=600'); h.delete('content-length'); h.delete('etag');
+  const h = new Headers(out.headers); h.set('cache-control', 'public, max-age=60, must-revalidate'); h.delete('content-length'); h.delete('etag');
   return new Response(out.body, { status: 200, headers: h });
 }
 async function sitemap(env, request) {
