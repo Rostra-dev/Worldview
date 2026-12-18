@@ -190,6 +190,8 @@ const SPECIAL = {
   council: ['The council · Worldview', 'If everyone who sits on the boards of two or more of the world’s biggest companies met in one room.', 'council'],
   map: ['The map · Worldview', 'Every company, owner and board tie in one moving picture, including the ownership nobody has named.', 'home'],
   about: ['How Worldview works', 'What control means, where every figure comes from, and what the labels mean.', 'home'],
+  owners: ['Who owns the most · Worldview', 'Who controls the world’s biggest companies, which investors turn up everywhere, and every brand grouped by owner.', 'home'],
+  money: ['Follow the money · Worldview', 'Company lobbying, PAC donations to Congress, and the revolving door between government and business, from official filings.', 'home'],
 };
 async function data(env, base) {
   if (!DATA) DATA = await (await env.ASSETS.fetch(new URL('/data.json', base))).json();
@@ -234,7 +236,7 @@ async function sitemap(env, request) {
   const base = new URL('/', request.url);
   const d = await data(env, base);
   const u = (p) => `<url><loc>${esc(new URL('/' + encodeURIComponent(p), base).href)}</loc></url>`;
-  const body = `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${esc(base.href)}</loc></url>${['map', 'council', 'about'].map(u).join('')}${d.entities.filter((e) => !e.id.startsWith('o-')).map((e) => u(e.s || e.id)).join('')}</urlset>`;
+  const body = `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${esc(base.href)}</loc></url>${['owners', 'map', 'council', 'money', 'about'].map(u).join('')}${d.entities.filter((e) => !e.id.startsWith('o-')).map((e) => u(e.s || e.id)).join('')}</urlset>`;
   return new Response(body, { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=3600' } });
 }
 

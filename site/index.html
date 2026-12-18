@@ -122,7 +122,8 @@ body::before{background:color-mix(in srgb,var(--bg) 80%,transparent)}
 .top .wrap{min-height:52px;flex-wrap:nowrap;gap:24px}
 .mark{font-size:19px;font-weight:600;letter-spacing:-.02em}
 .nav{display:flex;gap:22px;margin-left:auto}.nav a{font-size:13px;color:var(--mute);text-decoration:none;white-space:nowrap}.nav a:hover{color:var(--ink)}
-@media(max-width:860px){.nav{display:none}}
+@media(max-width:860px){.top .wrap{flex-wrap:wrap;row-gap:0}.nav{order:3;flex:1 0 100%;margin:0;gap:22px;overflow-x:auto;scrollbar-width:none;padding:2px 0 10px;mask-image:linear-gradient(90deg,#000 90%,transparent)}.nav::-webkit-scrollbar{display:none}.nav a{font-size:15px}.top .find{min-width:0}}
+.nav a{font-size:14px}.nav a[aria-current=page]{color:var(--ink);font-weight:600}.mapmode .nav a[aria-current=page]{color:#fff}
 .top .find{flex:0 1 280px;margin-left:auto}.top .find input{min-height:36px;padding:6px 14px 6px 34px;font-size:15px;background:color-mix(in srgb,var(--ink) 6%,transparent);border:0;border-radius:10px}
 .find{position:relative}.find svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:15px;height:15px;color:var(--mute);pointer-events:none}
 .home .top .find{display:none}
@@ -149,7 +150,7 @@ body::before{background:color-mix(in srgb,var(--bg) 80%,transparent)}
 .tile{flex:0 0 clamp(200px,22vw,236px);scroll-snap-align:start;background:var(--card);border-radius:22px;padding:26px 22px 22px;text-decoration:none;display:flex;flex-direction:column;box-shadow:var(--sh);transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
 .tile:hover{transform:scale(1.02);box-shadow:0 2px 4px rgba(0,0,0,.05),0 16px 40px rgba(0,0,0,.1)}
 .tile .ic{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 12%,transparent);margin-bottom:22px;color:var(--ink)}
-.tile .ic svg{width:52px;height:52px}
+.tile .ic svg{width:52px;height:52px}.tile .ic.mono{font-size:38px;font-weight:700;letter-spacing:-.03em;color:var(--c);background:color-mix(in srgb,var(--c) 14%,var(--card))}
 .tile b{font-size:21px;font-weight:600;letter-spacing:-.02em;line-height:1.15}
 .tile .own{margin-top:auto;padding-top:18px;font-size:14px;color:var(--mute);line-height:1.35}.tile .own strong{display:flex;align-items:center;gap:7px;color:var(--ink);font-weight:500;font-size:15px}
 .railnav{display:flex;justify-content:flex-end;gap:10px}
@@ -314,11 +315,31 @@ i.lit{background:var(--acc)}i.checked{background:color-mix(in srgb,var(--acc) 35
 .mbloc{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--mute);margin:0 0 10px}.mbloc .dot{background:var(--bc)}
 @media(max-width:640px){#hemi .bl{display:none}.chamber{overflow:hidden}#hemi{width:124%;max-width:none;margin:-4% -12% 0}.blocs .pill{font-size:14px;padding:6px 10px}}
 @media(prefers-reduced-motion:reduce){#hlinks path{animation:none;stroke-dashoffset:0}}
+
+#features{padding-bottom:clamp(20px,3vw,40px);padding-left:0;padding-right:0}#features>.wrap{max-width:none;padding-inline:max(5vw,16px,calc((100vw - 1080px)/2))}#features .fh{text-align:left;margin:0 0 22px;max-width:none}#features .fh h2{font-size:clamp(32px,4.4vw,48px)}
+.frail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px max(5vw,16px,calc((100vw - 1080px)/2)) 30px;scroll-padding-inline:max(5vw,16px,calc((100vw - 1080px)/2))}.frail::-webkit-scrollbar{display:none}
+.fcard{position:relative;flex:0 0 min(372px,80vw);height:min(540px,128vw);scroll-snap-align:start;border-radius:28px;background:var(--card);padding:30px 30px 26px;display:flex;flex-direction:column;text-decoration:none;color:var(--ink);box-shadow:0 2px 6px rgba(0,0,0,.04),0 14px 40px rgba(0,0,0,.07);overflow:hidden;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.fcard:hover{transform:scale(1.012)}.fcard:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.fcard .fk{margin:0;font-size:15px;font-weight:600;color:var(--mute)}.fcard h3{margin:8px 0 0;font-size:clamp(24px,2.4vw,29px);line-height:1.12;letter-spacing:-.02em;font-weight:600;max-width:15ch}
+.fcard .fv{margin-top:auto;display:flex;flex-direction:column;justify-content:flex-end;min-height:0}
+.fplus{position:absolute;right:18px;bottom:18px;width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:20px;line-height:1;opacity:.9}
+.fcard.dark{background:#0a0c15;color:#f5f5f7}.fcard.dark .fk{color:#a1a1a6}.fcard.dark .fplus,.fcard.violet .fplus{background:#f5f5f7;color:#0a0c15}
+.fcard.violet{background:radial-gradient(120% 90% at 50% 100%,#2b2150,#0f0b1c 70%);color:#f1edff}.fcard.violet .fk{color:#b3a4ff}
+.fimg{position:absolute;left:-10%;bottom:-6%;width:130%;max-width:none;opacity:.95;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 35%);mask-image:linear-gradient(180deg,transparent 0,#000 35%)}
+.fwheel .lsvg{max-width:250px;margin:0 auto -10px}.fwheel .lcore{fill:#1b1530;stroke:rgba(170,150,255,.4)}.fwheel .lini{fill:#f1edff}.fwheel .ls{stroke:#0f0b1c}
+.ftrace{display:flex;flex-direction:column;align-items:center;gap:0;margin-bottom:28px}.ftrace span{background:var(--bg);border-radius:14px;padding:9px 16px;font-weight:600;font-size:16px;text-align:center;min-width:200px}.ftrace span small{display:block;font-size:11px;color:var(--mute);font-weight:500}.ftrace span.end{box-shadow:0 0 0 2px var(--trust),0 8px 24px color-mix(in srgb,var(--trust) 30%,transparent);background:var(--card)}.ftrace i{width:1px;height:22px;background:var(--line)}
+.fhemi{width:112%;margin:0 -6% 10px}
+.fstat{margin-bottom:34px}.fstat p{margin:0 0 14px}.fstat b{display:block;font-size:46px;line-height:1;font-weight:700;letter-spacing:-.04em}.fstat span{font-size:15px;color:var(--mute)}
+.fconn{display:flex;align-items:center;gap:8px;margin-bottom:60px}.fconn span{background:var(--bg);border-radius:99px;padding:10px 16px;font-weight:600;white-space:nowrap}.fconn svg{flex:1;height:48px;overflow:visible}.fconn path{fill:none;stroke:var(--acc);stroke-width:2.5;stroke-dasharray:4 6;animation:dmflow 2s linear infinite}
+.fcart{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:56px}.fcart span{display:inline-flex;gap:7px;align-items:center;background:var(--bg);border-radius:99px;padding:8px 14px;font-size:15px}
+#features .railnav{margin-top:-6px}
+@media(prefers-reduced-motion:reduce){.fconn path{animation:none}.fcard{transition:none}}
+@media(max-width:600px){.stats{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}.stats b{font-size:44px!important}.stats span{font-size:13px!important}}
 </style></head><body>
 
 <header class="top band"><div class="wrap">
 <a class="mark" href="/" aria-label="Worldview home"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="wvg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0071e3"/><stop offset="1" stop-color="#8f6cff"/></linearGradient></defs><circle cx="12" cy="16" r="10.5" fill="url(#wvg)"/><circle cx="19" cy="16" r="10.5" fill="var(--ecl)" stroke="currentColor" stroke-width="2.2"/></svg><span>Worldview</span></a>
-<nav class="nav" aria-label="Sections"><a href="#" data-go="overview">Overview</a><a href="#" data-go="grid">Investors</a><a href="#" data-go="cart">Your cart</a><a href="/map">Map</a><a href="/council">Council</a><a href="#" data-go="pac">Money</a><a href="/about">About</a></nav>
+<nav class="nav" aria-label="Main"><a href="/owners" data-nav="owners">Owners</a><a href="/map" data-nav="map">Map</a><a href="/council" data-nav="council">Council</a><a href="/money" data-nav="money">Money</a><a href="/about" data-nav="about">About</a></nav>
 <div class="find"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input id="q" class="qin" type="search" placeholder="Search" autocomplete="off" aria-label="Search a company, brand or person"><ul id="hits" class="hitl"></ul></div>
 </div></header>
 <main id="app"><section class="band"><div class="wrap"><p class="lede">Loading ownership data…</p></div></section></main>
@@ -505,7 +526,7 @@ function pkgSvg(kind){const P={
  return `<svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">${P[kind]||P.box}</svg>`}
 function ownerOf(id){const u=ult(id).filter(x=>x!==id);if(!u.length)return null;const t=E[u[0]];return {e:t,many:t.type==='company'||t.type==='financial',all:u}}
 function shelfSec(){const items=SHELF.map(([nm,k])=>{const e=D.entities.find(x=>x.type==='brand'&&x.name===nm);if(!e)return'';const o=ownerOf(e.id);const c=o?(o.many?'company':o.e.type):'company';
-  return `<a class="tile" href="${esc(pth(e.id))}" style="--c:var(--${c})"><span class="ic">${pkgSvg(k)}</span><b>${esc(nm)}</b><span class="own">${o?`${o.many?'No controlling owner':'Answers to'}<strong><i class="dot" style="background:var(--${c})"></i>${esc(o.many?o.e.name:o.all.map(x=>E[x].name).join(' & '))}</strong>`:''}</span></a>`}).filter(Boolean).join('');
+  return `<a class="tile" href="${esc(pth(e.id))}" style="--c:var(--${c})"><span class="ic mono" aria-hidden="true">${esc([...nm][0])}</span><b>${esc(nm)}</b><span class="own">${o?`${o.many?'No controlling owner':'Answers to'}<strong><i class="dot" style="background:var(--${c})"></i>${esc(o.many?o.e.name:o.all.map(x=>E[x].name).join(' & '))}</strong>`:''}</span></a>`}).filter(Boolean).join('');
   return `<section class="band" id="shelf"><div class="wrap"><div class="sec-h"><h2>Start with something you buy.</h2><p>Every product leads somewhere. Pick one to follow it to the top.</p></div>
   <div class="rail" id="rail">${items}</div><div class="railnav"><button type="button" class="rb" data-rs="rail" data-d="-1" aria-label="Previous">‹</button><button type="button" class="rb" data-rs="rail" data-d="1" aria-label="Next">›</button></div></div></section>`}
 
@@ -617,6 +638,7 @@ function councilPage(){document.title='The council · Worldview';document.body.c
   <section class="band chap paper"><div class="wrap"><div class="sec-h"><h2>Which boards meet here.</h2><p>Tap a company to light up its people in the chamber.</p></div><div class="chips cco" style="justify-content:center">${cos.map(o=>`<button type="button" class="pill" data-cco="${esc(o)}"><span>${esc(E[o].name)}</span><b>${cc[o]}</b></button>`).join('')}</div></div></section>
   <section class="band chap" id="roll"><div class="wrap"><div class="sec-h"><h2>Roll call.</h2><p>Every member and the companies they connect. Roles come from company proxy statements and filings.</p></div>
   <div class="roll">${M.slice().sort((a,b)=>b.orgs.length-a.orgs.length||E[a.id].name.localeCompare(E[b.id].name)).map((m,i)=>`<div class="rc${i>=30?' xr':''}"${i>=30?' hidden':''}><a class="rcn" href="${esc(pth(m.id))}">${esc(E[m.id].name)}</a><div class="chips">${m.roles.map(r=>`<a class="pill" href="${esc(pth(r.org))}"><span>${esc(E[r.org].name)}</span><b>${esc(String(r.title).split(/[;(]/)[0].trim())}</b></a>`).join('')}</div></div>`).join('')}</div>${N>30?`<p class="xall"><button type="button" class="lnk" data-xall="roll">See all ${N} members ›</button></p>`:''}</div></section>`;
+  app.insertAdjacentHTML('beforeend',(parts().pairs||'').replace('class="band chap"','class="band chap paper"'));
   showMember(CSEL);hiCo()}
 function showMember(id){CSEL=id;const {M}=councilData(),m=M.find(x=>x.id===id),o=document.getElementById('member');if(!m||!o)return;
   document.querySelectorAll('#hemi .seat').forEach(c=>c.classList.toggle('on',c.dataset.p===id));
@@ -802,14 +824,14 @@ function factsSec(){const F=[];
   <div class="rail" id="facts">${F.map(f=>`<a class="fact" href="${esc(pth(f.to))}" style="--c:var(--${f.c})"><i>${esc(TL[f.c]||'')}</i><b>${esc(f.h)}</b><span>${esc(f.p)}</span><em>Follow it ›</em></a>`).join('')}</div><div class="railnav"><button type="button" class="rb" data-rs="facts" data-d="-1" aria-label="Previous">‹</button><button type="button" class="rb" data-rs="facts" data-d="1" aria-label="Next">›</button></div></div></section>`}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-rs]');if(!b)return;const f=document.getElementById(b.dataset.rs);f.scrollBy({left:Number(b.dataset.d)*Math.min(f.clientWidth*.9,760),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
 
-function home(){
+function homeParts(){
   const big=D.entities.filter(e=>e.type==='company'&&e.rev>=240).sort((a,b)=>b.rev-a.rev);
   const g={};big.forEach(e=>(g[cat(e.id)]=g[cat(e.id)]||[]).push(e));
   const tot=big.reduce((s,e)=>s+e.rev,0),k=c=>(g[c]||[]).length,order=['state','family','person','widely','untraced'];
   const bar=order.filter(c=>g[c]).map(c=>{const r=g[c].reduce((s,e)=>s+e.rev,0),p=r/tot*100;return `<a href="#cat-${c}" class="${c==='untraced'?'hatch':''}" style="width:${p}%;background:var(--${c==='widely'?'widely':c==='untraced'?'line':c})" title="${esc(CAT[c][0])}: ${fmt(r)}">${p>=9?Math.round(p)+'%':''}</a>`}).join('');
   const cats=order.filter(c=>g[c]).map(c=>{const r=g[c].reduce((s,e)=>s+e.rev,0);return `<div class="cat" id="cat-${c}"><h3><i class="dot" style="background:var(--${c==='widely'?'widely':c==='untraced'?'line':c})"></i>${esc(CAT[c][0])} · ${g[c].length}</h3><p>${fmt(r)} in revenue. ${esc(CAT[c][1])}</p><div class="chips">${g[c].map(e=>{const u=ult(e.id).filter(x=>x!==e.id);return `<a class="pill" href="${esc(pth(e.id))}"><span>${esc(e.name)}</span>${u.length&&c!=='widely'?`<b>${esc(u.map(x=>E[x].name).join(' & '))}</b>`:''}</a>`}).join('')}</div></div>`}).join('');
   const picks=['Cheerios','Pringles','Frosted Flakes','Ben & Jerry’s','Nutella','Great Value','Doritos','Oreo','Gatorade','Tide','Whole Foods','YouTube','Audi','Heinz','Sprite','Kirkland Signature'].map(nm=>D.entities.find(e=>e.name===nm)).filter(Boolean);
-  document.body.classList.add('home');setTimeout(()=>[...app.querySelectorAll('.chap')].forEach((x,i)=>x.classList.toggle('paper',i%2===1)));app.innerHTML=`${heroSec()}${shelfSec()}${factsSec()}<section class="band mapteaser"><a class="mtimg" href="/map" aria-label="Open the map"><img src="/img/map.jpg" alt="" loading="lazy"></a><div class="wrap"><p class="gxk">The map</p><h2>Everything, connected.</h2><p>Every owner, company and brand on Worldview in one sky. Families, governments and funds pull what they control into orbit.</p><a class="cta" href="/map">Open the map</a></div></section>${linkSec()}<section class="band chap" id="overview"><div class="wrap"><div class="sec-h">
+  return `${heroSec()}${shelfSec()}${factsSec()}<section class="band mapteaser"><a class="mtimg" href="/map" aria-label="Open the map"><img src="/img/map.jpg" alt="" loading="lazy"></a><div class="wrap"><p class="gxk">The map</p><h2>Everything, connected.</h2><p>Every owner, company and brand on Worldview in one sky. Families, governments and funds pull what they control into orbit.</p><a class="cta" href="/map">Open the map</a></div></section>${linkSec()}<section class="band chap" id="overview"><div class="wrap"><div class="sec-h">
 <h2>Who runs the world’s biggest companies.</h2>
 <p>The ${big.length} largest companies in the 2026 Fortune Global 500, by who holds control${k('untraced')?`. ${k('untraced')} ${k('untraced')===1?'is':'are'} not traced yet`:''}.</p></div>
 <div class="stats">${[['state',k('state'),'answer to a government'],['family',k('family')+k('person'),'answer to a family or founder'],['widely',k('widely'),'have no controlling owner']].map(([c,v,t])=>`<a href="#cat-${c}"><b style="--g:var(--${c})">${v}</b><span>${t}</span></a>`).join('')}</div>
@@ -830,6 +852,55 @@ ${foundSec()}${gridSec()}${cartSec()}
 <p><strong>Dotted outlines are people</strong>A dotted outline marks a company linked through a shared director or former executive. It shows a working relationship, not ownership.</p>
 <p><strong>Every figure has a source</strong>Each percentage links to the filing or report it came from. Dashed outlines mark figures that are dated or still need checking.</p>
 </div></div></section>`}
+function parts(){const h=homeParts(),o={};h.split(/(?=<section[ >])/).forEach(c=>{if(!c.trim())return;const m=c.match(/^<section[^>]*\bid="([^"]+)"/)||c.match(/^<section class="band (hero|mapteaser)/)||c.match(/\bid="([^"]+)"/);const k=m?m[1]:'x'+Object.keys(o).length;o[k]=(o[k]||'')+c});
+  const cut=(k,mark)=>{const c=o[k]||'',i=c.indexOf(mark);return i<0?[c,'']:[c.slice(0,i)+'</div></section>',c.slice(i)]};
+  [o.cart,o.brands]=cut('cart','<h3 class="sub">Every brand on the site, by owner</h3>');
+  if(o.brands)o.brands=`<section class="band chap" id="brands"><div class="wrap"><div class="sec-h"><h2>Every brand on Worldview, by owner.</h2><p>Grouped by who ultimately controls them.</p></div>`+o.brands.replace('<h3 class="sub">Every brand on the site, by owner</h3>','');
+  const pp=o.people||'',gi=pp.indexOf('<h3 class="sub">People who moved'),si=pp.indexOf('<h3 class="sub">Start with a person');
+  o.pairs=gi>0?pp.slice(0,gi).replace(/<p style="margin-top:14px"><a class="cta" href="\/council">Meet the council<\/a><\/p>/,'').replace('<h2>Follow the people.</h2>','<h2>Companies that share the most people.</h2>')+'</div></section>':'';
+  o.revolving=gi>0?`<section class="band chap" id="revolving"><div class="wrap"><div class="sec-h"><h2>The revolving door.</h2><p>People on Worldview who moved between government and the companies here.</p></div>`+pp.slice(gi,si>0?si:undefined).replace(/<h3 class="sub">People who moved between government and business<\/h3>/,'')+'</div></section>':'';
+  return o}
+function stripes(){setTimeout(()=>[...app.querySelectorAll('.chap')].forEach((x,i)=>x.classList.toggle('paper',i%2===1)))}
+function pageHead(eb,h1,lede){return `<section class="band ehead"><div class="wrap"><a class="crumb" href="/">‹ Worldview</a><p class="eyebrow">${eb}</p><h1 tabindex="-1">${h1}</h1><p class="verdict">${lede}</p></div></section>`}
+function teaser(id,kick,h,p,href,cta,extra){return `<section class="band chap teaser" id="${id}"><div class="wrap tz"><div class="tzt"><p class="kick">${kick}</p><h2>${h}</h2><p>${p}</p><p><a class="cta" href="${href}">${cta}</a></p></div><div class="tzv">${extra||''}</div></div></section>`}
+function councilTeaser(){const {M,blocs}=councilData();const n=M.reduce((a,m)=>a+m.orgs.length,0);
+  const dots=blocs.map(b=>`<span style="--bc:${(BLOC[b.k]||BLOC.other)[1]};flex:${b.n}"><i></i><b>${esc((BLOC[b.k]||BLOC.other)[0])}</b><em>${b.n}</em></span>`).join('');
+  return teaser('councilt','The council','If they all met in one room.',`${M.length} people sit on the boards of two or more companies on Worldview, ${n} seats in all. Seated by industry, the bankers turn out to sit next to the food makers.`,'/council','Meet the council',`<div class="blocbar">${dots}</div>`)}
+function moneyTeaser(){const lob=D.entities.filter(e=>e.lobby).sort((a,b)=>Math.max(b.lobby.v,b.lobby.alt||0)-Math.max(a.lobby.v,a.lobby.alt||0))[0];
+  const tot=Object.values(MG).flat().reduce((a,x)=>a+x.a,0),cands=new Set(Object.values(MG).flat().map(x=>x.p)).size;
+  const st=[[lob?mil(Math.max(lob.lobby.v,lob.lobby.alt||0)):'',lob?`${esc(lob.name)} spent on federal lobbying in ${lob.lobby.year}, the most on Worldview`:''],[dol(tot).replace(' million','M'),`from ${Object.keys(MG).length} company PACs to federal candidates this cycle`],[String(cands),'candidates for Congress took money from these PACs']].filter(x=>x[0]);
+  return teaser('moneyt','Money','Follow the money to Washington.','Lobbying, PAC donations and the people who move between government and business, all from official filings.','/money','See where it goes',`<div class="tzstats">${st.map(x=>`<p><b>${x[0]}</b><span>${x[1]}</span></p>`).join('')}</div>`)}
+function ownersTeaser(P){const o=P.overview||'';const st=(o.match(/<div class="stats">[\s\S]*?<\/div>/)||[''])[0],bar=(o.match(/<div class="stack"[\s\S]*?<\/div>/)||[''])[0];
+  return teaser('ownerst','Owners','Who runs the world’s biggest companies.','Governments, families, founders, or nobody at all. The largest companies in the world, sorted by who holds control.','/owners','See who runs them',`${st.replace(/href="#cat-[a-z]+"/g,'href="/owners"')}${bar.replace(/href="#cat-([a-z]+)"/g,'href="/owners"')}`)}
+function featuresSec(){const byName=n=>D.entities.find(e=>e.name===n);
+  const kk=byName('Kit Kat')||D.entities.find(e=>e.type==='brand'),ch=kk?chainOf(kk.id).steps.map(x=>x.id):[];
+  const trace=`<div class="ftrace">${ch.slice(0,3).map((id,i)=>`${i?'<i></i>':''}<span class="${i===Math.min(2,ch.length-1)?'end':''}"><small>${esc(TL[E[id].type]||'')}</small>${esc(E[id].name)}</span>`).join('')}</div>`;
+  const {M,blocs}=councilData(),pts=seatsB(M.length,blocs.map(b=>b.n));
+  const hemi=`<svg viewBox="20 20 960 500" class="fhemi" aria-hidden="true">${M.map((m,i)=>`<circle cx="${pts[i].x.toFixed(0)}" cy="${pts[i].y.toFixed(0)}" r="13" fill="${(BLOC[m.bloc]||BLOC.other)[1]}"/>`).join('')}</svg>`;
+  const pm=byName('Elon Musk')||D.entities.find(e=>e.type==='person');const wheel=pm?lightSvg(pdark(pm.id),pm.name):'';
+  const big=D.entities.filter(e=>e.type==='company'&&e.rev>=240),cnt={};big.forEach(e=>{const c=cat(e.id);cnt[c]=(cnt[c]||0)+1});
+  const own=[['state','answer to a government'],['family','to a family or founder'],['widely','to no one in particular']].map(([c,t])=>`<p><b style="color:var(--${c})">${c==='family'?(cnt.family||0)+(cnt.person||0):cnt[c]||0}</b><span>${t}</span></p>`).join('');
+  const lob=D.entities.filter(e=>e.lobby).sort((a,b)=>Math.max(b.lobby.v,b.lobby.alt||0)-Math.max(a.lobby.v,a.lobby.alt||0))[0],tot=Object.values(MG).flat().reduce((a2,x)=>a2+x.a,0);
+  const money=`<p><b>${'$'+(tot/1e6).toFixed(1)}M</b><span>from company PACs to candidates this cycle</span></p>${lob?`<p><b>${'$'+Math.round(Math.max(lob.lobby.v,lob.lobby.alt||0))}M</b><span>${esc(lob.name)}’s lobbying bill in ${lob.lobby.year}</span></p>`:''}`;
+  const cartB=['Cheerios','Oreo','Pringles','Tide','Coca-Cola','Reese’s'].map(byName).filter(Boolean).map(e=>{const u=ult(e.id).filter(x=>x!==e.id)[0];return `<span><i class="dot" style="background:var(--${u?E[u].type==='company'?'widely':E[u].type:'line'})"></i>${esc(e.name)}</span>`}).join('');
+  const C=[
+   ['/'+(kk?SL[kk.id]||kk.id:''),'','Trace','Follow any brand to whoever is really in charge.',trace],
+   ['/map','dark','The map','Everything, connected, in one moving sky.','<img src="/img/map.jpg" alt="" loading="lazy" class="fimg">'],
+   [pm?pth(pm.id):'/map','violet','Dark matter','See how much of a person is still unseen.',`<div class="fwheel">${wheel}</div>`],
+   ['/council','','The council',`${M.length} people on two or more boards, seated by industry.`,hemi],
+   ['/owners','','Owners','Who controls the world’s biggest companies.',`<div class="fstat">${own}</div>`],
+   ['/money','','Money','Where company money goes in Washington.',`<div class="fstat">${money}</div>`],
+   ['#','','Connect','Find the shortest path between any two names.','<div class="fconn"><span>Cheerios</span><svg viewBox="0 0 100 40" aria-hidden="true"><path d="M2 20 C 30 -6, 70 46, 98 20"/></svg><span>Coca-Cola</span></div>','connect'],
+   ['#','','Your cart','Who’s behind the things you buy every week.',`<div class="fcart">${cartB}</div>`,'cart']];
+  return `<section class="band" id="features"><div class="wrap"><div class="sec-h fh"><h2>Get to know Worldview.</h2></div></div>
+  <div class="frail" id="frail">${C.map(([h,cl,k,t,v,go])=>`<a class="fcard ${cl}" href="${esc(h)}"${go?` data-go="${go}"`:''}><p class="fk">${esc(k)}</p><h3>${t}</h3><div class="fv">${v}</div><span class="fplus" aria-hidden="true">›</span></a>`).join('')}</div>
+  <div class="wrap"><div class="railnav"><button type="button" class="rb" data-rs="frail" data-d="-1" aria-label="Previous">‹</button><button type="button" class="rb" data-rs="frail" data-d="1" aria-label="Next">›</button></div></div></section>`}
+function home(){const P=parts();document.body.classList.add('home');
+  app.innerHTML=[P.hero,featuresSec(),P.shelf,P.facts||'',P.connect,P.found||'',P.cart,P.how].join('');stripes()}
+function ownersPage(){document.title='Owners · Worldview';document.body.classList.remove('home');const P=parts();
+  app.innerHTML=pageHead('Owners','Who owns the most.','Who controls the world’s biggest companies, which investors turn up everywhere, and every brand on Worldview grouped by its owner.')+[P.overview,P.grid,P.brands].join('');stripes()}
+function moneyPage(){document.title='Money · Worldview';document.body.classList.remove('home');const P=parts();
+  app.innerHTML=pageHead('Money','Follow the money to Washington.','What companies spend lobbying Congress, where their PACs send donations, and who moves between government and business. Every figure comes from official filings.')+[P.lobby,P.pac,P.revolving].join('');stripes()}
 const PDK=[['roles','Jobs and board seats'],['map','Where those ties lead'],['gov','Government and public posts'],['give','Personal political giving'],['shares','Shares they own'],['pay','Pay'],['private','Private companies and trusts'],['family','Family and personal ties']];
 function pdark(id){const rs=RP[id]||[],orgs=new Map();rs.forEach(r=>orgs.set(r.org||r.orgName,r));const all=[...orgs.values()],inm=all.filter(r=>r.org&&E[r.org]),off=all.length-inm.length,
   ofc=rs.filter(r=>S[r.src]&&srcQ(S[r.src].url||'')==='o').length,pay=((D.pay||{})[id]||[])[0],gv=govOf(id),g=(D.give||{})[id],h=OUT[id]||[],fam=rs.some(r=>r.org&&E[r.org]&&E[r.org].type==='family');
@@ -910,7 +981,7 @@ function wire(){const map=document.getElementById('map');if(!map)return;const sv
   map.querySelectorAll('[data-k="d1"]').forEach(el=>line(el,pt(me,false),pt(el.getBoundingClientRect(),true)));
 
   svg.innerHTML=s}
-function route(){const id=here();if(id==='map'){mapPage();scrollTo(0,0);return}leaveMap();if(id==='about'){aboutPage();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true});return}if(id==='council'){councilPage();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true});return}
+function route(){const id=here();document.querySelectorAll('[data-nav]').forEach(a=>a.dataset.nav===id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(id==='map'){mapPage();scrollTo(0,0);return}leaveMap();if(id==='about'){aboutPage();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true});return}if(id==='owners'||id==='money'){(id==='owners'?ownersPage:moneyPage)();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true});return}if(id==='council'){councilPage();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true});return}
   if(id&&E[id]){if(location.pathname!==pth(id))history.replaceState(null,'',pth(id));entity(id);playTrace();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true})}
   else{if(id&&!id.startsWith('cat-'))history.replaceState(null,'','/');document.title='Worldview';home();playTrace();if(id.startsWith('cat-'))document.getElementById(id)?.scrollIntoView();else scrollTo(0,0)}}
 let sel=-1;
@@ -978,7 +1049,7 @@ function rebuild(){if(!BASE)return;const ents=[...BASE.entities],links=[...BASE.
   ents.forEach(e=>E[e.id]=e);links.forEach(l=>{if(!E[l.from]||!E[l.to])return;(IN[l.to]=IN[l.to]||[]).push(l);(OUT[l.from]=OUT[l.from]||[]).push(l)});
   (BASE.roles||[]).forEach(r=>{(RP[r.person]=RP[r.person]||[]).push(r);if(r.org)(RO[r.org]=RO[r.org]||[]).push(r)});MG={};MR={};(BASE.money||[]).forEach(([c,pp,a,k])=>{if(!E[c]||!E[pp])return;(MG[c]=MG[c]||[]).push({p:pp,a,k});(MR[pp]=MR[pp]||[]).push({c,a,k})});Object.values(MG).forEach(x=>x.sort((a,b)=>b.a-a.a));Object.values(MR).forEach(x=>x.sort((a,b)=>b.a-a.a))}
 function playTrace(){const t=document.getElementById('trace');if(t)requestAnimationFrame(()=>t.classList.add('go'))}
-function rerender(){const y=scrollY,id=here();if(BUSY)return;if(id==='map')return;if(id==='about')aboutPage();else if(id==='council')councilPage();else if(id&&E[id])entity(id);else home();playTrace();scrollTo(0,y)}
+function rerender(){const y=scrollY,id=here();if(BUSY)return;if(id==='map')return;if(id==='about')aboutPage();else if(id==='owners')ownersPage();else if(id==='money')moneyPage();else if(id==='council')councilPage();else if(id&&E[id])entity(id);else home();playTrace();scrollTo(0,y)}
 const allRes=()=>{const m=new Map();[...RES,...LOCAL].forEach(r=>{if(r.ok&&!m.has(r.rid))m.set(r.rid,r)});return [...m.values()].sort((a,b)=>String(b.at).localeCompare(String(a.at)))};
 const day=x=>{const d=new Date(x);return isNaN(d)?'':d.toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'})};
 function resNote(n){const r=[...RES,...LOCAL].find(x=>x.rid===n.res);const saved=RES.some(x=>x.rid===n.res);
