@@ -186,25 +186,56 @@ load()}</script></body></html>`;
 
 let DATA = null;
 const attr = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-async function share(request, env, id) {
-  const base = new URL('/', request.url);
+const SPECIAL = {
+  council: ['The council · Worldview', 'If everyone who sits on the boards of two or more of the world’s biggest companies met in one room.', 'council'],
+  map: ['The map · Worldview', 'Every company, owner and board tie in one moving picture, including the ownership nobody has named.', 'home'],
+  about: ['How Worldview works', 'What control means, where every figure comes from, and what the labels mean.', 'home'],
+};
+async function data(env, base) {
   if (!DATA) DATA = await (await env.ASSETS.fetch(new URL('/data.json', base))).json();
-  const e = id === 'council' ? { id: 'council', name: 'the council' } : DATA.entities.find((x) => x.id === id);
-  if (!e) return Response.redirect(base.href, 302);
-  let img = new URL('/og/' + encodeURIComponent(id) + '.jpg', base).href;
-  const head = await env.ASSETS.fetch(new Request(img, { method: 'HEAD' }));
-  if (!head.ok) img = new URL('/og/home.jpg', base).href;
-  const title = id === 'council' ? 'The council · Worldview' : `Who owns ${e.name}? · Worldview`;
-  const desc = id === 'council' ? 'If everyone who sits on the boards of two or more of the world’s biggest companies met in one room.' : `Follow ${e.name} up the chain to whoever is really in charge, with the filing behind every step.`;
+  return DATA;
+}
+function describe(e) {
+  if (e.type === 'politician') return [`${e.name} · Worldview`, `Which company PACs gave to ${e.name}’s campaign, from Federal Election Commission filings.`];
+  if (e.type === 'person') return [`${e.name} · Worldview`, `${e.name}’s board seats and roles, and the companies they connect.`];
+  if (['family', 'state', 'trust', 'crowd'].includes(e.type) || e.type === 'financial') return [`What does ${e.name} own? · Worldview`, `Everything ${e.name} owns or controls, traced through filings.`];
+  return [`Who owns ${e.name}? · Worldview`, `Follow ${e.name} up the chain to whoever is really in charge, with the filing behind every step.`];
+}
+async function page(request, env, id) {
+  const base = new URL('/', request.url);
   const page = await env.ASSETS.fetch(new Request(base.href));
-  const tags = `<meta property="og:title" content="${attr(title)}"><meta property="og:description" content="${attr(desc)}"><meta property="og:image" content="${attr(img)}"><meta property="og:url" content="${attr(request.url)}"><meta name="twitter:title" content="${attr(title)}"><meta name="twitter:image" content="${attr(img)}"><script>if(!location.hash)history.replaceState(null,'','/#'+${JSON.stringify(id).replace(/</g, '\\u003c')})</script>`;
+  let title = 'Worldview · See who owns your world', desc = null, img = 'home', canon = base.href;
+  if (id) {
+    const d = await data(env, base);
+    const sp = SPECIAL[id];
+    const e = sp ? null : (d.entities.find((x) => x.s === id) || d.entities.find((x) => x.id === id));
+    if (!sp && !e) return Response.redirect(base.href, 302);
+    if (e && e.s && e.s !== id) return Response.redirect(new URL('/' + encodeURIComponent(e.s), base).href, 301);
+    if (sp) [title, desc, img] = sp;
+    else { [title, desc] = describe(e); img = e.id; }
+    canon = new URL('/' + encodeURIComponent(id), base).href;
+  }
+  let imgUrl = new URL('/og/' + encodeURIComponent(img) + '.jpg', base).href;
+  if (img !== 'home') {
+    const head = await env.ASSETS.fetch(new Request(imgUrl, { method: 'HEAD' }));
+    if (!head.ok) imgUrl = new URL('/og/home.jpg', base).href;
+  }
+  const tags = `<link rel="canonical" href="${attr(canon)}"><meta property="og:url" content="${attr(canon)}"><meta property="og:title" content="${attr(title)}">${desc ? `<meta property="og:description" content="${attr(desc)}"><meta name="description" content="${attr(desc)}"><meta name="twitter:description" content="${attr(desc)}">` : ''}<meta property="og:image" content="${attr(imgUrl)}"><meta name="twitter:title" content="${attr(title)}"><meta name="twitter:image" content="${attr(imgUrl)}">`;
+  const drop = desc ? 'meta[property="og:title"],meta[property="og:image"],meta[property="og:url"],meta[name="twitter:title"],meta[name="twitter:image"],meta[property="og:description"],meta[name="description"],meta[name="twitter:description"],link[rel="canonical"]' : 'meta[property="og:title"],meta[property="og:image"],meta[property="og:url"],meta[name="twitter:title"],meta[name="twitter:image"],link[rel="canonical"]';
   const out = new HTMLRewriter()
     .on('title', { element(el) { el.setInnerContent(title); } })
-    .on('meta[property="og:title"],meta[property="og:description"],meta[property="og:image"]', { element(el) { el.remove(); } })
+    .on(drop, { element(el) { el.remove(); } })
     .on('head', { element(el) { el.append(tags, { html: true }); } })
     .transform(page);
-  const h = new Headers(out.headers); h.set('cache-control', 'public, max-age=600'); h.delete('content-length');
+  const h = new Headers(out.headers); h.set('cache-control', 'public, max-age=600'); h.delete('content-length'); h.delete('etag');
   return new Response(out.body, { status: 200, headers: h });
+}
+async function sitemap(env, request) {
+  const base = new URL('/', request.url);
+  const d = await data(env, base);
+  const u = (p) => `<url><loc>${esc(new URL('/' + encodeURIComponent(p), base).href)}</loc></url>`;
+  const body = `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${esc(base.href)}</loc></url>${['map', 'council', 'about'].map(u).join('')}${d.entities.filter((e) => !e.id.startsWith('o-')).map((e) => u(e.s || e.id)).join('')}</urlset>`;
+  return new Response(body, { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=3600' } });
 }
 
 export default {
@@ -218,8 +249,11 @@ export default {
     if (p === '/api/admin/approve' && request.method === 'POST') return adminSet(request, env, 'approved');
     if (p === '/api/admin/reject' && request.method === 'POST') return adminSet(request, env, 'rejected');
     if (p === '/admin' || p === '/admin/') return new Response(ADMIN_PAGE, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' } });
-    if (p.startsWith('/o/')) return share(request, env, decodeURIComponent(p.slice(3)).replace(/\/$/, ''));
+    if (p.startsWith('/o/')) return Response.redirect(new URL('/' + p.slice(3).replace(/\/$/, ''), url).href, 301);
     if (p.startsWith('/api/')) return json({ error: 'not_found' }, 404);
+    if (p === '/sitemap.xml') return sitemap(env, request);
+    if (p === '/robots.txt') return new Response(`User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /admin\nSitemap: ${new URL('/sitemap.xml', url).href}\n`, { headers: { 'content-type': 'text/plain' } });
+    if ((request.method === 'GET' || request.method === 'HEAD') && /^\/[^/.]*\/?$/.test(p)) return page(request, env, decodeURIComponent(p.slice(1)).replace(/\/$/, ''));
     return env.ASSETS.fetch(request);
   },
 };

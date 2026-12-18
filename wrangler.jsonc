@@ -5,7 +5,7 @@
   "assets": {
     "directory": "./site",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*", "/admin", "/admin/", "/o/*"]
+    "run_worker_first": ["/*", "!/og/*", "!/img/*", "!/data.json"]
   },
   "d1_databases": [
     { "binding": "DB", "database_name": "worldview", "database_id": "5f07287a-0afc-4562-9fe5-480b7aa1345c" }
