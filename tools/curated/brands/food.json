@@ -1,0 +1,2450 @@
+{
+ "nestle": {
+  "add": [
+   {
+    "brand": "Nespresso",
+    "src": "https://www.nestle.com/brands",
+    "title": "Nestlé: our brands"
+   },
+   {
+    "brand": "Kit Kat",
+    "src": "https://www.nestle.com/brands",
+    "title": "Nestlé: our brands"
+   },
+   {
+    "brand": "Smarties",
+    "src": "https://www.nestle.com/brands",
+    "title": "Nestlé: our brands"
+   },
+   {
+    "brand": "Aero",
+    "src": "https://www.nestle.com/brands",
+    "title": "Nestlé: our brands"
+   },
+   {
+    "brand": "Maggi",
+    "src": "https://www.nestle.com/brands",
+    "title": "Nestlé: our brands"
+   },
+   {
+    "brand": "Baci Perugina",
+    "src": "https://www.nestle.com/brands",
+    "title": "Nestlé: our brands"
+   },
+   {
+    "brand": "Nestlé Pure Life",
+    "src": "https://www.nestle.com/brands",
+    "title": "Nestlé: our brands"
+   },
+   {
+    "brand": "Felix",
+    "src": "https://www.nestle.com/brands",
+    "title": "Nestlé: our brands"
+   },
+   {
+    "brand": "Nestlé Toll House",
+    "src": "https://www.nestleusa.com/brands",
+    "title": "Nestlé USA: brands"
+   },
+   {
+    "brand": "Libby’s",
+    "src": "https://www.nestleusa.com/brands",
+    "title": "Nestlé USA: brands"
+   },
+   {
+    "brand": "Carnation",
+    "src": "https://www.nestleusa.com/brands",
+    "title": "Nestlé USA: brands"
+   },
+   {
+    "brand": "La Lechera",
+    "src": "https://www.nestleusa.com/brands",
+    "title": "Nestlé USA: brands"
+   },
+   {
+    "brand": "Abuelita",
+    "src": "https://www.nestleusa.com/brands",
+    "title": "Nestlé USA: brands"
+   },
+   {
+    "brand": "natural bliss",
+    "src": "https://www.nestleusa.com/brands",
+    "title": "Nestlé USA: brands"
+   },
+   {
+    "brand": "Nesquik",
+    "src": "https://www.nestleusa.com/brands",
+    "title": "Nestlé USA: brands"
+   },
+   {
+    "brand": "Nido",
+    "src": "https://www.nestleusa.com/brands",
+    "title": "Nestlé USA: brands"
+   },
+   {
+    "brand": "Milo",
+    "src": "https://www.nestleusa.com/brands",
+    "title": "Nestlé USA: brands"
+   },
+   {
+    "brand": "Perrier",
+    "src": "https://www.nestleusa.com/brands",
+    "title": "Nestlé USA: brands"
+   },
+   {
+    "brand": "S.Pellegrino",
+    "src": "https://www.nestleusa.com/brands",
+    "title": "Nestlé USA: brands"
+   },
+   {
+    "brand": "Acqua Panna",
+    "src": "https://www.nestleusa.com/brands",
+    "title": "Nestlé USA: brands"
+   },
+   {
+    "brand": "Essentia",
+    "src": "https://www.nestleusa.com/brands",
+    "title": "Nestlé USA: brands"
+   },
+   {
+    "brand": "Hot Pockets",
+    "src": "https://www.nestleusa.com/brands",
+    "title": "Nestlé USA: brands"
+   },
+   {
+    "brand": "Lean Cuisine",
+    "src": "https://www.nestleusa.com/brands",
+    "title": "Nestlé USA: brands"
+   },
+   {
+    "brand": "Tombstone",
+    "src": "https://www.nestleusa.com/brands",
+    "title": "Nestlé USA: brands"
+   },
+   {
+    "brand": "Jack’s",
+    "src": "https://www.nestleusa.com/brands",
+    "title": "Nestlé USA: brands"
+   },
+   {
+    "brand": "Vital Pursuit",
+    "src": "https://www.nestleusa.com/brands",
+    "title": "Nestlé USA: brands"
+   },
+   {
+    "brand": "Purina Pro Plan",
+    "src": "https://www.purina.com/brands",
+    "title": "Purina: brands"
+   },
+   {
+    "brand": "Purina ONE",
+    "src": "https://www.purina.com/brands",
+    "title": "Purina: brands"
+   },
+   {
+    "brand": "Fancy Feast",
+    "src": "https://www.purina.com/brands",
+    "title": "Purina: brands"
+   },
+   {
+    "brand": "Friskies",
+    "src": "https://www.purina.com/brands",
+    "title": "Purina: brands"
+   },
+   {
+    "brand": "Beneful",
+    "src": "https://www.purina.com/brands",
+    "title": "Purina: brands"
+   },
+   {
+    "brand": "Tidy Cats",
+    "src": "https://www.purina.com/brands",
+    "title": "Purina: brands"
+   },
+   {
+    "brand": "Dog Chow",
+    "src": "https://www.purina.com/brands",
+    "title": "Purina: brands"
+   },
+   {
+    "brand": "Cat Chow",
+    "src": "https://www.purina.com/brands",
+    "title": "Purina: brands"
+   },
+   {
+    "brand": "ALPO",
+    "src": "https://www.purina.com/brands",
+    "title": "Purina: brands"
+   },
+   {
+    "brand": "Beggin’",
+    "src": "https://www.purina.com/brands",
+    "title": "Purina: brands"
+   },
+   {
+    "brand": "Boost",
+    "src": "https://nestlehealthscience.us/our-brands",
+    "title": "Nestlé Health Science US: our brands"
+   },
+   {
+    "brand": "Garden of Life",
+    "src": "https://nestlehealthscience.us/our-brands",
+    "title": "Nestlé Health Science US: our brands"
+   },
+   {
+    "brand": "Vital Proteins",
+    "src": "https://nestlehealthscience.us/our-brands",
+    "title": "Nestlé Health Science US: our brands"
+   },
+   {
+    "brand": "Pure Encapsulations",
+    "src": "https://nestlehealthscience.us/our-brands",
+    "title": "Nestlé Health Science US: our brands"
+   },
+   {
+    "brand": "Solgar",
+    "src": "https://nestlehealthscience.us/our-brands",
+    "title": "Nestlé Health Science US: our brands"
+   },
+   {
+    "brand": "Orgain",
+    "src": "https://nestlehealthscience.us/our-brands",
+    "title": "Nestlé Health Science US: our brands"
+   }
+  ],
+  "remove": [],
+  "notes": "Kit Kat: Nestlé owns it worldwide but Hershey makes it in the US under license. Waters (Perrier, S.Pellegrino, Acqua Panna, Pure Life): Nestlé agreed in late 2026 to sell 50% of its waters business to Platinum Equity in a JV, with closing expected in H1 2027 (https://www.just-drinks.com/newsletters/nestle-sells-half-of-waters-business-to-platinum-equity). Nature’s Bounty, Osteo Bi-Flex, Ester-C, Nuun, Puritan’s Pride and others are being sold to Yellow Wood Partners, with closing expected by H1 2027, so they were not added (https://www.foodnavigator.com/Article/2026/09/02/nestle-sells-mainstream-vms-business-to-yellow-wood-partners-in-1bn-deal/). Licensed or JV, not added: Starbucks at-home coffee and Seattle’s Best Coffee (Starbucks license); Häagen-Dazs and Drumstick ice cream in the US (General Mills license via Froneri JV); CPK frozen pizza (license). Orgain is majority-owned."
+ },
+ "pepsico": {
+  "add": [
+   {
+    "brand": "Fritos",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Ruffles",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Sabra",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Aquafina",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "bubly",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Propel",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "SodaStream",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Cap’n Crunch",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Cracker Jack",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Chester’s",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Rold Gold",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "SunChips",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Smartfood",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Stacy’s",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Miss Vickie’s",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Off The Eaten Path",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Pearl Milling Company",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Rice-A-Roni",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Life",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Muscle Milk",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Walkers",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Sabritas",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Gamesa",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Smith’s",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Kurkure",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Mirinda",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Starry",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "LIFEWTR",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Sting",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Mug",
+    "src": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+    "title": "PepsiCo 2025 Form 10-K"
+   },
+   {
+    "brand": "Siete",
+    "src": "https://pepsico.com/Brands",
+    "title": "PepsiCo: our brands"
+   },
+   {
+    "brand": "poppi",
+    "src": "https://pepsico.com/Brands",
+    "title": "PepsiCo: our brands"
+   },
+   {
+    "brand": "Funyuns",
+    "src": "https://pepsico.com/Brands",
+    "title": "PepsiCo: our brands"
+   },
+   {
+    "brand": "Baken-Ets",
+    "src": "https://pepsico.com/Brands",
+    "title": "PepsiCo: our brands"
+   },
+   {
+    "brand": "Bare",
+    "src": "https://pepsico.com/Brands",
+    "title": "PepsiCo: our brands"
+   }
+  ],
+  "remove": [],
+  "notes": "Recent deals: Sabra became wholly owned in Dec 2024. Siete and poppi were acquired in 2025. Rockstar is owned outside the US and Canada only (Celsius has the US/Canada rights), so it was not added. 7UP outside the US is PepsiCo’s, but in the US it belongs to Keurig Dr Pepper, so it was not added. JV or licensed, not added: Lipton and Pure Leaf RTD tea (Unilever JV), Brisk, Starbucks RTD coffee (JV), Ocean Spray, Dole juice, Tropicana (PepsiCo kept only a minority stake after 2022)."
+ },
+ "cocacola": {
+  "add": [
+   {
+    "brand": "BODYARMOR",
+    "src": "https://www.coca-colacompany.com/brands",
+    "title": "The Coca-Cola Company: brands"
+   },
+   {
+    "brand": "Costa Coffee",
+    "src": "https://www.coca-colacompany.com/brands",
+    "title": "The Coca-Cola Company: brands"
+   },
+   {
+    "brand": "Fuze Tea",
+    "src": "https://www.coca-colacompany.com/brands",
+    "title": "The Coca-Cola Company: brands"
+   },
+   {
+    "brand": "Gold Peak",
+    "src": "https://www.coca-colacompany.com/brands",
+    "title": "The Coca-Cola Company: brands"
+   },
+   {
+    "brand": "Peace Tea",
+    "src": "https://www.coca-colacompany.com/brands",
+    "title": "The Coca-Cola Company: brands"
+   },
+   {
+    "brand": "vitaminwater",
+    "src": "https://coca-cola.com/us/en/about-us/faq/what-brands-does-the-cocacola-offer",
+    "title": "Coca-Cola: what brands does The Coca-Cola Company offer?"
+   },
+   {
+    "brand": "Fresca",
+    "src": "https://coca-cola.com/us/en/about-us/faq/what-brands-does-the-cocacola-offer",
+    "title": "Coca-Cola: what brands does The Coca-Cola Company offer?"
+   },
+   {
+    "brand": "AHA",
+    "src": "https://coca-cola.com/us/en/about-us/faq/what-brands-does-the-cocacola-offer",
+    "title": "Coca-Cola: what brands does The Coca-Cola Company offer?"
+   },
+   {
+    "brand": "Honest Kids",
+    "src": "https://coca-cola.com/us/en/about-us/faq/what-brands-does-the-cocacola-offer",
+    "title": "Coca-Cola: what brands does The Coca-Cola Company offer?"
+   },
+   {
+    "brand": "Georgia",
+    "src": "https://coca-cola.com/us/en/about-us/faq/what-brands-does-the-cocacola-offer",
+    "title": "Coca-Cola: what brands does The Coca-Cola Company offer?"
+   },
+   {
+    "brand": "Aquarius",
+    "src": "https://coca-cola.com/us/en/about-us/faq/what-brands-does-the-cocacola-offer",
+    "title": "Coca-Cola: what brands does The Coca-Cola Company offer?"
+   },
+   {
+    "brand": "Ciel",
+    "src": "https://coca-cola.com/us/en/about-us/faq/what-brands-does-the-cocacola-offer",
+    "title": "Coca-Cola: what brands does The Coca-Cola Company offer?"
+   },
+   {
+    "brand": "Del Valle",
+    "src": "https://coca-cola.com/us/en/about-us/faq/what-brands-does-the-cocacola-offer",
+    "title": "Coca-Cola: what brands does The Coca-Cola Company offer?"
+   },
+   {
+    "brand": "Ayataka",
+    "src": "https://coca-cola.com/us/en/about-us/faq/what-brands-does-the-cocacola-offer",
+    "title": "Coca-Cola: what brands does The Coca-Cola Company offer?"
+   },
+   {
+    "brand": "AdeS",
+    "src": "https://coca-cola.com/us/en/about-us/faq/what-brands-does-the-cocacola-offer",
+    "title": "Coca-Cola: what brands does The Coca-Cola Company offer?"
+   },
+   {
+    "brand": "Schweppes",
+    "src": "https://coca-cola.com/us/en/about-us/faq/what-brands-does-the-cocacola-offer",
+    "title": "Coca-Cola: what brands does The Coca-Cola Company offer?"
+   }
+  ],
+  "remove": [],
+  "notes": "Costa Coffee is still owned, but Semafor reported in Oct 2026 that Coca-Cola was again looking to sell it. Schweppes is Coca-Cola’s only in some countries outside the US (Keurig Dr Pepper owns it in the US). Not added: Jack Daniel’s & Coca-Cola, Simply Spiked and Fresca Mixed are partnership or licensed alcohol RTDs. Coca-Cola holds an equity stake in Monster but does not own it."
+ },
+ "kraft": {
+  "add": [
+   {
+    "brand": "Kraft",
+    "src": "https://www.boardroomalpha.com/sec/khc-10-k-2026-02-12-0001637459-26-000009",
+    "title": "Kraft Heinz 2025 Form 10-K"
+   },
+   {
+    "brand": "Philadelphia",
+    "src": "https://www.boardroomalpha.com/sec/khc-10-k-2026-02-12-0001637459-26-000009",
+    "title": "Kraft Heinz 2025 Form 10-K"
+   },
+   {
+    "brand": "Lunchables",
+    "src": "https://www.boardroomalpha.com/sec/khc-10-k-2026-02-12-0001637459-26-000009",
+    "title": "Kraft Heinz 2025 Form 10-K"
+   },
+   {
+    "brand": "Velveeta",
+    "src": "https://www.boardroomalpha.com/sec/khc-10-k-2026-02-12-0001637459-26-000009",
+    "title": "Kraft Heinz 2025 Form 10-K"
+   },
+   {
+    "brand": "Ore-Ida",
+    "src": "https://www.boardroomalpha.com/sec/khc-10-k-2026-02-12-0001637459-26-000009",
+    "title": "Kraft Heinz 2025 Form 10-K"
+   },
+   {
+    "brand": "Maxwell House",
+    "src": "https://www.boardroomalpha.com/sec/khc-10-k-2026-02-12-0001637459-26-000009",
+    "title": "Kraft Heinz 2025 Form 10-K"
+   },
+   {
+    "brand": "Kool-Aid",
+    "src": "https://www.boardroomalpha.com/sec/khc-10-k-2026-02-12-0001637459-26-000009",
+    "title": "Kraft Heinz 2025 Form 10-K"
+   },
+   {
+    "brand": "Jell-O",
+    "src": "https://www.boardroomalpha.com/sec/khc-10-k-2026-02-12-0001637459-26-000009",
+    "title": "Kraft Heinz 2025 Form 10-K"
+   },
+   {
+    "brand": "Golden Circle",
+    "src": "https://www.boardroomalpha.com/sec/khc-10-k-2026-02-12-0001637459-26-000009",
+    "title": "Kraft Heinz 2025 Form 10-K"
+   },
+   {
+    "brand": "Wattie’s",
+    "src": "https://www.boardroomalpha.com/sec/khc-10-k-2026-02-12-0001637459-26-000009",
+    "title": "Kraft Heinz 2025 Form 10-K"
+   },
+   {
+    "brand": "ABC",
+    "src": "https://www.boardroomalpha.com/sec/khc-10-k-2026-02-12-0001637459-26-000009",
+    "title": "Kraft Heinz 2025 Form 10-K"
+   },
+   {
+    "brand": "Quero",
+    "src": "https://www.boardroomalpha.com/sec/khc-10-k-2026-02-12-0001637459-26-000009",
+    "title": "Kraft Heinz 2025 Form 10-K"
+   },
+   {
+    "brand": "Pudliszki",
+    "src": "https://www.boardroomalpha.com/sec/khc-10-k-2026-02-12-0001637459-26-000009",
+    "title": "Kraft Heinz 2025 Form 10-K"
+   },
+   {
+    "brand": "Classico",
+    "src": "https://www.kraftheinzcompany.com/company.html",
+    "title": "Kraft Heinz: company"
+   },
+   {
+    "brand": "Grey Poupon",
+    "src": "https://www.thetakeout.com/2144330/brands-kraft-heinz-owns/",
+    "title": "The Takeout: brands Kraft Heinz owns (Apr 2026)"
+   },
+   {
+    "brand": "Lea & Perrins",
+    "src": "https://www.thetakeout.com/2144330/brands-kraft-heinz-owns/",
+    "title": "The Takeout: brands Kraft Heinz owns (Apr 2026)"
+   },
+   {
+    "brand": "Claussen",
+    "src": "https://www.thetakeout.com/2144330/brands-kraft-heinz-owns/",
+    "title": "The Takeout: brands Kraft Heinz owns (Apr 2026)"
+   },
+   {
+    "brand": "Baker’s",
+    "src": "https://www.thetakeout.com/2144330/brands-kraft-heinz-owns/",
+    "title": "The Takeout: brands Kraft Heinz owns (Apr 2026)"
+   },
+   {
+    "brand": "Primal Kitchen",
+    "src": "https://www.kraftheinzcompany.com/ESG/story-primal-kitchen.html",
+    "title": "Kraft Heinz: Primal Kitchen story"
+   }
+  ],
+  "remove": [],
+  "notes": "Capri Sun is used under license, so it was not added. Kraft Heinz announced a split into two companies in Sept 2025 but paused it on Feb 11, 2026, so it remains one company. Plasmon (Italy) was divested on Dec 31, 2025. Philadelphia is Kraft Heinz’s in North America and Mondelēz’s in most other markets."
+ },
+ "mondelez": {
+  "add": [
+   {
+    "brand": "belVita",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Chips Ahoy!",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Clif",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Côte d’Or",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Daim",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Freia",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Marabou",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Halls",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Honey Maid",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Hu",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Enjoy Life",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Perfect Snacks",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Sour Patch Kids",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Stride",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Tang",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Tate’s Bake Shop",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Triscuit",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Wheat Thins",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "TUC",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Club Social",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Alpen Gold",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Grenade",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Maynards Bassett’s",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Prince",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "5 Star",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Bournvita",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   },
+   {
+    "brand": "Lacta",
+    "src": "https://mondelezinternational.com/our-brands",
+    "title": "Mondelēz International: our brands"
+   }
+  ],
+  "remove": [],
+  "notes": "Philadelphia also appears on Mondelēz’s brand page (Mondelēz owns it outside North America; Kraft Heinz owns it in the US and Canada), so it was not added here. Trident and Dentyne in developed markets were sold to Perfetti Van Melle in 2023."
+ },
+ "generalmills": {
+  "add": [
+   {
+    "brand": "Annie’s",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Betty Crocker",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Bisquick",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Bugles",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Cascadian Farm",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Chex",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Cinnamon Toast Crunch",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Cocoa Puffs",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Cookie Crisp",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Dunkaroos",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Fiber One",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Fruit by the Foot",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Gushers",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Fruit Roll-Ups",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Gardetto’s",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Gold Medal",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Golden Grahams",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Häagen-Dazs",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Kix",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Lärabar",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Lucky Charms",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Old El Paso",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Progresso",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Totino’s",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Trix",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Total",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Wheaties",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Wanchai Ferry",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Edgard & Cooper",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Oatmeal Crisp",
+    "src": "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q4/GMI-2026-07-01-10-K.pdf",
+    "title": "General Mills fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Chex Mix",
+    "src": "https://www.generalmills.com/food-we-make/brands",
+    "title": "General Mills: brands"
+   },
+   {
+    "brand": "Tiki Cat",
+    "src": "https://www.generalmills.com/food-we-make/brands",
+    "title": "General Mills: brands"
+   }
+  ],
+  "remove": [],
+  "notes": "Häagen-Dazs is owned by General Mills, but in the US and Canada the ice cream is made by Nestlé/Froneri under an exclusive royalty-free license. The Pillsbury shelf-stable baking mixes are licensed out to a third party in the US. The US yogurt business (Yoplait, Go-Gurt, Oui) was sold to Lactalis in 2025, and the Canada yogurt business to Sodiaal in FY2025. The Brazil business (Yoki) is being divested, so it was not added. Whitebridge Pet Brands (Tiki Pets, Cloud Star) was acquired in FY2025. Green Giant outside some markets and Reese’s Puffs are licensed from others."
+ },
+ "mars": {
+  "add": [
+   {
+    "brand": "Pringles",
+    "src": "https://www.businesswire.com/news/home/20251210437167/en",
+    "title": "Mars completes acquisition of Kellanova (Business Wire, Dec 2025)"
+   },
+   {
+    "brand": "Cheez-It",
+    "src": "https://www.businesswire.com/news/home/20251210437167/en",
+    "title": "Mars completes acquisition of Kellanova (Business Wire, Dec 2025)"
+   },
+   {
+    "brand": "Pop-Tarts",
+    "src": "https://www.businesswire.com/news/home/20251210437167/en",
+    "title": "Mars completes acquisition of Kellanova (Business Wire, Dec 2025)"
+   },
+   {
+    "brand": "Rice Krispies Treats",
+    "src": "https://www.businesswire.com/news/home/20251210437167/en",
+    "title": "Mars completes acquisition of Kellanova (Business Wire, Dec 2025)"
+   },
+   {
+    "brand": "RXBAR",
+    "src": "https://www.businesswire.com/news/home/20251210437167/en",
+    "title": "Mars completes acquisition of Kellanova (Business Wire, Dec 2025)"
+   },
+   {
+    "brand": "Nutri-Grain",
+    "src": "https://www.businesswire.com/news/home/20251210437167/en",
+    "title": "Mars completes acquisition of Kellanova (Business Wire, Dec 2025)"
+   },
+   {
+    "brand": "Twix",
+    "src": "https://www.businesswire.com/news/home/20251210437167/en",
+    "title": "Mars completes acquisition of Kellanova (Business Wire, Dec 2025)"
+   },
+   {
+    "brand": "Dove",
+    "src": "https://www.businesswire.com/news/home/20251210437167/en",
+    "title": "Mars completes acquisition of Kellanova (Business Wire, Dec 2025)"
+   },
+   {
+    "brand": "Skittles",
+    "src": "https://www.businesswire.com/news/home/20251210437167/en",
+    "title": "Mars completes acquisition of Kellanova (Business Wire, Dec 2025)"
+   },
+   {
+    "brand": "Extra",
+    "src": "https://www.businesswire.com/news/home/20251210437167/en",
+    "title": "Mars completes acquisition of Kellanova (Business Wire, Dec 2025)"
+   },
+   {
+    "brand": "KIND",
+    "src": "https://www.businesswire.com/news/home/20251210437167/en",
+    "title": "Mars completes acquisition of Kellanova (Business Wire, Dec 2025)"
+   },
+   {
+    "brand": "Nature’s Bakery",
+    "src": "https://www.businesswire.com/news/home/20251210437167/en",
+    "title": "Mars completes acquisition of Kellanova (Business Wire, Dec 2025)"
+   },
+   {
+    "brand": "Royal Canin",
+    "src": "https://www.businesswire.com/news/home/20251210437167/en",
+    "title": "Mars completes acquisition of Kellanova (Business Wire, Dec 2025)"
+   },
+   {
+    "brand": "Whiskas",
+    "src": "https://www.businesswire.com/news/home/20251210437167/en",
+    "title": "Mars completes acquisition of Kellanova (Business Wire, Dec 2025)"
+   },
+   {
+    "brand": "Cesar",
+    "src": "https://www.businesswire.com/news/home/20251210437167/en",
+    "title": "Mars completes acquisition of Kellanova (Business Wire, Dec 2025)"
+   },
+   {
+    "brand": "Ben’s Original",
+    "src": "https://www.businesswire.com/news/home/20251210437167/en",
+    "title": "Mars completes acquisition of Kellanova (Business Wire, Dec 2025)"
+   },
+   {
+    "brand": "Banfield",
+    "src": "https://www.businesswire.com/news/home/20251210437167/en",
+    "title": "Mars completes acquisition of Kellanova (Business Wire, Dec 2025)"
+   },
+   {
+    "brand": "VCA",
+    "src": "https://www.businesswire.com/news/home/20251210437167/en",
+    "title": "Mars completes acquisition of Kellanova (Business Wire, Dec 2025)"
+   },
+   {
+    "brand": "Milky Way",
+    "src": "https://www.thetakeout.com/2149310/brands-mars-inc-owns/",
+    "title": "The Takeout: brands Mars owns (Apr 2026)"
+   },
+   {
+    "brand": "Life Savers",
+    "src": "https://www.thetakeout.com/2149310/brands-mars-inc-owns/",
+    "title": "The Takeout: brands Mars owns (Apr 2026)"
+   },
+   {
+    "brand": "Eggo",
+    "src": "https://www.thetakeout.com/2149310/brands-mars-inc-owns/",
+    "title": "The Takeout: brands Mars owns (Apr 2026)"
+   },
+   {
+    "brand": "Juicy Fruit",
+    "src": "https://www.thetakeout.com/2149310/brands-mars-inc-owns/",
+    "title": "The Takeout: brands Mars owns (Apr 2026)"
+   },
+   {
+    "brand": "Altoids",
+    "src": "https://www.thetakeout.com/2149310/brands-mars-inc-owns/",
+    "title": "The Takeout: brands Mars owns (Apr 2026)"
+   },
+   {
+    "brand": "Starburst",
+    "src": "https://www.thetakeout.com/2149310/brands-mars-inc-owns/",
+    "title": "The Takeout: brands Mars owns (Apr 2026)"
+   },
+   {
+    "brand": "Iams",
+    "src": "https://www.thetakeout.com/2149310/brands-mars-inc-owns/",
+    "title": "The Takeout: brands Mars owns (Apr 2026)"
+   },
+   {
+    "brand": "3 Musketeers",
+    "src": "https://en.wikipedia.org/wiki/List_of_Mars,_Incorporated_brands",
+    "title": "Wikipedia: list of Mars brands"
+   },
+   {
+    "brand": "Galaxy",
+    "src": "https://en.wikipedia.org/wiki/List_of_Mars,_Incorporated_brands",
+    "title": "Wikipedia: list of Mars brands"
+   },
+   {
+    "brand": "Maltesers",
+    "src": "https://en.wikipedia.org/wiki/List_of_Mars,_Incorporated_brands",
+    "title": "Wikipedia: list of Mars brands"
+   },
+   {
+    "brand": "Bounty",
+    "src": "https://en.wikipedia.org/wiki/List_of_Mars,_Incorporated_brands",
+    "title": "Wikipedia: list of Mars brands"
+   },
+   {
+    "brand": "Dolmio",
+    "src": "https://en.wikipedia.org/wiki/List_of_Mars,_Incorporated_brands",
+    "title": "Wikipedia: list of Mars brands"
+   },
+   {
+    "brand": "Hotel Chocolat",
+    "src": "https://en.wikipedia.org/wiki/List_of_Mars,_Incorporated_brands",
+    "title": "Wikipedia: list of Mars brands"
+   },
+   {
+    "brand": "MorningStar Farms",
+    "src": "https://en.wikipedia.org/wiki/List_of_Mars,_Incorporated_brands",
+    "title": "Wikipedia: list of Mars brands"
+   },
+   {
+    "brand": "Sheba",
+    "src": "https://en.wikipedia.org/wiki/List_of_Mars,_Incorporated_brands",
+    "title": "Wikipedia: list of Mars brands"
+   },
+   {
+    "brand": "Temptations",
+    "src": "https://en.wikipedia.org/wiki/List_of_Mars,_Incorporated_brands",
+    "title": "Wikipedia: list of Mars brands"
+   },
+   {
+    "brand": "Greenies",
+    "src": "https://en.wikipedia.org/wiki/List_of_Mars,_Incorporated_brands",
+    "title": "Wikipedia: list of Mars brands"
+   },
+   {
+    "brand": "Nutro",
+    "src": "https://en.wikipedia.org/wiki/List_of_Mars,_Incorporated_brands",
+    "title": "Wikipedia: list of Mars brands"
+   },
+   {
+    "brand": "Eukanuba",
+    "src": "https://en.wikipedia.org/wiki/List_of_Mars,_Incorporated_brands",
+    "title": "Wikipedia: list of Mars brands"
+   },
+   {
+    "brand": "Town House",
+    "src": "https://en.wikipedia.org/wiki/List_of_Mars,_Incorporated_brands",
+    "title": "Wikipedia: list of Mars brands"
+   },
+   {
+    "brand": "Hubba Bubba",
+    "src": "https://www.wikiwand.com/en/articles/Wrigleys",
+    "title": "Wrigley Company (Wikiwand)"
+   },
+   {
+    "brand": "Doublemint",
+    "src": "https://www.wikiwand.com/en/articles/Wrigleys",
+    "title": "Wrigley Company (Wikiwand)"
+   }
+  ],
+  "remove": [],
+  "notes": "The Kellanova acquisition closed Dec 2025 and brought Pringles, Cheez-It, Pop-Tarts, Eggo, MorningStar Farms, RXBAR, Nutri-Grain and Kellogg’s cereal outside North America. US Kellogg’s cereals (Froot Loops, Frosted Flakes, etc.) belong to WK Kellogg Co, now owned by Ferrero. The Wikipedia list I cited is partly out of date: it mixes US cereals into Mars, and those were ignored. Orbit gum is very likely Mars/Wrigley, but I couldn’t confirm it in a source I fetched."
+ },
+ "ferrero": {
+  "add": [
+   {
+    "brand": "Ferrero Rocher",
+    "src": "https://www.ferrero.com/us/en/our-brands",
+    "title": "Ferrero US: our brands"
+   },
+   {
+    "brand": "Tic Tac",
+    "src": "https://www.ferrero.com/us/en/our-brands",
+    "title": "Ferrero US: our brands"
+   },
+   {
+    "brand": "Crunch",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Baby Ruth",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Fannie May",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Famous Amos",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Mother’s",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Power Crunch",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Nerds",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Jelly Belly",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "SweeTarts",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Brach’s",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Black Forest",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Trolli",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Laffy Taffy",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Lemonheads",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Halo Top",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Blue Bunny",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Bomb Pop",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Nonni’s",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Frosted Flakes",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Froot Loops",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Rice Krispies",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Kashi",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Special K",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Raisin Bran",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   },
+   {
+    "brand": "Bear Naked",
+    "src": "https://www.ferrero.com/us/en/news-stories/news/ferrero-completes-acquisition-of-wk-kellogg-co",
+    "title": "Ferrero completes acquisition of WK Kellogg Co"
+   }
+  ],
+  "remove": [],
+  "notes": "WK Kellogg Co (US/Canada Kellogg’s cereals) is now a Ferrero subsidiary. Ferrero says the deal closed Sept 2025, though its news page is dated Feb 2026. Rice Krispies and Special K belong to Ferrero only in North America cereal; elsewhere they are Mars (Kellanova) brands. Halo Top, Blue Bunny and Bomb Pop (Wells Enterprises) and Nonni’s are held by Ferrero Group affiliates, not Ferrero SpA directly."
+ },
+ "hershey": {
+  "add": [
+   {
+    "brand": "Hershey’s Kisses",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000047111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "Brookside",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000047111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "barkTHINS",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000047111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "Ice Breakers",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000047111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "Breath Savers",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000047111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "Bubble Yum",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000047111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "Lily’s",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000047111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "LesserEvil",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000047111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "Pirate’s Booty",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000047111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "Dot’s Homestyle Pretzels",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000047111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "Sour Strips",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000047111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "Pelon Pelo Rico",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000047111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   }
+  ],
+  "remove": [
+   {
+    "brand": "Kit Kat",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000047111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K",
+    "why": "Never owned: Hershey makes Kit Kat in the US under license from Nestlé (Société des Produits Nestlé SA), which owns the brand worldwide"
+   },
+   {
+    "brand": "Jolly Rancher",
+    "src": "https://peprofessional.com/2018/04/highlander-buys-big-candy-portfolio/",
+    "title": "PE Professional: Highlander buys candy brand portfolio (2018)",
+    "why": "Never owned: the trademark belongs to Iconic IP Interests (Highlander Partners), and Hershey holds a perpetual worldwide license, per the Hershey 10-K license table"
+   }
+  ],
+  "notes": "LesserEvil was acquired Nov 2025 and Sour Strips Nov 2024. Licensed, not added: Rolo in the US (Nestlé); Cadbury and Caramello in the US (Mondelēz/Cadbury UK); York, Peter Paul, Almond Joy and Mounds (worldwide license from Kraft Foods Ireland IP, part of Mondelēz); Heath, Payday, Whoppers, Milk Duds and Good & Plenty (worldwide license from Iconic IP). Several of these are licenses that work almost like ownership, so the site may want a ‘licensed’ marker instead of dropping them. The two removals, Kit Kat and Jolly Rancher, are for the same licensing reason, not because of a sale."
+ },
+ "campbells": {
+  "add": [
+   {
+    "brand": "Swanson",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000016732/000001673226000026/cpb-20260802.htm",
+    "title": "Campbell’s fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Pacific Foods",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000016732/000001673226000026/cpb-20260802.htm",
+    "title": "Campbell’s fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "SpaghettiOs",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000016732/000001673226000026/cpb-20260802.htm",
+    "title": "Campbell’s fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Michael Angelo’s",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000016732/000001673226000026/cpb-20260802.htm",
+    "title": "Campbell’s fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Lance",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000016732/000001673226000026/cpb-20260802.htm",
+    "title": "Campbell’s fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Kettle Brand",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000016732/000001673226000026/cpb-20260802.htm",
+    "title": "Campbell’s fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Late July",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000016732/000001673226000026/cpb-20260802.htm",
+    "title": "Campbell’s fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Snack Factory",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000016732/000001673226000026/cpb-20260802.htm",
+    "title": "Campbell’s fiscal 2026 Form 10-K"
+   }
+  ],
+  "remove": [],
+  "notes": "noosa yoghurt was sold Feb 2025 and Pop Secret Aug 2024. In 2026 Campbell’s bought 49% of La Regina, the maker of Rao’s sauces."
+ },
+ "smucker": {
+  "add": [
+   {
+    "brand": "Café Pilon",
+    "src": "https://www.thomasnet.com/insights/a-complete-list-of-j-m-smucker-brands/",
+    "title": "Thomasnet: list of J.M. Smucker brands (Feb 2026)"
+   },
+   {
+    "brand": "Pup-Peroni",
+    "src": "https://www.thomasnet.com/insights/a-complete-list-of-j-m-smucker-brands/",
+    "title": "Thomasnet: list of J.M. Smucker brands (Feb 2026)"
+   },
+   {
+    "brand": "Canine Carry Outs",
+    "src": "https://www.thomasnet.com/insights/a-complete-list-of-j-m-smucker-brands/",
+    "title": "Thomasnet: list of J.M. Smucker brands (Feb 2026)"
+   },
+   {
+    "brand": "Twinkies",
+    "src": "https://www.thomasnet.com/insights/a-complete-list-of-j-m-smucker-brands/",
+    "title": "Thomasnet: list of J.M. Smucker brands (Feb 2026)"
+   },
+   {
+    "brand": "Ding Dongs",
+    "src": "https://www.thomasnet.com/insights/a-complete-list-of-j-m-smucker-brands/",
+    "title": "Thomasnet: list of J.M. Smucker brands (Feb 2026)"
+   },
+   {
+    "brand": "Donettes",
+    "src": "https://www.thomasnet.com/insights/a-complete-list-of-j-m-smucker-brands/",
+    "title": "Thomasnet: list of J.M. Smucker brands (Feb 2026)"
+   },
+   {
+    "brand": "Zingers",
+    "src": "https://www.thomasnet.com/insights/a-complete-list-of-j-m-smucker-brands/",
+    "title": "Thomasnet: list of J.M. Smucker brands (Feb 2026)"
+   },
+   {
+    "brand": "Ho Hos",
+    "src": "https://www.thomasnet.com/insights/a-complete-list-of-j-m-smucker-brands/",
+    "title": "Thomasnet: list of J.M. Smucker brands (Feb 2026)"
+   }
+  ],
+  "remove": [],
+  "notes": "Dunkin’ at-home coffee is licensed from DD IP Holder (Inspire Brands), so it was not added. Voortman was divested Dec 2024 and some Sweet Baked Snacks value brands Mar 2025; earlier sales included Sahale, Rachael Ray Nutrish, Kibbles ’n Bits and 9Lives (to Post), Crisco and the Canadian brands. The Thomasnet list I cited for the Hostess sub-brands and pet treats also lists Canadian brands that Smucker sold in 2023, so I used it only for brands I could cross-check."
+ },
+ "conagra-brands": {
+  "add": [
+   {
+    "brand": "Orville Redenbacher’s",
+    "src": "https://careers.conagrabrands.com/us/en/our-brands",
+    "title": "Conagra Brands careers: our brands"
+   },
+   {
+    "brand": "Reddi-wip",
+    "src": "https://careers.conagrabrands.com/us/en/our-brands",
+    "title": "Conagra Brands careers: our brands"
+   },
+   {
+    "brand": "Gardein",
+    "src": "https://careers.conagrabrands.com/us/en/our-brands",
+    "title": "Conagra Brands careers: our brands"
+   },
+   {
+    "brand": "Hebrew National",
+    "src": "https://careers.conagrabrands.com/us/en/our-brands",
+    "title": "Conagra Brands careers: our brands"
+   },
+   {
+    "brand": "Swiss Miss",
+    "src": "https://careers.conagrabrands.com/us/en/our-brands",
+    "title": "Conagra Brands careers: our brands"
+   },
+   {
+    "brand": "Wish-Bone",
+    "src": "https://careers.conagrabrands.com/us/en/our-brands",
+    "title": "Conagra Brands careers: our brands"
+   },
+   {
+    "brand": "Wolf Brand Chili",
+    "src": "https://careers.conagrabrands.com/us/en/our-brands",
+    "title": "Conagra Brands careers: our brands"
+   },
+   {
+    "brand": "Hunt’s",
+    "src": "https://careers.conagrabrands.com/us/en/our-brands",
+    "title": "Conagra Brands careers: our brands"
+   },
+   {
+    "brand": "Angie’s BOOMCHICKAPOP",
+    "src": "https://stocktitan.net/sec-filings/CAG/10-k-conagra-brands-inc-files-annual-report-27d99e096449.html",
+    "title": "Conagra fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Banquet",
+    "src": "https://www.aol.com/articles/one-company-owns-hunts-tomatoes-193500805.html",
+    "title": "AOL: one company owns Hunt’s, Slim Jim and Reddi-wip (Nov 2025)"
+   },
+   {
+    "brand": "Mrs. Butterworth’s",
+    "src": "https://www.aol.com/articles/one-company-owns-hunts-tomatoes-193500805.html",
+    "title": "AOL: one company owns Hunt’s, Slim Jim and Reddi-wip (Nov 2025)"
+   },
+   {
+    "brand": "Gulden’s",
+    "src": "https://www.aol.com/articles/one-company-owns-hunts-tomatoes-193500805.html",
+    "title": "AOL: one company owns Hunt’s, Slim Jim and Reddi-wip (Nov 2025)"
+   },
+   {
+    "brand": "Vlasic",
+    "src": "https://www.nosh.com/news/2025/what-will-conagra-brands-divest-next",
+    "title": "Nosh: what will Conagra divest next (Jul 2025)"
+   }
+  ],
+  "remove": [],
+  "notes": "Chef Boyardee was sold to Hometown Food Co (Brynwood) in 2025, and Van de Kamp’s and Mrs. Paul’s to High Liner Foods in 2025. PAM was not added: it was still Conagra’s as of mid-2025, but the FY2026 10-K mentions a divested ‘cooking-spray business’ that I couldn’t identify, so it needs checking. Licensed, not added: P.F. Chang’s Home Menu, Bertolli frozen meals, Wendy’s and Libby’s."
+ },
+ "post-holdings": {
+  "add": [
+   {
+    "brand": "Great Grains",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Golden Crisp",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Honeycomb",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Alpha-Bits",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Post Shredded Wheat",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Post Raisin Bran",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Malt-O-Meal",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Mom’s Best",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "CoCo Wheats",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Peter Pan",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Nutrish",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Nature’s Recipe",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "9Lives",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Kibbles ’n Bits",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Gravy Train",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Weetabix",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Alpen",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Weetos",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Ready Brek",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Barbara’s",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Puffins",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Better’n Eggs",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Egg Beaters",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Simply Potatoes",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K"
+   }
+  ],
+  "remove": [
+   {
+    "brand": "Pebbles",
+    "src": "https://www.boardroomalpha.com/sec/post-10-k-2025-11-21-0001530950-25-000260",
+    "title": "Post Holdings fiscal 2025 Form 10-K",
+    "why": "Never owned: Post’s 10-K lists Pebbles among trademarks it licenses (the Flintstones characters belong to Warner Bros.)"
+   }
+  ],
+  "notes": "Crystal Farms Dairy was sold May 1, 2026, and the 8th Avenue pasta business (Ronzoni etc.) Dec 1, 2025, so neither was added. Licensed, not added: Bob Evans (refrigerated sides), Oreo O’s, Premier Protein (BellRing, spun off), and the Rachael Ray name on Nutrish. The Pebbles removal is about licensing, not a sale; the parent may prefer to keep it with a ‘licensed’ marker."
+ },
+ "hormel": {
+  "add": [
+   {
+    "brand": "Dinty Moore",
+    "src": "https://hormelfoods.com/brands/?group=all",
+    "title": "Hormel Foods: all brands"
+   },
+   {
+    "brand": "Columbus",
+    "src": "https://hormelfoods.com/brands/?group=all",
+    "title": "Hormel Foods: all brands"
+   },
+   {
+    "brand": "Corn Nuts",
+    "src": "https://hormelfoods.com/brands/?group=all",
+    "title": "Hormel Foods: all brands"
+   },
+   {
+    "brand": "Hormel Black Label",
+    "src": "https://hormelfoods.com/brands/?group=all",
+    "title": "Hormel Foods: all brands"
+   },
+   {
+    "brand": "Hormel Natural Choice",
+    "src": "https://hormelfoods.com/brands/?group=all",
+    "title": "Hormel Foods: all brands"
+   },
+   {
+    "brand": "Hormel Compleats",
+    "src": "https://hormelfoods.com/brands/?group=all",
+    "title": "Hormel Foods: all brands"
+   },
+   {
+    "brand": "Hormel Cure 81",
+    "src": "https://hormelfoods.com/brands/?group=all",
+    "title": "Hormel Foods: all brands"
+   },
+   {
+    "brand": "Hormel Gatherings",
+    "src": "https://hormelfoods.com/brands/?group=all",
+    "title": "Hormel Foods: all brands"
+   },
+   {
+    "brand": "Mary Kitchen",
+    "src": "https://hormelfoods.com/brands/?group=all",
+    "title": "Hormel Foods: all brands"
+   },
+   {
+    "brand": "Stagg",
+    "src": "https://hormelfoods.com/brands/?group=all",
+    "title": "Hormel Foods: all brands"
+   },
+   {
+    "brand": "Lloyd’s",
+    "src": "https://hormelfoods.com/brands/?group=all",
+    "title": "Hormel Foods: all brands"
+   },
+   {
+    "brand": "Herb-Ox",
+    "src": "https://hormelfoods.com/brands/?group=all",
+    "title": "Hormel Foods: all brands"
+   },
+   {
+    "brand": "Fontanini",
+    "src": "https://hormelfoods.com/brands/?group=all",
+    "title": "Hormel Foods: all brands"
+   },
+   {
+    "brand": "Café H",
+    "src": "https://hormelfoods.com/brands/?group=all",
+    "title": "Hormel Foods: all brands"
+   },
+   {
+    "brand": "House of Tsang",
+    "src": "https://hormelfoods.com/brands/?group=all",
+    "title": "Hormel Foods: all brands"
+   },
+   {
+    "brand": "Valley Fresh",
+    "src": "https://hormelfoods.com/brands/?group=all",
+    "title": "Hormel Foods: all brands"
+   },
+   {
+    "brand": "Sadler’s Smokehouse",
+    "src": "https://hormelfoods.com/brands/?group=all",
+    "title": "Hormel Foods: all brands"
+   },
+   {
+    "brand": "Di Lusso",
+    "src": "https://hormelfoods.com/brands/?group=all",
+    "title": "Hormel Foods: all brands"
+   }
+  ],
+  "remove": [],
+  "notes": "Justin’s (controlling stake) was sold in Q1 FY2026. The whole-bird turkey business was sold to Life-Science Innovations, but Hormel kept the Jennie-O brand. Brakebush Brothers was acquired in Q1 FY2027. Wholly, Herdez, Don Miguel, Doña María, Embasa, La Victoria and Chi-Chi’s appear on Hormel’s brand page but sit in the MegaMex joint venture with Herdez, so they were not added. Planters, Skippy, Applegate and Spam are confirmed still Hormel’s."
+ },
+ "tyson": {
+  "add": [
+   {
+    "brand": "Hillshire Snacking",
+    "src": "https://www.tysonfoods.com/our-brands",
+    "title": "Tyson Foods: our brands"
+   },
+   {
+    "brand": "Wright",
+    "src": "https://www.tysonfoods.com/our-brands",
+    "title": "Tyson Foods: our brands"
+   },
+   {
+    "brand": "State Fair",
+    "src": "https://www.tysonfoods.com/our-brands",
+    "title": "Tyson Foods: our brands"
+   },
+   {
+    "brand": "Aidells",
+    "src": "https://www.tysonfoods.com/our-brands",
+    "title": "Tyson Foods: our brands"
+   },
+   {
+    "brand": "Gallo Salame",
+    "src": "https://www.tysonfoods.com/our-brands",
+    "title": "Tyson Foods: our brands"
+   },
+   {
+    "brand": "Bryan",
+    "src": "https://www.tysonfoods.com/our-brands",
+    "title": "Tyson Foods: our brands"
+   },
+   {
+    "brand": "Original Philly",
+    "src": "https://www.tysonfoods.com/our-brands",
+    "title": "Tyson Foods: our brands"
+   }
+  ],
+  "remove": [],
+  "notes": "Other brands on Tyson’s brand page (IBP, AdvancePierre, Barber Foods, Big AZ, Pierre, Russer, TortillaLand and others) are mostly foodservice or regional and were not added. Sara Lee is used by Tyson only for meats; the bread brand belongs to Bimbo."
+ },
+ "kdp": {
+  "add": [
+   {
+    "brand": "A&W",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Bai",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Big Red",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Crush",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Hawaiian Punch",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Mr & Mrs T",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "ReaLemon",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Rose’s",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "RC Cola",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Squirt",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Sun Drop",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Vernors",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Yoo-hoo",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Mistic",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Nantucket Nectars",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Venom Energy",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Schweppes",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "The Original Donut Shop",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Van Houtte",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Tully’s",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Douwe Egberts",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Kenco",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Pilão",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Moccona",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Marcilla",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Stumptown Coffee Roasters",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "Intelligentsia Coffee",
+    "src": "https://www.keurigdrpepper.com/fr/brands/",
+    "title": "Keurig Dr Pepper: brands"
+   },
+   {
+    "brand": "GHOST",
+    "src": "https://www.sec.gov/Archives/edgar/data/0001418135/000119312526461405/d111532d424b5.htm",
+    "title": "Keurig Dr Pepper prospectus supplement (Nov 2026)"
+   },
+   {
+    "brand": "Peñafiel",
+    "src": "https://www.sec.gov/Archives/edgar/data/0001418135/000119312526461405/d111532d424b5.htm",
+    "title": "Keurig Dr Pepper prospectus supplement (Nov 2026)"
+   },
+   {
+    "brand": "Clamato",
+    "src": "https://www.sec.gov/Archives/edgar/data/0001418135/000119312526461405/d111532d424b5.htm",
+    "title": "Keurig Dr Pepper prospectus supplement (Nov 2026)"
+   },
+   {
+    "brand": "Core",
+    "src": "https://www.sec.gov/Archives/edgar/data/0001418135/000119312526461405/d111532d424b5.htm",
+    "title": "Keurig Dr Pepper prospectus supplement (Nov 2026)"
+   },
+   {
+    "brand": "Peet’s Coffee",
+    "src": "https://www.sec.gov/Archives/edgar/data/0001418135/000119312526461405/d111532d424b5.htm",
+    "title": "Keurig Dr Pepper prospectus supplement (Nov 2026)"
+   },
+   {
+    "brand": "Jacobs",
+    "src": "https://www.sec.gov/Archives/edgar/data/0001418135/000119312526461405/d111532d424b5.htm",
+    "title": "Keurig Dr Pepper prospectus supplement (Nov 2026)"
+   },
+   {
+    "brand": "L’OR",
+    "src": "https://www.sec.gov/Archives/edgar/data/0001418135/000119312526461405/d111532d424b5.htm",
+    "title": "Keurig Dr Pepper prospectus supplement (Nov 2026)"
+   },
+   {
+    "brand": "Tassimo",
+    "src": "https://wikiwand.com/en/articles/JDE_Peet's",
+    "title": "JDE Peet’s (Wikiwand)"
+   },
+   {
+    "brand": "Senseo",
+    "src": "https://wikiwand.com/en/articles/JDE_Peet's",
+    "title": "JDE Peet’s (Wikiwand)"
+   },
+   {
+    "brand": "Pickwick",
+    "src": "https://wikiwand.com/en/articles/JDE_Peet's",
+    "title": "JDE Peet’s (Wikiwand)"
+   }
+  ],
+  "remove": [],
+  "notes": "KDP completed its acquisition of JDE Peet’s on Apr 1, 2026 (remaining shares Oct 2026), which brought Peet’s, Jacobs, L’OR, Douwe Egberts, Kenco, Tassimo, Senseo and others. KDP plans to spin off its coffee business as ‘Global Coffee Co.’ in early 2027, which would move the coffee brands to a new company. Schweppes is KDP’s in the US (Coca-Cola owns it in many other countries). GHOST is majority-owned, with the rest due by 2028. Licensed or partner brands, not added: Sunkist soda (licensed from Sunkist Growers), Margaritaville, McCafé, Dunkin’ and Starbucks K-Cups, evian, Electrolit, Polar and other distribution partners. Maxwell House outside North America belongs to JDE Peet’s and inside it to Kraft Heinz; it was not added to avoid a split listing."
+ },
+ "molsoncoors": {
+  "add": [
+   {
+    "brand": "Miller High Life",
+    "src": "https://www.molsoncoors.com/node/341",
+    "title": "Molson Coors: our brands"
+   },
+   {
+    "brand": "Miller Genuine Draft",
+    "src": "https://www.molsoncoors.com/node/341",
+    "title": "Molson Coors: our brands"
+   },
+   {
+    "brand": "Leinenkugel’s",
+    "src": "https://www.molsoncoors.com/node/341",
+    "title": "Molson Coors: our brands"
+   },
+   {
+    "brand": "Hamm’s",
+    "src": "https://www.molsoncoors.com/node/341",
+    "title": "Molson Coors: our brands"
+   },
+   {
+    "brand": "Milwaukee’s Best",
+    "src": "https://www.molsoncoors.com/node/341",
+    "title": "Molson Coors: our brands"
+   },
+   {
+    "brand": "Steel Reserve",
+    "src": "https://www.molsoncoors.com/node/341",
+    "title": "Molson Coors: our brands"
+   },
+   {
+    "brand": "Icehouse",
+    "src": "https://www.molsoncoors.com/node/341",
+    "title": "Molson Coors: our brands"
+   },
+   {
+    "brand": "Olde English 800",
+    "src": "https://www.molsoncoors.com/node/341",
+    "title": "Molson Coors: our brands"
+   },
+   {
+    "brand": "Molson Canadian",
+    "src": "https://www.molsoncoors.com/node/341",
+    "title": "Molson Coors: our brands"
+   },
+   {
+    "brand": "Carling",
+    "src": "https://www.molsoncoors.com/node/341",
+    "title": "Molson Coors: our brands"
+   },
+   {
+    "brand": "Staropramen",
+    "src": "https://www.molsoncoors.com/node/341",
+    "title": "Molson Coors: our brands"
+   },
+   {
+    "brand": "Vizzy",
+    "src": "https://www.molsoncoors.com/node/341",
+    "title": "Molson Coors: our brands"
+   },
+   {
+    "brand": "Blue Run Spirits",
+    "src": "https://www.molsoncoors.com/node/341",
+    "title": "Molson Coors: our brands"
+   },
+   {
+    "brand": "Creemore Springs",
+    "src": "https://www.molsoncoors.com/node/341",
+    "title": "Molson Coors: our brands"
+   },
+   {
+    "brand": "Rickard’s",
+    "src": "https://www.molsoncoors.com/node/341",
+    "title": "Molson Coors: our brands"
+   },
+   {
+    "brand": "George Killian’s Irish Red",
+    "src": "https://www.molsoncoors.com/node/341",
+    "title": "Molson Coors: our brands"
+   },
+   {
+    "brand": "Ožujsko",
+    "src": "https://www.molsoncoors.com/node/341",
+    "title": "Molson Coors: our brands"
+   }
+  ],
+  "remove": [],
+  "notes": "Molson Coors’ brand page mixes owned and licensed brands. These were left out because they are licensed or distributed, or Molson Coors only holds a stake: Peroni, Pilsner Urquell and Tyskie (Asahi); Sol (Heineken); Cusqueña (AB InBev); Topo Chico Hard and Simply Spiked (Coca-Cola licenses); AriZona Hard; Fever-Tree and ZOA (minority/partner stakes)."
+ },
+ "abinbev": {
+  "add": [
+   {
+    "brand": "Busch",
+    "src": "https://www.businesswire.com/news/home/20260211688662/en",
+    "title": "AB InBev full-year 2025 results"
+   },
+   {
+    "brand": "Beck’s",
+    "src": "https://www.businesswire.com/news/home/20260211688662/en",
+    "title": "AB InBev full-year 2025 results"
+   },
+   {
+    "brand": "Hoegaarden",
+    "src": "https://www.businesswire.com/news/home/20260211688662/en",
+    "title": "AB InBev full-year 2025 results"
+   },
+   {
+    "brand": "Leffe",
+    "src": "https://www.businesswire.com/news/home/20260211688662/en",
+    "title": "AB InBev full-year 2025 results"
+   },
+   {
+    "brand": "Brahma",
+    "src": "https://www.businesswire.com/news/home/20260211688662/en",
+    "title": "AB InBev full-year 2025 results"
+   },
+   {
+    "brand": "Quilmes",
+    "src": "https://www.businesswire.com/news/home/20260211688662/en",
+    "title": "AB InBev full-year 2025 results"
+   },
+   {
+    "brand": "Castle Lager",
+    "src": "https://www.businesswire.com/news/home/20260211688662/en",
+    "title": "AB InBev full-year 2025 results"
+   },
+   {
+    "brand": "Jupiler",
+    "src": "https://www.businesswire.com/news/home/20260211688662/en",
+    "title": "AB InBev full-year 2025 results"
+   },
+   {
+    "brand": "Cass",
+    "src": "https://www.businesswire.com/news/home/20260211688662/en",
+    "title": "AB InBev full-year 2025 results"
+   },
+   {
+    "brand": "Harbin",
+    "src": "https://www.businesswire.com/news/home/20260211688662/en",
+    "title": "AB InBev full-year 2025 results"
+   },
+   {
+    "brand": "Cutwater",
+    "src": "https://www.businesswire.com/news/home/20260211688662/en",
+    "title": "AB InBev full-year 2025 results"
+   },
+   {
+    "brand": "Nütrl",
+    "src": "https://www.businesswire.com/news/home/20260211688662/en",
+    "title": "AB InBev full-year 2025 results"
+   },
+   {
+    "brand": "Natural Light",
+    "src": "https://www.tastingtable.com/1515894/what-beers-anheuser-busch-own/",
+    "title": "Tasting Table: beers Anheuser-Busch owns (2024)"
+   },
+   {
+    "brand": "Goose Island",
+    "src": "https://www.tastingtable.com/1515894/what-beers-anheuser-busch-own/",
+    "title": "Tasting Table: beers Anheuser-Busch owns (2024)"
+   }
+  ],
+  "remove": [],
+  "notes": "AB InBev (via Grupo Modelo) owns Corona, Modelo, Pacifico and Victoria worldwide except in the US, where Constellation Brands owns the rights permanently. They were not added here, to avoid clashing with the Constellation entries. Mike’s Hard Lemonade (Mark Anthony) and San Miguel in the UK are distributed or licensed, not owned. Several craft brands (Kona, Shock Top, Breckenridge, Redhook, Widmer) were sold to Tilray in 2023. The Natural Light and Goose Island source is from 2024."
+ },
+ "constellation-brands": {
+  "add": [
+   {
+    "brand": "Victoria",
+    "src": "https://ir.cbrands.com/news-events/press-releases/detail/336/",
+    "title": "Constellation Brands fiscal 2026 results"
+   },
+   {
+    "brand": "Kim Crawford",
+    "src": "https://ir.cbrands.com/news-events/press-releases/detail/336/",
+    "title": "Constellation Brands fiscal 2026 results"
+   },
+   {
+    "brand": "The Prisoner",
+    "src": "https://ir.cbrands.com/news-events/press-releases/detail/336/",
+    "title": "Constellation Brands fiscal 2026 results"
+   },
+   {
+    "brand": "Robert Mondavi Winery",
+    "src": "https://ir.cbrands.com/news-events/press-releases/detail/336/",
+    "title": "Constellation Brands fiscal 2026 results"
+   },
+   {
+    "brand": "Schrader",
+    "src": "https://ir.cbrands.com/news-events/press-releases/detail/336/",
+    "title": "Constellation Brands fiscal 2026 results"
+   },
+   {
+    "brand": "Casa Noble",
+    "src": "https://ir.cbrands.com/news-events/press-releases/detail/336/",
+    "title": "Constellation Brands fiscal 2026 results"
+   },
+   {
+    "brand": "High West",
+    "src": "https://ir.cbrands.com/news-events/press-releases/detail/336/",
+    "title": "Constellation Brands fiscal 2026 results"
+   }
+  ],
+  "remove": [],
+  "notes": "Constellation owns Corona, Modelo, Pacifico and Victoria only in the US (AB InBev owns them elsewhere). Its mainstream wines (Woodbridge, Meiomi, Robert Mondavi Private Selection, Cook’s, SIMI, J. Rogét and others) were sold to The Wine Group in June 2025, so they were not added."
+ },
+ "pilgrims-pride": {
+  "add": [
+   {
+    "brand": "Gold’n Plump",
+    "src": "https://www.pilgrims.com/brands/",
+    "title": "Pilgrim’s: our brands"
+   },
+   {
+    "brand": "Country Pride",
+    "src": "https://www.pilgrims.com/brands/",
+    "title": "Pilgrim’s: our brands"
+   },
+   {
+    "brand": "Moy Park",
+    "src": "https://www.pilgrims.com/brands/",
+    "title": "Pilgrim’s: our brands"
+   },
+   {
+    "brand": "Richmond",
+    "src": "https://www.pilgrims.com/brands/",
+    "title": "Pilgrim’s: our brands"
+   },
+   {
+    "brand": "Fridge Raiders",
+    "src": "https://www.pilgrims.com/brands/",
+    "title": "Pilgrim’s: our brands"
+   },
+   {
+    "brand": "Del Dia",
+    "src": "https://www.pilgrims.com/brands/",
+    "title": "Pilgrim’s: our brands"
+   },
+   {
+    "brand": "To-Ricos",
+    "src": "https://www.pilgrims.com/brands/",
+    "title": "Pilgrim’s: our brands"
+   }
+  ],
+  "remove": []
+ },
+ "smithfield-foods": {
+  "add": [
+   {
+    "brand": "Farmland",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000091388/000009138826000069/smf-20260927.htm",
+    "title": "Smithfield Foods Q3 2026 Form 10-Q"
+   },
+   {
+    "brand": "Armour",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000091388/000009138826000069/smf-20260927.htm",
+    "title": "Smithfield Foods Q3 2026 Form 10-Q"
+   },
+   {
+    "brand": "Farmer John",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000091388/000009138826000069/smf-20260927.htm",
+    "title": "Smithfield Foods Q3 2026 Form 10-Q"
+   },
+   {
+    "brand": "Kretschmar",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000091388/000009138826000069/smf-20260927.htm",
+    "title": "Smithfield Foods Q3 2026 Form 10-Q"
+   },
+   {
+    "brand": "Krakus",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000091388/000009138826000069/smf-20260927.htm",
+    "title": "Smithfield Foods Q3 2026 Form 10-Q"
+   },
+   {
+    "brand": "John Morrell",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000091388/000009138826000069/smf-20260927.htm",
+    "title": "Smithfield Foods Q3 2026 Form 10-Q"
+   },
+   {
+    "brand": "Cook’s",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000091388/000009138826000069/smf-20260927.htm",
+    "title": "Smithfield Foods Q3 2026 Form 10-Q"
+   },
+   {
+    "brand": "Gwaltney",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000091388/000009138826000069/smf-20260927.htm",
+    "title": "Smithfield Foods Q3 2026 Form 10-Q"
+   },
+   {
+    "brand": "Carando",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000091388/000009138826000069/smf-20260927.htm",
+    "title": "Smithfield Foods Q3 2026 Form 10-Q"
+   },
+   {
+    "brand": "Margherita",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000091388/000009138826000069/smf-20260927.htm",
+    "title": "Smithfield Foods Q3 2026 Form 10-Q"
+   },
+   {
+    "brand": "Curly’s",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000091388/000009138826000069/smf-20260927.htm",
+    "title": "Smithfield Foods Q3 2026 Form 10-Q"
+   }
+  ],
+  "remove": [],
+  "notes": "Smithfield completed its acquisition of Nathan’s Famous Inc. on Oct 27, 2026 (https://www.meatpoultry.com/articles/34233-smithfield-completes-nathans-famous-purchase-as-packaged-meats-grew-in-q3), so the ‘have’ entry is now true ownership, not just a license."
+ },
+ "monster-beverage": {
+  "add": [
+   {
+    "brand": "Bang Energy",
+    "src": "https://investors.monsterbevcorp.com/node/17876/html",
+    "title": "Monster Beverage 8-K, 2025 results"
+   },
+   {
+    "brand": "Burn",
+    "src": "https://investors.monsterbevcorp.com/node/17876/html",
+    "title": "Monster Beverage 8-K, 2025 results"
+   },
+   {
+    "brand": "NOS",
+    "src": "https://investors.monsterbevcorp.com/node/17876/html",
+    "title": "Monster Beverage 8-K, 2025 results"
+   },
+   {
+    "brand": "Full Throttle",
+    "src": "https://investors.monsterbevcorp.com/node/17876/html",
+    "title": "Monster Beverage 8-K, 2025 results"
+   },
+   {
+    "brand": "Relentless",
+    "src": "https://investors.monsterbevcorp.com/node/17876/html",
+    "title": "Monster Beverage 8-K, 2025 results"
+   },
+   {
+    "brand": "Predator",
+    "src": "https://investors.monsterbevcorp.com/node/17876/html",
+    "title": "Monster Beverage 8-K, 2025 results"
+   },
+   {
+    "brand": "Mother",
+    "src": "https://investors.monsterbevcorp.com/node/17876/html",
+    "title": "Monster Beverage 8-K, 2025 results"
+   },
+   {
+    "brand": "Jai Alai",
+    "src": "https://investors.monsterbevcorp.com/node/17876/html",
+    "title": "Monster Beverage 8-K, 2025 results"
+   },
+   {
+    "brand": "Dale’s Pale Ale",
+    "src": "https://investors.monsterbevcorp.com/node/17876/html",
+    "title": "Monster Beverage 8-K, 2025 results"
+   },
+   {
+    "brand": "The Beast",
+    "src": "https://investors.monsterbevcorp.com/node/17876/html",
+    "title": "Monster Beverage 8-K, 2025 results"
+   }
+  ],
+  "remove": [],
+  "notes": "Jai Alai, Dale’s Pale Ale and The Beast are alcohol brands that came with Monster’s CANarchy acquisition. Coca-Cola holds a stake in Monster."
+ },
+ "o-land-o-lakes": {
+  "add": [
+   {
+    "brand": "Kozy Shack",
+    "src": "https://www.landolakesinc.com/what-we-do/dairy-foods/",
+    "title": "Land O’Lakes: dairy foods"
+   },
+   {
+    "brand": "Vermont Creamery",
+    "src": "https://www.landolakesinc.com/what-we-do/dairy-foods/",
+    "title": "Land O’Lakes: dairy foods"
+   }
+  ],
+  "remove": [],
+  "notes": "Land O Lakes itself is the company name, so it was skipped. Purina Animal Nutrition livestock feed is a Land O’Lakes business but shares the Purina name with Nestlé’s pet food; it was not added. Alpine Lace could not be confirmed."
+ },
+ "dfa": {
+  "add": [
+   {
+    "brand": "TruMoo",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   },
+   {
+    "brand": "DairyPure",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   },
+   {
+    "brand": "Borden",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   },
+   {
+    "brand": "Breakstone’s",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   },
+   {
+    "brand": "Cache Valley",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   },
+   {
+    "brand": "Cass-Clay",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   },
+   {
+    "brand": "Country Fresh",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   },
+   {
+    "brand": "Friendly’s",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   },
+   {
+    "brand": "Garelick Farms",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   },
+   {
+    "brand": "Hotel Bar",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   },
+   {
+    "brand": "Kemps",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   },
+   {
+    "brand": "Lehigh Valley Dairy Farms",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   },
+   {
+    "brand": "Mayfield Dairy Farms",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   },
+   {
+    "brand": "Meadow Gold",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   },
+   {
+    "brand": "Oak Farms",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   },
+   {
+    "brand": "Oakhurst",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   },
+   {
+    "brand": "PET Dairy",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   },
+   {
+    "brand": "Plugrá",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   },
+   {
+    "brand": "Sport Shake",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   },
+   {
+    "brand": "T.G. Lee",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   },
+   {
+    "brand": "Alta Dena",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   },
+   {
+    "brand": "Dean’s",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   },
+   {
+    "brand": "Tuscan Dairy Farms",
+    "src": "https://www.dfamilk.com/brands",
+    "title": "Dairy Farmers of America: brands"
+   }
+  ],
+  "remove": [],
+  "notes": "All entries come from DFA’s own brand page; many are regional milk brands. Borden is the Borden cheese brand. Breakstone’s appears on DFA’s page, but Kraft Heinz/Lactalis have historically sold Breakstone’s products, so the exact product scope is worth checking before publishing."
+ },
+ "archer-daniels-midland": {
+  "add": [],
+  "remove": [],
+  "notes": "No household-recognizable consumer brands. ADM is almost entirely B2B ingredients; its one direct-to-consumer line, Knwble Grwn (launched 2023, sold online), is too niche to list."
+ }
+}

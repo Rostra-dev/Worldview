@@ -1,0 +1,6 @@
+import re,unicodedata
+def a(s):return unicodedata.normalize("NFKD",s or "").encode("ascii","ignore").decode()
+SUF={'jr','sr','ii','iii','iv','md','phd','dr','mr','ms','mrs'}
+NICK=[{'james','jim','jamie'},{'william','bill','will'},{'robert','bob','rob'},{'richard','rick','dick'},{'michael','mike'},{'elizabeth','beth','liz'},{'katherine','kathryn','catherine','kate','kathy'},{'thomas','tom'},{'charles','chuck','charlie'},{'joseph','joe'},{'john','jack'},{'edward','ed','ted'},{'christopher','chris'},{'daniel','dan'},{'david','dave'},{'stephen','steven','steve'},{'anthony','tony'},{'andrew','andy'},{'douglas','doug'},{'gregory','greg'},{'jeffrey','jeff'},{'kenneth','ken'},{'ronald','ron'},{'timothy','tim'},{'samuel','sam'},{'alexander','alex'},{'matthew','matt'},{'nicholas','nick'},{'patricia','pat'},{'margaret','peggy'},{'deborah','debra','deb'},{'susan','sue'},{'judith','judy'},{'frederick','fred'},{'lawrence','larry'},{'raymond','ray'},{'gerald','jerry'},{'donald','don'},{'benjamin','ben'},{'jonathan','jon'},{'peter','pete'},{'philip','phil'},{'theodore','ted'},{'victoria','vicki'},{'rebecca','becky'},{'jennifer','jen','jenny'}]
+def words(s):return [w for w in re.sub(r'[^a-z\- ]',' ',a(s).lower()).split() if w not in SUF]
+def fok(x,y):return x==y or (len(x)>2 and len(y)>2 and (x.startswith(y) or y.startswith(x))) or any(x in s and y in s for s in NICK)

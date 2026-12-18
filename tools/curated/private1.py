@@ -113,7 +113,7 @@ ent('hyveeemp','Hy-Vee employees','crowd',note='Officers and managers hold stock
 link('hyveeemp','hy-vee',100,'hyvee','Employee-owned')
 # Mutual insurers: owned by their customers
 def mutual(i,n,rev,rs,rn,note,cid,cname,cnote,src,lnote):
-    C(i,n,rev,rs,rn,'fin',note);ent(cid,cname,'crowd',note=cnote);link(cid,i,100,src,lnote)
+    C(i,n,rev,rs,rn,'fin',note);ent(cid,cname,'crowd',note=cnote,ck='members');link(cid,i,100,src,lnote)
 mutual('state-farm','State Farm',132.3,'sf25','2025 total revenue','The largest US car and home insurer. As a mutual company it has no shareholders.','sfpolicy','State Farm policyholders','Its roughly 97 million policies and accounts make customers the owners.','sffort','A mutual company, owned by its policyholders')
 mutual('liberty-mutual','Liberty Mutual',50.5,'lm25','2025 total revenue','Boston insurer founded in 1912.','lmpolicy','Liberty Mutual policyholders','Through Liberty Mutual Holding Company, a mutual holding company.','lmown','Owned by its policyholders through a mutual holding company')
 mutual('nationwide','Nationwide',73.2,'nw25','2025 sales and premiums','Columbus, Ohio, insurer founded in 1926; No. 69 on the 2026 Fortune 500.','nwpolicy','Nationwide policyholders','Nationwide is a mutual insurer with no outside shareholders.','nwf500','A mutual insurer')
@@ -122,7 +122,7 @@ mutual('new-york-life','New York Life',None,None,None,'Founded in 1845; the larg
 mutual('usaa','USAA',None,None,None,'San Antonio bank and insurer for the military community. It stopped publishing revenue in its 2025 report.','usaamembers','USAA members','About 14.3 million members of the military community.','usaa25','A member-owned association')
 # Co-op
 C('dfa','Dairy Farmers of America',16.8,'dfa23','2023 net sales','cons','The largest US dairy cooperative.')
-ent('dfamembers','DFA farmer-owners','crowd',note='About 9,500 dairy farmers.')
+ent('dfamembers','DFA farmer-owners','crowd',note='About 9,500 dairy farmers.',ck='members')
 link('dfamembers','dfa',100,'dfa','A farmer-owned cooperative')
 # Edward Jones
 C('edward-jones','Edward Jones',18,'ej25','2025 net revenue','fin','St. Louis brokerage founded in 1922, with about 20,000 financial advisors.')

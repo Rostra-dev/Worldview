@@ -1,0 +1,910 @@
+{
+ "gm": {
+  "add": [
+   {
+    "brand": "Chevrolet",
+    "src": "https://www.gm.com/about.html",
+    "title": "GM – About"
+   },
+   {
+    "brand": "Buick",
+    "src": "https://www.gm.com/about.html",
+    "title": "GM – About"
+   },
+   {
+    "brand": "GMC",
+    "src": "https://www.gm.com/about.html",
+    "title": "GM – About"
+   },
+   {
+    "brand": "Cadillac",
+    "src": "https://www.gm.com/about.html",
+    "title": "GM – About"
+   }
+  ]
+ },
+ "ford": {
+  "add": [],
+  "notes": "Ford sells under Ford and Lincoln only (Lincoln already listed); Ford Pro / Ford Blue / Model e are internal divisions. Nothing to add."
+ },
+ "toyota": {
+  "add": [
+   {
+    "brand": "Daihatsu",
+    "src": "https://global.toyota/en/detail/11038357",
+    "title": "Toyota – Daihatsu to become wholly owned subsidiary (2016)"
+   }
+  ],
+  "notes": "Hino Motors not added: since 2026 it sits under ARCHION, the holding company formed with Daimler Truck's Mitsubishi Fuso, in which Toyota holds only a minority stake (not independently verified here). Subaru, Mazda and Suzuki are minority stakes. GR (Gazoo Racing) is a Toyota sub-badge, not a separate marque."
+ },
+ "vw": {
+  "add": [
+   {
+    "brand": "Porsche",
+    "src": "https://volkswagen-group.com/en/brands-and-brand-groups-15811",
+    "title": "Volkswagen Group – Brands & Brand Groups"
+   },
+   {
+    "brand": "Škoda",
+    "src": "https://volkswagen-group.com/en/brands-and-brand-groups-15811",
+    "title": "Volkswagen Group – Brands & Brand Groups"
+   },
+   {
+    "brand": "SEAT",
+    "src": "https://volkswagen-group.com/en/brands-and-brand-groups-15811",
+    "title": "Volkswagen Group – Brands & Brand Groups"
+   },
+   {
+    "brand": "Cupra",
+    "src": "https://volkswagen-group.com/en/brands-and-brand-groups-15811",
+    "title": "Volkswagen Group – Brands & Brand Groups"
+   },
+   {
+    "brand": "Ducati",
+    "src": "https://volkswagen-group.com/en/brands-and-brand-groups-15811",
+    "title": "Volkswagen Group – Brands & Brand Groups"
+   },
+   {
+    "brand": "Scania",
+    "src": "https://traton.com/en/company/brands.html",
+    "title": "TRATON Group – Brands"
+   },
+   {
+    "brand": "MAN",
+    "src": "https://traton.com/en/company/brands.html",
+    "title": "TRATON Group – Brands"
+   },
+   {
+    "brand": "International",
+    "src": "https://traton.com/en/company/brands.html",
+    "title": "TRATON Group – Brands"
+   },
+   {
+    "brand": "Scout",
+    "src": "https://europe.autonews.com/cars-concepts/vw-confirms-revived-scout-will-be-independently-run-brand-selling-ev-trucks",
+    "title": "Automotive News Europe – VW confirms revived Scout brand"
+   }
+  ],
+  "notes": "Bugatti is not listed (Bugatti Rimac, Porsche holds only a minority stake). Porsche AG is majority-owned/consolidated by VW AG after its 2022 IPO. Traton (Scania, MAN, International) is majority-owned by VW."
+ },
+ "tesla": {
+  "add": [],
+  "notes": "Tesla sells only under the Tesla name; models (Model 3/Y, Cybertruck) and products (Powerwall, Supercharger) are product names, not separate brands."
+ },
+ "o-marriott-international": {
+  "add": [
+   {
+    "brand": "The Ritz-Carlton",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "St. Regis",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "JW Marriott",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "The Luxury Collection",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "EDITION",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "W Hotels",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "Sheraton",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "Delta Hotels by Marriott",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "Westin",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "Le Méridien",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "Renaissance Hotels",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "Gaylord Hotels",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "Courtyard",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "Four Points",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "SpringHill Suites",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "Fairfield by Marriott",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "AC Hotels",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "citizenM",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "Aloft Hotels",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "Moxy Hotels",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "Protea Hotels",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "City Express",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "Series by Marriott",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "Residence Inn",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "TownePlace Suites",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "Element Hotels",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "StudioRes",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "Autograph Collection",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "Design Hotels",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   },
+   {
+    "brand": "Tribute Portfolio",
+    "src": "https://www.marriott.com/brands",
+    "title": "Marriott – Our Brands"
+   }
+  ],
+  "notes": "Excluded from the Marriott brands page: Marriott Vacation Clubs (owned by separate company Marriott Vacations Worldwide under license), MGM Collection with Marriott Bonvoy (partnership with MGM Resorts), Lefay (listed but ownership vs. affiliation not verified), Homes & Villas / Apartments (booking products)."
+ },
+ "hilton": {
+  "add": [
+   {
+    "brand": "LXR Hotels & Resorts",
+    "src": "https://www.hilton.com/en/brands/",
+    "title": "Hilton – Explore our brands"
+   },
+   {
+    "brand": "Conrad Hotels & Resorts",
+    "src": "https://www.hilton.com/en/brands/",
+    "title": "Hilton – Explore our brands"
+   },
+   {
+    "brand": "Signia Hilton",
+    "src": "https://www.hilton.com/en/brands/",
+    "title": "Hilton – Explore our brands"
+   },
+   {
+    "brand": "NoMad",
+    "src": "https://www.hilton.com/en/brands/",
+    "title": "Hilton – Explore our brands"
+   },
+   {
+    "brand": "Canopy by Hilton",
+    "src": "https://www.hilton.com/en/brands/",
+    "title": "Hilton – Explore our brands"
+   },
+   {
+    "brand": "Graduate by Hilton",
+    "src": "https://www.hilton.com/en/brands/",
+    "title": "Hilton – Explore our brands"
+   },
+   {
+    "brand": "Tempo by Hilton",
+    "src": "https://www.hilton.com/en/brands/",
+    "title": "Hilton – Explore our brands"
+   },
+   {
+    "brand": "Motto by Hilton",
+    "src": "https://www.hilton.com/en/brands/",
+    "title": "Hilton – Explore our brands"
+   },
+   {
+    "brand": "Undergraduate by Hilton",
+    "src": "https://www.hilton.com/en/brands/",
+    "title": "Hilton – Explore our brands"
+   },
+   {
+    "brand": "Curio Collection by Hilton",
+    "src": "https://www.hilton.com/en/brands/",
+    "title": "Hilton – Explore our brands"
+   },
+   {
+    "brand": "Tapestry Collection by Hilton",
+    "src": "https://www.hilton.com/en/brands/",
+    "title": "Hilton – Explore our brands"
+   },
+   {
+    "brand": "Outset Collection by Hilton",
+    "src": "https://www.hilton.com/en/brands/",
+    "title": "Hilton – Explore our brands"
+   },
+   {
+    "brand": "Apartment Collection by Hilton",
+    "src": "https://www.hilton.com/en/brands/",
+    "title": "Hilton – Explore our brands"
+   },
+   {
+    "brand": "Embassy Suites by Hilton",
+    "src": "https://www.hilton.com/en/brands/",
+    "title": "Hilton – Explore our brands"
+   },
+   {
+    "brand": "Homewood Suites by Hilton",
+    "src": "https://www.hilton.com/en/brands/",
+    "title": "Hilton – Explore our brands"
+   },
+   {
+    "brand": "Home2 Suites by Hilton",
+    "src": "https://www.hilton.com/en/brands/",
+    "title": "Hilton – Explore our brands"
+   },
+   {
+    "brand": "LivSmart Studios by Hilton",
+    "src": "https://www.hilton.com/en/brands/",
+    "title": "Hilton – Explore our brands"
+   },
+   {
+    "brand": "Hilton Garden Inn",
+    "src": "https://www.hilton.com/en/brands/",
+    "title": "Hilton – Explore our brands"
+   },
+   {
+    "brand": "Tru by Hilton",
+    "src": "https://www.hilton.com/en/brands/",
+    "title": "Hilton – Explore our brands"
+   },
+   {
+    "brand": "Spark by Hilton",
+    "src": "https://www.hilton.com/en/brands/",
+    "title": "Hilton – Explore our brands"
+   }
+  ],
+  "notes": "Hilton's brands page also shows YOTEL, Hilton Grand Vacations, Small Luxury Hotels of the World, AutoCamp and Explora Journeys; these are partners/separately owned companies (Hilton Grand Vacations is a separate listed company), so not added."
+ },
+ "booking-holdings": {
+  "add": [
+   {
+    "brand": "Agoda",
+    "src": "https://www.bookingholdings.com/about/factsheet/",
+    "title": "Booking Holdings – Fact Sheet"
+   },
+   {
+    "brand": "Rentalcars.com",
+    "src": "https://www.bookingholdings.com/about/factsheet/",
+    "title": "Booking Holdings – Fact Sheet"
+   },
+   {
+    "brand": "Rocketmiles",
+    "src": "https://www.bookingholdings.com/about/factsheet/",
+    "title": "Booking Holdings – Fact Sheet"
+   },
+   {
+    "brand": "FareHarbor",
+    "src": "https://www.bookingholdings.com/about/factsheet/",
+    "title": "Booking Holdings – Fact Sheet"
+   },
+   {
+    "brand": "HotelsCombined",
+    "src": "https://www.bookingholdings.com/about/factsheet/",
+    "title": "Booking Holdings – Fact Sheet"
+   },
+   {
+    "brand": "Cheapflights",
+    "src": "https://www.bookingholdings.com/about/factsheet/",
+    "title": "Booking Holdings – Fact Sheet"
+   },
+   {
+    "brand": "momondo",
+    "src": "https://www.bookingholdings.com/about/factsheet/",
+    "title": "Booking Holdings – Fact Sheet"
+   }
+  ]
+ },
+ "expedia": {
+  "add": [
+   {
+    "brand": "Hotwire",
+    "src": "https://expediagroup.com/",
+    "title": "Expedia Group – Brands"
+   },
+   {
+    "brand": "Orbitz",
+    "src": "https://expediagroup.com/",
+    "title": "Expedia Group – Brands"
+   },
+   {
+    "brand": "Travelocity",
+    "src": "https://expediagroup.com/",
+    "title": "Expedia Group – Brands"
+   },
+   {
+    "brand": "CheapTickets",
+    "src": "https://expediagroup.com/",
+    "title": "Expedia Group – Brands"
+   },
+   {
+    "brand": "ebookers",
+    "src": "https://expediagroup.com/",
+    "title": "Expedia Group – Brands"
+   },
+   {
+    "brand": "Wotif",
+    "src": "https://expediagroup.com/",
+    "title": "Expedia Group – Brands"
+   },
+   {
+    "brand": "trivago",
+    "src": "https://expediagroup.com/",
+    "title": "Expedia Group – Brands"
+   },
+   {
+    "brand": "CarRentals.com",
+    "src": "https://expediagroup.com/",
+    "title": "Expedia Group – Brands"
+   }
+  ],
+  "notes": "trivago is majority-owned (not 100%) by Expedia Group. 'Expedia' itself skipped as the company name."
+ },
+ "carnival": {
+  "add": [
+   {
+    "brand": "AIDA Cruises",
+    "src": "https://www.carnivalcorp.com/wp-content/uploads/2026/06/Ships-in-our-Fleet-as-of-May-31-2026.pdf",
+    "title": "Carnival Corp – Ships in our Fleet (May 31, 2026)"
+   },
+   {
+    "brand": "Costa Cruises",
+    "src": "https://www.carnivalcorp.com/wp-content/uploads/2026/06/Ships-in-our-Fleet-as-of-May-31-2026.pdf",
+    "title": "Carnival Corp – Ships in our Fleet (May 31, 2026)"
+   },
+   {
+    "brand": "P&O Cruises",
+    "src": "https://www.carnivalcorp.com/wp-content/uploads/2026/06/Ships-in-our-Fleet-as-of-May-31-2026.pdf",
+    "title": "Carnival Corp – Ships in our Fleet (May 31, 2026)"
+   },
+   {
+    "brand": "Cunard",
+    "src": "https://www.carnivalcorp.com/wp-content/uploads/2026/06/Ships-in-our-Fleet-as-of-May-31-2026.pdf",
+    "title": "Carnival Corp – Ships in our Fleet (May 31, 2026)"
+   },
+   {
+    "brand": "Seabourn",
+    "src": "https://www.carnivalcorp.com/wp-content/uploads/2026/06/Ships-in-our-Fleet-as-of-May-31-2026.pdf",
+    "title": "Carnival Corp – Ships in our Fleet (May 31, 2026)"
+   }
+  ],
+  "notes": "P&O Cruises Australia was folded into Carnival Cruise Line in 2025."
+ },
+ "royal-caribbean": {
+  "add": [
+   {
+    "brand": "Silversea",
+    "src": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000007/rcl-20251231.htm",
+    "title": "Royal Caribbean Group – 2025 Form 10-K"
+   }
+  ],
+  "notes": "TUI Cruises and Hapag-Lloyd Cruises are a 50/50 JV with TUI AG (not added). Celebrity River Cruises is announced but not yet sailing (first ships 2027); Perfect Day at CocoCay / Royal Beach Club are private destinations—could be added if wanted (same 10-K source)."
+ },
+ "delta": {
+  "add": [
+   {
+    "brand": "SkyMiles",
+    "src": "https://news.delta.com/corporate-stats-and-facts.md",
+    "title": "Delta News Hub – Corporate stats and facts"
+   },
+   {
+    "brand": "Delta Connection",
+    "src": "https://news.delta.com/corporate-stats-and-facts.md",
+    "title": "Delta News Hub – Corporate stats and facts"
+   },
+   {
+    "brand": "Delta Sky Club",
+    "src": "https://www.delta.com/skyclub",
+    "title": "Delta – Delta Sky Club"
+   },
+   {
+    "brand": "Delta Vacations",
+    "src": "https://www.delta.com/us/en/delta-vacations/about-us",
+    "title": "Delta Vacations – About us"
+   },
+   {
+    "brand": "Endeavor Air",
+    "src": "https://www.endeavorair.com/content/dam/endeavor-air/images/documents/Fact%20Sheet%20-%20DEC2025.pdf",
+    "title": "Endeavor Air – Fact Sheet (Dec 2025)"
+   }
+  ]
+ },
+ "o-united-airlines": {
+  "add": [
+   {
+    "brand": "MileagePlus",
+    "src": "https://ir.united.com/static-files/2c38a0b0-caea-4059-a7c8-24c586e53862",
+    "title": "United Airlines Holdings – 2025 Form 10-K"
+   },
+   {
+    "brand": "United Express",
+    "src": "https://ir.united.com/static-files/2c38a0b0-caea-4059-a7c8-24c586e53862",
+    "title": "United Airlines Holdings – 2025 Form 10-K"
+   },
+   {
+    "brand": "United Club",
+    "src": "https://ir.united.com/static-files/2c38a0b0-caea-4059-a7c8-24c586e53862",
+    "title": "United Airlines Holdings – 2025 Form 10-K"
+   },
+   {
+    "brand": "United Polaris",
+    "src": "https://ir.united.com/static-files/2c38a0b0-caea-4059-a7c8-24c586e53862",
+    "title": "United Airlines Holdings – 2025 Form 10-K"
+   }
+  ]
+ },
+ "o-american-airlines": {
+  "add": [
+   {
+    "brand": "AAdvantage",
+    "src": "https://www.aa.com/i18n/customer-service/about-us/american-airlines-group.html",
+    "title": "American Airlines – American Airlines Group"
+   },
+   {
+    "brand": "American Eagle",
+    "src": "https://www.aa.com/i18n/customer-service/about-us/american-airlines-group.html",
+    "title": "American Airlines – American Airlines Group"
+   }
+  ],
+  "notes": "American Eagle is the regional brand; flown by wholly owned Envoy, Piedmont and PSA plus contracted Republic and SkyWest."
+ },
+ "jpm": {
+  "add": [
+   {
+    "brand": "Chase",
+    "src": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/consumer-and-community-banking-letter-2025.pdf",
+    "title": "JPMorganChase – Consumer & Community Banking letter 2025"
+   },
+   {
+    "brand": "Chase Sapphire",
+    "src": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/consumer-and-community-banking-letter-2025.pdf",
+    "title": "JPMorganChase – Consumer & Community Banking letter 2025"
+   },
+   {
+    "brand": "Chase Travel",
+    "src": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/consumer-and-community-banking-letter-2025.pdf",
+    "title": "JPMorganChase – Consumer & Community Banking letter 2025"
+   },
+   {
+    "brand": "Chase Private Client",
+    "src": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/consumer-and-community-banking-letter-2025.pdf",
+    "title": "JPMorganChase – Consumer & Community Banking letter 2025"
+   },
+   {
+    "brand": "Chase UK",
+    "src": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/consumer-and-community-banking-letter-2025.pdf",
+    "title": "JPMorganChase – Consumer & Community Banking letter 2025"
+   },
+   {
+    "brand": "J.P. Morgan Personal Investing",
+    "src": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/consumer-and-community-banking-letter-2025.pdf",
+    "title": "JPMorganChase – Consumer & Community Banking letter 2025"
+   },
+   {
+    "brand": "The Infatuation",
+    "src": "https://fortune.com/2026/05/11/american-express-amex-chase-sapphire-credit-card-ecosystem-resy-infatuation/",
+    "title": "Fortune – Amex vs. Chase dining ecosystems (May 2026)"
+   }
+  ],
+  "notes": "J.P. Morgan Personal Investing is the UK service rebranded from Nutmeg. Chase is becoming issuer of Apple Card, but Apple Card is Apple's brand—not added. Zelle/Paze are bank-consortium (Early Warning) brands, not JPM-owned."
+ },
+ "bofa": {
+  "add": [
+   {
+    "brand": "Merrill",
+    "src": "https://about.bankofamerica.com/en/our-company/eight-lines-of-business",
+    "title": "Bank of America – Eight lines of business"
+   },
+   {
+    "brand": "Merrill Edge",
+    "src": "https://about.bankofamerica.com/en/our-company/eight-lines-of-business",
+    "title": "Bank of America – Eight lines of business"
+   },
+   {
+    "brand": "Erica",
+    "src": "https://about.bankofamerica.com/en/our-company/eight-lines-of-business",
+    "title": "Bank of America – Eight lines of business"
+   }
+  ],
+  "notes": "Page also mentions 'Private Banking' (Bank of America Private Bank) — could be added with the same source."
+ },
+ "wellsfargo": {
+  "add": [
+   {
+    "brand": "Wells Fargo Advisors",
+    "src": "https://www.wellsfargoadvisors.com/about/firm.htm",
+    "title": "Wells Fargo Advisors – About our firm"
+   }
+  ]
+ },
+ "capital-one": {
+  "add": [
+   {
+    "brand": "Pulse",
+    "src": "https://capitalone.com/about/newsroom/capital-one-completes-acquisition-of-discover/",
+    "title": "Capital One – Completes acquisition of Discover"
+   },
+   {
+    "brand": "Diners Club International",
+    "src": "https://capitalone.com/about/newsroom/capital-one-completes-acquisition-of-discover/",
+    "title": "Capital One – Completes acquisition of Discover"
+   },
+   {
+    "brand": "Brex",
+    "src": "https://www.capitalone.com/about/newsroom/capital-one-completes-acquisition-of-brex/",
+    "title": "Capital One – Completes acquisition of Brex (Apr 2026)"
+   },
+   {
+    "brand": "CreditWise",
+    "src": "https://www.capitalone.com/about/newsroom/capital-one-completes-acquisition-of-brex/",
+    "title": "Capital One – Completes acquisition of Brex (Apr 2026)"
+   }
+  ],
+  "notes": "Brex acquisition closed April 7, 2026 (business card/spend platform)."
+ },
+ "amex": {
+  "add": [
+   {
+    "brand": "Resy",
+    "src": "https://s26.q4cdn.com/747928648/files/doc_financials/2025/ar/American-Express-Annual-Report-2025.pdf",
+    "title": "American Express – 2025 Annual Report"
+   },
+   {
+    "brand": "Tock",
+    "src": "https://s26.q4cdn.com/747928648/files/doc_financials/2025/ar/American-Express-Annual-Report-2025.pdf",
+    "title": "American Express – 2025 Annual Report"
+   },
+   {
+    "brand": "Membership Rewards",
+    "src": "https://s26.q4cdn.com/747928648/files/doc_financials/2025/ar/American-Express-Annual-Report-2025.pdf",
+    "title": "American Express – 2025 Annual Report"
+   }
+  ],
+  "notes": "The Infatuation is owned by Chase, not Amex. Amex GBT (travel) is a separate company in which Amex holds a minority stake—not added."
+ },
+ "o-at-t": {
+  "add": [
+   {
+    "brand": "Cricket Wireless",
+    "src": "https://en.wikipedia.org/wiki/Cricket_Wireless",
+    "title": "Wikipedia – Cricket Wireless"
+   },
+   {
+    "brand": "AT&T Fiber",
+    "src": "https://about.att.com/story/2026/att-lumen-deal-close.html",
+    "title": "AT&T – Completes acquisition of Lumen Mass Markets fiber (Feb 2026)"
+   }
+  ],
+  "notes": "AT&T sold its remaining DIRECTV stake in 2025 — do not list DIRECTV. Lumen's Quantum Fiber customers were acquired Feb 2, 2026 and are being folded into AT&T Fiber. Cricket source is Wikipedia; an AT&T-owned page would be better."
+ },
+ "verizon": {
+  "add": [
+   {
+    "brand": "Visible",
+    "src": "https://www.androidauthority.com/verizon-value-brands-3529168/",
+    "title": "Android Authority – Verizon Value brands"
+   },
+   {
+    "brand": "Total Wireless",
+    "src": "https://www.androidauthority.com/verizon-value-brands-3529168/",
+    "title": "Android Authority – Verizon Value brands"
+   },
+   {
+    "brand": "Straight Talk",
+    "src": "https://www.androidauthority.com/verizon-value-brands-3529168/",
+    "title": "Android Authority – Verizon Value brands"
+   },
+   {
+    "brand": "Tracfone",
+    "src": "https://www.androidauthority.com/verizon-value-brands-3529168/",
+    "title": "Android Authority – Verizon Value brands"
+   },
+   {
+    "brand": "Simple Mobile",
+    "src": "https://www.androidauthority.com/verizon-value-brands-3529168/",
+    "title": "Android Authority – Verizon Value brands"
+   },
+   {
+    "brand": "Walmart Family Mobile",
+    "src": "https://www.androidauthority.com/verizon-value-brands-3529168/",
+    "title": "Android Authority – Verizon Value brands"
+   },
+   {
+    "brand": "SafeLink Wireless",
+    "src": "https://www.androidauthority.com/verizon-value-brands-3529168/",
+    "title": "Android Authority – Verizon Value brands"
+   },
+   {
+    "brand": "Fios",
+    "src": "https://www.verizon.com/about/sites/default/files/2025-Annual-Report-on-Form-10k.pdf",
+    "title": "Verizon – 2025 Form 10-K"
+   },
+   {
+    "brand": "Frontier",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000732712/000073271226000046/vz-20260630.htm",
+    "title": "Verizon – Q2 2026 Form 10-Q (Frontier closed Jan 20, 2026)"
+   }
+  ],
+  "notes": "Prefixed-brand source is Android Authority (Mar 2025); no divestitures of these found since."
+ },
+ "t-mobile": {
+  "add": [
+   {
+    "brand": "Mint Mobile",
+    "src": "https://s29.q4cdn.com/310188824/files/doc_financials/2025/q4/2025-FORM-10-K-vFinal.pdf",
+    "title": "T-Mobile US – 2025 Form 10-K"
+   },
+   {
+    "brand": "Ultra Mobile",
+    "src": "https://s29.q4cdn.com/310188824/files/doc_financials/2025/q4/2025-FORM-10-K-vFinal.pdf",
+    "title": "T-Mobile US – 2025 Form 10-K"
+   }
+  ],
+  "notes": "UScellular wireless business acquired Aug 1, 2025 and absorbed into T-Mobile (brand not retained). Metronet/Lumos fiber are joint ventures—not added."
+ },
+ "charter-communications": {
+  "add": [
+   {
+    "brand": "Spectrum Mobile",
+    "src": "https://corporate.charter.com/newsroom/spectrum-mobile-introduces-unlimited-plus-premium",
+    "title": "Charter – Spectrum Mobile press release (Jul 2026)"
+   }
+  ],
+  "notes": "Charter closed its merger with Cox Communications around Aug 2026; the combined company is to take the corporate name Cox Communications within a year, while Cox markets switch to the Spectrum brand (Light Reading: https://www.lightreading.com/cable-technology/charter-cox-deal-is-a-wrap-with-spectrum-brand-to-take-over-within-a-year). Site may want to rename this company. Cox Mobile brand fate unclear."
+ },
+ "uber": {
+  "add": [
+   {
+    "brand": "Postmates",
+    "src": "https://s23.q4cdn.com/407969754/files/doc_events/2026/May/04/2025-Annual-Report.pdf",
+    "title": "Uber – 2025 Annual Report"
+   },
+   {
+    "brand": "Cornershop",
+    "src": "https://s23.q4cdn.com/407969754/files/doc_events/2026/May/04/2025-Annual-Report.pdf",
+    "title": "Uber – 2025 Annual Report"
+   },
+   {
+    "brand": "Trendyol Go",
+    "src": "https://www.rekabet.gov.tr/en/Guncel/acquisition-of-sole-control-over-tyg-tur-b4a9ee929131f01193df0050568549fa",
+    "title": "Turkish Competition Authority – Uber acquisition of Trendyol Go (May 2025)"
+   }
+  ],
+  "notes": "Uber holds 85% of Trendyol Go. Getir (Türkiye delivery) acquisition was cleared June 19, 2026; closing not confirmed, so not added. Careem: Uber sold majority of Careem's super-app in 2023—not added. Drizly was shut down in 2024."
+ },
+ "berkshire": {
+  "add": [
+   {
+    "brand": "GEICO",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "Dairy Queen",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "Duracell",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "See’s Candies",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "Fruit of the Loom",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "Benjamin Moore",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "Brooks Running",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "NetJets",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "Helzberg Diamonds",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "Borsheims",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "Ben Bridge Jeweler",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "Nebraska Furniture Mart",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "RC Willey",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "Jordan’s Furniture",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "Star Furniture",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "Clayton Homes",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "Pampered Chef",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "Forest River",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "Pilot Flying J",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "Oriental Trading",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "Justin Boots",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "Shaw Floors",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "BNSF Railway",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "BoatU.S.",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "Jazwares",
+    "src": "https://berkshirehathaway.com/subs/sublinks.html",
+    "title": "Berkshire Hathaway – Links to subsidiaries"
+   },
+   {
+    "brand": "Squishmallows",
+    "src": "https://www.cnbc.com/amp/2023/07/02/how-toy-sensation-squishmallows-joined-warren-buffetts-conglomerate.html",
+    "title": "CNBC – How Squishmallows joined Berkshire"
+   },
+   {
+    "brand": "Taylor Morrison",
+    "src": "https://www.builderonline.com/money/ma/berkshire-hathaway-completes-acquisition-of-taylor-morrison/",
+    "title": "Builder – Berkshire completes acquisition of Taylor Morrison (Jul 2026)"
+   }
+  ],
+  "notes": "Several names are the consumer brand of a listed subsidiary: 'Brooks' → Brooks Running, 'NFM' → Nebraska Furniture Mart, 'Pilot Travel Centers' → Pilot Flying J, 'Justin Brands' → Justin Boots, 'Shaw Industries' → Shaw Floors. Kraft Heinz, Apple, Coca-Cola etc. are stock holdings, not owned. OxyChem (acquired 2026) is industrial—not added."
+ }
+}

@@ -1,0 +1,849 @@
+{
+ "food": [
+  {
+   "id": "nestle",
+   "name": "Nestlé",
+   "have": [
+    "Coffee mate",
+    "DiGiorno",
+    "Gerber",
+    "Nescafé",
+    "Purina",
+    "Stouffer’s"
+   ]
+  },
+  {
+   "id": "pepsico",
+   "name": "PepsiCo",
+   "have": [
+    "Cheetos",
+    "Doritos",
+    "Gatorade",
+    "Lay’s",
+    "Mountain Dew",
+    "Pepsi",
+    "Quaker",
+    "Tostitos"
+   ]
+  },
+  {
+   "id": "cocacola",
+   "name": "The Coca-Cola Company",
+   "have": [
+    "Coca-Cola",
+    "Dasani",
+    "Diet Coke",
+    "Fanta",
+    "Minute Maid",
+    "Powerade",
+    "Simply",
+    "Sprite",
+    "Topo Chico",
+    "fairlife",
+    "innocent",
+    "smartwater"
+   ]
+  },
+  {
+   "id": "kraft",
+   "name": "Kraft Heinz",
+   "have": [
+    "Heinz",
+    "Oscar Mayer"
+   ]
+  },
+  {
+   "id": "mondelez",
+   "name": "Mondelez",
+   "have": [
+    "Cadbury",
+    "LU",
+    "Milka",
+    "Oreo",
+    "Ritz",
+    "Toblerone"
+   ]
+  },
+  {
+   "id": "generalmills",
+   "name": "General Mills",
+   "have": [
+    "Blue Buffalo",
+    "Cheerios",
+    "Nature Valley",
+    "Pillsbury"
+   ]
+  },
+  {
+   "id": "mars",
+   "name": "Mars",
+   "have": [
+    "M&M’s",
+    "Pedigree",
+    "Snickers"
+   ]
+  },
+  {
+   "id": "ferrero",
+   "name": "Ferrero",
+   "have": [
+    "Butterfinger",
+    "Keebler",
+    "Kinder",
+    "Nutella"
+   ]
+  },
+  {
+   "id": "hershey",
+   "name": "The Hershey Company",
+   "have": [
+    "Hershey’s",
+    "Jolly Rancher",
+    "Kit Kat",
+    "Reese’s",
+    "SkinnyPop",
+    "Twizzlers"
+   ]
+  },
+  {
+   "id": "campbells",
+   "name": "The Campbell’s Company",
+   "have": [
+    "Campbell’s",
+    "Cape Cod",
+    "Goldfish",
+    "Pace",
+    "Pepperidge Farm",
+    "Prego",
+    "Rao’s",
+    "Snyder’s of Hanover",
+    "V8"
+   ]
+  },
+  {
+   "id": "smucker",
+   "name": "The J.M. Smucker Company",
+   "have": [
+    "Café Bustelo",
+    "Folgers",
+    "Hostess",
+    "Jif",
+    "Meow Mix",
+    "Milk-Bone",
+    "Smucker’s",
+    "Uncrustables"
+   ]
+  },
+  {
+   "id": "conagra-brands",
+   "name": "Conagra Brands",
+   "have": [
+    "Birds Eye",
+    "Duncan Hines",
+    "Healthy Choice",
+    "Marie Callender’s",
+    "Slim Jim"
+   ]
+  },
+  {
+   "id": "post-holdings",
+   "name": "Post Holdings",
+   "have": [
+    "Grape-Nuts",
+    "Honey Bunches of Oats",
+    "Pebbles"
+   ]
+  },
+  {
+   "id": "hormel",
+   "name": "Hormel Foods",
+   "have": [
+    "Applegate",
+    "Jennie-O",
+    "Planters",
+    "Skippy",
+    "Spam"
+   ]
+  },
+  {
+   "id": "tyson",
+   "name": "Tyson Foods",
+   "have": [
+    "Ball Park",
+    "Hillshire Farm",
+    "Jimmy Dean",
+    "Tyson"
+   ]
+  },
+  {
+   "id": "kdp",
+   "name": "Keurig Dr Pepper",
+   "have": [
+    "7UP",
+    "Canada Dry",
+    "Dr Pepper",
+    "Green Mountain Coffee",
+    "Keurig",
+    "Mott’s",
+    "Snapple"
+   ]
+  },
+  {
+   "id": "molsoncoors",
+   "name": "Molson Coors",
+   "have": [
+    "Blue Moon",
+    "Coors Banquet",
+    "Coors Light",
+    "Keystone Light",
+    "Miller Lite"
+   ]
+  },
+  {
+   "id": "abinbev",
+   "name": "AB InBev",
+   "have": [
+    "Bud Light",
+    "Budweiser",
+    "Busch Light",
+    "Michelob Ultra",
+    "Stella Artois"
+   ]
+  },
+  {
+   "id": "constellation-brands",
+   "name": "Constellation Brands",
+   "have": [
+    "Corona",
+    "Modelo",
+    "Pacifico"
+   ]
+  },
+  {
+   "id": "pilgrims-pride",
+   "name": "Pilgrim's Pride",
+   "have": [
+    "Just Bare",
+    "Pilgrim’s"
+   ]
+  },
+  {
+   "id": "smithfield-foods",
+   "name": "Smithfield Foods",
+   "have": [
+    "Eckrich",
+    "Nathan’s Famous",
+    "Smithfield"
+   ]
+  },
+  {
+   "id": "monster-beverage",
+   "name": "Monster Beverage",
+   "have": [
+    "Monster Energy",
+    "Reign"
+   ]
+  },
+  {
+   "id": "o-land-o-lakes",
+   "name": "Land O’Lakes",
+   "have": []
+  },
+  {
+   "id": "dfa",
+   "name": "Dairy Farmers of America",
+   "have": []
+  },
+  {
+   "id": "archer-daniels-midland",
+   "name": "Archer Daniels Midland",
+   "have": []
+  }
+ ],
+ "home": [
+  {
+   "id": "pg",
+   "name": "Procter & Gamble",
+   "have": [
+    "Bounty",
+    "Charmin",
+    "Crest",
+    "Gillette",
+    "Head & Shoulders",
+    "Oral-B",
+    "Pampers",
+    "Tide"
+   ]
+  },
+  {
+   "id": "unilever",
+   "name": "Unilever",
+   "have": [
+    "Dove",
+    "Hellmann’s",
+    "Knorr",
+    "Vaseline"
+   ]
+  },
+  {
+   "id": "loreal",
+   "name": "L’Oréal",
+   "have": [
+    "CeraVe",
+    "Garnier",
+    "Kiehl’s",
+    "Lancôme",
+    "L’Oréal Paris",
+    "Maybelline New York"
+   ]
+  },
+  {
+   "id": "esteelauder",
+   "name": "The Estée Lauder Companies",
+   "have": [
+    "Bobbi Brown",
+    "Clinique",
+    "Estée Lauder",
+    "La Mer",
+    "M·A·C"
+   ]
+  },
+  {
+   "id": "colgate",
+   "name": "Colgate-Palmolive",
+   "have": [
+    "Colgate",
+    "Hill’s Science Diet",
+    "Irish Spring",
+    "Palmolive",
+    "Softsoap",
+    "Tom’s of Maine"
+   ]
+  },
+  {
+   "id": "kimberlyclark",
+   "name": "Kimberly-Clark",
+   "have": [
+    "Cottonelle",
+    "Depend",
+    "Huggies",
+    "Kleenex",
+    "Kotex",
+    "Pull-Ups",
+    "Scott"
+   ]
+  },
+  {
+   "id": "scjohnson",
+   "name": "SC Johnson",
+   "have": [
+    "Glade",
+    "Method",
+    "Mrs. Meyer’s Clean Day",
+    "OFF!",
+    "Pledge",
+    "Raid",
+    "Scrubbing Bubbles",
+    "Ziploc"
+   ]
+  },
+  {
+   "id": "o-clorox",
+   "name": "Clorox",
+   "have": []
+  },
+  {
+   "id": "o-kenvue",
+   "name": "Kenvue",
+   "have": []
+  },
+  {
+   "id": "nike",
+   "name": "Nike",
+   "have": [
+    "Converse",
+    "Jordan"
+   ]
+  },
+  {
+   "id": "vf",
+   "name": "VF",
+   "have": [
+    "The North Face",
+    "Timberland",
+    "Vans"
+   ]
+  },
+  {
+   "id": "pvh",
+   "name": "PVH",
+   "have": [
+    "Calvin Klein",
+    "Tommy Hilfiger"
+   ]
+  },
+  {
+   "id": "o-ralph-lauren",
+   "name": "Ralph Lauren",
+   "have": []
+  },
+  {
+   "id": "o-tapestry",
+   "name": "Tapestry",
+   "have": []
+  },
+  {
+   "id": "o-lululemon",
+   "name": "Lululemon",
+   "have": []
+  },
+  {
+   "id": "gap-inc",
+   "name": "Gap Inc.",
+   "have": [
+    "Athleta",
+    "Banana Republic",
+    "Gap",
+    "Old Navy"
+   ]
+  },
+  {
+   "id": "newell-brands",
+   "name": "Newell Brands",
+   "have": [
+    "Coleman",
+    "Rubbermaid",
+    "Sharpie",
+    "Yankee Candle"
+   ]
+  },
+  {
+   "id": "somnigroup-tempur-sealy",
+   "name": "Somnigroup (Tempur Sealy)",
+   "have": [
+    "Mattress Firm",
+    "Sealy",
+    "Tempur-Pedic"
+   ]
+  },
+  {
+   "id": "o-brown-forman",
+   "name": "Brown-Forman",
+   "have": []
+  },
+  {
+   "id": "o-diageo",
+   "name": "Diageo",
+   "have": []
+  },
+  {
+   "id": "altria",
+   "name": "Altria",
+   "have": []
+  },
+  {
+   "id": "philip-morris-international",
+   "name": "Philip Morris International",
+   "have": [
+    "IQOS",
+    "Marlboro",
+    "Zyn"
+   ]
+  },
+  {
+   "id": "stanley-black-and-decker",
+   "name": "Stanley Black & Decker",
+   "have": [
+    "Black+Decker",
+    "Craftsman",
+    "DeWalt"
+   ]
+  },
+  {
+   "id": "o-whirlpool",
+   "name": "Whirlpool",
+   "have": []
+  },
+  {
+   "id": "3m",
+   "name": "3M",
+   "have": [
+    "Post-it",
+    "Scotch"
+   ]
+  }
+ ],
+ "retail": [
+  {
+   "id": "walmart",
+   "name": "Walmart",
+   "have": [
+    "Great Value",
+    "Sam’s Club"
+   ]
+  },
+  {
+   "id": "amazon",
+   "name": "Amazon",
+   "have": [
+    "AWS",
+    "Whole Foods"
+   ]
+  },
+  {
+   "id": "costco",
+   "name": "Costco",
+   "have": [
+    "Kirkland Signature"
+   ]
+  },
+  {
+   "id": "target",
+   "name": "Target",
+   "have": []
+  },
+  {
+   "id": "kroger",
+   "name": "Kroger",
+   "have": [
+    "Harris Teeter",
+    "Private Selection",
+    "Ralphs",
+    "Simple Truth"
+   ]
+  },
+  {
+   "id": "albertsons",
+   "name": "Albertsons",
+   "have": [
+    "Acme Markets",
+    "Jewel-Osco",
+    "Safeway",
+    "Shaw’s",
+    "Vons"
+   ]
+  },
+  {
+   "id": "homedepot",
+   "name": "The Home Depot",
+   "have": []
+  },
+  {
+   "id": "mcdonalds",
+   "name": "McDonald’s",
+   "have": [
+    "McDonald’s"
+   ]
+  },
+  {
+   "id": "starbucks",
+   "name": "Starbucks",
+   "have": [
+    "Starbucks"
+   ]
+  },
+  {
+   "id": "o-yum-brands",
+   "name": "Yum! Brands",
+   "have": []
+  },
+  {
+   "id": "restaurant-brands-international",
+   "name": "Restaurant Brands International",
+   "have": [
+    "Burger King",
+    "Firehouse Subs",
+    "Popeyes",
+    "Tim Hortons"
+   ]
+  },
+  {
+   "id": "darden-restaurants",
+   "name": "Darden Restaurants",
+   "have": [
+    "Cheddar’s Scratch Kitchen",
+    "LongHorn Steakhouse",
+    "Olive Garden",
+    "Ruth’s Chris Steak House",
+    "Yard House"
+   ]
+  },
+  {
+   "id": "o-chipotle-mexican-grill",
+   "name": "Chipotle Mexican Grill",
+   "have": []
+  },
+  {
+   "id": "disney",
+   "name": "The Walt Disney Company",
+   "have": []
+  },
+  {
+   "id": "comcast",
+   "name": "Comcast",
+   "have": [
+    "NBC",
+    "Peacock",
+    "Universal Pictures",
+    "Xfinity"
+   ]
+  },
+  {
+   "id": "paramount-skydance",
+   "name": "Paramount Skydance",
+   "have": [
+    "CBS",
+    "MTV",
+    "Nickelodeon",
+    "Paramount Pictures",
+    "Paramount+"
+   ]
+  },
+  {
+   "id": "alphabet",
+   "name": "Alphabet",
+   "have": [
+    "Google",
+    "YouTube"
+   ]
+  },
+  {
+   "id": "meta",
+   "name": "Meta Platforms",
+   "have": [
+    "Facebook",
+    "Instagram",
+    "WhatsApp"
+   ]
+  },
+  {
+   "id": "apple",
+   "name": "Apple",
+   "have": [
+    "iPhone"
+   ]
+  },
+  {
+   "id": "msft",
+   "name": "Microsoft",
+   "have": [
+    "GitHub",
+    "LinkedIn",
+    "Windows",
+    "Xbox"
+   ]
+  },
+  {
+   "id": "sony",
+   "name": "Sony Group",
+   "have": [
+    "Crunchyroll",
+    "PlayStation",
+    "Sony Pictures"
+   ]
+  },
+  {
+   "id": "nintendo",
+   "name": "Nintendo",
+   "have": [
+    "Nintendo Switch"
+   ]
+  },
+  {
+   "id": "tjx",
+   "name": "TJX",
+   "have": [
+    "HomeGoods",
+    "Marshalls",
+    "Sierra",
+    "T.J. Maxx"
+   ]
+  },
+  {
+   "id": "dollar-general",
+   "name": "Dollar General",
+   "have": [
+    "pOpshelf"
+   ]
+  },
+  {
+   "id": "cvs",
+   "name": "CVS Health",
+   "have": []
+  },
+  {
+   "id": "wba",
+   "name": "Walgreens Boots Alliance",
+   "have": []
+  },
+  {
+   "id": "o-lowe-s",
+   "name": "Lowe's",
+   "have": [
+    "Lowe’s"
+   ]
+  }
+ ],
+ "travel": [
+  {
+   "id": "gm",
+   "name": "General Motors",
+   "have": []
+  },
+  {
+   "id": "ford",
+   "name": "Ford Motor",
+   "have": [
+    "Lincoln"
+   ]
+  },
+  {
+   "id": "toyota",
+   "name": "Toyota Motor",
+   "have": [
+    "Lexus"
+   ]
+  },
+  {
+   "id": "vw",
+   "name": "Volkswagen",
+   "have": [
+    "Audi",
+    "Bentley",
+    "Lamborghini"
+   ]
+  },
+  {
+   "id": "tesla",
+   "name": "Tesla",
+   "have": []
+  },
+  {
+   "id": "o-marriott-international",
+   "name": "Marriott International",
+   "have": []
+  },
+  {
+   "id": "hilton",
+   "name": "Hilton",
+   "have": [
+    "DoubleTree",
+    "Hampton by Hilton",
+    "Waldorf Astoria"
+   ]
+  },
+  {
+   "id": "booking-holdings",
+   "name": "Booking Holdings",
+   "have": [
+    "Booking.com",
+    "Kayak",
+    "OpenTable",
+    "Priceline"
+   ]
+  },
+  {
+   "id": "expedia",
+   "name": "Expedia",
+   "have": [
+    "Hotels.com",
+    "Vrbo"
+   ]
+  },
+  {
+   "id": "carnival",
+   "name": "Carnival",
+   "have": [
+    "Carnival Cruise Line",
+    "Holland America Line",
+    "Princess Cruises"
+   ]
+  },
+  {
+   "id": "royal-caribbean",
+   "name": "Royal Caribbean",
+   "have": [
+    "Celebrity Cruises",
+    "Royal Caribbean International"
+   ]
+  },
+  {
+   "id": "delta",
+   "name": "Delta Air Lines",
+   "have": []
+  },
+  {
+   "id": "o-united-airlines",
+   "name": "United Airlines",
+   "have": []
+  },
+  {
+   "id": "o-american-airlines",
+   "name": "American Airlines",
+   "have": []
+  },
+  {
+   "id": "jpm",
+   "name": "JPMorgan Chase",
+   "have": []
+  },
+  {
+   "id": "bofa",
+   "name": "Bank of America",
+   "have": []
+  },
+  {
+   "id": "wellsfargo",
+   "name": "Wells Fargo",
+   "have": []
+  },
+  {
+   "id": "capital-one",
+   "name": "Capital One",
+   "have": [
+    "Discover"
+   ]
+  },
+  {
+   "id": "amex",
+   "name": "American Express",
+   "have": []
+  },
+  {
+   "id": "o-at-t",
+   "name": "AT&T",
+   "have": []
+  },
+  {
+   "id": "verizon",
+   "name": "Verizon",
+   "have": []
+  },
+  {
+   "id": "t-mobile",
+   "name": "T-Mobile",
+   "have": [
+    "Metro by T-Mobile"
+   ]
+  },
+  {
+   "id": "charter-communications",
+   "name": "Charter Communications",
+   "have": [
+    "Spectrum"
+   ]
+  },
+  {
+   "id": "uber",
+   "name": "Uber",
+   "have": [
+    "Uber Eats"
+   ]
+  },
+  {
+   "id": "berkshire",
+   "name": "Berkshire Hathaway",
+   "have": []
+  }
+ ]
+}

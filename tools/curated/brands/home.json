@@ -1,0 +1,1737 @@
+{
+ "pg": {
+  "add": [
+   {
+    "brand": "Luvs",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Ariel",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Bounce",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Cheer",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Downy",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Dreft",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Gain",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Puffs",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Always",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Tampax",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Braun",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Gillette Venus",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "The Art of Shaving",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Aussie",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Herbal Essences",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Old Spice",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Pantene",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Cascade",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Dawn",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Febreze",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Mr. Clean",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Swiffer",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Ambi Pur",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Fixodent",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Scope",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Metamucil",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Pepto-Bismol",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Prilosec OTC",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Vicks",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "ZzzQuil",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Align",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "New Chapter",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Native",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Olay",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Safeguard",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Secret",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "SK-II",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   },
+   {
+    "brand": "Ivory",
+    "src": "https://us.pg.com/brands/",
+    "title": "P&G – Our Brands"
+   }
+  ],
+  "remove": [],
+  "notes": "No 2024–2026 divestitures of listed brands found. Skipped Clearblue (held via SPD joint venture) and Thorne (shown on P&G page but ownership unclear)."
+ },
+ "unilever": {
+  "add": [
+   {
+    "brand": "Axe",
+    "src": "https://www.unilever.com/brands/personal-care/",
+    "title": "Unilever – Personal Care brands"
+   },
+   {
+    "brand": "Rexona",
+    "src": "https://www.unilever.com/brands/personal-care/",
+    "title": "Unilever – Personal Care brands"
+   },
+   {
+    "brand": "Lux",
+    "src": "https://www.unilever.com/brands/personal-care/",
+    "title": "Unilever – Personal Care brands"
+   },
+   {
+    "brand": "Lifebuoy",
+    "src": "https://www.unilever.com/brands/personal-care/",
+    "title": "Unilever – Personal Care brands"
+   },
+   {
+    "brand": "Closeup",
+    "src": "https://www.unilever.com/brands/personal-care/",
+    "title": "Unilever – Personal Care brands"
+   },
+   {
+    "brand": "Pepsodent",
+    "src": "https://www.unilever.com/brands/personal-care/",
+    "title": "Unilever – Personal Care brands"
+   },
+   {
+    "brand": "Dermalogica",
+    "src": "https://www.unilever.com/brands/beauty-wellbeing/",
+    "title": "Unilever – Beauty & Wellbeing brands"
+   },
+   {
+    "brand": "Paula’s Choice",
+    "src": "https://www.unilever.com/brands/beauty-wellbeing/",
+    "title": "Unilever – Beauty & Wellbeing brands"
+   },
+   {
+    "brand": "Nutrafol",
+    "src": "https://www.unilever.com/brands/beauty-wellbeing/",
+    "title": "Unilever – Beauty & Wellbeing brands"
+   },
+   {
+    "brand": "Liquid I.V.",
+    "src": "https://www.unilever.com/brands/beauty-wellbeing/",
+    "title": "Unilever – Beauty & Wellbeing brands"
+   },
+   {
+    "brand": "Clear",
+    "src": "https://www.unilever.com/brands/beauty-wellbeing/",
+    "title": "Unilever – Beauty & Wellbeing brands"
+   },
+   {
+    "brand": "Nexxus",
+    "src": "https://www.unilever.com/brands/beauty-wellbeing/",
+    "title": "Unilever – Beauty & Wellbeing brands"
+   },
+   {
+    "brand": "Pond’s",
+    "src": "https://www.unilever.com/brands/beauty-wellbeing/",
+    "title": "Unilever – Beauty & Wellbeing brands"
+   },
+   {
+    "brand": "Sunsilk",
+    "src": "https://www.unilever.com/brands/beauty-wellbeing/",
+    "title": "Unilever – Beauty & Wellbeing brands"
+   },
+   {
+    "brand": "TRESemmé",
+    "src": "https://www.unilever.com/brands/beauty-wellbeing/",
+    "title": "Unilever – Beauty & Wellbeing brands"
+   },
+   {
+    "brand": "OLLY",
+    "src": "https://www.unilever.com/brands/beauty-wellbeing/",
+    "title": "Unilever – Beauty & Wellbeing brands"
+   },
+   {
+    "brand": "Cif",
+    "src": "https://www.unilever.com/brands/home-care/",
+    "title": "Unilever – Home Care brands"
+   },
+   {
+    "brand": "Comfort",
+    "src": "https://www.unilever.com/brands/home-care/",
+    "title": "Unilever – Home Care brands"
+   },
+   {
+    "brand": "Domestos",
+    "src": "https://www.unilever.com/brands/home-care/",
+    "title": "Unilever – Home Care brands"
+   },
+   {
+    "brand": "OMO",
+    "src": "https://www.unilever.com/brands/home-care/",
+    "title": "Unilever – Home Care brands"
+   },
+   {
+    "brand": "Persil",
+    "src": "https://www.unilever.com/brands/home-care/",
+    "title": "Unilever – Home Care brands"
+   },
+   {
+    "brand": "Sunlight",
+    "src": "https://www.unilever.com/brands/home-care/",
+    "title": "Unilever – Home Care brands"
+   },
+   {
+    "brand": "Surf",
+    "src": "https://www.unilever.com/brands/home-care/",
+    "title": "Unilever – Home Care brands"
+   },
+   {
+    "brand": "Radiant",
+    "src": "https://www.unilever.com/brands/home-care/",
+    "title": "Unilever – Home Care brands"
+   },
+   {
+    "brand": "Degree",
+    "src": "https://www.unilever.com/brands/home-care/",
+    "title": "Unilever – Home Care brands"
+   },
+   {
+    "brand": "Dr. Squatch",
+    "src": "https://www.unilever.com/news/press-and-media/press-releases/2025/unilever-to-acquire-mens-personal-care-brand-dr-squatch/",
+    "title": "Unilever to acquire men’s personal care brand Dr. Squatch (2025)"
+   },
+   {
+    "brand": "Hourglass",
+    "src": "https://www.esmmagazine.com/a-brands/how-unilever-is-quietly-carving-out-a-corner-of-the-luxury-beauty-market-328341",
+    "title": "ESM: How Unilever is carving out a corner of luxury beauty (Dec 2026)"
+   },
+   {
+    "brand": "Tatcha",
+    "src": "https://www.esmmagazine.com/a-brands/how-unilever-is-quietly-carving-out-a-corner-of-the-luxury-beauty-market-328341",
+    "title": "ESM: How Unilever is carving out a corner of luxury beauty (Dec 2026)"
+   },
+   {
+    "brand": "K18",
+    "src": "https://www.unilever.com/news/news-search/2024/10-years-10-brands-vasiliki-petrou-on-unilever-prestiges-growth/",
+    "title": "Unilever: 10 years, 10 brands – Unilever Prestige (2024)"
+   },
+   {
+    "brand": "Living Proof",
+    "src": "https://www.unilever.com/news/news-search/2024/10-years-10-brands-vasiliki-petrou-on-unilever-prestiges-growth/",
+    "title": "Unilever: 10 years, 10 brands – Unilever Prestige (2024)"
+   },
+   {
+    "brand": "Marmite",
+    "src": "https://www.foodnavigator.com/Article/2026/12/15/why-is-unilever-abandoning-its-food-empire/",
+    "title": "FoodNavigator: Why is Unilever abandoning its food empire? (Dec 2026)"
+   }
+  ],
+  "remove": [],
+  "notes": "Ice cream (Ben & Jerry’s, Magnum, Wall’s etc.) demerged as The Magnum Ice Cream Company in 2025. Unilever agreed in March 2026 to combine most of its Foods business (Hellmann’s, Knorr, Marmite…) with McCormick in a $44.8bn Reverse Morris Trust (Unilever shareholders 65%); NOT closed as of Dec 2026 (expected mid-2027), so Hellmann’s/Knorr kept. Persil is Unilever’s only in UK/Ireland and some markets (Henkel elsewhere); Degree is Rexona’s US name. Sold/closed 2024–25: The Vegetarian Butcher, Unox, Conimex, Graze, Kate Somerville (sold to Rare Beauty Brands, Oct 2025), REN (closed 2025)."
+ },
+ "loreal": {
+  "add": [
+   {
+    "brand": "NYX Professional Makeup",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Essie",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Thayers",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Dark & Lovely",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Mixa",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "3CE",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Dr.G",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Youth To The People",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Aesop",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Atelier Cologne",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Medik8",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Urban Decay",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Helena Rubinstein",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Biotherm",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "IT Cosmetics",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Shu Uemura",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "L’Oréal Professionnel",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Redken",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Matrix",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Biolage",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Pureology",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Color Wow",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Kérastase",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Mizani",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "La Roche-Posay",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Vichy",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "SkinCeuticals",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Skinbetter Science",
+    "src": "https://www.loreal.com/en/our-global-brands-portfolio/?type=brands",
+    "title": "L’Oréal Groupe – Our Global Brands Portfolio"
+   },
+   {
+    "brand": "Creed",
+    "src": "https://www.loreal.com/en/press-release/group/loreal-completes-the-acquisition-of-kering-beaute/",
+    "title": "L’Oréal completes the acquisition of Kering Beauté (Mar 2026)"
+   }
+  ],
+  "remove": [],
+  "notes": "Kering Beauté acquisition closed 31 Mar 2026 (Creed owned outright; 50-year licences for Bottega Veneta and Balenciaga, Gucci licence starts when Coty’s expires). Licensed-only (not listed): Yves Saint Laurent Beauté, Giorgio Armani, Valentino, Prada, Miu Miu, Ralph Lauren Fragrances, Diesel, Maison Margiela, Viktor&Rolf, Jacquemus, Cacharel. Mugler and Azzaro fragrance brands were bought from Clarins in 2019 but ownership scope unclear, so omitted. June 2026: agreed majority stake in Innovist (India). Holds ~20% of Galderma (not listed)."
+ },
+ "esteelauder": {
+  "add": [
+   {
+    "brand": "Aveda",
+    "src": "https://www.elcompanies.com/en/site-map",
+    "title": "The Estée Lauder Companies – Our Brands"
+   },
+   {
+    "brand": "Bumble and bumble",
+    "src": "https://www.elcompanies.com/en/site-map",
+    "title": "The Estée Lauder Companies – Our Brands"
+   },
+   {
+    "brand": "Jo Malone London",
+    "src": "https://www.elcompanies.com/en/site-map",
+    "title": "The Estée Lauder Companies – Our Brands"
+   },
+   {
+    "brand": "Le Labo",
+    "src": "https://www.elcompanies.com/en/site-map",
+    "title": "The Estée Lauder Companies – Our Brands"
+   },
+   {
+    "brand": "The Ordinary",
+    "src": "https://www.elcompanies.com/en/site-map",
+    "title": "The Estée Lauder Companies – Our Brands"
+   },
+   {
+    "brand": "Tom Ford",
+    "src": "https://www.elcompanies.com/en/site-map",
+    "title": "The Estée Lauder Companies – Our Brands"
+   },
+   {
+    "brand": "Too Faced",
+    "src": "https://www.elcompanies.com/en/site-map",
+    "title": "The Estée Lauder Companies – Our Brands"
+   },
+   {
+    "brand": "Smashbox",
+    "src": "https://www.elcompanies.com/en/site-map",
+    "title": "The Estée Lauder Companies – Our Brands"
+   },
+   {
+    "brand": "Dr.Jart+",
+    "src": "https://www.elcompanies.com/en/site-map",
+    "title": "The Estée Lauder Companies – Our Brands"
+   },
+   {
+    "brand": "Origins",
+    "src": "https://www.elcompanies.com/en/site-map",
+    "title": "The Estée Lauder Companies – Our Brands"
+   },
+   {
+    "brand": "Kilian Paris",
+    "src": "https://www.elcompanies.com/en/site-map",
+    "title": "The Estée Lauder Companies – Our Brands"
+   },
+   {
+    "brand": "Frédéric Malle",
+    "src": "https://www.elcompanies.com/en/site-map",
+    "title": "The Estée Lauder Companies – Our Brands"
+   },
+   {
+    "brand": "Aramis",
+    "src": "https://www.elcompanies.com/en/site-map",
+    "title": "The Estée Lauder Companies – Our Brands"
+   },
+   {
+    "brand": "Lab Series",
+    "src": "https://www.elcompanies.com/en/site-map",
+    "title": "The Estée Lauder Companies – Our Brands"
+   },
+   {
+    "brand": "GlamGlow",
+    "src": "https://www.elcompanies.com/en/site-map",
+    "title": "The Estée Lauder Companies – Our Brands"
+   },
+   {
+    "brand": "Darphin",
+    "src": "https://www.elcompanies.com/en/site-map",
+    "title": "The Estée Lauder Companies – Our Brands"
+   }
+  ],
+  "remove": [],
+  "notes": "ELC explored selling Too Faced, Smashbox and Dr.Jart+ but kept them (TheIndustry.beauty, July 2026: https://theindustry.beauty/estee-lauder-retains-too-faced-smashbox-and-dr-jart-as-restructuring-continues/). Balmain Beauty is a licence (omitted). AERIN Beauty omitted (ownership arrangement unclear). The Ordinary and NIOD are DECIEM brands."
+ },
+ "colgate": {
+  "add": [
+   {
+    "brand": "hello",
+    "src": "https://www.colgatepalmolive.com/en-us/brands",
+    "title": "Colgate-Palmolive – Our Brands"
+   },
+   {
+    "brand": "elmex",
+    "src": "https://www.colgatepalmolive.com/en-us/brands",
+    "title": "Colgate-Palmolive – Our Brands"
+   },
+   {
+    "brand": "meridol",
+    "src": "https://www.colgatepalmolive.com/en-us/brands",
+    "title": "Colgate-Palmolive – Our Brands"
+   },
+   {
+    "brand": "Speed Stick",
+    "src": "https://www.colgatepalmolive.com/en-us/brands",
+    "title": "Colgate-Palmolive – Our Brands"
+   },
+   {
+    "brand": "Lady Speed Stick",
+    "src": "https://www.colgatepalmolive.com/en-us/brands",
+    "title": "Colgate-Palmolive – Our Brands"
+   },
+   {
+    "brand": "Protex",
+    "src": "https://www.colgatepalmolive.com/en-us/brands",
+    "title": "Colgate-Palmolive – Our Brands"
+   },
+   {
+    "brand": "Sanex",
+    "src": "https://www.colgatepalmolive.com/en-us/brands",
+    "title": "Colgate-Palmolive – Our Brands"
+   },
+   {
+    "brand": "Tahiti",
+    "src": "https://www.colgatepalmolive.com/en-us/brands",
+    "title": "Colgate-Palmolive – Our Brands"
+   },
+   {
+    "brand": "EltaMD",
+    "src": "https://www.colgatepalmolive.com/en-us/brands",
+    "title": "Colgate-Palmolive – Our Brands"
+   },
+   {
+    "brand": "PCA Skin",
+    "src": "https://www.colgatepalmolive.com/en-us/brands",
+    "title": "Colgate-Palmolive – Our Brands"
+   },
+   {
+    "brand": "Filorga",
+    "src": "https://www.colgatepalmolive.com/en-us/brands",
+    "title": "Colgate-Palmolive – Our Brands"
+   },
+   {
+    "brand": "Fabuloso",
+    "src": "https://www.colgatepalmolive.com/en-us/brands",
+    "title": "Colgate-Palmolive – Our Brands"
+   },
+   {
+    "brand": "Suavitel",
+    "src": "https://www.colgatepalmolive.com/en-us/brands",
+    "title": "Colgate-Palmolive – Our Brands"
+   },
+   {
+    "brand": "Ajax",
+    "src": "https://www.colgatepalmolive.com/en-us/brands",
+    "title": "Colgate-Palmolive – Our Brands"
+   },
+   {
+    "brand": "Murphy Oil Soap",
+    "src": "https://www.colgatepalmolive.com/en-us/brands",
+    "title": "Colgate-Palmolive – Our Brands"
+   },
+   {
+    "brand": "Soupline",
+    "src": "https://www.colgatepalmolive.com/en-us/brands",
+    "title": "Colgate-Palmolive – Our Brands"
+   },
+   {
+    "brand": "Axion",
+    "src": "https://www.colgatepalmolive.com/en-us/brands",
+    "title": "Colgate-Palmolive – Our Brands"
+   }
+  ],
+  "remove": [],
+  "notes": "Hill’s is listed as Hill’s Pet Nutrition (Science Diet and Prescription Diet lines)."
+ },
+ "kimberlyclark": {
+  "add": [
+   {
+    "brand": "Poise",
+    "src": "https://cm.careers.kimberly-clark.com/en/who-we-are/brands",
+    "title": "Kimberly-Clark – Our Brands"
+   },
+   {
+    "brand": "GoodNites",
+    "src": "https://cm.careers.kimberly-clark.com/en/who-we-are/brands",
+    "title": "Kimberly-Clark – Our Brands"
+   },
+   {
+    "brand": "Viva",
+    "src": "https://cm.careers.kimberly-clark.com/en/who-we-are/brands",
+    "title": "Kimberly-Clark – Our Brands"
+   },
+   {
+    "brand": "Thinx",
+    "src": "https://cm.careers.kimberly-clark.com/en/who-we-are/brands",
+    "title": "Kimberly-Clark – Our Brands"
+   },
+   {
+    "brand": "Little Swimmers",
+    "src": "https://cm.careers.kimberly-clark.com/en/who-we-are/brands",
+    "title": "Kimberly-Clark – Our Brands"
+   }
+  ],
+  "remove": [],
+  "notes": "Kimberly-Clark completed its acquisition of Kenvue on 2 Nov 2026 (8-K: https://www.sec.gov/Archives/edgar/data/0000055785/000110465926120990/tm2628636d1_ex99-1.htm) — Kenvue’s brands (Tylenol, Neutrogena, Listerine…) are listed under o-kenvue and that company should now be shown as a K-C subsidiary. International tissue business moved into Arbex, a JV 51% Suzano / 49% K-C, operating from 1 Jul 2026; Kleenex, Scott, Cottonelle and Viva stay K-C-owned and are licensed to Arbex, while regional brands such as Andrex and Scottex went into Arbex."
+ },
+ "scjohnson": {
+  "add": [
+   {
+    "brand": "Windex",
+    "src": "https://www.scjohnson.com/products",
+    "title": "SC Johnson – Our Products/Brands"
+   },
+   {
+    "brand": "Shout",
+    "src": "https://www.scjohnson.com/products",
+    "title": "SC Johnson – Our Products/Brands"
+   },
+   {
+    "brand": "Kiwi",
+    "src": "https://www.scjohnson.com/products",
+    "title": "SC Johnson – Our Products/Brands"
+   },
+   {
+    "brand": "Drano",
+    "src": "https://www.scjohnson.com/products",
+    "title": "SC Johnson – Our Products/Brands"
+   },
+   {
+    "brand": "Fantastik",
+    "src": "https://www.scjohnson.com/products",
+    "title": "SC Johnson – Our Products/Brands"
+   },
+   {
+    "brand": "Saran",
+    "src": "https://www.scjohnson.com/products",
+    "title": "SC Johnson – Our Products/Brands"
+   },
+   {
+    "brand": "Babyganics",
+    "src": "https://www.scjohnson.com/products",
+    "title": "SC Johnson – Our Products/Brands"
+   },
+   {
+    "brand": "Caldrea",
+    "src": "https://www.scjohnson.com/products",
+    "title": "SC Johnson – Our Products/Brands"
+   },
+   {
+    "brand": "Ecover",
+    "src": "https://www.scjohnson.com/products",
+    "title": "SC Johnson – Our Products/Brands"
+   },
+   {
+    "brand": "Mr Muscle",
+    "src": "https://www.scjohnson.com/products",
+    "title": "SC Johnson – Our Products/Brands"
+   },
+   {
+    "brand": "Duck",
+    "src": "https://www.scjohnson.com/products",
+    "title": "SC Johnson – Our Products/Brands"
+   },
+   {
+    "brand": "Oust",
+    "src": "https://www.scjohnson.com/products",
+    "title": "SC Johnson – Our Products/Brands"
+   },
+   {
+    "brand": "Autan",
+    "src": "https://www.scjohnson.com/products",
+    "title": "SC Johnson – Our Products/Brands"
+   },
+   {
+    "brand": "Baygon",
+    "src": "https://www.scjohnson.com/products",
+    "title": "SC Johnson – Our Products/Brands"
+   },
+   {
+    "brand": "Sun Bum",
+    "src": "https://www.happi.com/top-company-profile/sc-johnson/?cyear=2026",
+    "title": "Happi Top 50 profile: SC Johnson (2026)"
+   },
+   {
+    "brand": "Stasher",
+    "src": "https://www.happi.com/top-company-profile/sc-johnson/?cyear=2026",
+    "title": "Happi Top 50 profile: SC Johnson (2026)"
+   }
+  ],
+  "remove": []
+ },
+ "o-kenvue": {
+  "add": [
+   {
+    "brand": "Listerine",
+    "src": "https://www.kenvue.com/our-brands",
+    "title": "Kenvue – Our Brands"
+   },
+   {
+    "brand": "Johnson’s",
+    "src": "https://www.kenvue.com/our-brands",
+    "title": "Kenvue – Our Brands"
+   },
+   {
+    "brand": "Nicorette",
+    "src": "https://www.kenvue.com/our-brands",
+    "title": "Kenvue – Our Brands"
+   },
+   {
+    "brand": "Neutrogena",
+    "src": "https://www.kenvue.com/our-brands",
+    "title": "Kenvue – Our Brands"
+   },
+   {
+    "brand": "Aveeno",
+    "src": "https://www.kenvue.com/our-brands",
+    "title": "Kenvue – Our Brands"
+   },
+   {
+    "brand": "Tylenol",
+    "src": "https://www.kenvue.com/our-brands",
+    "title": "Kenvue – Our Brands"
+   },
+   {
+    "brand": "Motrin",
+    "src": "https://www.kenvue.com/our-brands",
+    "title": "Kenvue – Our Brands"
+   },
+   {
+    "brand": "Benadryl",
+    "src": "https://www.kenvue.com/our-brands",
+    "title": "Kenvue – Our Brands"
+   },
+   {
+    "brand": "Band-Aid",
+    "src": "https://www.kenvue.com/our-brands",
+    "title": "Kenvue – Our Brands"
+   },
+   {
+    "brand": "Dr.Ci:Labo",
+    "src": "https://www.kenvue.com/our-brands",
+    "title": "Kenvue – Our Brands"
+   },
+   {
+    "brand": "OGX",
+    "src": "https://www.kenvue.com/our-brands",
+    "title": "Kenvue – Our Brands"
+   },
+   {
+    "brand": "Zarbee’s",
+    "src": "https://www.kenvue.com/our-brands",
+    "title": "Kenvue – Our Brands"
+   },
+   {
+    "brand": "Rhinocort",
+    "src": "https://www.kenvue.com/our-brands",
+    "title": "Kenvue – Our Brands"
+   },
+   {
+    "brand": "Calpol",
+    "src": "https://www.kenvue.com/our-brands?p=2",
+    "title": "Kenvue – Our Brands (page 2)"
+   },
+   {
+    "brand": "Carefree",
+    "src": "https://www.kenvue.com/our-brands?p=2",
+    "title": "Kenvue – Our Brands (page 2)"
+   },
+   {
+    "brand": "Clean & Clear",
+    "src": "https://www.kenvue.com/our-brands?p=2",
+    "title": "Kenvue – Our Brands (page 2)"
+   },
+   {
+    "brand": "Desitin",
+    "src": "https://www.kenvue.com/our-brands?p=2",
+    "title": "Kenvue – Our Brands (page 2)"
+   },
+   {
+    "brand": "Lubriderm",
+    "src": "https://www.kenvue.com/our-brands?p=2",
+    "title": "Kenvue – Our Brands (page 2)"
+   },
+   {
+    "brand": "Rogaine",
+    "src": "https://www.kenvue.com/our-brands?p=2",
+    "title": "Kenvue – Our Brands (page 2)"
+   },
+   {
+    "brand": "Benylin",
+    "src": "https://www.kenvue.com/our-brands?p=2",
+    "title": "Kenvue – Our Brands (page 2)"
+   },
+   {
+    "brand": "Imodium",
+    "src": "https://www.kenvue.com/our-brands?p=2",
+    "title": "Kenvue – Our Brands (page 2)"
+   },
+   {
+    "brand": "Le Petit Marseillais",
+    "src": "https://www.kenvue.com/our-brands?p=2",
+    "title": "Kenvue – Our Brands (page 2)"
+   },
+   {
+    "brand": "Maui Moisture",
+    "src": "https://www.kenvue.com/our-brands?p=2",
+    "title": "Kenvue – Our Brands (page 2)"
+   },
+   {
+    "brand": "Neosporin",
+    "src": "https://www.kenvue.com/our-brands?p=4",
+    "title": "Kenvue – Our Brands (page 4)"
+   },
+   {
+    "brand": "NeoStrata",
+    "src": "https://www.kenvue.com/our-brands?p=4",
+    "title": "Kenvue – Our Brands (page 4)"
+   },
+   {
+    "brand": "o.b.",
+    "src": "https://www.kenvue.com/our-brands?p=4",
+    "title": "Kenvue – Our Brands (page 4)"
+   },
+   {
+    "brand": "Pepcid",
+    "src": "https://www.kenvue.com/our-brands?p=4",
+    "title": "Kenvue – Our Brands (page 4)"
+   },
+   {
+    "brand": "Stayfree",
+    "src": "https://www.kenvue.com/our-brands?p=4",
+    "title": "Kenvue – Our Brands (page 4)"
+   },
+   {
+    "brand": "Sudafed",
+    "src": "https://www.kenvue.com/our-brands?p=4",
+    "title": "Kenvue – Our Brands (page 4)"
+   },
+   {
+    "brand": "Visine",
+    "src": "https://www.kenvue.com/our-brands?p=4",
+    "title": "Kenvue – Our Brands (page 4)"
+   }
+  ],
+  "remove": [],
+  "notes": "Kenvue was acquired by Kimberly-Clark on 2 Nov 2026 (8-K: https://www.sec.gov/Archives/edgar/data/0000055785/000110465926120990/tm2628636d1_ex99-1.htm); kenvue.com/brands now redirects to kimberly-clark.com. Brands listed here are now ultimately owned by Kimberly-Clark. Zyrtec omitted (US OTC rights licensed from UCB). Nicorette is Kenvue’s outside the US only (US rights are Haleon’s)."
+ },
+ "o-clorox": {
+  "add": [
+   {
+    "brand": "Clorox",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000021076/000002107626000034/clx-20260630_d2.htm",
+    "title": "Clorox Form 10-K, fiscal 2026"
+   },
+   {
+    "brand": "Pine-Sol",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000021076/000002107626000034/clx-20260630_d2.htm",
+    "title": "Clorox Form 10-K, fiscal 2026"
+   },
+   {
+    "brand": "Liquid-Plumr",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000021076/000002107626000034/clx-20260630_d2.htm",
+    "title": "Clorox Form 10-K, fiscal 2026"
+   },
+   {
+    "brand": "Poett",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000021076/000002107626000034/clx-20260630_d2.htm",
+    "title": "Clorox Form 10-K, fiscal 2026"
+   },
+   {
+    "brand": "Glad",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000021076/000002107626000034/clx-20260630_d2.htm",
+    "title": "Clorox Form 10-K, fiscal 2026"
+   },
+   {
+    "brand": "Fresh Step",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000021076/000002107626000034/clx-20260630_d2.htm",
+    "title": "Clorox Form 10-K, fiscal 2026"
+   },
+   {
+    "brand": "Kingsford",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000021076/000002107626000034/clx-20260630_d2.htm",
+    "title": "Clorox Form 10-K, fiscal 2026"
+   },
+   {
+    "brand": "Hidden Valley",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000021076/000002107626000034/clx-20260630_d2.htm",
+    "title": "Clorox Form 10-K, fiscal 2026"
+   },
+   {
+    "brand": "Burt’s Bees",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000021076/000002107626000034/clx-20260630_d2.htm",
+    "title": "Clorox Form 10-K, fiscal 2026"
+   },
+   {
+    "brand": "Purell",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000021076/000002107626000034/clx-20260630_d2.htm",
+    "title": "Clorox Form 10-K, fiscal 2026"
+   },
+   {
+    "brand": "Tilex",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000021076/000002107626000034/clx-20260630_d2.htm",
+    "title": "Clorox Form 10-K, fiscal 2026"
+   },
+   {
+    "brand": "Formula 409",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000021076/000002107626000034/clx-20260630_d2.htm",
+    "title": "Clorox Form 10-K, fiscal 2026"
+   },
+   {
+    "brand": "Scoop Away",
+    "src": "https://www.sec.gov/Archives/edgar/data/0000021076/000002107626000034/clx-20260630_d2.htm",
+    "title": "Clorox Form 10-K, fiscal 2026"
+   }
+  ],
+  "remove": [],
+  "notes": "Acquired GOJO Industries (Purell) in April 2026; bought P&G’s 20% stake in the Glad venture in March 2026, so Glad is now wholly owned. Sold Better Health VMS (RenewLife, Natural Vitality, NeoCell) in Sept 2024. Brita omitted: Clorox holds Americas rights but the brand is owned by Germany’s Brita GmbH."
+ },
+ "nike": {
+  "add": [],
+  "remove": [],
+  "notes": "No new owned consumer brands to add (Nike, Jordan, Converse). Converse sale speculation in 2026 (Authentic Brands reportedly interested) but Nike has kept it as of Dec 2026."
+ },
+ "vf": {
+  "add": [
+   {
+    "brand": "JanSport",
+    "src": "https://www.businesswire.com/news/home/20260520906959/en/VF-Corporation-Returns-to-Revenue-Growth-for-the-Full-Year-in-FY26-With-Expanded-Margins-and-Reduced-Debt",
+    "title": "VF Corporation FY26 results (May 2026)"
+   },
+   {
+    "brand": "Kipling",
+    "src": "https://www.businesswire.com/news/home/20260520906959/en/VF-Corporation-Returns-to-Revenue-Growth-for-the-Full-Year-in-FY26-With-Expanded-Margins-and-Reduced-Debt",
+    "title": "VF Corporation FY26 results (May 2026)"
+   },
+   {
+    "brand": "Eastpak",
+    "src": "https://www.businesswire.com/news/home/20260520906959/en/VF-Corporation-Returns-to-Revenue-Growth-for-the-Full-Year-in-FY26-With-Expanded-Margins-and-Reduced-Debt",
+    "title": "VF Corporation FY26 results (May 2026)"
+   },
+   {
+    "brand": "Napapijri",
+    "src": "https://www.businesswire.com/news/home/20260520906959/en/VF-Corporation-Returns-to-Revenue-Growth-for-the-Full-Year-in-FY26-With-Expanded-Margins-and-Reduced-Debt",
+    "title": "VF Corporation FY26 results (May 2026)"
+   },
+   {
+    "brand": "Icebreaker",
+    "src": "https://www.businesswire.com/news/home/20260520906959/en/VF-Corporation-Returns-to-Revenue-Growth-for-the-Full-Year-in-FY26-With-Expanded-Margins-and-Reduced-Debt",
+    "title": "VF Corporation FY26 results (May 2026)"
+   },
+   {
+    "brand": "Smartwool",
+    "src": "https://vfc.com/brands/smartwool",
+    "title": "VF Corporation – Smartwool"
+   }
+  ],
+  "remove": [],
+  "notes": "Supreme sold to EssilorLuxottica (Oct 2024); Dickies sold to Bluestar Alliance (closed Nov 2025). JanSport/Kipling/Eastpak have been under strategic review since 2023 but no sale announced as of Dec 2026. Altra likely still VF but not verified in a fetched source, so omitted."
+ },
+ "pvh": {
+  "add": [],
+  "remove": [],
+  "notes": "Only Calvin Klein and Tommy Hilfiger (already on site); heritage brands were sold in 2021–2023. No changes found for 2024–2026."
+ },
+ "o-ralph-lauren": {
+  "add": [
+   {
+    "brand": "Polo Ralph Lauren",
+    "src": "https://www.businesswire.com/news/home/20260520026230/en/",
+    "title": "Ralph Lauren fiscal 2026 results (About Ralph Lauren)"
+   },
+   {
+    "brand": "Lauren Ralph Lauren",
+    "src": "https://www.businesswire.com/news/home/20260520026230/en/",
+    "title": "Ralph Lauren fiscal 2026 results (About Ralph Lauren)"
+   },
+   {
+    "brand": "Double RL",
+    "src": "https://www.businesswire.com/news/home/20260520026230/en/",
+    "title": "Ralph Lauren fiscal 2026 results (About Ralph Lauren)"
+   },
+   {
+    "brand": "Ralph Lauren Purple Label",
+    "src": "https://www.businesswire.com/news/home/20260520026230/en/",
+    "title": "Ralph Lauren fiscal 2026 results (About Ralph Lauren)"
+   },
+   {
+    "brand": "Ralph Lauren Collection",
+    "src": "https://www.businesswire.com/news/home/20260520026230/en/",
+    "title": "Ralph Lauren fiscal 2026 results (About Ralph Lauren)"
+   },
+   {
+    "brand": "Chaps",
+    "src": "https://www.businesswire.com/news/home/20260520026230/en/",
+    "title": "Ralph Lauren fiscal 2026 results (About Ralph Lauren)"
+   }
+  ],
+  "remove": [],
+  "notes": "Chaps is owned but mostly sold through licensees. Club Monaco was sold in 2021."
+ },
+ "o-tapestry": {
+  "add": [
+   {
+    "brand": "Coach",
+    "src": "https://www.morningstar.com/news/business-wire/20261105032106/tapestry-inc-reports-fiscal-2027-first-quarter-results-and-raises-full-year-outlook",
+    "title": "Tapestry fiscal 2027 Q1 results (Nov 2026)"
+   },
+   {
+    "brand": "Kate Spade New York",
+    "src": "https://www.morningstar.com/news/business-wire/20261105032106/tapestry-inc-reports-fiscal-2027-first-quarter-results-and-raises-full-year-outlook",
+    "title": "Tapestry fiscal 2027 Q1 results (Nov 2026)"
+   }
+  ],
+  "remove": [],
+  "notes": "Stuart Weitzman sold to Caleres (closed 4 Aug 2025)."
+ },
+ "o-lululemon": {
+  "add": [],
+  "remove": [],
+  "notes": "Single-brand company (lululemon). Mirror home-fitness hardware was discontinued; nothing to add."
+ },
+ "gap-inc": {
+  "add": [],
+  "remove": [],
+  "notes": "No additional owned consumer brands found; the four brands already on the site are complete."
+ },
+ "newell-brands": {
+  "add": [
+   {
+    "brand": "Calphalon",
+    "src": "https://fortune.com/company-assets/933/quartr/annual-report-10-k-7a6a9-2026-02-13-09-40-03.pdf",
+    "title": "Newell Brands Form 10-K, fiscal 2025"
+   },
+   {
+    "brand": "Crockpot",
+    "src": "https://fortune.com/company-assets/933/quartr/annual-report-10-k-7a6a9-2026-02-13-09-40-03.pdf",
+    "title": "Newell Brands Form 10-K, fiscal 2025"
+   },
+   {
+    "brand": "FoodSaver",
+    "src": "https://fortune.com/company-assets/933/quartr/annual-report-10-k-7a6a9-2026-02-13-09-40-03.pdf",
+    "title": "Newell Brands Form 10-K, fiscal 2025"
+   },
+   {
+    "brand": "Mr. Coffee",
+    "src": "https://fortune.com/company-assets/933/quartr/annual-report-10-k-7a6a9-2026-02-13-09-40-03.pdf",
+    "title": "Newell Brands Form 10-K, fiscal 2025"
+   },
+   {
+    "brand": "Oster",
+    "src": "https://fortune.com/company-assets/933/quartr/annual-report-10-k-7a6a9-2026-02-13-09-40-03.pdf",
+    "title": "Newell Brands Form 10-K, fiscal 2025"
+   },
+   {
+    "brand": "Sunbeam",
+    "src": "https://fortune.com/company-assets/933/quartr/annual-report-10-k-7a6a9-2026-02-13-09-40-03.pdf",
+    "title": "Newell Brands Form 10-K, fiscal 2025"
+   },
+   {
+    "brand": "Sistema",
+    "src": "https://fortune.com/company-assets/933/quartr/annual-report-10-k-7a6a9-2026-02-13-09-40-03.pdf",
+    "title": "Newell Brands Form 10-K, fiscal 2025"
+   },
+   {
+    "brand": "WoodWick",
+    "src": "https://fortune.com/company-assets/933/quartr/annual-report-10-k-7a6a9-2026-02-13-09-40-03.pdf",
+    "title": "Newell Brands Form 10-K, fiscal 2025"
+   },
+   {
+    "brand": "Chesapeake Bay Candle",
+    "src": "https://fortune.com/company-assets/933/quartr/annual-report-10-k-7a6a9-2026-02-13-09-40-03.pdf",
+    "title": "Newell Brands Form 10-K, fiscal 2025"
+   },
+   {
+    "brand": "Graco",
+    "src": "https://fortune.com/company-assets/933/quartr/annual-report-10-k-7a6a9-2026-02-13-09-40-03.pdf",
+    "title": "Newell Brands Form 10-K, fiscal 2025"
+   },
+   {
+    "brand": "NUK",
+    "src": "https://fortune.com/company-assets/933/quartr/annual-report-10-k-7a6a9-2026-02-13-09-40-03.pdf",
+    "title": "Newell Brands Form 10-K, fiscal 2025"
+   },
+   {
+    "brand": "Elmer’s",
+    "src": "https://fortune.com/company-assets/933/quartr/annual-report-10-k-7a6a9-2026-02-13-09-40-03.pdf",
+    "title": "Newell Brands Form 10-K, fiscal 2025"
+   },
+   {
+    "brand": "EXPO",
+    "src": "https://fortune.com/company-assets/933/quartr/annual-report-10-k-7a6a9-2026-02-13-09-40-03.pdf",
+    "title": "Newell Brands Form 10-K, fiscal 2025"
+   },
+   {
+    "brand": "Paper Mate",
+    "src": "https://fortune.com/company-assets/933/quartr/annual-report-10-k-7a6a9-2026-02-13-09-40-03.pdf",
+    "title": "Newell Brands Form 10-K, fiscal 2025"
+   },
+   {
+    "brand": "Parker",
+    "src": "https://fortune.com/company-assets/933/quartr/annual-report-10-k-7a6a9-2026-02-13-09-40-03.pdf",
+    "title": "Newell Brands Form 10-K, fiscal 2025"
+   },
+   {
+    "brand": "Dymo",
+    "src": "https://fortune.com/company-assets/933/quartr/annual-report-10-k-7a6a9-2026-02-13-09-40-03.pdf",
+    "title": "Newell Brands Form 10-K, fiscal 2025"
+   },
+   {
+    "brand": "Contigo",
+    "src": "https://fortune.com/company-assets/933/quartr/annual-report-10-k-7a6a9-2026-02-13-09-40-03.pdf",
+    "title": "Newell Brands Form 10-K, fiscal 2025"
+   },
+   {
+    "brand": "Marmot",
+    "src": "https://fortune.com/company-assets/933/quartr/annual-report-10-k-7a6a9-2026-02-13-09-40-03.pdf",
+    "title": "Newell Brands Form 10-K, fiscal 2025"
+   },
+   {
+    "brand": "Campingaz",
+    "src": "https://fortune.com/company-assets/933/quartr/annual-report-10-k-7a6a9-2026-02-13-09-40-03.pdf",
+    "title": "Newell Brands Form 10-K, fiscal 2025"
+   },
+   {
+    "brand": "Bubba",
+    "src": "https://fortune.com/company-assets/933/quartr/annual-report-10-k-7a6a9-2026-02-13-09-40-03.pdf",
+    "title": "Newell Brands Form 10-K, fiscal 2025"
+   }
+  ],
+  "remove": [],
+  "notes": "Ball home-canning products are made under licence from Ball Corporation (omitted). Newell also has rights to sell Breville small appliances in Europe (licence; omitted). No brand divestitures found for 2024–2026."
+ },
+ "somnigroup-tempur-sealy": {
+  "add": [
+   {
+    "brand": "Stearns & Foster",
+    "src": "https://www.boardroomalpha.com/sec/sgi-10-k-2026-02-27-0001206264-26-000015",
+    "title": "Somnigroup International Form 10-K, 2025"
+   },
+   {
+    "brand": "Dreams",
+    "src": "https://www.boardroomalpha.com/sec/sgi-10-k-2026-02-27-0001206264-26-000015",
+    "title": "Somnigroup International Form 10-K, 2025"
+   },
+   {
+    "brand": "Sleepy’s",
+    "src": "https://www.boardroomalpha.com/sec/sgi-10-k-2026-02-27-0001206264-26-000015",
+    "title": "Somnigroup International Form 10-K, 2025"
+   },
+   {
+    "brand": "SOVA",
+    "src": "https://www.boardroomalpha.com/sec/sgi-10-k-2026-02-27-0001206264-26-000015",
+    "title": "Somnigroup International Form 10-K, 2025"
+   }
+  ],
+  "remove": [],
+  "notes": "Tempur Sealy bought Mattress Firm in Feb 2025 and renamed itself Somnigroup International. Dreams is a UK bed retailer; Sleepy’s is a Mattress Firm private label."
+ },
+ "o-brown-forman": {
+  "add": [
+   {
+    "brand": "Jack Daniel’s",
+    "src": "https://s28.q4cdn.com/657950427/files/content_files/FY27_Q2_ER-Final.pdf",
+    "title": "Brown-Forman fiscal 2027 Q2 results (Dec 2026)"
+   },
+   {
+    "brand": "Woodford Reserve",
+    "src": "https://s28.q4cdn.com/657950427/files/content_files/FY27_Q2_ER-Final.pdf",
+    "title": "Brown-Forman fiscal 2027 Q2 results (Dec 2026)"
+   },
+   {
+    "brand": "Old Forester",
+    "src": "https://s28.q4cdn.com/657950427/files/content_files/FY27_Q2_ER-Final.pdf",
+    "title": "Brown-Forman fiscal 2027 Q2 results (Dec 2026)"
+   },
+   {
+    "brand": "el Jimador",
+    "src": "https://s28.q4cdn.com/657950427/files/content_files/FY27_Q2_ER-Final.pdf",
+    "title": "Brown-Forman fiscal 2027 Q2 results (Dec 2026)"
+   },
+   {
+    "brand": "Herradura",
+    "src": "https://s28.q4cdn.com/657950427/files/content_files/FY27_Q2_ER-Final.pdf",
+    "title": "Brown-Forman fiscal 2027 Q2 results (Dec 2026)"
+   },
+   {
+    "brand": "Diplomático",
+    "src": "https://s28.q4cdn.com/657950427/files/content_files/FY27_Q2_ER-Final.pdf",
+    "title": "Brown-Forman fiscal 2027 Q2 results (Dec 2026)"
+   },
+   {
+    "brand": "Gin Mare",
+    "src": "https://s28.q4cdn.com/657950427/files/content_files/FY27_Q2_ER-Final.pdf",
+    "title": "Brown-Forman fiscal 2027 Q2 results (Dec 2026)"
+   },
+   {
+    "brand": "Ford’s Gin",
+    "src": "https://s28.q4cdn.com/657950427/files/content_files/FY27_Q2_ER-Final.pdf",
+    "title": "Brown-Forman fiscal 2027 Q2 results (Dec 2026)"
+   },
+   {
+    "brand": "Chambord",
+    "src": "https://s28.q4cdn.com/657950427/files/content_files/FY27_Q2_ER-Final.pdf",
+    "title": "Brown-Forman fiscal 2027 Q2 results (Dec 2026)"
+   },
+   {
+    "brand": "The GlenDronach",
+    "src": "https://s28.q4cdn.com/657950427/files/content_files/FY27_Q2_ER-Final.pdf",
+    "title": "Brown-Forman fiscal 2027 Q2 results (Dec 2026)"
+   },
+   {
+    "brand": "Benriach",
+    "src": "https://s28.q4cdn.com/657950427/files/content_files/FY27_Q2_ER-Final.pdf",
+    "title": "Brown-Forman fiscal 2027 Q2 results (Dec 2026)"
+   },
+   {
+    "brand": "Glenglassaugh",
+    "src": "https://s28.q4cdn.com/657950427/files/content_files/FY27_Q2_ER-Final.pdf",
+    "title": "Brown-Forman fiscal 2027 Q2 results (Dec 2026)"
+   },
+   {
+    "brand": "Slane",
+    "src": "https://s28.q4cdn.com/657950427/files/content_files/FY27_Q2_ER-Final.pdf",
+    "title": "Brown-Forman fiscal 2027 Q2 results (Dec 2026)"
+   },
+   {
+    "brand": "New Mix",
+    "src": "https://s28.q4cdn.com/657950427/files/content_files/FY27_Q2_ER-Final.pdf",
+    "title": "Brown-Forman fiscal 2027 Q2 results (Dec 2026)"
+   }
+  ],
+  "remove": [],
+  "notes": "Sold Finlandia (2023) and Sonoma-Cutrer (2024); Korbel distribution ended June 2025. No merger or other divestiture found as of Dec 2026."
+ },
+ "o-diageo": {
+  "add": [
+   {
+    "brand": "Johnnie Walker",
+    "src": "https://www.diageo.com/en/our-business/diageo-at-a-glance",
+    "title": "Diageo at a glance"
+   },
+   {
+    "brand": "Guinness",
+    "src": "https://www.diageo.com/en/our-business/diageo-at-a-glance",
+    "title": "Diageo at a glance"
+   },
+   {
+    "brand": "Smirnoff",
+    "src": "https://www.diageo.com/en/our-business/diageo-at-a-glance",
+    "title": "Diageo at a glance"
+   },
+   {
+    "brand": "Baileys",
+    "src": "https://www.diageo.com/en/our-business/diageo-at-a-glance",
+    "title": "Diageo at a glance"
+   },
+   {
+    "brand": "Captain Morgan",
+    "src": "https://www.diageo.com/en/our-business/diageo-at-a-glance",
+    "title": "Diageo at a glance"
+   },
+   {
+    "brand": "Tanqueray",
+    "src": "https://www.diageo.com/en/our-business/diageo-at-a-glance",
+    "title": "Diageo at a glance"
+   },
+   {
+    "brand": "Gordon’s",
+    "src": "https://www.diageo.com/en/our-business/diageo-at-a-glance",
+    "title": "Diageo at a glance"
+   },
+   {
+    "brand": "Don Julio",
+    "src": "https://www.diageo.com/en/our-business/diageo-at-a-glance",
+    "title": "Diageo at a glance"
+   },
+   {
+    "brand": "Casamigos",
+    "src": "https://www.diageo.com/en/our-business/diageo-at-a-glance",
+    "title": "Diageo at a glance"
+   },
+   {
+    "brand": "Crown Royal",
+    "src": "https://www.diageo.com/en/our-business/diageo-at-a-glance",
+    "title": "Diageo at a glance"
+   },
+   {
+    "brand": "Bulleit",
+    "src": "https://www.diageo.com/en/our-business/diageo-at-a-glance",
+    "title": "Diageo at a glance"
+   },
+   {
+    "brand": "Ketel One",
+    "src": "https://www.diageo.com/en/our-business/diageo-at-a-glance",
+    "title": "Diageo at a glance"
+   },
+   {
+    "brand": "Cîroc",
+    "src": "https://www.diageo.com/en/our-business/diageo-at-a-glance",
+    "title": "Diageo at a glance"
+   },
+   {
+    "brand": "J&B",
+    "src": "https://www.diageo.com/en/our-business/diageo-at-a-glance",
+    "title": "Diageo at a glance"
+   },
+   {
+    "brand": "Buchanan’s",
+    "src": "https://www.diageo.com/en/our-business/diageo-at-a-glance",
+    "title": "Diageo at a glance"
+   },
+   {
+    "brand": "Talisker",
+    "src": "https://www.diageo.com/en/our-business/diageo-at-a-glance",
+    "title": "Diageo at a glance"
+   },
+   {
+    "brand": "Lagavulin",
+    "src": "https://www.diageo.com/en/our-business/diageo-at-a-glance",
+    "title": "Diageo at a glance"
+   },
+   {
+    "brand": "The Singleton",
+    "src": "https://www.diageo.com/en/our-business/diageo-at-a-glance",
+    "title": "Diageo at a glance"
+   },
+   {
+    "brand": "Mortlach",
+    "src": "https://www.diageo.com/en/our-business/diageo-at-a-glance",
+    "title": "Diageo at a glance"
+   },
+   {
+    "brand": "Old Parr",
+    "src": "https://www.diageo.com/~/media/Files/D/Diageo-V2/Diageo-Corp/press-release/2026/f26-preliminary-results-press-release.pdf",
+    "title": "Diageo fiscal 2026 preliminary results"
+   },
+   {
+    "brand": "Black & White",
+    "src": "https://www.diageo.com/~/media/Files/D/Diageo-V2/Diageo-Corp/press-release/2026/f26-preliminary-results-press-release.pdf",
+    "title": "Diageo fiscal 2026 preliminary results"
+   },
+   {
+    "brand": "Zacapa",
+    "src": "https://www.diageo.com/~/media/Files/D/Diageo-V2/Diageo-Corp/press-release/2026/f26-preliminary-results-press-release.pdf",
+    "title": "Diageo fiscal 2026 preliminary results"
+   },
+   {
+    "brand": "McDowell’s",
+    "src": "https://www.diageo.com/~/media/Files/D/Diageo-V2/Diageo-Corp/press-release/2026/f26-preliminary-results-press-release.pdf",
+    "title": "Diageo fiscal 2026 preliminary results"
+   },
+   {
+    "brand": "Bell’s",
+    "src": "https://www.diageo.com/~/media/Files/D/Diageo-V2/Diageo-Corp/press-release/2026/f26-preliminary-results-press-release.pdf",
+    "title": "Diageo fiscal 2026 preliminary results"
+   },
+   {
+    "brand": "Aviation Gin",
+    "src": "https://www.diageo.com/~/media/Files/D/Diageo-V2/Diageo-Corp/press-release/2026/f26-preliminary-results-press-release.pdf",
+    "title": "Diageo fiscal 2026 preliminary results"
+   },
+   {
+    "brand": "Don Papa",
+    "src": "https://www.diageo.com/~/media/Files/D/Diageo-V2/Diageo-Corp/press-release/2026/f26-preliminary-results-press-release.pdf",
+    "title": "Diageo fiscal 2026 preliminary results"
+   }
+  ],
+  "remove": [],
+  "notes": "Sheridan’s sold to Casa Redondo (completed Jan 2026); Guinness Ghana, Seychelles Breweries and Italian operations sold in FY26; sale of its EABL stake to Asahi and of the Royal Challengers Bengaluru cricket team stake pending/progressing. Cîroc is still listed on Diageo’s at-a-glance page; its 20-F mentions a prior-year Cîroc transaction affecting North America (details not verified)."
+ },
+ "altria": {
+  "add": [
+   {
+    "brand": "Marlboro",
+    "src": "https://edge.sitecorecloud.io/altriaclien9c5f-altriaclien2f33-prod0b41-3d12/media/Project/Altria/Altria/documents/investors/Altria-Group-Inc-2025-Annual-Report.pdf?sc_lang=en",
+    "title": "Altria Group 2025 Annual Report (10-K)"
+   },
+   {
+    "brand": "Black & Mild",
+    "src": "https://edge.sitecorecloud.io/altriaclien9c5f-altriaclien2f33-prod0b41-3d12/media/Project/Altria/Altria/documents/investors/Altria-Group-Inc-2025-Annual-Report.pdf?sc_lang=en",
+    "title": "Altria Group 2025 Annual Report (10-K)"
+   },
+   {
+    "brand": "Copenhagen",
+    "src": "https://edge.sitecorecloud.io/altriaclien9c5f-altriaclien2f33-prod0b41-3d12/media/Project/Altria/Altria/documents/investors/Altria-Group-Inc-2025-Annual-Report.pdf?sc_lang=en",
+    "title": "Altria Group 2025 Annual Report (10-K)"
+   },
+   {
+    "brand": "Skoal",
+    "src": "https://edge.sitecorecloud.io/altriaclien9c5f-altriaclien2f33-prod0b41-3d12/media/Project/Altria/Altria/documents/investors/Altria-Group-Inc-2025-Annual-Report.pdf?sc_lang=en",
+    "title": "Altria Group 2025 Annual Report (10-K)"
+   },
+   {
+    "brand": "Red Seal",
+    "src": "https://edge.sitecorecloud.io/altriaclien9c5f-altriaclien2f33-prod0b41-3d12/media/Project/Altria/Altria/documents/investors/Altria-Group-Inc-2025-Annual-Report.pdf?sc_lang=en",
+    "title": "Altria Group 2025 Annual Report (10-K)"
+   },
+   {
+    "brand": "on!",
+    "src": "https://edge.sitecorecloud.io/altriaclien9c5f-altriaclien2f33-prod0b41-3d12/media/Project/Altria/Altria/documents/investors/Altria-Group-Inc-2025-Annual-Report.pdf?sc_lang=en",
+    "title": "Altria Group 2025 Annual Report (10-K)"
+   },
+   {
+    "brand": "NJOY",
+    "src": "https://edge.sitecorecloud.io/altriaclien9c5f-altriaclien2f33-prod0b41-3d12/media/Project/Altria/Altria/documents/investors/Altria-Group-Inc-2025-Annual-Report.pdf?sc_lang=en",
+    "title": "Altria Group 2025 Annual Report (10-K)"
+   }
+  ],
+  "remove": [],
+  "notes": "Altria owns Marlboro in the US only; PMI owns it everywhere else. IQOS US rights were assigned to PMI in April 2024. As of mid-Dec 2026 Altria (with Japan Tobacco) is weighing a bid for Imperial Brands (firm-offer deadline 24 Dec 2026); a reported approach was rejected and no deal is agreed (https://247wallst.com/investing/2026/12/16/imperial-brands-rejects-a-takeover-bid-from-altria-and-japan-tobacco/)."
+ },
+ "philip-morris-international": {
+  "add": [
+   {
+    "brand": "Parliament",
+    "src": "https://www.boardroomalpha.com/sec/pm-10-k-2026-02-06-0001628280-26-005939",
+    "title": "Philip Morris International Form 10-K, 2025"
+   },
+   {
+    "brand": "Chesterfield",
+    "src": "https://www.boardroomalpha.com/sec/pm-10-k-2026-02-06-0001628280-26-005939",
+    "title": "Philip Morris International Form 10-K, 2025"
+   },
+   {
+    "brand": "L&M",
+    "src": "https://www.boardroomalpha.com/sec/pm-10-k-2026-02-06-0001628280-26-005939",
+    "title": "Philip Morris International Form 10-K, 2025"
+   },
+   {
+    "brand": "TEREA",
+    "src": "https://www.boardroomalpha.com/sec/pm-10-k-2026-02-06-0001628280-26-005939",
+    "title": "Philip Morris International Form 10-K, 2025"
+   },
+   {
+    "brand": "HEETS",
+    "src": "https://www.boardroomalpha.com/sec/pm-10-k-2026-02-06-0001628280-26-005939",
+    "title": "Philip Morris International Form 10-K, 2025"
+   },
+   {
+    "brand": "VEEV",
+    "src": "https://www.boardroomalpha.com/sec/pm-10-k-2026-02-06-0001628280-26-005939",
+    "title": "Philip Morris International Form 10-K, 2025"
+   },
+   {
+    "brand": "General",
+    "src": "https://www.boardroomalpha.com/sec/pm-10-k-2026-02-06-0001628280-26-005939",
+    "title": "Philip Morris International Form 10-K, 2025"
+   },
+   {
+    "brand": "Dji Sam Soe",
+    "src": "https://www.boardroomalpha.com/sec/pm-10-k-2026-02-06-0001628280-26-005939",
+    "title": "Philip Morris International Form 10-K, 2025"
+   }
+  ],
+  "remove": [],
+  "notes": "Marlboro is PMI’s outside the US (Altria owns US rights). Vectura was sold in Dec 2024. General snus and Zyn came with Swedish Match. Dji Sam Soe is a Sampoerna (Indonesia) brand."
+ },
+ "stanley-black-and-decker": {
+  "add": [
+   {
+    "brand": "Stanley",
+    "src": "https://www.boardroomalpha.com/sec/swk-10-k-2026-02-24-0000093556-26-000009",
+    "title": "Stanley Black & Decker Form 10-K, 2025"
+   },
+   {
+    "brand": "Cub Cadet",
+    "src": "https://www.boardroomalpha.com/sec/swk-10-k-2026-02-24-0000093556-26-000009",
+    "title": "Stanley Black & Decker Form 10-K, 2025"
+   },
+   {
+    "brand": "Troy-Bilt",
+    "src": "https://www.boardroomalpha.com/sec/swk-10-k-2026-02-24-0000093556-26-000009",
+    "title": "Stanley Black & Decker Form 10-K, 2025"
+   },
+   {
+    "brand": "Hustler",
+    "src": "https://www.boardroomalpha.com/sec/swk-10-k-2026-02-24-0000093556-26-000009",
+    "title": "Stanley Black & Decker Form 10-K, 2025"
+   },
+   {
+    "brand": "Irwin",
+    "src": "https://www.boardroomalpha.com/sec/swk-10-k-2026-02-24-0000093556-26-000009",
+    "title": "Stanley Black & Decker Form 10-K, 2025"
+   },
+   {
+    "brand": "Lenox",
+    "src": "https://www.boardroomalpha.com/sec/swk-10-k-2026-02-24-0000093556-26-000009",
+    "title": "Stanley Black & Decker Form 10-K, 2025"
+   },
+   {
+    "brand": "Porter-Cable",
+    "src": "https://www.boardroomalpha.com/sec/swk-10-k-2026-02-24-0000093556-26-000009",
+    "title": "Stanley Black & Decker Form 10-K, 2025"
+   },
+   {
+    "brand": "Bostitch",
+    "src": "https://www.boardroomalpha.com/sec/swk-10-k-2026-02-24-0000093556-26-000009",
+    "title": "Stanley Black & Decker Form 10-K, 2025"
+   },
+   {
+    "brand": "Mac Tools",
+    "src": "https://www.boardroomalpha.com/sec/swk-10-k-2026-02-24-0000093556-26-000009",
+    "title": "Stanley Black & Decker Form 10-K, 2025"
+   },
+   {
+    "brand": "Proto",
+    "src": "https://www.boardroomalpha.com/sec/swk-10-k-2026-02-24-0000093556-26-000009",
+    "title": "Stanley Black & Decker Form 10-K, 2025"
+   },
+   {
+    "brand": "Facom",
+    "src": "https://www.boardroomalpha.com/sec/swk-10-k-2026-02-24-0000093556-26-000009",
+    "title": "Stanley Black & Decker Form 10-K, 2025"
+   }
+  ],
+  "remove": [],
+  "notes": "Sold Infrastructure (Apr 2024); agreed Dec 2025 to sell Consolidated Aerospace Manufacturing (B2B)."
+ },
+ "o-whirlpool": {
+  "add": [
+   {
+    "brand": "Whirlpool",
+    "src": "https://s202.q4cdn.com/229739679/files/doc_financials/2025/ar/Whirlpool-2025-AR.pdf",
+    "title": "Whirlpool 2025 Annual Report"
+   },
+   {
+    "brand": "KitchenAid",
+    "src": "https://s202.q4cdn.com/229739679/files/doc_financials/2025/ar/Whirlpool-2025-AR.pdf",
+    "title": "Whirlpool 2025 Annual Report"
+   },
+   {
+    "brand": "Maytag",
+    "src": "https://s202.q4cdn.com/229739679/files/doc_financials/2025/ar/Whirlpool-2025-AR.pdf",
+    "title": "Whirlpool 2025 Annual Report"
+   },
+   {
+    "brand": "JennAir",
+    "src": "https://s202.q4cdn.com/229739679/files/doc_financials/2025/ar/Whirlpool-2025-AR.pdf",
+    "title": "Whirlpool 2025 Annual Report"
+   },
+   {
+    "brand": "Amana",
+    "src": "https://s202.q4cdn.com/229739679/files/doc_financials/2025/ar/Whirlpool-2025-AR.pdf",
+    "title": "Whirlpool 2025 Annual Report"
+   },
+   {
+    "brand": "InSinkErator",
+    "src": "https://s202.q4cdn.com/229739679/files/doc_financials/2025/ar/Whirlpool-2025-AR.pdf",
+    "title": "Whirlpool 2025 Annual Report"
+   },
+   {
+    "brand": "Gladiator",
+    "src": "https://s202.q4cdn.com/229739679/files/doc_financials/2025/ar/Whirlpool-2025-AR.pdf",
+    "title": "Whirlpool 2025 Annual Report"
+   },
+   {
+    "brand": "affresh",
+    "src": "https://s202.q4cdn.com/229739679/files/doc_financials/2025/ar/Whirlpool-2025-AR.pdf",
+    "title": "Whirlpool 2025 Annual Report"
+   },
+   {
+    "brand": "everydrop",
+    "src": "https://s202.q4cdn.com/229739679/files/doc_financials/2025/ar/Whirlpool-2025-AR.pdf",
+    "title": "Whirlpool 2025 Annual Report"
+   },
+   {
+    "brand": "Brastemp",
+    "src": "https://s202.q4cdn.com/229739679/files/doc_financials/2025/ar/Whirlpool-2025-AR.pdf",
+    "title": "Whirlpool 2025 Annual Report"
+   },
+   {
+    "brand": "Consul",
+    "src": "https://s202.q4cdn.com/229739679/files/doc_financials/2025/ar/Whirlpool-2025-AR.pdf",
+    "title": "Whirlpool 2025 Annual Report"
+   }
+  ],
+  "remove": [],
+  "notes": "Whirlpool is also the company name but is its main appliance brand; drop if the site never lists namesake brands. European appliances went into Beko Europe (Arçelik 75%, Whirlpool 25%) in April 2024, so Hotpoint/Indesit in Europe are no longer Whirlpool’s (US Hotpoint belongs to GE Appliances). Whirlpool India stake cut to ~40% in Nov 2025."
+ },
+ "3m": {
+  "add": [
+   {
+    "brand": "Command",
+    "src": "https://eaa.3m.com/3M/en_US/company-us/our-brands/",
+    "title": "3M – Our Brands"
+   },
+   {
+    "brand": "Filtrete",
+    "src": "https://eaa.3m.com/3M/en_US/company-us/our-brands/",
+    "title": "3M – Our Brands"
+   },
+   {
+    "brand": "Scotch-Brite",
+    "src": "https://eaa.3m.com/3M/en_US/company-us/our-brands/",
+    "title": "3M – Our Brands"
+   },
+   {
+    "brand": "Scotchgard",
+    "src": "https://eaa.3m.com/3M/en_US/company-us/our-brands/",
+    "title": "3M – Our Brands"
+   },
+   {
+    "brand": "Nexcare",
+    "src": "https://eaa.3m.com/3M/en_US/company-us/our-brands/",
+    "title": "3M – Our Brands"
+   },
+   {
+    "brand": "Futuro",
+    "src": "https://eaa.3m.com/3M/en_US/company-us/our-brands/",
+    "title": "3M – Our Brands"
+   },
+   {
+    "brand": "ACE",
+    "src": "https://eaa.3m.com/3M/en_US/company-us/our-brands/",
+    "title": "3M – Our Brands"
+   },
+   {
+    "brand": "Bondo",
+    "src": "https://eaa.3m.com/3M/en_US/company-us/our-brands/",
+    "title": "3M – Our Brands"
+   }
+  ],
+  "remove": [],
+  "notes": "Health care was spun off as Solventum in April 2024; Nexcare, Futuro and ACE consumer brands are still shown on 3M’s consumer brands page."
+ }
+}
