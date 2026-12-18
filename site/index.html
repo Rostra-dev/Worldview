@@ -284,7 +284,25 @@ footer .copy{margin-top:14px;padding-top:12px;border-top:1px solid color-mix(in 
 .how strong{font-size:17px;font-weight:600;margin-bottom:4px}
 .paper .cat,.paper .grp,.paper .pair,.paper .mxw{background:var(--bg);box-shadow:none}
 .paper .cat .pill,.paper .grp .pill,.paper .pair .pill{background:var(--card)}
-body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style></head><body>
+body{margin:0}[hidden]{display:none!important}img{max-width:100%}
+.lmeter{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 12px;margin:14px auto 0;font-size:15px;color:var(--mute)}
+.ldots{display:inline-flex;gap:4px}.ldots i,.pdk i,.prow>i{display:inline-block;width:12px;height:12px;border-radius:50%;flex:none}
+i.lit{background:var(--acc)}i.checked{background:color-mix(in srgb,var(--acc) 35%,var(--chip));}i.part{background:linear-gradient(90deg,var(--acc) 50%,#2a2146 50%)}i.dark{background:radial-gradient(circle at 30% 40%,#3b2f6b,#14101f 75%);box-shadow:0 0 0 1px rgba(170,150,255,.45)}
+.pdark{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.pdv{position:sticky;top:90px}.lsvg{width:100%;max-width:360px;display:block;margin:auto;overflow:visible}
+.ls{stroke:var(--bg);stroke-width:2;transition:opacity .2s,transform .2s;transform-origin:130px 130px;cursor:default}
+.ls.lit{fill:var(--acc)}.ls.checked{fill:color-mix(in srgb,var(--acc) 35%,var(--chip))}.ls.part{fill:#2a2146;stroke:rgba(170,150,255,.5);stroke-dasharray:3 4}
+.ls.dark{fill:#1a1430;stroke:rgba(170,150,255,.55);stroke-dasharray:4 5;animation:lsdash 9s linear infinite}@keyframes lsdash{to{stroke-dashoffset:-90}}
+.lsvg:has(.ls.on) .ls:not(.on){opacity:.5}.ls.on{transform:scale(1.04)}
+.lcore{fill:var(--paper);stroke:var(--line)}.lini{font:600 30px Inter,system-ui,sans-serif;fill:var(--ink)}
+.pdk{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;font-size:13px;color:var(--mute);margin:14px 0 0}.pdk span{display:inline-flex;gap:6px;align-items:center}
+.pdl h2{margin-top:0}.lede2{color:var(--mute);max-width:62ch;margin:0 0 18px}
+.prow{display:flex;gap:14px;padding:14px 10px;border-top:1px solid var(--line);border-radius:10px;transition:background .2s}.prow>i{margin-top:6px}.prow.on{background:var(--chip)}
+.prow h3{margin:0 0 4px;font-size:17px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}.prow h3 small{font-weight:500;font-size:13px;color:var(--mute)}.prow p{margin:0;color:var(--mute);max-width:64ch}
+.gsplit{display:flex;height:18px;border-radius:9px;overflow:hidden;gap:2px;background:var(--chip)}.gsplit i{display:block}
+@media(max-width:760px){.pdark{grid-template-columns:minmax(0,1fr)}.pdv{position:static}.lsvg{max-width:260px}}
+@media(prefers-reduced-motion:reduce){.ls.dark{animation:none}}
+</style></head><body>
 
 <header class="top band"><div class="wrap">
 <a class="mark" href="/" aria-label="Worldview home"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="wvg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0071e3"/><stop offset="1" stop-color="#8f6cff"/></linearGradient></defs><circle cx="12" cy="16" r="10.5" fill="url(#wvg)"/><circle cx="19" cy="16" r="10.5" fill="var(--ecl)" stroke="currentColor" stroke-width="2.2"/></svg><span>Worldview</span></a>
@@ -772,6 +790,39 @@ ${foundSec()}${gridSec()}${cartSec()}
 <p><strong>Dotted outlines are people</strong>A dotted outline marks a company linked through a shared director or former executive. It shows a working relationship, not ownership.</p>
 <p><strong>Every figure has a source</strong>Each percentage links to the filing or report it came from. Dashed outlines mark figures that are dated or still need checking.</p>
 </div></div></section>`}
+const PDK=[['roles','Jobs and board seats'],['map','Where those ties lead'],['gov','Government and public posts'],['give','Personal political giving'],['shares','Shares they own'],['pay','Pay'],['private','Private companies and trusts'],['family','Family and personal ties']];
+function pdark(id){const rs=RP[id]||[],orgs=new Map();rs.forEach(r=>orgs.set(r.org||r.orgName,r));const all=[...orgs.values()],inm=all.filter(r=>r.org&&E[r.org]),off=all.length-inm.length,
+  ofc=rs.filter(r=>S[r.src]&&srcQ(S[r.src].url||'')==='o').length,gv=govOf(id),g=(D.give||{})[id],h=OUT[id]||[],fam=rs.some(r=>r.org&&E[r.org]&&E[r.org].type==='family');
+  const C={
+   roles:rs.length?{st:'lit',n:rs.length,t:`${rs.length} role${rs.length>1?'s':''} on record, ${ofc===rs.length?'all':ofc} from the companies’ own filings or sites${ofc<rs.length?', the rest from secondary sources':''}.`}:{st:'dark',t:'No roles on record yet.'},
+   map:!all.length?{st:'dark',t:'Nothing to follow yet.'}:off?{st:'part',n:inm.length+'/'+all.length,t:`${inm.length} of the ${all.length} organisations they’ve worked for are traced on Worldview. ${off} ${off>1?'are':'is'} outside the map: we know the title, not who owns the place.`}:{st:'lit',n:inm.length,t:`Every organisation on their record is traced on Worldview, up to its owners.`},
+   gov:gv.length?{st:'lit',n:gv.length,t:`Has held ${gv.length} public post${gv.length>1?'s':''}: ${list(gv.map(r=>esc(r.title.replace(/^Former /,''))+', '+esc(r.orgName)))}.`}:{st:'checked',t:'No government posts in the records we’ve read. That covers their listed career, not every committee or advisory board.'},
+   give:g&&g.t?{st:'lit',n:dol(g.t),t:`${dol(g.t)} in ${g.n} personal contribution${g.n>1?'s':''} reported to the Federal Election Commission since 2023. See the Money tab.`}:g?{st:'checked',t:`We searched FEC records since 2023 for this name with ${list(g.k.map(k=>'“'+esc(k)+'”'))} as employer and found nothing. Gifts filed under another employer or spelling would be missed.`}:{st:'dark',t:'Not searched yet.'},
+   shares:h.length?{st:'part',n:h.length,t:`Holds ${list(h.map(l=>ln(l.to)))} on record. Smaller holdings in other companies aren’t traced.`}:{st:'dark',t:'Directors and officers report their shares in proxy statements and on SEC Form 4. We haven’t traced those yet.'},
+   pay:{st:'dark',t:'Executives’ and directors’ pay is published in each company’s proxy statement. Not traced here yet.'},
+   private:{st:'dark',dm:1,t:'Private companies, trusts and family offices mostly don’t have to say who owns them. Some of this may never be visible.'},
+   family:fam?{st:'part',t:'Linked to a family group on Worldview. Wider family and personal ties aren’t traced.'}:{st:'dark',dm:1,t:'Marriages, relatives and friendships shape who sits where, but they aren’t in any filing.'}};
+  return PDK.map(([k,h])=>({k,h,...C[k]}))}
+function lightSvg(cs,nm){const N=cs.length,R1=58,R2=118,cx=130,cy=130,gap=.035;
+  const arc=(i,ro,ri)=>{const a0=-Math.PI/2+i*2*Math.PI/N+gap,a1=-Math.PI/2+(i+1)*2*Math.PI/N-gap,p=(r,a)=>`${(cx+r*Math.cos(a)).toFixed(1)} ${(cy+r*Math.sin(a)).toFixed(1)}`;return `M${p(ro,a0)}A${ro} ${ro} 0 0 1 ${p(ro,a1)}L${p(ri,a1)}A${ri} ${ri} 0 0 0 ${p(ri,a0)}Z`};
+  const ini=nm.split(/\s+/).filter(w=>/^[A-Z]/.test(w)).map(w=>w[0]).slice(0,2).join('')||nm[0];
+  return `<svg class="lsvg" viewBox="0 0 260 260" role="img" aria-label="${cs.filter(c=>c.st==='lit'||c.st==='checked').length} of ${N} kinds of tie checked">${cs.map((c,i)=>`<path class="ls ${c.st}" data-lk="${c.k}" d="${arc(i,R2,R1)}"/>${c.st==='part'?`<path class="ls lit" data-lk="${c.k}" d="${arc(i,(R1+R2)/2,R1)}"/>`:''}`).join('')}
+<circle cx="${cx}" cy="${cy}" r="${R1-10}" class="lcore"/><text x="${cx}" y="${cy+7}" text-anchor="middle" class="lini">${esc(ini)}</text></svg>`}
+function lightMeter(id){const cs=pdark(id),lit=cs.filter(c=>c.st==='lit'||c.st==='checked').length,dk=cs.filter(c=>c.st==='dark').length;
+  return `<p class="lmeter"><span class="ldots">${cs.map(c=>`<i class="${c.st}" title="${esc(c.h)}"></i>`).join('')}</span><span>We can see ${lit} of ${cs.length} kinds of tie${dk?`, and ${dk} ${dk>1?'are':'is'} still dark`:''}.</span> <button type="button" class="lnk" data-tab="dark">What we can’t see ›</button></p>`}
+function darkSec(id){const n=E[id],cs=pdark(id),lab={lit:'Seen',part:'Partly seen',checked:'Checked',dark:'Dark'};
+  return `<div class="pdark"><div class="pdv">${lightSvg(cs,n.name)}<p class="pdk"><span><i class="lit"></i>Seen</span><span><i class="part"></i>Partly seen</span><span><i class="checked"></i>Checked, nothing found</span><span><i class="dark"></i>Dark</span></p></div>
+<div class="pdl"><h2>What we can see of ${esc(n.name)}, and what we can’t.</h2><p class="lede2">A person’s power runs through more than board seats. Each slice is one kind of tie. The dark ones are where Worldview has no light yet, or where no public record exists.</p>
+${cs.map(c=>`<div class="prow" data-lk="${c.k}"><i class="${c.st}"></i><div><h3>${esc(c.h)}<small>${lab[c.st]}${c.n!=null?' · '+esc(String(c.n)):''}</small></h3><p>${c.t}</p></div></div>`).join('')}</div></div>`}
+function giveSec(id){const g=(D.give||{})[id];if(!g||!g.t)return'';const n=E[id];
+  const pty=x=>x[2]==='DEM'?'D':x[2]==='REP'?'R':'';const by={D:0,R:0,O:0};g.x.forEach(x=>{by[pty(x)||'O']+=x[4]});const tot=by.D+by.R+by.O||1;
+  const nm=x=>{const c=(x[3]||[]).map(c=>'c-'+c).find(c=>E[c]);return c?ln(c):`<strong>${esc(x[0])}</strong>`};
+  const kind=x=>({H:'House campaign',S:'Senate campaign',P:'Presidential campaign',X:'Party committee',Y:'Party committee',Q:'PAC',N:'PAC',O:'Super PAC',V:'PAC',W:'PAC'})[x[7]]||'Committee';
+  return `<div><h2>${esc(n.name)}’s own political giving</h2><p class="lede2">Personal contributions reported to the Federal Election Commission since 2023, matched by name and employer${g.occ?` (filed as “${esc(g.occ)}”)`:''}. This is their own money, not their company’s PAC.</p>
+<div class="gsplit" role="img" aria-label="Democratic ${Math.round(by.D/tot*100)}%, Republican ${Math.round(by.R/tot*100)}%, PACs and other ${Math.round(by.O/tot*100)}%">${by.D?`<i style="width:${by.D/tot*100}%;background:var(--dem)"></i>`:''}${by.R?`<i style="width:${by.R/tot*100}%;background:var(--rep)"></i>`:''}${by.O?`<i style="width:${by.O/tot*100}%;background:var(--crowd)"></i>`:''}</div>
+<p class="visk"><span>Democratic <b>${dol(by.D)}</b></span><span>Republican <b>${dol(by.R)}</b></span><span>PACs and other <b>${dol(by.O)}</b></span><span>Total <b>${dol(g.t)}</b></span></p>
+${g.x.slice(0,12).map(x=>`<div class="item"><div class="ih">${nm(x)}<span class="pct">${dol(x[4])}</span></div><p>${kind(x)}${pty(x)?' · '+PARTY[pty(x)]:''} · ${x[5]} gift${x[5]>1?'s':''}, latest ${esc(x[6])} · <a href="https://www.fec.gov/data/committee/${esc(x[1])}/" target="_blank" rel="noopener">FEC</a></p></div>`).join('')}
+${g.x.length>12||g.more?`<p class="meta">And ${g.x.length-12+g.more} more committees. <a href="https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=${encodeURIComponent(n.name)}" target="_blank" rel="noopener">Search FEC for ${esc(n.name)}</a></p>`:''}</div>`}
 function entity(id){const n=E[id];document.title=n.name+' · Worldview';
   const up=owners(id),dn=holds(id),pr=(up.find(ctl)||up.find(l=>l.pct!=null)||{}).from,up2=pr?owners(pr).slice(0,4):[];
   const lim=(a,k,f,max)=>a.slice(0,max).map(l=>pill(l,f(l),k)).join('')+(a.length>max?`<button class="more" data-more="${k}">Show all ${a.length}</button>`:'');
@@ -785,21 +836,21 @@ ${tier('Owns or holds',lim(dn,'d1',l=>l.to,12))}
 ${tier(n.type==='person'?'Roles at':'Linked through people',pl.slice(0,10).map(ppill).join('')+(pl.length>10?`<button class="more" data-more="p1">Show all ${pl.length}</button>`:''))}
 </div>`:'';
   const ownH=((n.type==='person'||n.type==='politician')&&!up.length?'':`<div><h2>Who owns ${esc(n.name)}</h2>${visBar(id)}${up.length?up.map(l=>item(l,l.from)).join(''):'<p class="empty">Nothing traced yet.</p>'}</div>`)+(dn.length?`<div><h2>What ${esc(n.name)} owns or holds</h2>${dn.map(l=>item(l,l.to)).join('')}</div>`:'');
-  const tabs=[['map','Map',mapH],['own',n.type==='person'?'Holdings':'Ownership',ownH?`<div class="cols">${ownH}</div>`:''],['people',n.type==='person'?'Roles':'People',peopleSec(id)],['money','Money',n.type==='politician'?polSec(id):moneySec(id)]].filter(t=>t[2]);
+  const tabs=[['map','Map',mapH],['own',n.type==='person'?'Holdings':'Ownership',ownH?`<div class="cols">${ownH}</div>`:''],['people',n.type==='person'?'Roles':'People',peopleSec(id)],['money','Money',n.type==='politician'?polSec(id):n.type==='person'?giveSec(id):moneySec(id)],['dark','Seen & unseen',n.type==='person'?darkSec(id):'']].filter(t=>t[2]);
   if(!tabs.some(t=>t[0]===TAB))TAB=tabs[0]?.[0]||'';
   document.body.classList.remove('home');
   app.innerHTML=`<section class="band ehead"><div class="wrap">
 <a class="crumb" href="/">‹ Worldview</a>
 <p class="eyebrow">${n.type==='politician'?`<span style="color:var(--${pcol(n.pol.p)})">${esc(PARTY[n.pol.p]||'Politician')}</span>`:esc(TL[n.type])}${n.rev?` · ${fmt(n.rev)} revenue`:''}</p>
 <h1 tabindex="-1">${esc(n.name)}</h1>
-<p class="verdict">${verdict(id)}</p>${n.res?`<div style="max-width:640px;margin:16px auto 0">${resNote(n)}</div>`:''}${n.note?`<p class="meta" style="max-width:62ch;margin-inline:auto">${esc(n.note)}${n.noteSrc?' '+sl(n.noteSrc):''}</p>`:''}${n.rev&&S[n.revSrc]?`<p class="meta" style="font-size:13px">Revenue: <a href="${esc(S[n.revSrc].url)}" target="_blank" rel="noopener">${esc(S[n.revSrc].title)}</a></p>`:''}
+<p class="verdict">${verdict(id)}</p>${n.type==='person'?lightMeter(id):''}${n.res?`<div style="max-width:640px;margin:16px auto 0">${resNote(n)}</div>`:''}${n.note?`<p class="meta" style="max-width:62ch;margin-inline:auto">${esc(n.note)}${n.noteSrc?' '+sl(n.noteSrc):''}</p>`:''}${n.rev&&S[n.revSrc]?`<p class="meta" style="font-size:13px">Revenue: <a href="${esc(S[n.revSrc].url)}" target="_blank" rel="noopener">${esc(S[n.revSrc].title)}</a></p>`:''}
 ${n.type==='politician'?moneyTrace(id):traceHtml(id)||`<p style="margin:18px 0 clamp(28px,4vw,48px)"><button type="button" class="lnk" data-share="${esc(id)}">Share ↗</button></p>`}</div></section>
 ${tabs.length?`<div class="tabsbar band" style="padding-block:12px"><div class="seg" role="tablist" aria-label="Details">${tabs.map(t=>`<button type="button" role="tab" data-tab="${t[0]}" aria-selected="${t[0]===TAB}">${t[1]}</button>`).join('')}</div></div>
 <section class="band" style="padding-top:clamp(16px,3vw,28px)"><div class="wrap">${tabs.map(t=>`<div class="panel" data-panel="${t[0]}"${t[0]===TAB?'':' hidden'}>${t[2]}</div>`).join('')}</div></section>`:''}${fixLine(n)}`;
   const map=document.getElementById('map');if(!map)return;
   map.addEventListener('click',e=>{const m=e.target.closest('[data-more]');if(!m)return;const k=m.dataset.more;if(k==='p1'){m.parentElement.innerHTML=pl.map(ppill).join('');wire();return}const a=k==='u1'?up:k==='u2'?owners(pr):dn,f=k==='d1'?l=>l.to:l=>l.from;m.parentElement.innerHTML=a.map(l=>pill(l,f(l),k)).join('');wire()});
   wire();new ResizeObserver(wire).observe(map)}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(!b)return;TAB=b.dataset.tab;document.querySelectorAll('[data-tab]').forEach(x=>x.setAttribute('aria-selected',x===b));document.querySelectorAll('[data-panel]').forEach(p=>p.hidden=p.dataset.panel!==TAB);if(TAB==='map')wire()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(!b)return;TAB=b.dataset.tab;document.querySelectorAll('[role=tab][data-tab]').forEach(x=>x.setAttribute('aria-selected',x.dataset.tab===TAB));if(b.getAttribute('role')!=='tab'){const sec=document.querySelector('[data-panel]')?.closest('section');if(sec)scrollTo({top:sec.getBoundingClientRect().top+scrollY-140,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}document.querySelectorAll('[data-panel]').forEach(p=>p.hidden=p.dataset.panel!==TAB);if(TAB==='map')wire()});
 function wire(){const map=document.getElementById('map');if(!map)return;const svg=map.querySelector('.wires'),R=map.getBoundingClientRect(),me=document.getElementById('me').getBoundingClientRect();
   if(!document.getElementById('me'))return;
   const pt=(r,top)=>[r.left+r.width/2-R.left,(top?r.top:r.bottom)-R.top];
@@ -931,6 +982,7 @@ async function research(text){const t=String(text||'').trim().slice(0,80);if(!t|
     toast(ok?`Added “${t}” to the site.`:PUBLIC?(raw._status==='approved'?`“${t}” was already on the site.`:`Found “${t}”. It goes live for everyone once it’s been checked.`):`Added “${t}” for you. This view can’t save it for everyone.`)}
   catch(e){done(e&&e.code==='cancelled'?'Stopped. Nothing was added.':(RMSG[e&&e.code]||'Something went wrong, so nothing was added. Try again.'))}}
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-share]');if(!b)return;const id=b.dataset.share,u=(PUBLIC?location.origin:'https://worldview.rostralabs.app')+(id==='council'?'/council':pth(id)),t=id==='council'?'The council':'Who owns '+(E[id]?E[id].name:'this')+'?';try{if(navigator.share&&matchMedia('(pointer:coarse)').matches){await navigator.share({title:t,url:u});return}await navigator.clipboard.writeText(u);toast('Link copied. It shows a preview card wherever you paste it.')}catch(err){if(err&&err.name==='AbortError')return;toast('Share link: '+u)}});
+document.addEventListener('pointerover',e=>{const t=e.target.closest&&e.target.closest('[data-lk]');document.querySelectorAll('.ls.on,.prow.on').forEach(x=>x.classList.remove('on'));if(!t)return;document.querySelectorAll(`[data-lk="${t.dataset.lk}"]`).forEach(x=>x.classList.add('on'))});
 function toast(m){const d=document.createElement('div');d.className='toast';d.setAttribute('role','status');d.textContent=m;document.body.append(d);setTimeout(()=>d.remove(),6000)}
 function bootPublic(){PUBLIC=true;SAMPLE=null;
   fetch('/api/research').then(r=>r.ok?r.json():[]).then(xs=>{if(!Array.isArray(xs))return;RES=xs.filter(x=>x&&typeof x.rid==='string'&&/^[a-z0-9-]{1,90}$/.test(x.rid)&&typeof x.q==='string'&&x.raw&&typeof x.raw==='object').map(x=>({rid:x.rid,q:x.q.slice(0,80),at:String(x.at||''),summary:String(x.summary||'').slice(0,300),raw:x.raw,uid:'site'}));if(RES.length){rebuild();rerender()}}).catch(()=>{});
