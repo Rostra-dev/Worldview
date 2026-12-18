@@ -35,6 +35,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hitl li:first-child a{border-top:0}
 .hitl a:hover,.hitl a.on{background:color-mix(in srgb,var(--company) 12%,transparent)}
 .hitl small{color:var(--mute);margin-left:auto}
+.hitl .hh{padding:10px 16px 4px;font-size:13px;color:var(--mute)}.hitl .hh+li a{border-top:0}
+.hitl a.ask{flex-wrap:wrap;gap:2px 10px}.hitl a.ask small{margin-left:0;flex-basis:100%;color:var(--acc)}
 .dot{width:10px;height:10px;border-radius:50%;flex:none;display:inline-block}
 .lede{font-size:18px;color:var(--mute);max-width:62ch;margin:0}
 .stack{display:flex;height:64px;border-radius:12px;overflow:hidden;margin:28px 0 10px;background:var(--card)}
@@ -816,17 +818,30 @@ function route(){const id=here();if(id==='map'){mapPage();scrollTo(0,0);return}l
   if(id&&E[id]){if(location.pathname!==pth(id))history.replaceState(null,'',pth(id));entity(id);playTrace();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true})}
   else{if(id&&!id.startsWith('cat-'))history.replaceState(null,'','/');document.title='Worldview';home();playTrace();if(id.startsWith('cat-'))document.getElementById(id)?.scrollIntoView();else scrollTo(0,0)}}
 let sel=-1;
-function search(){const raw=q.value.trim(),v=norm(raw);sel=-1;if(!raw){hits.innerHTML='';return}
-  const r=v?D.entities.filter(e=>norm(e.name).includes(v)).sort((a,b)=>(norm(b.name).startsWith(v)-norm(a.name).startsWith(v))||((b.rev||0)-(a.rev||0))).slice(0,7):[];
-  if(r.length){hits.innerHTML=r.map(e=>{const p=e.type==='brand'?(IN[e.id]||[]).find(ctl):null,rn=e.type==='person'?roleNow(e.id):null;return `<li><a href="${esc(pth(e.id))}"><i class="dot" style="background:var(--${e.type})"></i>${esc(e.name)}<small>${p?'brand of '+esc(E[p.from].name):rn?esc(rn.title+', '+rn.orgName):esc(TL[e.type])}</small></a></li>`}).join('');return}
+const ALIAS={coke:'coca cola','diet coke':'coca cola',mcd:'mcdonalds','mickey ds':'mcdonalds',fb:'meta',facebook:'meta',instagram:'meta',whatsapp:'meta',google:'alphabet',youtube:'alphabet',jnj:'johnson and johnson','j and j':'johnson and johnson',pg:'procter and gamble','p and g':'procter and gamble',gm:'general motors',bofa:'bank of america',jpm:'jpmorgan',chase:'jpmorgan',amex:'american express',ge:'general electric',ibm:'ibm',aws:'amazon',whole:'whole foods',kfc:'kfc',vw:'volkswagen',lvmh:'lvmh',hp:'hp',ups:'ups',ab:'anheuser busch',budweiser:'budweiser',bud:'budweiser'};
+let SIX=null;function six(){if(SIX&&SIX.d===D)return SIX.x;const x=D.entities.filter(e=>!e.id.startsWith('o-')).map(e=>{const n=norm(e.name);return {e,n,c:n.replace(/ /g,''),w:n.split(' ')}});SIX={d:D,x};return x}
+function lev(a,b,m){if(Math.abs(a.length-b.length)>m)return m+1;let p=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const c=[i];let lo=i;for(let j=1;j<=b.length;j++){c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));if(c[j]<lo)lo=c[j]}if(lo>m)return m+1;p=c}return p[b.length]}
+const TYW={brand:0,company:1,financial:2,family:2,state:2,trust:2,person:3,crowd:4,politician:5};
+function findAll(raw){let v=norm(raw);if(!v)return {r:[],fz:false};v=ALIAS[v]||v;const vc=v.replace(/ /g,''),vw=v.split(' '),X=six();
+  const score=x=>{if(x.n===v||x.c===vc)return 100;if(x.n.startsWith(v)||x.c.startsWith(vc))return 80;if(vw.every(w=>x.w.some(y=>y.startsWith(w))))return 60;if(x.n.includes(v)||(vc.length>3&&x.c.includes(vc)))return 40;return 0};
+  let r=X.map(x=>({x,s:score(x)})).filter(o=>o.s);let fz=false;
+  if(!r.length&&vc.length>=3){fz=true;const m=vc.length<=5?1:2;r=X.map(x=>{const d=Math.min(lev(vc,x.c,m),...x.w.filter(w=>w.length>=3).map(w=>lev(vc,w,m)),vw.length>1?m+1:lev(vc,x.c.slice(0,vc.length),m));return {x,s:d<=m?50-d*10:0}}).filter(o=>o.s)}
+  r.sort((a,b)=>b.s-a.s||(TYW[a.x.e.type]??6)-(TYW[b.x.e.type]??6)||((b.x.e.rev||0)-(a.x.e.rev||0))||a.x.e.name.length-b.x.e.name.length);
+  return {r:r.slice(0,7).map(o=>o.x.e),fz}}
+function hitLi(e){const p=e.type==='brand'?(IN[e.id]||[]).find(ctl):null,rn=e.type==='person'?roleNow(e.id):null;return `<li><a href="${esc(pth(e.id))}"><i class="dot" style="background:var(--${e.type})"></i>${esc(e.name)}<small>${p?'brand of '+esc(E[p.from].name):rn?esc(rn.title+', '+rn.orgName):e.type==='politician'&&e.pol?esc(e.pol.now||TL[e.type]):esc(TL[e.type])}</small></a></li>`}
+function search(){const raw=q.value.trim();sel=-1;if(!raw){hits.innerHTML='';return}
+  const {r,fz}=findAll(raw);
+  if(r.length&&!fz){hits.innerHTML=r.map(hitLi).join('');return}
   if(BUSY){hits.innerHTML='<li><a aria-disabled="true">Nothing matches. A lookup is already running.</a></li>';return}
-  hits.innerHTML=SAMPLE&&CANSEARCH?`<li><button type="button" class="rs" data-q="${esc(raw.slice(0,80))}"><span>Look up “${esc(raw.slice(0,80))}”</span><small>Claude will find who makes it and who owns that company</small></button></li>`
-    :`<li><a aria-disabled="true">Nothing matches yet</a></li>`}
+  const near=r.length?`<li class="hh" aria-hidden="true">Did you mean</li>${r.slice(0,4).map(hitLi).join('')}`:'';
+  const ask=`mailto:${MAIL}?subject=${encodeURIComponent('Please add: '+raw.slice(0,80))}&body=${encodeURIComponent('I searched Worldview for "'+raw.slice(0,80)+'" and found nothing.\n\nWhat it is (brand, company, person):\n')}`;
+  hits.innerHTML=near+(SAMPLE&&CANSEARCH?`<li><button type="button" class="rs" data-q="${esc(raw.slice(0,80))}"><span>Look up “${esc(raw.slice(0,80))}”</span><small>Claude will find who makes it and who owns that company</small></button></li>`
+    :`<li><a class="ask" href="${esc(ask)}"><span>“${esc(raw.slice(0,60))}” isn’t on Worldview yet</span><small>Ask us to add it · ${esc(MAIL)}</small></a></li>`)}
 const pick=t=>{if(t&&t.matches&&t.matches('.qin')){q=t;hits=t.parentElement.querySelector('.hitl');return true}};
 document.addEventListener('input',e=>{if(pick(e.target))search()});
 document.addEventListener('keydown',e=>{if(!pick(e.target))return;const a=[...hits.querySelectorAll('a[href]')];if(!a.length){const b=hits.querySelector('.rs');if(b&&e.key==='Enter'){e.preventDefault();b.click()}return}
   if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:-1)+a.length)%a.length;a.forEach((x,i)=>x.classList.toggle('on',i===sel))}
-  if(e.key==='Enter'){e.preventDefault();go(a[Math.max(sel,0)].getAttribute('href').slice(1))}});
+  if(e.key==='Enter'){e.preventDefault();const t=a[Math.max(sel,0)],h=t.getAttribute('href');if(h.startsWith('/'))go(decodeURIComponent(h.slice(1)));else t.click()}});
 document.addEventListener('click',e=>{if(!e.target.closest('.hitl'))return;const b=e.target.closest('.rs');const t=b?b.dataset.q:'';q.value='';hits.innerHTML='';if(b)research(t)});
 function nav(){document.querySelectorAll('.qin').forEach(x=>x.value='');document.querySelectorAll('.hitl').forEach(h=>h.innerHTML='');TAB='';route()}
 addEventListener('popstate',nav);
