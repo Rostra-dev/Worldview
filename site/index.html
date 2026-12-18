@@ -217,6 +217,9 @@ footer{background:var(--bg);font-size:12px;line-height:1.5;border-top:1px solid 
 .toast{border-radius:14px;background:var(--ink);color:var(--paper)}
 .resn{border:1px dashed color-mix(in srgb,var(--acc) 60%,transparent);background:color-mix(in srgb,var(--acc) 5%,var(--card));border-radius:16px;text-align:left}
 .rsbar i{background:var(--acc)}
+.sq{display:inline-block;margin-left:6px;font-size:11px;font-weight:600;line-height:1;padding:3px 6px;border-radius:6px;vertical-align:1px;white-space:nowrap;text-decoration:none}
+.sq-o{color:light-dark(#2f6b3f,#8fd3a0);background:light-dark(#e6f2e8,rgba(143,211,160,.12))}.sq-o::before{content:"✓ "}
+.sq-s{color:light-dark(#8a5a00,#f2c66c);background:light-dark(#fbf0d9,rgba(242,198,108,.12))}.sq-m{color:light-dark(#7a4a28,#e8b48c);background:light-dark(#f6e8dc,rgba(232,180,140,.12))}
 .vis{margin:0 0 18px}.visb{display:flex;height:18px;border-radius:9px;overflow:hidden;gap:2px;background:var(--chip)}.visb a{display:block;min-width:3px}.visb i{display:block;background:radial-gradient(circle at 30% 50%,#3b2f6b 0%,#14101f 70%);position:relative;overflow:hidden}
 .visb i::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 6px,rgba(170,150,255,.18) 6px 7px);animation:dmflow 6s linear infinite}@keyframes dmflow{to{background-position:60px 0}}@media(prefers-reduced-motion:reduce){.visb i::after{animation:none}}
 .visk{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin:8px 0 0}.visk b{color:var(--ink);font-weight:600}.visk .dm b{color:light-dark(#4b3a8f,#b3a4ff)}
@@ -283,7 +286,7 @@ body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style></head>
 <div class="find"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input id="q" class="qin" type="search" placeholder="Search" autocomplete="off" aria-label="Search a company, brand or person"><ul id="hits" class="hitl"></ul></div>
 </div></header>
 <main id="app"><section class="band"><div class="wrap"><p class="lede">Loading ownership data…</p></div></section></main>
-<footer class="band"><div class="wrap" id="foot"><p>Control means holding more than 25% of a company’s votes or shares, the line UK and EU beneficial-ownership rules use. Every figure links to its source.</p><p class="copy">© 2026 Rostra Labs. Ownership facts come from public filings and are free to use. The site’s design, text and code are not; ask before copying them.</p></div></footer>
+<footer class="band"><div class="wrap" id="foot"><p>Control means holding more than 25% of a company’s votes or shares, the line UK and EU beneficial-ownership rules use. Every figure links to its source, marked as an official filing or record, state media, or a secondary summary.</p><p class="copy">© 2026 Rostra Labs. Ownership facts come from public filings and are free to use. The site’s design, text and code are not; ask before copying them.</p></div></footer>
 
 <script>
 {
@@ -304,9 +307,9 @@ const list=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-
 const fmt=v=>v>=1000?'$'+(v/1000).toFixed(1)+' trillion':'$'+v.toFixed(1)+' billion';
 function pill(l,other,k){const o=E[other],v=l.kind==='brand'?'brand':l.kind==='former'?'former':l.pct!=null?l.pct+'%':'';
   return `<a class="pill" href="#${esc(other)}" data-id="${esc(other)}" data-k="${k}" data-c="${ctl(l)?1:0}"${l.flag?' data-f="1"':''}><i class="dot" style="background:var(--${o.type})"></i><span>${esc(o.name)}</span>${v?`<b>${esc(v)}</b>`:''}</a>`}
-function src1(k){const s=S[k];if(!s)return'';return s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title)}
+function src1(k){const s=S[k];if(!s)return'';return s.url?sl(k):esc(s.title)}
 function src(l){return src1(l.src)+(l.src2?' · '+src1(l.src2):'')}
-const FLAG={dated:'dated figure',check:'needs checking',research:'found by Claude, unchecked'};
+const FLAG={dated:'dated figure',check:'needs checking',research:'found by Claude, unchecked',estimate:'press estimate: private company'};
 function item(l,other){const kind=l.unit?l.unit:l.kind==='votes'?'of votes':l.kind==='shares'?'of shares':l.kind==='former'?'former holder':'brand';
   return `<div class="item"><div class="ih">${ln(other)}${ctl(l)&&l.kind!=='brand'?'<span class="tag c">controls</span>':''}${l.flag?`<span class="tag">${FLAG[l.flag]||esc(l.flag)}</span>`:''}${l.pct!=null?`<span class="pct">${esc(l.pct)}% <small>${kind}</small></span>`:`<span class="pct"><small>${kind}</small></span>`}</div>${l.econ!=null?`<div class="vs"><span>Votes</span><div class="bar"><i class="c" style="width:${Math.min(100,l.pct)}%"></i></div><b>${esc(l.pct)}%</b><span>Ownership</span><div class="bar"><i style="width:${Math.min(100,l.econ)}%"></i></div><b>${esc(l.econ)}%</b></div>`:l.pct!=null?`<div class="bar"><i class="${ctl(l)?'c':''}" style="width:${Math.min(100,l.pct)}%"></i></div>`:''}<p>${esc(l.note)}${l.basis?' · '+esc(l.basis):''}${l.src?' · '+src(l):''}</p></div>`}
 const orgL=r=>r.org&&E[r.org]?ln(r.org):esc(r.orgName);
@@ -357,7 +360,10 @@ function pacItem(n){const p=n.pac;if(!p)return'';
   else if(p.rs==null)t+='Its split between the parties hasn’t been compiled yet. ';
   t+='A company PAC is funded by employees’ voluntary donations; the company itself may not give to federal candidates.';
   return `<div class="item"><div class="ih"><strong>PAC giving, ${esc(p.cycle)} election cycle</strong><span class="pct">${p.toc!=null?usd(p.toc):(p.cp>=1?'$'+p.cp.toFixed(1)+' million':usd(p.cp))}</span></div>${p.rs!=null?split(p.rs):''}<p>${t} ${f}${p.rs!=null?(f?' · ':'')+sl('dmpm'):''}</p></div>`}
-const sl=k=>S[k]?`<a href="${esc(S[k].url)}" target="_blank" rel="noopener">${esc(S[k].title)}</a>`:'';
+const SECQ=/boardroomalpha|stocktitan|wikipedia|wikiwand|malaymail|bruegel|fourweekmba|thebrandhopper|tikr|davemanuel|opensecrets|github\.com|reuters|bloomberg|nysun|forbes/i,STATEQ=/chinadaily/i;
+const srcQ=u=>SECQ.test(u)?'s':STATEQ.test(u)?'m':'o';
+const SQL={o:['Official','A company filing or report, or a government record'],m:['State media','Published by a government-run outlet'],s:['Secondary','A summary, database or press report, not the original filing']};
+const sl=k=>{if(!S[k])return'';const q=srcQ(S[k].url);return `<a href="${esc(S[k].url)}" target="_blank" rel="noopener">${esc(S[k].title)}</a><span class="sq sq-${q}" title="${SQL[q][1]}">${SQL[q][0]}</span>`};
 
 const PARTY={D:'Democrat',R:'Republican',I:'Independent'};
 const pcol=p=>p==='D'?'dem':p==='R'?'rep':'crowd';

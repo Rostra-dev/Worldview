@@ -1029,6 +1029,46 @@
 "fec_C00236489": {
 "title": "FEC: KochPAC",
 "url": "https://www.fec.gov/data/committee/C00236489/"
+},
+"pg10k": {
+"title": "Procter & Gamble 2026 annual report (Form 10-K)",
+"url": "https://s204.q4cdn.com/332108499/files/doc_financials/2026/ar/2026_form_10k.pdf"
+},
+"mdlz10k": {
+"title": "Mondelēz International 2025 annual report (Form 10-K)",
+"url": "https://mondelezinternational.gcs-web.com/static-files/01542e43-4c7b-4410-9b7e-820b24804e2f"
+},
+"mdlzgum": {
+"title": "Mondelēz: sale of developed-market gum business to Perfetti Van Melle completed (2023)",
+"url": "https://ir.mondelezinternational.com/news-releases/news-release-details/mondelez-international-completes-sale-developed-market-gum"
+},
+"pep10k": {
+"title": "PepsiCo 2025 annual report (Form 10-K)",
+"url": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf"
+},
+"kofaq": {
+"title": "The Coca-Cola Company: our brands",
+"url": "https://coca-colacompany.com/about-us/faq/brands"
+},
+"cpbq4": {
+"title": "Campbell’s fiscal 2026 results release",
+"url": "https://investor.thecampbellscompany.com/static-files/010b0c00-f11b-4384-a75e-a766940ea127"
+},
+"kdpq4": {
+"title": "Keurig Dr Pepper full-year 2025 results release",
+"url": "https://news.keurigdrpepper.com/2026-02-24-Keurig-Dr-Pepper-Reports-Q4-and-Full-Year-2025-Results-and-Provides-2026-Outlook"
+},
+"aapl26": {
+"title": "Apple 2026 proxy statement",
+"url": "https://s2.q4cdn.com/470004039/files/doc_financials/2026/Proxy_Statement_2026.pdf"
+},
+"pse": {
+"title": "Porsche SE: shareholder structure",
+"url": "https://porsche-se.com/en/investor-relations/shareholder-structure"
+},
+"cnpcgov": {
+"title": "China.org/China Daily government directory: China National Petroleum Corporation",
+"url": "https://govt.chinadaily.com.cn/s/201904/19/WS5cb99601498e079e6801e9bb/china-national-petroleum-corporation-cnpc.html"
 }
 },
 "entities": [
@@ -15005,6 +15045,12 @@
 "now": "Senator from Tennessee",
 "m": 1
 }
+},
+{
+"id": "perfetti",
+"name": "Perfetti Van Melle",
+"type": "company",
+"note": "An Italian-Dutch sweets maker, private and family-owned. Its owners’ stakes aren’t published, so its ownership is not traced here."
 }
 ],
 "links": [
@@ -15126,7 +15172,7 @@
 "kind": "shares",
 "note": "Wholly owned",
 "basis": "2022 analysis",
-"src": "bruegel",
+"src": "cnpcgov",
 "pct": 100
 },
 {
@@ -15151,9 +15197,9 @@
 "from": "blackrock",
 "to": "apple",
 "kind": "shares",
-"note": "Based on a filing from Dec 2023",
-"basis": "Jan 2026 proxy",
-"src": "aapl",
+"note": "1,043,713,019 shares, as listed in Apple’s 2026 proxy.",
+"basis": "Dec 31, 2023, filed Feb 12, 2024",
+"src": "aapl26",
 "pct": 7.1,
 "flag": "dated"
 },
@@ -15171,9 +15217,9 @@
 "from": "porschefam",
 "to": "porschese",
 "kind": "shares",
-"note": "Porsche SE’s voting shares are held by the two families",
-"basis": "VW annual report 2025",
-"src": "vwfam",
+"note": "Porsche SE says its ordinary (voting) shares are held, indirectly, exclusively by members of the Porsche and Piëch families. Its preference shares carry no vote and trade publicly.",
+"basis": "2026",
+"src": "pse",
 "pct": 100
 },
 {
@@ -15311,7 +15357,7 @@
 "kind": "brand",
 "note": "Brand owned by PepsiCo",
 "basis": "PepsiCo brand list",
-"src": "pep"
+"src": "pep10k"
 },
 {
 "from": "pepsico",
@@ -15319,7 +15365,7 @@
 "kind": "brand",
 "note": "Brand owned by PepsiCo",
 "basis": "PepsiCo brand list",
-"src": "pep"
+"src": "pep10k"
 },
 {
 "from": "pepsico",
@@ -15327,7 +15373,7 @@
 "kind": "brand",
 "note": "Brand owned by PepsiCo",
 "basis": "PepsiCo brand list",
-"src": "pep"
+"src": "pep10k"
 },
 {
 "from": "pepsico",
@@ -15335,7 +15381,7 @@
 "kind": "brand",
 "note": "Brand owned by PepsiCo",
 "basis": "PepsiCo brand list",
-"src": "pep"
+"src": "pep10k"
 },
 {
 "from": "pepsico",
@@ -15343,7 +15389,7 @@
 "kind": "brand",
 "note": "Brand owned by PepsiCo",
 "basis": "PepsiCo brand list",
-"src": "pep"
+"src": "pep10k"
 },
 {
 "from": "pepsico",
@@ -15351,7 +15397,7 @@
 "kind": "brand",
 "note": "Brand owned by PepsiCo",
 "basis": "PepsiCo brand list",
-"src": "pep"
+"src": "pep10k"
 },
 {
 "from": "pepsico",
@@ -15359,7 +15405,7 @@
 "kind": "brand",
 "note": "Brand owned by PepsiCo",
 "basis": "PepsiCo brand list",
-"src": "pep"
+"src": "pep10k"
 },
 {
 "from": "pepsico",
@@ -15367,7 +15413,7 @@
 "kind": "brand",
 "note": "Brand owned by PepsiCo",
 "basis": "PepsiCo brand list",
-"src": "pep"
+"src": "pep10k"
 },
 {
 "from": "berkshire",
@@ -15432,7 +15478,7 @@
 "kind": "brand",
 "note": "Brand owned by The Coca-Cola Company",
 "basis": "The Coca-Cola Company brand list",
-"src": "kob"
+"src": "kofaq"
 },
 {
 "from": "cocacola",
@@ -15440,7 +15486,7 @@
 "kind": "brand",
 "note": "Brand owned by The Coca-Cola Company",
 "basis": "The Coca-Cola Company brand list",
-"src": "kob"
+"src": "kofaq"
 },
 {
 "from": "cocacola",
@@ -15448,7 +15494,7 @@
 "kind": "brand",
 "note": "Brand owned by The Coca-Cola Company",
 "basis": "The Coca-Cola Company brand list",
-"src": "kob"
+"src": "kofaq"
 },
 {
 "from": "cocacola",
@@ -15456,7 +15502,7 @@
 "kind": "brand",
 "note": "Brand owned by The Coca-Cola Company",
 "basis": "The Coca-Cola Company brand list",
-"src": "kob"
+"src": "kofaq"
 },
 {
 "from": "cocacola",
@@ -15464,7 +15510,7 @@
 "kind": "brand",
 "note": "Brand owned by The Coca-Cola Company",
 "basis": "The Coca-Cola Company brand list",
-"src": "kob"
+"src": "kofaq"
 },
 {
 "from": "cocacola",
@@ -15472,7 +15518,7 @@
 "kind": "brand",
 "note": "Brand owned by The Coca-Cola Company",
 "basis": "The Coca-Cola Company brand list",
-"src": "kob"
+"src": "kofaq"
 },
 {
 "from": "cocacola",
@@ -15480,7 +15526,7 @@
 "kind": "brand",
 "note": "Brand owned by The Coca-Cola Company",
 "basis": "The Coca-Cola Company brand list",
-"src": "kob"
+"src": "kofaq"
 },
 {
 "from": "cocacola",
@@ -15488,7 +15534,7 @@
 "kind": "brand",
 "note": "Brand owned by The Coca-Cola Company",
 "basis": "The Coca-Cola Company brand list",
-"src": "kob"
+"src": "kofaq"
 },
 {
 "from": "cocacola",
@@ -15496,7 +15542,7 @@
 "kind": "brand",
 "note": "Brand owned by The Coca-Cola Company",
 "basis": "The Coca-Cola Company brand list",
-"src": "kob"
+"src": "kofaq"
 },
 {
 "from": "cocacola",
@@ -15504,7 +15550,7 @@
 "kind": "brand",
 "note": "Brand owned by The Coca-Cola Company",
 "basis": "The Coca-Cola Company brand list",
-"src": "kob"
+"src": "kofaq"
 },
 {
 "from": "cocacola",
@@ -15512,7 +15558,7 @@
 "kind": "brand",
 "note": "Brand owned by The Coca-Cola Company",
 "basis": "The Coca-Cola Company brand list",
-"src": "kob"
+"src": "kofaq"
 },
 {
 "from": "pg",
@@ -15520,7 +15566,7 @@
 "kind": "brand",
 "note": "Brand owned by Procter & Gamble",
 "basis": "Procter & Gamble brand list",
-"src": "pgb"
+"src": "pg10k"
 },
 {
 "from": "pg",
@@ -15528,7 +15574,7 @@
 "kind": "brand",
 "note": "Brand owned by Procter & Gamble",
 "basis": "Procter & Gamble brand list",
-"src": "pgb"
+"src": "pg10k"
 },
 {
 "from": "pg",
@@ -15536,7 +15582,7 @@
 "kind": "brand",
 "note": "Brand owned by Procter & Gamble",
 "basis": "Procter & Gamble brand list",
-"src": "pgb"
+"src": "pg10k"
 },
 {
 "from": "pg",
@@ -15544,7 +15590,7 @@
 "kind": "brand",
 "note": "Brand owned by Procter & Gamble",
 "basis": "Procter & Gamble brand list",
-"src": "pgb"
+"src": "pg10k"
 },
 {
 "from": "pg",
@@ -15552,7 +15598,7 @@
 "kind": "brand",
 "note": "Brand owned by Procter & Gamble",
 "basis": "Procter & Gamble brand list",
-"src": "pgb"
+"src": "pg10k"
 },
 {
 "from": "pg",
@@ -15560,7 +15606,7 @@
 "kind": "brand",
 "note": "Brand owned by Procter & Gamble",
 "basis": "Procter & Gamble brand list",
-"src": "pgb"
+"src": "pg10k"
 },
 {
 "from": "pg",
@@ -15568,7 +15614,7 @@
 "kind": "brand",
 "note": "Brand owned by Procter & Gamble",
 "basis": "Procter & Gamble brand list",
-"src": "pgb"
+"src": "pg10k"
 },
 {
 "from": "pg",
@@ -15576,7 +15622,7 @@
 "kind": "brand",
 "note": "Brand owned by Procter & Gamble",
 "basis": "Procter & Gamble brand list",
-"src": "pgb"
+"src": "pg10k"
 },
 {
 "from": "mondelez",
@@ -15584,7 +15630,7 @@
 "kind": "brand",
 "note": "Brand owned by Mondelez",
 "basis": "Mondelez brand list",
-"src": "mdlz"
+"src": "mdlz10k"
 },
 {
 "from": "mondelez",
@@ -15592,7 +15638,7 @@
 "kind": "brand",
 "note": "Brand owned by Mondelez",
 "basis": "Mondelez brand list",
-"src": "mdlz"
+"src": "mdlz10k"
 },
 {
 "from": "mondelez",
@@ -15600,7 +15646,7 @@
 "kind": "brand",
 "note": "Brand owned by Mondelez",
 "basis": "Mondelez brand list",
-"src": "mdlz"
+"src": "mdlz10k"
 },
 {
 "from": "mondelez",
@@ -15608,7 +15654,7 @@
 "kind": "brand",
 "note": "Brand owned by Mondelez",
 "basis": "Mondelez brand list",
-"src": "mdlz"
+"src": "mdlz10k"
 },
 {
 "from": "mondelez",
@@ -15616,7 +15662,7 @@
 "kind": "brand",
 "note": "Brand owned by Mondelez",
 "basis": "Mondelez brand list",
-"src": "mdlz"
+"src": "mdlz10k"
 },
 {
 "from": "mondelez",
@@ -15624,23 +15670,23 @@
 "kind": "brand",
 "note": "Brand owned by Mondelez",
 "basis": "Mondelez brand list",
-"src": "mdlz"
+"src": "mdlz10k"
 },
 {
-"from": "mondelez",
+"from": "perfetti",
 "to": "b-mondelez6",
 "kind": "brand",
-"note": "Brand owned by Mondelez",
+"note": "Brand owned by Perfetti Van Melle in the US, Canada and Europe since 2023. Mondelēz still sells it in some emerging markets.",
 "basis": "Mondelez brand list",
-"src": "mdlz"
+"src": "mdlzgum"
 },
 {
-"from": "mondelez",
+"from": "perfetti",
 "to": "b-mondelez7",
 "kind": "brand",
-"note": "Brand owned by Mondelez",
+"note": "Brand owned by Perfetti Van Melle in the US, Canada and Europe since 2023. Mondelēz still sells it in some emerging markets.",
 "basis": "Mondelez brand list",
-"src": "mdlz"
+"src": "mdlzgum"
 },
 {
 "from": "alphabet",
@@ -16886,7 +16932,7 @@
 "from": "cocacola",
 "to": "b-cocacola-topo-chico",
 "kind": "brand",
-"src": "cokeTC",
+"src": "kofaq",
 "basis": "Coca-Cola history page",
 "note": "Acquired in 2017"
 },
@@ -17195,7 +17241,7 @@
 "basis": "2016 report",
 "src": "rbmm",
 "pct": 51,
-"flag": "dated"
+"flag": "estimate"
 },
 {
 "from": "p-mark-mateschitz",
@@ -17205,7 +17251,7 @@
 "basis": "2025",
 "src": "rbwk",
 "pct": 49,
-"flag": "dated"
+"flag": "estimate"
 },
 {
 "from": "redbullgmbh",
@@ -17390,7 +17436,8 @@
 "note": "",
 "basis": "",
 "src": "kochw",
-"pct": 42
+"pct": 42,
+"flag": "estimate"
 },
 {
 "from": "davidkochfam",
@@ -17399,7 +17446,8 @@
 "note": "",
 "basis": "",
 "src": "kochw",
-"pct": 42
+"pct": 42,
+"flag": "estimate"
 },
 {
 "from": "marshallfam",
@@ -17408,7 +17456,8 @@
 "note": "",
 "basis": "",
 "src": "kochw",
-"pct": 16
+"pct": 16,
+"flag": "estimate"
 },
 {
 "from": "koch",
@@ -17461,7 +17510,7 @@
 "basis": "Forbes estimate, 2026",
 "src": "hebw",
 "pct": 87,
-"flag": "check"
+"flag": "estimate"
 },
 {
 "from": "jenkinsfam",
@@ -17471,7 +17520,7 @@
 "basis": "",
 "src": "pubw",
 "pct": 20,
-"flag": "check"
+"flag": "estimate"
 },
 {
 "from": "publixemp",
@@ -17481,7 +17530,7 @@
 "note": "About 80%: everything the Jenkins family doesn’t own, since the company is wholly owned by the two groups.",
 "basis": "",
 "src": "pubw",
-"flag": "check"
+"flag": "estimate"
 },
 {
 "from": "vanguard",
@@ -17755,7 +17804,7 @@
 "kind": "brand",
 "note": "Brand owned by The Campbell’s Company",
 "basis": "Company brand list",
-"src": "cpbw"
+"src": "cpbq4"
 },
 {
 "from": "campbells",
@@ -17763,7 +17812,7 @@
 "kind": "brand",
 "note": "Brand owned by The Campbell’s Company",
 "basis": "Company brand list",
-"src": "cpbw"
+"src": "cpbq4"
 },
 {
 "from": "campbells",
@@ -17771,7 +17820,7 @@
 "kind": "brand",
 "note": "Brand owned by The Campbell’s Company",
 "basis": "Company brand list",
-"src": "cpbw"
+"src": "cpbq4"
 },
 {
 "from": "campbells",
@@ -17779,7 +17828,7 @@
 "kind": "brand",
 "note": "Brand owned by The Campbell’s Company",
 "basis": "Company brand list",
-"src": "cpbw"
+"src": "cpbq4"
 },
 {
 "from": "campbells",
@@ -17787,7 +17836,7 @@
 "kind": "brand",
 "note": "Brand owned by The Campbell’s Company",
 "basis": "Company brand list",
-"src": "cpbw"
+"src": "cpbq4"
 },
 {
 "from": "campbells",
@@ -17795,7 +17844,7 @@
 "kind": "brand",
 "note": "Brand owned by The Campbell’s Company",
 "basis": "Company brand list",
-"src": "cpbw"
+"src": "cpbq4"
 },
 {
 "from": "campbells",
@@ -17803,7 +17852,7 @@
 "kind": "brand",
 "note": "Brand owned by The Campbell’s Company",
 "basis": "Company brand list",
-"src": "cpbw"
+"src": "cpbq4"
 },
 {
 "from": "campbells",
@@ -17811,7 +17860,7 @@
 "kind": "brand",
 "note": "Brand owned by The Campbell’s Company",
 "basis": "Company brand list",
-"src": "cpbw"
+"src": "cpbq4"
 },
 {
 "from": "campbells",
@@ -17819,7 +17868,7 @@
 "kind": "brand",
 "note": "Brand owned by The Campbell’s Company",
 "basis": "Company brand list",
-"src": "cpbw"
+"src": "cpbq4"
 },
 {
 "from": "smucker",
@@ -17891,7 +17940,7 @@
 "kind": "brand",
 "note": "Brand owned by Keurig Dr Pepper",
 "basis": "Company brand list",
-"src": "kdpw"
+"src": "kdpq4"
 },
 {
 "from": "kdp",
@@ -17899,7 +17948,7 @@
 "kind": "brand",
 "note": "Brand owned by Keurig Dr Pepper",
 "basis": "Company brand list",
-"src": "kdpw"
+"src": "kdpq4"
 },
 {
 "from": "kdp",
@@ -17907,7 +17956,7 @@
 "kind": "brand",
 "note": "Brand owned by Keurig Dr Pepper",
 "basis": "Company brand list",
-"src": "kdpw"
+"src": "kdpq4"
 },
 {
 "from": "kdp",
@@ -17915,7 +17964,7 @@
 "kind": "brand",
 "note": "Brand owned by Keurig Dr Pepper",
 "basis": "Company brand list",
-"src": "kdpw"
+"src": "kdpq4"
 },
 {
 "from": "kdp",
@@ -17923,7 +17972,7 @@
 "kind": "brand",
 "note": "Brand owned by Keurig Dr Pepper",
 "basis": "Company brand list",
-"src": "kdpw"
+"src": "kdpq4"
 },
 {
 "from": "kdp",
@@ -17931,7 +17980,7 @@
 "kind": "brand",
 "note": "Brand owned by Keurig Dr Pepper",
 "basis": "Company brand list",
-"src": "kdpw"
+"src": "kdpq4"
 },
 {
 "from": "kdp",
@@ -17939,7 +17988,7 @@
 "kind": "brand",
 "note": "Brand owned by Keurig Dr Pepper",
 "basis": "Company brand list",
-"src": "kdpw"
+"src": "kdpq4"
 },
 {
 "from": "vanguard",
