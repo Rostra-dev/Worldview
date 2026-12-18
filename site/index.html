@@ -218,6 +218,7 @@ footer{background:var(--bg);font-size:12px;line-height:1.5;border-top:1px solid 
 .toast{border-radius:14px;background:var(--ink);color:var(--paper)}
 .resn{border:1px dashed color-mix(in srgb,var(--acc) 60%,transparent);background:color-mix(in srgb,var(--acc) 5%,var(--card));border-radius:16px;text-align:left}
 .rsbar i{background:var(--acc)}
+.about{max-width:760px;display:grid;gap:34px}.about h2{font-size:26px;margin:0 0 10px}.about p,.about li{font-size:17px;line-height:1.55;color:var(--ink)}.about p{margin:0 0 12px}.about ul{margin:0 0 12px;padding-left:1.1em;display:grid;gap:8px}.about .sq{margin:0 6px 0 0}
 .mark{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}.mark .logo{width:26px;height:26px;flex:none;overflow:visible;--ecl:var(--bg)}.mapmode .mark .logo{--ecl:#0a0c15}.mapmode .mark{color:#f5f5f7}.mark .logo circle:first-child{transition:transform .5s var(--ease)}.mark:hover .logo circle:first-child{transform:translateX(-1.5px)}
 .fixl{padding-block:22px 34px}.fixl p{margin:0;text-align:center;color:var(--mute);font-size:15px}.fixl a{color:var(--acc)}.fixl .em{white-space:nowrap}
 .sq{display:inline-block;margin-left:6px;font-size:11px;font-weight:600;line-height:1;padding:3px 6px;border-radius:6px;vertical-align:1px;white-space:nowrap;text-decoration:none}
@@ -285,11 +286,11 @@ body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style></head>
 
 <header class="top band"><div class="wrap">
 <a class="mark" href="#" aria-label="Worldview home"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="wvg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0071e3"/><stop offset="1" stop-color="#8f6cff"/></linearGradient></defs><circle cx="12" cy="16" r="10.5" fill="url(#wvg)"/><circle cx="19" cy="16" r="10.5" fill="var(--ecl)" stroke="currentColor" stroke-width="2.2"/></svg><span>Worldview</span></a>
-<nav class="nav" aria-label="Sections"><a href="#" data-go="overview">Overview</a><a href="#" data-go="grid">Investors</a><a href="#" data-go="cart">Your cart</a><a href="#map">Map</a><a href="#council">Council</a><a href="#" data-go="pac">Money</a></nav>
+<nav class="nav" aria-label="Sections"><a href="#" data-go="overview">Overview</a><a href="#" data-go="grid">Investors</a><a href="#" data-go="cart">Your cart</a><a href="#map">Map</a><a href="#council">Council</a><a href="#" data-go="pac">Money</a><a href="#about">About</a></nav>
 <div class="find"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input id="q" class="qin" type="search" placeholder="Search" autocomplete="off" aria-label="Search a company, brand or person"><ul id="hits" class="hitl"></ul></div>
 </div></header>
 <main id="app"><section class="band"><div class="wrap"><p class="lede">Loading ownership data…</p></div></section></main>
-<footer class="band"><div class="wrap" id="foot"><p>Control means holding more than 25% of a company’s votes or shares, the line UK and EU beneficial-ownership rules use. Every figure links to its source, marked as an official filing or record, state media, or a secondary summary.</p><p class="copy">Spot an error? Write to <a href="mailto:corrections@rostralabs.app">corrections@rostralabs.app</a>. © 2026 Rostra Labs. Ownership facts come from public filings and are free to use. The site’s design, text and code are not; ask before copying them.</p></div></footer>
+<footer class="band"><div class="wrap" id="foot"><p>Control means holding more than 25% of a company’s votes or shares, the line UK and EU beneficial-ownership rules use. Every figure links to its source, marked as an official filing or record, state media, or a secondary summary.</p><p class="copy"><a href="#about">How Worldview works</a> · Spot an error? Write to <a href="mailto:corrections@rostralabs.app">corrections@rostralabs.app</a>. © 2026 Rostra Labs. Ownership facts come from public filings and are free to use. The site’s design, text and code are not; ask before copying them.</p></div></footer>
 
 <script>
 {
@@ -687,6 +688,22 @@ document.addEventListener('click',e=>{if(!GX)return;const t=e.target.closest('[d
 document.addEventListener('input',e=>{if(!GX||e.target.id!=='gxq')return;const v=norm(e.target.value),h=e.target.parentElement.querySelector('.hitl');if(!v){h.innerHTML='';return}
   h.innerHTML=GX.nodes.filter(n=>norm(n.e.name).includes(v)).sort((a,b)=>b.r-a.r).slice(0,6).map(n=>`<li><a href="#" data-gxpick="${esc(n.id)}"><i class="dot" style="background:${GXC[n.type]}"></i>${esc(n.e.name)}<small>${esc(TL[n.e.type])}</small></a></li>`).join('')});
 document.addEventListener('keydown',e=>{if(!GX)return;if(e.key==='Escape')GX.selectNode(null);if(e.key==='Enter'&&e.target.id==='gxq'){const f=e.target.parentElement.querySelector('[data-gxpick]');if(f){e.preventDefault();f.click()}}});
+
+function aboutPage(){document.title='About · Worldview';document.body.classList.remove('home');
+  const nE=D.entities.filter(e=>!e.id.startsWith('o-')),cos=nE.filter(e=>e.type==='company').length,br=nE.filter(e=>e.type==='brand').length,pe=nE.filter(e=>e.type==='person').length,po=nE.filter(e=>e.type==='politician').length;
+  const srcs=Object.values(S),off=srcs.filter(x=>srcQ(x.url)==='o').length,sec=srcs.filter(x=>srcQ(x.url)==='s').length;
+  app.innerHTML=`<section class="band ehead"><div class="wrap"><a class="crumb" href="#">‹ Worldview</a><p class="eyebrow">About</p><h1 tabindex="-1">How Worldview works.</h1>
+  <p class="verdict">Worldview follows the things you buy up the chain of ownership to whoever is really in charge: a family, a government, a founder, a foundation, or no one at all. Every step links to the document it comes from.</p>
+  <div class="stats" style="margin-top:36px">${[[cos,'companies traced'],[br,'brands'],[pe,'directors and owners'],[po,'candidates in the money pages']].map(([v,t])=>`<a><b>${v.toLocaleString('en-US')}</b><span>${t}</span></a>`).join('')}</div></div></section>
+  <section class="band"><div class="wrap about">
+  <div><h2>What “control” means</h2><p>An owner controls a company here when it holds more than 25% of its votes or shares. That is the line UK and EU beneficial-ownership rules use, and in practice a quarter of the votes is usually enough to block or steer the big decisions. Where a company has two classes of shares, the page shows the voting share, with the economic share beside it.</p><p>When no one crosses that line, Worldview says so plainly: the company has no controlling owner, and its largest holders are listed instead.</p></div>
+  <div><h2>Where the figures come from</h2><p>Each figure links to its source, marked with a badge:</p><ul><li><span class="sq sq-o">Official</span> a company’s own filing, annual report or website, or a government record such as an SEC or FEC filing. ${off} sources.</li><li><span class="sq sq-s">Secondary</span> a summary, database or press report, used where no official record could be reached. ${sec} sources.</li><li><span class="sq sq-m">State media</span> a government-run outlet, used for some Chinese state companies.</li></ul><p>Fund holdings come from the Schedule 13G and 13D filings that anyone owning more than 5% of a US company must make. Political money comes from the PACs’ own reports to the Federal Election Commission. Board seats come from proxy statements.</p></div>
+  <div><h2>Labels to watch for</h2><ul><li><b>Dated figure</b>: the latest filing found is more than a year old.</li><li><b>Press estimate</b>: a private company that publishes no shareholder register, so the figure comes from reporting.</li><li><b>Needs checking</b>: a figure still being confirmed.</li></ul></div>
+  <div><h2>Dark matter</h2><p>Most of a big company’s shares belong to holders too small to be named: anyone under 5% doesn’t have to file. Worldview shows that unseen share openly, as a dark band on company pages and as halos on the map, rather than pretending the picture is complete.</p></div>
+  <div><h2>How it was built</h2><p>Worldview was researched and built with the help of Claude, an AI model made by Anthropic, working from public filings. Figures are taken from the documents linked beside them, not from memory, and the source quality badges show how solid each one is. Mistakes are still possible; if you find one, please write to <a href="mailto:${MAIL}">${MAIL}</a>.</p></div>
+  <div><h2>What it isn’t</h2><p>Worldview is for information. It isn’t investment, legal or voting advice, and showing who owns or funds something isn’t a claim of wrongdoing. Political money is shown for every party the same way, from the same filings.</p></div>
+  <div><h2>Who made it</h2><p>Worldview is a project of Rostra Labs. Ownership facts are free to reuse; please credit Worldview and the original source.</p></div>
+  </div></section>`}
 function heroSec(){const bs=SHELF.map(x=>D.entities.find(y=>y.type==='brand'&&y.name===x[0])).filter(b=>b&&chainOf(b.id).steps.length>2),f=bs[Math.floor(Math.random()*bs.length)];
   const tries=['Cheerios','Ben & Jerry’s','YouTube','Audi','Whole Foods'].map(nm=>D.entities.find(e=>e.name===nm)).filter(Boolean);
   return `<section class="band hero"><div class="wrap"><h1>See who owns your world.</h1><p class="sub">Search any brand, company or person. Worldview follows it up the chain to whoever is really in charge.</p>
@@ -795,7 +812,7 @@ function wire(){const map=document.getElementById('map');if(!map)return;const sv
   map.querySelectorAll('[data-k="d1"]').forEach(el=>line(el,pt(me,false),pt(el.getBoundingClientRect(),true)));
 
   svg.innerHTML=s}
-function route(){const id=decodeURIComponent(location.hash.slice(1));if(id==='map'){mapPage();scrollTo(0,0);return}leaveMap();if(id==='council'){councilPage();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true});return}
+function route(){const id=decodeURIComponent(location.hash.slice(1));if(id==='map'){mapPage();scrollTo(0,0);return}leaveMap();if(id==='about'){aboutPage();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true});return}if(id==='council'){councilPage();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true});return}
   if(id&&E[id]){entity(id);playTrace();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true})}
   else{document.title='Worldview';home();playTrace();if(id.startsWith('cat-'))document.getElementById(id)?.scrollIntoView();else scrollTo(0,0)}}
 let sel=-1;
@@ -843,7 +860,7 @@ function rebuild(){if(!BASE)return;const ents=[...BASE.entities],links=[...BASE.
   ents.forEach(e=>E[e.id]=e);links.forEach(l=>{if(!E[l.from]||!E[l.to])return;(IN[l.to]=IN[l.to]||[]).push(l);(OUT[l.from]=OUT[l.from]||[]).push(l)});
   (BASE.roles||[]).forEach(r=>{(RP[r.person]=RP[r.person]||[]).push(r);if(r.org)(RO[r.org]=RO[r.org]||[]).push(r)});MG={};MR={};(BASE.money||[]).forEach(([c,pp,a,k])=>{if(!E[c]||!E[pp])return;(MG[c]=MG[c]||[]).push({p:pp,a,k});(MR[pp]=MR[pp]||[]).push({c,a,k})});Object.values(MG).forEach(x=>x.sort((a,b)=>b.a-a.a));Object.values(MR).forEach(x=>x.sort((a,b)=>b.a-a.a))}
 function playTrace(){const t=document.getElementById('trace');if(t)requestAnimationFrame(()=>t.classList.add('go'))}
-function rerender(){const y=scrollY,id=decodeURIComponent(location.hash.slice(1));if(BUSY)return;if(id==='map')return;if(id==='council')councilPage();else if(id&&E[id])entity(id);else home();playTrace();scrollTo(0,y)}
+function rerender(){const y=scrollY,id=decodeURIComponent(location.hash.slice(1));if(BUSY)return;if(id==='map')return;if(id==='about')aboutPage();else if(id==='council')councilPage();else if(id&&E[id])entity(id);else home();playTrace();scrollTo(0,y)}
 const allRes=()=>{const m=new Map();[...RES,...LOCAL].forEach(r=>{if(r.ok&&!m.has(r.rid))m.set(r.rid,r)});return [...m.values()].sort((a,b)=>String(b.at).localeCompare(String(a.at)))};
 const day=x=>{const d=new Date(x);return isNaN(d)?'':d.toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'})};
 function resNote(n){const r=[...RES,...LOCAL].find(x=>x.rid===n.res);const saved=RES.some(x=>x.rid===n.res);
