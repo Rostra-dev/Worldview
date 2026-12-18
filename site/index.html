@@ -976,7 +976,7 @@ document.addEventListener('input',e=>{if(!GX||e.target.id!=='gxq')return;const v
 document.addEventListener('keydown',e=>{if(!GX)return;if(e.key==='Escape')GX.selectNode(null);if(e.key==='Enter'&&e.target.id==='gxq'){const f=e.target.parentElement.querySelector('[data-gxpick]');if(f){e.preventDefault();f.click()}}});
 
 function aboutPage(){document.title='About · Worldview';document.body.classList.remove('home');
-  const nE=D.entities.filter(e=>!e.id.startsWith('o-')),cos=nE.filter(e=>e.type==='company').length,br=nE.filter(e=>e.type==='brand').length,pe=nE.filter(e=>e.type==='person').length,po=nE.filter(e=>e.type==='politician').length;
+  const nE=D.entities.filter(e=>!e.id.startsWith('o-')),cos=D.entities.filter(e=>e.type==='company'&&((IN[e.id]||[]).length||e.rev)).length,br=nE.filter(e=>e.type==='brand').length,pe=nE.filter(e=>e.type==='person').length,po=nE.filter(e=>e.type==='politician').length;
   const srcs=Object.values(S),off=srcs.filter(x=>srcQ(x.url)==='o').length,sec=srcs.filter(x=>srcQ(x.url)==='s').length;
   app.innerHTML=`<section class="band ehead"><div class="wrap"><a class="crumb" href="/">‹ Worldview</a><p class="eyebrow">About</p><h1 tabindex="-1">How Worldview works.</h1>
   <p class="verdict">Worldview follows the things you buy up the chain of ownership to whoever is really in charge: a family, a government, a founder, a foundation, or no one at all. Every step links to the document it comes from.</p>
