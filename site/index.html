@@ -462,7 +462,7 @@ const TL={company:'Company',brand:'Brand',financial:'Financial group',person:'Pe
 const CAT={state:['Answer to a government','State asset agencies and sovereign funds hold control.'],family:['Controlled by a family','Family holding vehicles hold control.'],person:['Controlled by founders or individuals','One or two people hold control through their votes.'],widely:['No controlling owner','Widely held. The largest holders are usually fund managers holding for millions of savers.'],untraced:['Not traced yet','Ownership tables we could not yet retrieve.']};
 let D,E={},IN={},OUT={},S={},RP={},RO={},MG={},MR={};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const ctl=l=>l.kind==='brand'||((l.kind==='shares'||l.kind==='votes')&&l.pct>D.control&&!l.nctl);
+const ctl=l=>l.kind==='brand'||((l.kind==='shares'||l.kind==='votes')&&(l.pct>D.control||l.maj)&&!l.nctl);
 const rank=(a,b)=>(ctl(b)-ctl(a))||((b.pct??-1)-(a.pct??-1));
 const owners=id=>(IN[id]||[]).slice().sort(rank);
 const holds=id=>(OUT[id]||[]).slice().sort(rank);
@@ -581,6 +581,8 @@ function verdict(id){const n=E[id],os=owners(id),cs=os.filter(ctl);
     cs.forEach(l=>{if(l.econ!=null)s+=` <span class="tie">${the(l.from).replace(/^the /,'The ')} ${E[l.from].type==='family'?'hold':'holds'} ${esc(l.pct)}% of the votes but only ${esc(l.econ)}% of the company, because ${E[l.from].type==='family'?'their':'his'} shares carry extra votes.</span>`;else if(l.unit&&l.kind==='votes')s+=` ${the(l.from).replace(/^the /,'The ')} ${E[l.from].type==='family'?'hold':'holds'} ${esc(l.pct)}% ${esc(l.unit)}.`});return s}
   const top=os.find(l=>l.pct!=null&&E[l.from].type!=='crowd')||os.find(l=>l.pct!=null),grp=os.find(l=>l.pct!=null&&E[l.from].type==='crowd'&&top&&l.pct>top.pct);
   if(top)return `No single owner controls ${esc(n.name)}. Its largest holder is ${the(top.from)}, with ${esc(top.pct)}% of its ${top.kind==='votes'?'votes':'shares'}.${grp?` ${esc(E[grp.from].name)} together hold ${esc(grp.pct)}%.`:''}`;
+  const np=os.filter(l=>l.pct==null&&l.kind==='shares');
+  if(np.length)return `Owned by ${list(np.map(l=>the(l.from)))}. How ${np.length>1?'the shares are split':'large their stake is'} isn’t published.`;
   const h=OUT[id]||[];
   if(h.length&&n.type!=='company')return `${(n.type==='family'||n.type==='trust')&&!/^the /i.test(n.name)?'The ':''}${esc(n.name)} sits at the top of its chain here. It holds stakes in ${h.length} ${h.length===1?'company':'companies and brands'} on this site${h.filter(ctl).length?` and controls ${h.filter(ctl).length}`:''}.`;
   const pl=plinks(id),ps=new Set((RO[id]||[]).map(r=>r.person));
@@ -997,7 +999,7 @@ document.addEventListener('click',e=>{if(!e.target.closest('#lucky,#tnext'))retu
 function chainOf(id){const steps=[{id,l:null}];let cur=id;const seen=new Set([id]);
   for(let i=0;i<8;i++){const c=(IN[cur]||[]).filter(l=>ctl(l)&&l.kind!=='former').sort((a,b)=>(b.kind==='brand')-(a.kind==='brand')||(b.pct||0)-(a.pct||0))[0];if(!c||seen.has(c.from))break;seen.add(c.from);steps.push({id:c.from,l:c});cur=c.from}
   const top=steps[steps.length-1].id,fan=(IN[top]||[]).filter(l=>l.pct!=null&&l.kind!=='former'&&!ctl(l)).sort((a,b)=>b.pct-a.pct).slice(0,3);return {steps,fan}}
-const relOf=l=>!l?'':l.kind==='brand'?'made and owned by':l.kind==='votes'?`controlled through ${l.pct}% of ${l.unit?l.unit.replace(/^of /,''):'the votes'} by`:l.pct>=99.5?'wholly owned by':`${l.pct}% owned by`;
+const relOf=l=>!l?'':l.kind==='brand'?'made and owned by':l.kind==='votes'?`controlled through ${l.pct}% of ${l.unit?l.unit.replace(/^of /,''):'the votes'} by`:l.pct==null?'owned by':l.pct>=99.5?'wholly owned by':`${l.pct}% owned by`;
 const yrOf=l=>{const m=String((l&&(l.note||'')+' '+(l.basis||''))||'').match(/\b(19|20)\d\d\b/g);return m?m[m.length-1]:''};
 function traceHtml(id,hero){const n=E[id];if(!n||n.type==='person')return'';const {steps,fan}=chainOf(id);if(steps.length<2&&!fan.length)return'';
   const top=E[steps[steps.length-1].id],tt=top.type;let d=0;
@@ -1650,7 +1652,7 @@ function boot(){const c=window.claude;if(!c||typeof c.use!=='function'){bootPubl
     RES=out;LOCAL=LOCAL.filter(x=>!RES.some(r=>r.rid===x.rid));const sig=RES.map(r=>r.rid).join(',');if(sig===SIG)return;SIG=sig;rebuild();rerender()},()=>{})}).catch(()=>{})}
 fetch('/data.json').then(r=>r.json()).then(d=>{BASE=d;rebuild();{const fr=document.getElementById('fresh');if(fr)fr.innerHTML=freshLine()}
   document.querySelector('#foot .copy').insertAdjacentHTML('beforebegin',`<p>Ownership figures gathered up to ${esc(fdate(d.asOf))} from company filings and annual reports, with some from secondary summaries where marked. ${d.entities.length.toLocaleString('en-US')} companies, people, brands and lobbyists so far.</p>`);route();boot()})
- .catch(()=>{app.innerHTML='<section class="band"><div class="wrap"><p class="lede">The ownership data didn’t load. Reload the page to try again.</p></div></section>'});
+ .catch(e=>{console.error('WVERR',e&&e.stack);app.innerHTML='<section class="band"><div class="wrap"><p class="lede">The ownership data didn’t load. Reload the page to try again.</p></div></section>'});
 }
 </script>
 </body></html>
