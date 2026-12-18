@@ -335,6 +335,18 @@ i.lit{background:var(--acc)}i.checked{background:color-mix(in srgb,var(--acc) 35
 #features .railnav{margin-top:-6px}
 @media(prefers-reduced-motion:reduce){.fconn path{animation:none}.fcard{transition:none}}
 @media(max-width:600px){.stats{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}.stats b{font-size:44px!important}.stats span{font-size:13px!important}}
+
+.gxgo-w{margin:6px 0 14px}.gxgo{font:inherit;font-size:15px;font-weight:600;color:#0a0c15;background:#f5f5f7;border:0;border-radius:99px;padding:10px 18px;cursor:pointer;min-height:40px}.gxgo:hover{background:#fff}
+.gxth{margin:0 0 8px;font-size:13px;color:#8e8e98}
+.gxguide{position:absolute;left:50%;bottom:calc(22px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(520px,calc(100% - 32px));background:rgba(20,22,34,.86);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:22px 24px 18px;color:#f5f5f7;z-index:4;box-shadow:0 20px 60px rgba(0,0,0,.45);animation:gin .45s cubic-bezier(.2,.7,.2,1)}
+@keyframes gin{from{opacity:0;transform:translate(-50%,14px)}}
+.gxguide h2{margin:2px 0 8px;font-size:clamp(21px,2.2vw,26px);line-height:1.15;letter-spacing:-.02em}.gxguide p{margin:0;color:#c9cbd6;font-size:16px;line-height:1.5}.gxgn{font-size:13px!important;color:#9a9db0!important}
+.gxgb{display:flex;align-items:center;gap:10px;margin-top:16px}.gxdots{display:flex;gap:6px;margin-right:auto}.gxdots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.25)}.gxdots i.on{background:#fff;width:20px;border-radius:4px}
+.gxnext,.gxback{font:inherit;font-size:15px;border:0;border-radius:99px;padding:9px 18px;cursor:pointer;min-height:40px}.gxnext{background:#2997ff;color:#fff;font-weight:600}.gxnext:focus{outline:none}.gxnext:focus-visible{outline:2px solid #fff;outline-offset:2px}.gxback{background:transparent;color:#c9cbd6}.gxback:hover{color:#fff}
+.gxhint{position:absolute;right:18px;bottom:calc(14px + env(safe-area-inset-bottom,0px));margin:0;font-size:13px;color:#8e8e98;pointer-events:none;z-index:2}
+.guiding .gxhint,.guiding .gxcard{display:none}
+@media(max-width:760px){.guiding .gxui{opacity:0;pointer-events:none;transition:opacity .3s}.gxhint{left:16px;right:16px;text-align:center}.gxguide{padding:18px 18px 14px}.gxguide p{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.gxguide{animation:none}}
 </style></head><body>
 
 <header class="top band"><div class="wrap">
@@ -676,10 +688,10 @@ const TOURS=[['all','Everything'],['family','Family empires'],['state','Governme
 function mapPage(){leaveMap();document.title='The map · Worldview';document.body.classList.remove('home');document.body.classList.add('mapmode');
   app.innerHTML=`<section class="galaxy" aria-label="Map of every owner, company and brand"><canvas id="gx"></canvas>
   <div class="gxui"><p class="gxk">The map</p><h1 tabindex="-1">Everything, connected.</h1><p class="gxs">Every owner, company and brand on Worldview in one sky. Owners pull what they control into orbit around them. The funds that own a little of everything drift to the centre.</p>
-  <div class="gxt" role="group" aria-label="Tours">${TOURS.map(([k,t])=>`<button type="button" data-tour="${k}"${k==='all'?' aria-pressed="true"':''}>${t}</button>`).join('')}</div>
+  <p class="gxgo-w"><button type="button" class="gxgo" data-guide>Show me around</button></p><p class="gxth">Explore by theme</p><div class="gxt" role="group" aria-label="Explore by theme">${TOURS.map(([k,t])=>`<button type="button" data-tour="${k}"${k==='all'?' aria-pressed="true"':''}>${t}</button>`).join('')}</div>
   <div class="find gxf">${SV}<input id="gxq" placeholder="Find anything" autocomplete="off" aria-label="Find on the map"><ul class="hitl"></ul></div>
   <div class="gxdm" id="gxdm" hidden></div><div class="gxleg">${Object.entries(GXL).map(([k,t])=>`<button type="button" data-gxt="${k}" aria-pressed="true"><i style="background:${GXC[k]}"></i>${t}</button>`).join('')}</div></div>
-  <div class="gxtip" id="gxtip" hidden></div><div class="gxcard" id="gxcard" hidden></div>
+  <div class="gxguide" id="gxguide" role="dialog" aria-live="polite" aria-label="Map guide" hidden></div><p class="gxhint">Drag to move · Pinch or scroll to zoom · Tap a dot to open it</p><div class="gxtip" id="gxtip" hidden></div><div class="gxcard" id="gxcard" hidden></div>
   <p class="gxload" id="gxload">Drawing the map…</p></section>`;
   loadD3().then(startMap,()=>{const g=document.getElementById('gxload');if(g)g.textContent='The map needs a drawing library that didn’t load. Check your connection and reload.'})}
 function startMap(){const cv=document.getElementById('gx');if(!cv)return;const ctx=cv.getContext('2d'),wrap=cv.parentElement;
@@ -705,7 +717,7 @@ function startMap(){const cv=document.getElementById('gx');if(!cv)return;const c
   const zoom=d3.zoom().scaleExtent([.25,9]).on('zoom',ev=>{st.tr=ev.transform;draw()});st.zoom=zoom;
   const sel=d3.select(cv).call(zoom);sel.on('dblclick.zoom',null);
   const fit=(ids,dur=1100)=>{const pts=(ids?nodes.filter(n=>ids.has(n.id)):nodes).filter(n=>shown(n));if(!pts.length)return;const c=Math.cos(st.theta),s2=Math.sin(st.theta);let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;pts.forEach(n=>{const x=n.x*c-n.y*s2,y=n.x*s2+n.y*c;x0=Math.min(x0,x-n.r);y0=Math.min(y0,y-n.r);x1=Math.max(x1,x+n.r);y1=Math.max(y1,y+n.r)});
-    const ui=document.querySelector('.gxui'),pad=W<700?24:90,left=W>=900?360:0,top=W<900&&ui?ui.offsetHeight+24:0,k=Math.min(6,Math.max(.25,Math.min((W-left-pad*2)/(x1-x0||1),(H-top-pad*2)/(y1-y0||1))));const tx=left+(W-left)/2-k*(x0+x1)/2,ty=top+(H-top)/2-k*(y0+y1)/2;
+    const ui=document.querySelector('.gxui'),gd=document.getElementById('gxguide'),gon=gd&&!gd.hidden,pad=W<700?24:90,left=W>=900?360:0,top=W<900&&ui&&!gon?ui.offsetHeight+24:0,bot=gon?gd.offsetHeight+30:0,k=Math.min(gon?2.6:6,Math.max(.25,Math.min((W-left-pad*2)/(x1-x0||1),(H-top-bot-pad*2)/(y1-y0||1))));const tx=left+(W-left)/2-k*(x0+x1)/2,ty=top+(H-top-bot)/2-k*(y0+y1)/2;
     sel.transition().duration(reduce?0:dur).ease(d3.easeCubicInOut).call(zoom.transform,d3.zoomIdentity.translate(tx,ty).scale(k))};
   st.fit=fit;st.tr=d3.zoomIdentity.translate(W/2,H/2).scale(.8);sel.call(zoom.transform,st.tr);
   function toW(mx,my){const p=st.tr.invert([mx,my]),c=Math.cos(-st.theta),s2=Math.sin(-st.theta);return [p[0]*c-p[1]*s2,p[0]*s2+p[1]*c]}
@@ -736,6 +748,7 @@ function startMap(){const cv=document.getElementById('gx');if(!cv)return;const c
   st.draw=draw;
   let last=performance.now();const loop=now=>{const dt=Math.min(50,now-last);last=now;if(!reduce&&!st.sel&&!st.hover&&!st.dragging&&st.tour==='all')st.theta+=dt*.000022;draw();st.raf=requestAnimationFrame(loop)};st.raf=requestAnimationFrame(loop);
   document.getElementById('gxload').hidden=true;
+  {let seen=null;try{seen=localStorage.getItem('wv-mapguide')}catch(e){}if(!seen)setTimeout(()=>{if(GX===st)guide(0)},reduce?200:1400)}
   const tip=document.getElementById('gxtip');
   cv.addEventListener('pointermove',ev=>{const r=cv.getBoundingClientRect(),n=find(ev.clientX-r.left,ev.clientY-r.top);if(n!==st.hover){st.hover=n;cv.style.cursor=n?'pointer':'grab';if(!st.sel)st.hi=n?new Set([n.id,...(nb.get(n.id)||[])]):tourSet(st.tour)}
     if(n&&ev.pointerType==='mouse'){tip.hidden=false;tip.textContent=n.e.name+' · '+(TL[n.e.type]||'');tip.style.left=(ev.clientX-r.left+14)+'px';tip.style.top=(ev.clientY-r.top+14)+'px'}else tip.hidden=true});
@@ -751,6 +764,7 @@ function startMap(){const cv=document.getElementById('gx');if(!cv)return;const c
     if(k==='dark')return null;
     return S}
   st.tourSet=tourSet;
+  st.chain=id=>{const S=new Set();const down=x=>{if(S.has(x))return;S.add(x);st.links.filter(l=>!l.board&&l.source.id===x&&(l.ctl||l.brand)).forEach(l=>down(l.target.id))};if(byId.has(id))down(id);return S};
   st.dmText=()=>{const cos=nodes.filter(n=>n.type==='company'&&!n.ghost&&n.dark<100&&seen(n.id)),avg=cos.reduce((a,n)=>a+n.dark,0)/(cos.length||1),gh=nodes.filter(n=>n.ghost).length,un=nodes.filter(n=>n.type==='company'&&!n.ghost&&n.dark>=100).length,fl=links.filter(l=>l.l&&l.l.flag).length;
     return `<b>${Math.round(avg)}%</b>of a typical company’s shares here belong to holders no filing names: anyone under 5% stays anonymous.<p>Dark halos show each company’s unseen share. ${gh} hollow bodies are companies tied in by shared directors whose owners aren’t traced, and ${un} more have no named holders at all. ${fl} dashed amber threads are estimates, older filings or unchecked figures.${(()=>{const ps=nodes.filter(n=>n.type==='person'&&!n.ghost&&n.dark);return ps.length?` People glow too: the ${ps.length} here average <b class="in">${Math.round(ps.reduce((a,n)=>a+n.dark,0)/ps.length)}%</b> unseen, mostly their own shareholdings, private holdings and family ties.`:''})()}</p>`};
   function selectNode(n){st.sel=n;const card=document.getElementById('gxcard');if(!n){card.hidden=true;st.hi=tourSet(st.tour);return}
@@ -763,7 +777,23 @@ function startMap(){const cv=document.getElementById('gx');if(!cv)return;const c
     <div class="gxcb"><a class="cta" href="${esc(pth(n.id))}">Open the full page</a></div>`;card.hidden=false}
   st.selectNode=selectNode;
   setTimeout(()=>fit(null,1600),400)}
-document.addEventListener('click',e=>{if(!GX)return;const t=e.target.closest('[data-tour]');if(t){const k=t.dataset.tour;GX.tour=k;document.querySelectorAll('[data-tour]').forEach(b=>b.setAttribute('aria-pressed',b===t));GX.sel=null;document.getElementById('gxcard').hidden=true;GX.boards=k==='council';GX.dark=k==='dark';const dm=document.getElementById('gxdm');if(dm){dm.hidden=!GX.dark;if(GX.dark)dm.innerHTML=GX.dmText()}const S=GX.tourSet(k);GX.hi=S;GX.fit(S);return}
+function setTour(k,S0,noPanel){if(!GX)return;GX.tour=k;document.querySelectorAll('[data-tour]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tour===k));GX.sel=null;const c=document.getElementById('gxcard');if(c)c.hidden=true;GX.boards=k==='council';GX.dark=k==='dark';const dm=document.getElementById('gxdm');if(dm){dm.hidden=!GX.dark||!!noPanel;if(GX.dark)dm.innerHTML=GX.dmText()}const S=S0||GX.tourSet(k);GX.hi=S;GX.fit(S)}
+const GUIDE=[
+ ['Every dot is something on Worldview.','Blue dots are companies, purple are families, gold are governments, coral are people and lavender are investment funds. The bigger the dot, the bigger the company.',()=>setTour('all',null,1)],
+ ['Lines are ownership. Bright lines mean control.','This is the Walton family. They hold 44% of Walmart, so a bright line runs from them to Walmart, and on to the brands Walmart owns.',()=>setTour('all',GX.chain('waltons'),1)],
+ ['Some owners are governments.','China’s state asset agency, SASAC, controls a whole constellation of the world’s largest companies, from oil to power grids.',()=>setTour('all',GX.chain('sasac'),1)],
+ ['The crowd in the middle is index funds.','Vanguard and BlackRock hold 5% or more of dozens of companies on behalf of millions of savers. They vote those shares, but they don’t control any of them.',()=>setTour('funds',null,1)],
+ ['Dark halos are what no one can see.','Most shares belong to holders too small to be named in any filing. Every company now glows by how much of it is unseen.',()=>setTour('dark',null,1)],
+ ['Your turn.','Search for anything, tap any dot to open it, or pick a theme on the left. Drag to move around; pinch or scroll to zoom.',()=>setTour('all')]];
+let GSTEP=-1;
+function guide(i){const g=document.getElementById('gxguide'),sec=document.querySelector('.galaxy');if(!g||!GX)return;
+  if(i<0||i>=GUIDE.length){GSTEP=-1;g.hidden=true;sec&&sec.classList.remove('guiding');try{localStorage.setItem('wv-mapguide','1')}catch(e){}if(i>=GUIDE.length)setTour('all');return}
+  GSTEP=i;sec&&sec.classList.add('guiding');const [h,p,act]=GUIDE[i];
+  g.innerHTML=`<p class="gxgn">${i+1} of ${GUIDE.length}</p><h2>${h}</h2><p>${p}</p><div class="gxgb"><span class="gxdots">${GUIDE.map((_,j)=>`<i class="${j===i?'on':''}"></i>`).join('')}</span>${i?'<button type="button" class="gxback" data-gstep="-1">Back</button>':'<button type="button" class="gxback" data-gskip>Skip</button>'}<button type="button" class="gxnext" data-gstep="1">${i===GUIDE.length-1?'Start exploring':'Next'}</button></div>`;
+  g.hidden=false;act();g.querySelector('.gxnext').focus({preventScroll:true})}
+document.addEventListener('click',e=>{if(e.target.closest('[data-guide]')){guide(0);return}const st=e.target.closest('[data-gstep]');if(st){guide(GSTEP+Number(st.dataset.gstep));return}if(e.target.closest('[data-gskip]'))guide(-1)});
+document.addEventListener('keydown',e=>{if(GSTEP<0||!GX)return;if(e.key==='Escape')guide(-1);else if(e.key==='ArrowRight')guide(GSTEP+1);else if(e.key==='ArrowLeft'&&GSTEP>0)guide(GSTEP-1)});
+document.addEventListener('click',e=>{if(!GX)return;const t=e.target.closest('[data-tour]');if(t){if(GSTEP>=0)guide(-1);setTour(t.dataset.tour);return}
   const g=e.target.closest('[data-gxt]');if(g){const k=g.dataset.gxt,on=GX.hide.has(k);on?GX.hide.delete(k):GX.hide.add(k);g.setAttribute('aria-pressed',on);return}
   if(e.target.closest('[data-gxclose]')){GX.selectNode(null);return}
   const go=e.target.closest('[data-gxgo],[data-gxpick]');if(go){e.preventDefault();const n=GX.byId.get(go.dataset.gxgo||go.dataset.gxpick);if(n){if(n.type==='person'&&!n.own){GX.boards=true}GX.selectNode(n);GX.fit(new Set([n.id,...(GX.nb.get(n.id)||[])]),900)}const q=document.getElementById('gxq');if(go.dataset.gxpick&&q){q.value='';q.parentElement.querySelector('.hitl').innerHTML=''}}});
