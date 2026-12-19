@@ -1,0 +1,1694 @@
+{
+ "lane": "brands-style",
+ "sources": {
+  "gil_hbi": {
+   "title": "Gildan: Gildan completes the acquisition of HanesBrands (Dec 1, 2025)",
+   "url": "https://gildancorp.com/en/media/news/gildan-completes-acquisition-of-hanesbrands/",
+   "official": true
+  },
+  "gil_co": {
+   "title": "Gildan: company overview and brands",
+   "url": "https://gildancorp.com/en/company/",
+   "official": true
+  },
+  "anta_puma": {
+   "title": "SGB Media: Anta Sports completes acquisition of 29.06% stake in Puma from Artémis (Oct 2026)",
+   "url": "https://sgbonline.com/anta-sports-completes-acquisition-of-29-06-percent-stake-in-puma-becomes-largest-shareholder/",
+   "official": false
+  },
+  "sky_close": {
+   "title": "Cord Cutters News: Paramount completes Warner Bros. Discovery acquisition, combined company named Skydance (Oct 6, 2026)",
+   "url": "https://cordcuttersnews.com/its-done-paramount-completes-warner-bros-discovery-acquisition-launches-combined-company-as-skydance/?amp=1",
+   "official": false
+  },
+  "vsnt_10k": {
+   "title": "Versant Media Group Form 10-K for 2025 (Class B voting power, networks, revenue)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2067876/000206787626000010/vsnt-20251231.htm",
+   "official": true
+  },
+  "vsnt_spin": {
+   "title": "NewscastStudio: Comcast completes Versant spinoff (Jan 5, 2026)",
+   "url": "https://www.newscaststudio.com/2026/01/05/versant-ipo/",
+   "official": false
+  },
+  "nxst_tgna": {
+   "title": "Business Wire: Nexstar Media Group closes acquisition of TEGNA (Mar 19, 2026)",
+   "url": "https://www.businesswire.com/news/home/20260319520139/en/Nexstar-Media-Group-Inc.-Closes-Acquisition-of-TEGNA-Inc.",
+   "official": true
+  },
+  "nxst_net": {
+   "title": "Nexstar: networks (The CW, NewsNation)",
+   "url": "https://www.nexstar.tv/networks/",
+   "official": true
+  },
+  "nxst_cw": {
+   "title": "Nexstar: Nexstar Media closes acquisition of The CW Network (75%, Oct 2022)",
+   "url": "https://www.nexstar.tv/nexstar-closes-acquisition-of-the-cw-netwo",
+   "official": true
+  },
+  "skx_3g": {
+   "title": "Business Wire: 3G Capital completes acquisition of Skechers (Sep 11, 2025)",
+   "url": "https://www.businesswire.com/news/home/20250911448317/en/3G-Capital-Completes-Acquisition-of-Skechers",
+   "official": true
+  },
+  "cpri_vers": {
+   "title": "Capri Holdings: Capri Holdings completes sale of Versace (Dec 2025)",
+   "url": "https://investors.capriholdings.com/news/news-details/2025/Capri-Holdings-Completes-Sale-of-Versace/default.aspx",
+   "official": true
+  },
+  "prada_vers": {
+   "title": "Prada Group: completion of the acquisition of the Versace Group (Dec 2025)",
+   "url": "https://www.pradagroup.com/content/dam/pradagroup/documents/Shareholderinformation/2025/e-Discloseable%20Transaction%20in%20relation%20to%20the%20Completion%20of%20the%20Acquisition%20of%20the%20Versace%20Group.pdf",
+   "official": true
+  },
+  "prada_ar": {
+   "title": "Prada Group: Annual Report 2025",
+   "url": "https://www.pradagroup.com/content/dam/pradagroup/documents/Shareholderinformation/2026/inglese/e_Annual_Report_2025.pdf",
+   "official": true
+  },
+  "lgf_legend": {
+   "title": "Señal News: Legendary revives Lionsgate takeover talks with new offer (Oct 21, 2026)",
+   "url": "https://senalnews.com/en/content/legendary-revives-lionsgate-takeover-talks-with-new-offer",
+   "official": false
+  },
+  "nissan_sh": {
+   "title": "Nissan: principal shareholders as of Sep 30, 2026",
+   "url": "https://www.nissan-global.com/EN/IR/STOCK/INFORMATION",
+   "official": true
+  },
+  "lvmh_50": {
+   "title": "FashionUnited: Arnault family reaches 50.01% of LVMH capital and 65.94% of votes (Feb 25, 2026)",
+   "url": "https://fashionunited.in/news/business/lvmh-control-solidified-arnault-family-reaches-absolute-majority/2026022553343",
+   "official": false
+  },
+  "lvmh_houses": {
+   "title": "LVMH: our Houses",
+   "url": "https://www.lvmh.com/en/houses",
+   "official": true
+  },
+  "hermes_fam": {
+   "title": "Modaes: Hermès family group held 66.7% of capital at end-2025, H51 54.3%",
+   "url": "https://www.modaes.com/global/companies/hermes-and-the-luxury-of-saying-no-the-maison-that-grows-by-selling-less-than-it-could",
+   "official": false
+  },
+  "chanel_fortune": {
+   "title": "Fortune: Wertheimer brothers each own half of Chanel (Jun 2022)",
+   "url": "https://fortune.com/2022/06/10/alain-wertheimer-gerard-wertheimer-brothers-pocketed-5-billion-from-surging-chanel-demand/",
+   "official": false
+  },
+  "cfr_cap": {
+   "title": "Richemont: capital structure (Compagnie Financière Rupert holdings, Mar 31, 2026)",
+   "url": "https://www.richemont.com/investors/shareholder-information/capital-structure",
+   "official": true
+  },
+  "cfr_gov": {
+   "title": "Richemont: Corporate governance, FY26 annual report",
+   "url": "https://www.richemont.com/media/gctab55l/richemont-corporate-governance-fy26-annual-report-en.pdf",
+   "official": true
+  },
+  "cfr_brands": {
+   "title": "The Brand Hopper: Richemont brands, who owns what",
+   "url": "https://thebrandhopper.com/brand/richemont-brands-who-owns-what/?amp=1",
+   "official": false
+  },
+  "kering_own": {
+   "title": "FourWeekMBA: Artémis holds 42.3% of Kering capital and 59.3% of votes (citing Kering 2025 URD)",
+   "url": "https://fourweekmba.com/who-owns-kering/",
+   "official": false
+  },
+  "kering_fu": {
+   "title": "FashionUnited: Kering company profile and houses",
+   "url": "https://fashionunited.com/i/company/kering",
+   "official": false
+  },
+  "kering_beaute": {
+   "title": "L'Oréal: completes the acquisition of Kering Beauté (Mar 31, 2026)",
+   "url": "https://www.loreal.com/en/press-release/group/loreal-completes-the-acquisition-of-kering-beaute/",
+   "official": true
+  },
+  "ua_proxy": {
+   "title": "Under Armour 2026 proxy statement (DEF 14A), security ownership as of May 29, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001336917/000133691726000102/ua-20260715.htm",
+   "official": true
+  },
+  "ua_10k": {
+   "title": "Under Armour Form 10-K (fiscal 2025)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691725000078/ua-20250331.htm",
+   "official": true
+  },
+  "levi_proxy": {
+   "title": "Levi Strauss & Co. 2026 proxy statement (DEF 14A)",
+   "url": "https://www.sec.gov/Archives/edgar/data/94845/000130817926000050/levi_courtesy-pdf.pdf",
+   "official": true
+  },
+  "levi_dockers": {
+   "title": "Business Wire: Levi Strauss & Co. completes sale of Dockers to Authentic Brands Group (Mar 3, 2026)",
+   "url": "https://www.businesswire.com/news/home/20260303955355/en/",
+   "official": true
+  },
+  "abg_guess": {
+   "title": "Barchart/Business Wire: Authentic and Guess co-founders complete transaction to take Guess private",
+   "url": "https://www.barchart.com/story/news/37196150/authentic-and-guess-co-founders-maurice-and-paul-marciano-complete-transaction-to-take-guess-private",
+   "official": false
+  },
+  "abg_oneill": {
+   "title": "Webull/Business Wire: Authentic acquires O'Neill",
+   "url": "https://www.webull.com/news/15973919113462784",
+   "official": false
+  },
+  "abg_wiki": {
+   "title": "Wikiwand: Authentic Brands Group (brand portfolio)",
+   "url": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+   "official": false
+  },
+  "abg_ga": {
+   "title": "General Atlantic: Authentic Brands Group announces $500M follow-on investment from General Atlantic (Jun 2023)",
+   "url": "https://www.generalatlantic.com/media-article/authentic-brands-group-announces-500m-primary-follow-on-investment-from-general-atlantic/",
+   "official": true
+  },
+  "deck_brands": {
+   "title": "Deckers Brands: our brands",
+   "url": "https://deckers.com/brands",
+   "official": true
+  },
+  "colm_10k": {
+   "title": "Columbia Sportswear Form 10-K for 2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050797/000105079726000028/colm-20251231.htm",
+   "official": true
+  },
+  "www_brands": {
+   "title": "Wolverine Worldwide: our brands",
+   "url": "https://wolverineworldwide.com/brands",
+   "official": true
+  },
+  "crox_q4": {
+   "title": "Crocs Inc.: fourth-quarter and full-year 2025 results (Crocs and HEYDUDE brands)",
+   "url": "https://investors.crocs.com/news-and-events/press-releases/press-release-details/2026/Crocs-Inc--Reports-Fourth-Quarter-and-Full-Year-2025-Results-Issues-First-Quarter-and-Full-Year-2026-Outlook/",
+   "official": true
+  },
+  "stla_about": {
+   "title": "Stellantis: about us (brands)",
+   "url": "https://www.stellantis.com/en/company/about-us",
+   "official": true
+  },
+  "stla_afm": {
+   "title": "AFM register: Giovanni Agnelli B.V. (via Exor N.V.) substantial holding in Stellantis N.V., 24.86%",
+   "url": "https://afm.nl/en/sector/registers/meldingenregisters/substantiele-deelnemingen/details?id=153253",
+   "official": true
+  },
+  "stla_soldi": {
+   "title": "Soldionline: Stellantis key shareholders back CEO Filosa (Peugeot family 7.7%, Bpifrance 6.6%; Dec 4, 2026)",
+   "url": "https://www.soldionline.it/notizie/azioni-italia/stellantis-i-soci-chiave-blindano-filosa-cosa-ce-dietro-lappoggio",
+   "official": false
+  },
+  "race_sh": {
+   "title": "Ferrari: shareholders structure (as of Mar 3, 2025)",
+   "url": "https://www.ferrari.com/en-EN/corporate/shareholders-structure",
+   "official": true
+  },
+  "exor_own": {
+   "title": "Exor: ownership structure (Giovanni Agnelli B.V. 54.94% economic, 83.97% voting, Dec 31, 2025)",
+   "url": "https://exor.com/node/36",
+   "official": true
+  },
+  "hmg_sed": {
+   "title": "Seoul Economic Daily Atlas: Hyundai Motor Group ownership structure (KFTC data, May 1, 2026)",
+   "url": "https://en.sedaily.com/atlas/hyundai.html",
+   "official": false
+  },
+  "genesis": {
+   "title": "Hyundai Motor Group: launches premium brand Genesis",
+   "url": "https://www.hyundaimotorgroup.com/about-us/CONT0000000000002126",
+   "official": true
+  },
+  "motor1": {
+   "title": "Motor1: who owns every car brand",
+   "url": "https://www.motor1.com/features/803276/who-owns-every-car-brand/",
+   "official": false
+  },
+  "mbg_sh": {
+   "title": "Mercedes-Benz Group: shareholder structure (as of Jun 30, 2026)",
+   "url": "https://group.mercedes-benz.com/investors/share/shareholder-structure/",
+   "official": true
+  },
+  "bmw_brands": {
+   "title": "BMW Group: brands and products",
+   "url": "https://www.bmwgroup.com/en/company/brands-products.html",
+   "official": true
+  },
+  "bmw_conv": {
+   "title": "BMW Group: conversion of preferred shares into ordinary shares (2026)",
+   "url": "https://press.bmwgroup.com/global/article/detail/T0457825EN/conversion-of-preferred-shares-into-ordinary-shares:-bmw-group-simplifies-capital-structure",
+   "official": true
+  },
+  "rivn_vw": {
+   "title": "TechCrunch: Volkswagen becomes Rivian's top shareholder at 15.9%, Amazon 12.28% (May 5, 2026)",
+   "url": "https://techcrunch.com/2026/05/05/volkswagen-becomes-rivians-top-shareholder-displacing-amazon/",
+   "official": false
+  },
+  "subaru_20": {
+   "title": "Paultan: Toyota increased its shareholding to 20% in Subaru (Oct 2019)",
+   "url": "https://paultan.org/cn/2019/10/02/toyota-increased-thei-shareholder-to-20-percent-in-subaru-motors",
+   "official": false
+  },
+  "mazda_5": {
+   "title": "Toyota: Toyota and Mazda enter business and capital alliance (Aug 4, 2017)",
+   "url": "https://pressroom.toyota.com/toyota-mazda-enter-business-capital-alliance/",
+   "official": true
+  },
+  "mazda_5b": {
+   "title": "Investing.com/Reuters: Toyota to take 5 percent stake in Mazda (2017)",
+   "url": "https://investing.com/news/stock-market-news/toyota-to-take-5-percent-stake-in-mazda-jointly-build-16-billion-us-plant-514624",
+   "official": false
+  },
+  "volvo_ms": {
+   "title": "MarketScreener: Volvo Cars shareholders (Zhejiang Geely Holding 78.65%)",
+   "url": "https://www.marketscreener.com/quote/stock/VOLVO-CARS-128506374/company-shareholders/",
+   "official": false
+  },
+  "geely_wiki": {
+   "title": "Wikipedia: Geely Holding Group (founded and controlled by Li Shufu)",
+   "url": "https://Www.Wikipedia.org/wiki/Geely_Holding_Group",
+   "official": false
+  },
+  "geely_brands": {
+   "title": "CarExpert: the Geely empire, Volvo, Polestar and Lotus",
+   "url": "https://carexpert.com.au/car-news/the-geely-empire-what-do-volvo-polestar-and-lotus-have-in-common",
+   "official": false
+  },
+  "lucid_pif": {
+   "title": "InsideEVs: Lucid to raise $3 billion, mostly from Saudi majority stockholder (Jun 2023)",
+   "url": "https://insideevs.com/news/670089/lucid-raise-3-billion-usd-mostly-saudi-majority-stockholder/",
+   "official": false
+  },
+  "audacy_soros": {
+   "title": "Yahoo Finance: Soros fund takes control of Audacy after bankruptcy (2024)",
+   "url": "https://uk.finance.yahoo.com/news/george-soros-fund-tightens-grip-175358883.html",
+   "official": false
+  },
+  "sbgi_proxy": {
+   "title": "Sinclair, Inc. 2026 proxy statement (DEF 14A)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001971213/000197121326000017/sbgi-20260422.htm",
+   "official": true
+  },
+  "sbgi_tennis": {
+   "title": "Sports Video Group: Sinclair acquires Tennis Channel (Jan 2016)",
+   "url": "https://www.sportsvideo.org/2016/01/27/sinclair-broadcast-group-acquires-tennis-channel-for-350-million/",
+   "official": false
+  },
+  "sbgi_scripps": {
+   "title": "Axios: Sinclair takes 8.2% stake in Scripps amid takeover push (Nov 17, 2025)",
+   "url": "https://www.axios.com/2025/11/17/sinclair-scripps-stake-acquisition-push",
+   "official": false
+  },
+  "amcx_10k": {
+   "title": "AMC Networks Form 10-K for 2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/1514991/000151499126000011/amcx-20251231.htm",
+   "official": true
+  },
+  "amcx_brands": {
+   "title": "AMC Networks: AMC+, Acorn TV, BBC America, HIDIVE, ALLBLK, WE tv, Shudder, Sundance Now",
+   "url": "https://www.amcnetworks.com/?p=59145",
+   "official": true
+  },
+  "amcx_rebrand": {
+   "title": "TheWrap: AMC Networks rebrands to AMC Global Media",
+   "url": "https://www.thewrap.com/media-platforms/tv/amc-networks-global-media-rebrand/",
+   "official": false
+  },
+  "ae_wiki": {
+   "title": "Wikipedia: A+E Global Media (networks, Disney/Hearst joint venture)",
+   "url": "https://en.wikipedia.org/wiki/A%2BE_Global_Media",
+   "official": false
+  },
+  "ae_hearst": {
+   "title": "TV Technology: Hearst acquires Disney's 50% stake in A+E Global Media for $1.2 billion (2026)",
+   "url": "https://www.tvtechnology.com/business/mergers-acquisitions/hearst-acquires-disneys-50-percent-stake-in-a-e-global-media-for-usd1-2-billion",
+   "official": false
+  },
+  "hearst_fam": {
+   "title": "Wikipedia: Hearst family (Hearst Corporation held by the Hearst Family Trust)",
+   "url": "https://Www.wikipedia.org/wiki/Hearst_family",
+   "official": false
+  },
+  "hearst_assets": {
+   "title": "Wikipedia: list of assets owned by Hearst Communications",
+   "url": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+   "official": false
+  },
+  "adv_wiki": {
+   "title": "Wikipedia: Advance Publications (Newhouse family; owns Condé Nast, Advance Local)",
+   "url": "https://en.wikipedia.org/wiki/Advance_Publications",
+   "official": false
+  },
+  "adv_freepress": {
+   "title": "Free Press: who owns media, Advance Publications",
+   "url": "https://www.freepress.net/who-owns-media/newspaper-publishing/who-owns-media-advance",
+   "official": false
+  },
+  "cn_wiki": {
+   "title": "Wikiwand: Condé Nast (brands)",
+   "url": "https://wikiwand.com/en/Cond%C3%A9_Nast",
+   "official": false
+  },
+  "pmc_wiki": {
+   "title": "Wikipedia: Penske Media Corporation (Jay Penske, brands)",
+   "url": "https://en.wikipedia.org/wiki/Penske_Media_Corporation",
+   "official": false
+  },
+  "people_rename": {
+   "title": "Axios: IAC rebrands to People Incorporated (Apr 28, 2026)",
+   "url": "https://www.axios.com/2026/04/28/iac-rebrands-to-people-incorporated",
+   "official": false
+  },
+  "people_letter": {
+   "title": "IAC: letter from Barry Diller to shareholders, name change to People Incorporated",
+   "url": "https://iac.gcs-web.com/news-releases/news-release-details/letter-barry-diller-iac-shareholders-iac-announces-name-change",
+   "official": true
+  },
+  "people_brand": {
+   "title": "IAC: People brand page",
+   "url": "https://iac.com/brands/people",
+   "official": true
+  },
+  "people_esp": {
+   "title": "IAC: People en Español brand page",
+   "url": "https://www.iac.com/brands/people-en-espanol",
+   "official": true
+  },
+  "ddm_brands": {
+   "title": "Dotdash Meredith content licensing: meet our brands",
+   "url": "https://ddmcontentlicensing.com/?p=493",
+   "official": true
+  },
+  "spot_bb": {
+   "title": "Bloomberg: Spotify's founders aren't giving up control any time soon (Feb 2018)",
+   "url": "https://www.bloomberg.com/news/articles/2018-02-21/spotify-s-founders-aren-t-giving-up-control-any-time-soon",
+   "official": false
+  },
+  "spot_rs": {
+   "title": "Rolling Stone: Who really owns Spotify?",
+   "url": "https://www.rollingstone.com/pro/news/who-really-owns-spotify-955388/",
+   "official": false
+  },
+  "rolex_found": {
+   "title": "Rolex: a committed company (owned by the Hans Wilsdorf Foundation)",
+   "url": "https://www.rolex.com/about-rolex/sustainable-development/sustainability-report/committed-company",
+   "official": true
+  },
+  "fox_biz": {
+   "title": "Fox Corporation: Fox businesses",
+   "url": "https://foxcorporation.com/businesses/",
+   "official": true
+  },
+  "fox_one": {
+   "title": "Fox Corporation: FOX One now available to stream",
+   "url": "https://www.foxcorporation.com/?p=6518",
+   "official": true
+  },
+  "anta_ir": {
+   "title": "Anta Sports: executive directors (Ding Shizhong, chairman)",
+   "url": "https://ir.anta.com/en/about_bod.php",
+   "official": true
+  }
+ },
+ "entities": [
+  {
+   "id": "adidas",
+   "name": "Adidas",
+   "type": "company",
+   "note": "German sportswear maker behind the Adidas and Adidas Originals lines; widely held, with no controlling shareholder.",
+   "sec": "cons"
+  },
+  {
+   "id": "puma",
+   "name": "Puma",
+   "type": "company",
+   "note": "German sportswear maker; China's Anta Sports became its largest shareholder in 2026.",
+   "sec": "cons"
+  },
+  {
+   "id": "anta-sports",
+   "name": "Anta Sports",
+   "type": "company",
+   "note": "Chinese sportswear group listed in Hong Kong, chaired by founder Ding Shizhong; owns Anta, Fila (China) and the largest stake in Puma.",
+   "sec": "cons"
+  },
+  {
+   "id": "f-ding",
+   "name": "Ding family (Anta)",
+   "type": "family",
+   "note": "Family of Anta founder Ding Shizhong, who chairs the company."
+  },
+  {
+   "id": "levi-strauss",
+   "name": "Levi Strauss & Co.",
+   "type": "company",
+   "note": "San Francisco jeans maker founded in 1853; descendants of Levi Strauss's family hold the high-vote Class B shares.",
+   "sec": "cons"
+  },
+  {
+   "id": "f-haas",
+   "name": "Haas family (Levi Strauss)",
+   "type": "family",
+   "note": "Descendants of the family of Levi Strauss's nephews, led for decades by the Haas family."
+  },
+  {
+   "id": "gildan",
+   "name": "Gildan Activewear",
+   "type": "company",
+   "note": "Montreal-based maker of basic apparel; bought HanesBrands in December 2025.",
+   "sec": "cons"
+  },
+  {
+   "id": "hanesbrands",
+   "name": "HanesBrands",
+   "type": "company",
+   "note": "Maker of Hanes, Bali, Maidenform and Playtex underwear and intimates; acquired by Gildan on Dec 1, 2025.",
+   "sec": "cons"
+  },
+  {
+   "id": "capri",
+   "name": "Capri Holdings",
+   "type": "company",
+   "note": "Owner of Michael Kors and Jimmy Choo; sold Versace to Prada in December 2025.",
+   "sec": "cons"
+  },
+  {
+   "id": "prada-group",
+   "name": "Prada Group",
+   "type": "company",
+   "note": "Italian luxury group behind Prada and Miu Miu, controlled by the Prada-Bertelli family; bought Versace in December 2025.",
+   "sec": "cons"
+  },
+  {
+   "id": "f-prada-bertelli",
+   "name": "Prada and Bertelli family",
+   "type": "family",
+   "note": "Miuccia Prada and Patrizio Bertelli and family, who control Prada through Prada Holding."
+  },
+  {
+   "id": "under-armour",
+   "name": "Under Armour",
+   "type": "company",
+   "note": "Baltimore sportswear maker; founder Kevin Plank controls the votes through Class B shares.",
+   "sec": "cons"
+  },
+  {
+   "id": "p-kevin-plank",
+   "name": "Kevin Plank",
+   "type": "person",
+   "note": "Founded Under Armour in 1996."
+  },
+  {
+   "id": "skechers",
+   "name": "Skechers",
+   "type": "company",
+   "note": "Footwear maker taken private by 3G Capital in September 2025; still run by founder Robert Greenberg and his son Michael.",
+   "sec": "cons"
+  },
+  {
+   "id": "3g-capital",
+   "name": "3G Capital",
+   "type": "financial",
+   "note": "New York investment firm founded in 2004 by Brazilian investors Jorge Paulo Lemann, Marcel Telles and Carlos Alberto Sicupira.",
+   "sec": "fin"
+  },
+  {
+   "id": "deckers",
+   "name": "Deckers Brands",
+   "type": "company",
+   "note": "California footwear company behind UGG and HOKA; widely held.",
+   "sec": "cons"
+  },
+  {
+   "id": "crocs",
+   "name": "Crocs Inc.",
+   "type": "company",
+   "note": "Colorado footwear company behind Crocs and HEYDUDE; widely held.",
+   "sec": "cons"
+  },
+  {
+   "id": "columbia-sportswear",
+   "name": "Columbia Sportswear",
+   "type": "company",
+   "note": "Portland outerwear company led for decades by chairman Tim Boyle, whose family founded it.",
+   "sec": "cons"
+  },
+  {
+   "id": "wolverine",
+   "name": "Wolverine World Wide",
+   "type": "company",
+   "note": "Michigan footwear company behind Merrell, Saucony and Wolverine boots; widely held.",
+   "sec": "cons"
+  },
+  {
+   "id": "authentic-brands",
+   "name": "Authentic Brands Group",
+   "type": "company",
+   "note": "New York brand-licensing company founded by Jamie Salter in 2010; owns Reebok, Champion, Brooks Brothers, Dockers and Guess.",
+   "sec": "cons"
+  },
+  {
+   "id": "p-jamie-salter",
+   "name": "Jamie Salter",
+   "type": "person",
+   "note": "Founded Authentic Brands Group in 2010."
+  },
+  {
+   "id": "general-atlantic",
+   "name": "General Atlantic",
+   "type": "financial",
+   "note": "New York growth-equity firm.",
+   "sec": "fin"
+  },
+  {
+   "id": "lvmh",
+   "name": "LVMH",
+   "type": "company",
+   "note": "Paris luxury group behind Louis Vuitton, Dior, Tiffany, Sephora and Moët Hennessy; controlled by the Arnault family.",
+   "sec": "cons"
+  },
+  {
+   "id": "f-arnault",
+   "name": "Arnault family",
+   "type": "family",
+   "note": "Bernard Arnault, LVMH chairman and CEO, and his five children."
+  },
+  {
+   "id": "kering",
+   "name": "Kering",
+   "type": "company",
+   "note": "Paris luxury group behind Gucci, Saint Laurent and Bottega Veneta; controlled by the Pinault family; sold its beauty unit to L'Oréal in March 2026.",
+   "sec": "cons"
+  },
+  {
+   "id": "artemis",
+   "name": "Artémis",
+   "type": "financial",
+   "note": "Holding company of the Pinault family.",
+   "sec": "fin"
+  },
+  {
+   "id": "f-pinault",
+   "name": "Pinault family",
+   "type": "family",
+   "note": "François Pinault, who founded what became Kering, and his son François-Henri Pinault."
+  },
+  {
+   "id": "richemont",
+   "name": "Richemont",
+   "type": "company",
+   "note": "Swiss luxury group behind Cartier, Van Cleef & Arpels and IWC; controlled by Johann Rupert through the B shares.",
+   "sec": "cons"
+  },
+  {
+   "id": "compagnie-financiere-rupert",
+   "name": "Compagnie Financière Rupert",
+   "type": "financial",
+   "note": "Swiss partnership that holds all of Richemont's B shares.",
+   "sec": "fin"
+  },
+  {
+   "id": "p-johann-rupert",
+   "name": "Johann Rupert",
+   "type": "person",
+   "note": "Chairman of Richemont."
+  },
+  {
+   "id": "hermes",
+   "name": "Hermès",
+   "type": "company",
+   "note": "Paris maker of leather goods, silk and fashion; controlled by descendants of founder Thierry Hermès.",
+   "sec": "cons"
+  },
+  {
+   "id": "h51",
+   "name": "H51",
+   "type": "trust",
+   "note": "Holding company that pools shares of the Hermès family descendants."
+  },
+  {
+   "id": "f-hermes",
+   "name": "Hermès family",
+   "type": "family",
+   "note": "Descendants of Thierry Hermès, including the Dumas, Puech and Guerrand lines."
+  },
+  {
+   "id": "chanel",
+   "name": "Chanel",
+   "type": "company",
+   "note": "Privately held French fashion and fragrance house, owned by brothers Alain and Gérard Wertheimer.",
+   "sec": "cons"
+  },
+  {
+   "id": "f-wertheimer",
+   "name": "Wertheimer family",
+   "type": "family",
+   "note": "Brothers Alain and Gérard Wertheimer, grandsons of Chanel's early backer Pierre Wertheimer."
+  },
+  {
+   "id": "rolex",
+   "name": "Rolex",
+   "type": "company",
+   "note": "Geneva watchmaker owned by a charitable foundation set up by founder Hans Wilsdorf.",
+   "sec": "cons"
+  },
+  {
+   "id": "hans-wilsdorf-foundation",
+   "name": "Hans Wilsdorf Foundation",
+   "type": "trust",
+   "note": "Private charitable foundation set up by Rolex founder Hans Wilsdorf in 1945."
+  },
+  {
+   "id": "stellantis",
+   "name": "Stellantis",
+   "type": "company",
+   "note": "Maker of Jeep, Ram, Dodge, Chrysler, Fiat and Peugeot, formed in 2021 from Fiat Chrysler and PSA.",
+   "sec": "move"
+  },
+  {
+   "id": "f-peugeot",
+   "name": "Peugeot family",
+   "type": "family",
+   "note": "Family of the Peugeot carmaker founders, invested through Établissements Peugeot Frères and Peugeot Invest."
+  },
+  {
+   "id": "bpifrance",
+   "name": "Bpifrance",
+   "type": "state",
+   "note": "French state investment bank."
+  },
+  {
+   "id": "ferrari",
+   "name": "Ferrari",
+   "type": "company",
+   "note": "Italian sports-car maker, controlled by Exor together with Piero Ferrari, son of the founder.",
+   "sec": "move"
+  },
+  {
+   "id": "trust-piero-ferrari",
+   "name": "Trust Piero Ferrari",
+   "type": "trust",
+   "note": "Trust holding the Ferrari shares of Piero Ferrari, son of founder Enzo Ferrari."
+  },
+  {
+   "id": "p-piero-ferrari",
+   "name": "Piero Ferrari",
+   "type": "person",
+   "note": "Son of Ferrari founder Enzo Ferrari; vice chairman of Ferrari."
+  },
+  {
+   "id": "honda",
+   "name": "Honda Motor",
+   "type": "company",
+   "note": "Japanese maker of Honda and Acura cars and motorcycles; widely held.",
+   "sec": "move"
+  },
+  {
+   "id": "hyundai-motor",
+   "name": "Hyundai Motor",
+   "type": "company",
+   "note": "Korean carmaker behind Hyundai and Genesis; at the center of the Hyundai Motor Group, run by Chairman Chung Eui-sun.",
+   "sec": "move"
+  },
+  {
+   "id": "kia-corp",
+   "name": "Kia",
+   "type": "company",
+   "note": "Korean carmaker, about 35% owned by Hyundai Motor.",
+   "sec": "move"
+  },
+  {
+   "id": "hyundai-mobis",
+   "name": "Hyundai Mobis",
+   "type": "company",
+   "note": "Korean auto-parts maker that is the largest shareholder of Hyundai Motor.",
+   "sec": "move"
+  },
+  {
+   "id": "p-chung-eui-sun",
+   "name": "Chung Eui-sun",
+   "type": "person",
+   "note": "Executive chairman of Hyundai Motor Group since 2020."
+  },
+  {
+   "id": "nissan",
+   "name": "Nissan Motor",
+   "type": "company",
+   "note": "Japanese maker of Nissan and Infiniti cars; Renault remains its largest shareholder.",
+   "sec": "move"
+  },
+  {
+   "id": "renault",
+   "name": "Renault Group",
+   "type": "company",
+   "note": "French carmaker, partner of Nissan since 1999; its cars are not sold in the US.",
+   "sec": "move"
+  },
+  {
+   "id": "bmw",
+   "name": "BMW Group",
+   "type": "company",
+   "note": "Munich maker of BMW, MINI and Rolls-Royce cars; the Quandt and Klatten siblings are its largest shareholders.",
+   "sec": "move"
+  },
+  {
+   "id": "p-stefan-quandt",
+   "name": "Stefan Quandt",
+   "type": "person",
+   "note": "Largest individual shareholder of BMW; deputy chairman of its supervisory board."
+  },
+  {
+   "id": "p-susanne-klatten",
+   "name": "Susanne Klatten",
+   "type": "person",
+   "note": "Sister of Stefan Quandt and BMW shareholder."
+  },
+  {
+   "id": "mercedes-benz",
+   "name": "Mercedes-Benz Group",
+   "type": "company",
+   "note": "Stuttgart maker of Mercedes-Benz cars and vans; largest holders are China's BAIC and Geely founder Li Shufu.",
+   "sec": "move"
+  },
+  {
+   "id": "baic",
+   "name": "BAIC Group",
+   "type": "state",
+   "note": "Beijing city government-owned carmaker."
+  },
+  {
+   "id": "p-li-shufu",
+   "name": "Li Shufu",
+   "type": "person",
+   "note": "Founded Geely in 1986; chairman of Zhejiang Geely Holding Group."
+  },
+  {
+   "id": "rivian",
+   "name": "Rivian",
+   "type": "company",
+   "note": "California electric-truck and SUV maker; Volkswagen and Amazon are its largest shareholders.",
+   "sec": "move"
+  },
+  {
+   "id": "subaru",
+   "name": "Subaru Corporation",
+   "type": "company",
+   "note": "Japanese carmaker, 20% owned by Toyota.",
+   "sec": "move"
+  },
+  {
+   "id": "mazda",
+   "name": "Mazda Motor",
+   "type": "company",
+   "note": "Japanese carmaker; Toyota took a 5% stake in 2017.",
+   "sec": "move"
+  },
+  {
+   "id": "geely-holding",
+   "name": "Zhejiang Geely Holding Group",
+   "type": "company",
+   "note": "Chinese car group founded by Li Shufu; owns Volvo Cars, Polestar, Lotus and Zeekr.",
+   "sec": "move"
+  },
+  {
+   "id": "volvo-cars",
+   "name": "Volvo Cars",
+   "type": "company",
+   "note": "Swedish carmaker, majority owned by China's Geely since 2010.",
+   "sec": "move"
+  },
+  {
+   "id": "harley-davidson",
+   "name": "Harley-Davidson",
+   "type": "company",
+   "note": "Milwaukee motorcycle maker; widely held. Its electric unit LiveWire filed for Chapter 11 in December 2026.",
+   "sec": "move"
+  },
+  {
+   "id": "lucid",
+   "name": "Lucid Group",
+   "type": "company",
+   "note": "California electric-car maker, majority owned by Saudi Arabia's Public Investment Fund.",
+   "sec": "move"
+  },
+  {
+   "id": "versant",
+   "name": "Versant Media Group",
+   "type": "company",
+   "note": "Cable network company spun off from Comcast on Jan 2, 2026: MS NOW, CNBC, USA Network, Golf Channel, E!, Syfy and Fandango.",
+   "sec": "media",
+   "rev": 6.688,
+   "revSrc": "vsnt_10k",
+   "revNote": "2025",
+   "tk": "VSNT",
+   "cik": "2067876"
+  },
+  {
+   "id": "spotify",
+   "name": "Spotify",
+   "type": "company",
+   "note": "Swedish music and podcast streaming service founded in 2006 by Daniel Ek and Martin Lorentzon.",
+   "sec": "media"
+  },
+  {
+   "id": "p-daniel-ek",
+   "name": "Daniel Ek",
+   "type": "person",
+   "note": "Co-founded Spotify in 2006."
+  },
+  {
+   "id": "p-martin-lorentzon",
+   "name": "Martin Lorentzon",
+   "type": "person",
+   "note": "Co-founded Spotify in 2006."
+  },
+  {
+   "id": "iheartmedia",
+   "name": "iHeartMedia",
+   "type": "company",
+   "note": "Largest US radio station owner and operator of the iHeartRadio app; widely held.",
+   "sec": "media"
+  },
+  {
+   "id": "audacy",
+   "name": "Audacy",
+   "type": "company",
+   "note": "US radio company (formerly Entercom) that emerged from bankruptcy in 2024 under Soros Fund Management's control.",
+   "sec": "media"
+  },
+  {
+   "id": "sinclair",
+   "name": "Sinclair",
+   "type": "company",
+   "note": "Maryland TV station owner and operator of Tennis Channel, controlled by the Smith family.",
+   "sec": "media"
+  },
+  {
+   "id": "f-smith-sinclair",
+   "name": "Smith family (Sinclair)",
+   "type": "family",
+   "note": "Brothers David, Frederick and Robert Smith, sons of Sinclair founder Julian Sinclair Smith."
+  },
+  {
+   "id": "ew-scripps",
+   "name": "E.W. Scripps",
+   "type": "company",
+   "note": "Cincinnati TV station owner (ION network), controlled by the Scripps family; target of a Sinclair takeover approach.",
+   "sec": "media"
+  },
+  {
+   "id": "nexstar",
+   "name": "Nexstar Media Group",
+   "type": "company",
+   "note": "Largest US local TV station owner; owns The CW and NewsNation and bought TEGNA in March 2026.",
+   "sec": "media"
+  },
+  {
+   "id": "tegna",
+   "name": "TEGNA",
+   "type": "company",
+   "note": "TV station group with about 64 stations, bought by Nexstar in March 2026.",
+   "sec": "media"
+  },
+  {
+   "id": "gray-media",
+   "name": "Gray Media",
+   "type": "company",
+   "note": "Atlanta-based TV station owner, among the largest in the US.",
+   "sec": "media"
+  },
+  {
+   "id": "lionsgate",
+   "name": "Lionsgate Studios",
+   "type": "company",
+   "note": "Film and TV studio behind The Hunger Games and John Wick; separated from Starz in 2025; received a takeover offer from Legendary in October 2026.",
+   "sec": "media"
+  },
+  {
+   "id": "starz",
+   "name": "Starz Entertainment",
+   "type": "company",
+   "note": "Premium cable and streaming network, separated from Lionsgate in May 2025.",
+   "sec": "media"
+  },
+  {
+   "id": "amc-networks",
+   "name": "AMC Networks",
+   "type": "company",
+   "note": "Cable and streaming company behind AMC, AMC+ and Shudder, controlled by the Dolan family; renamed AMC Global Media.",
+   "sec": "media"
+  },
+  {
+   "id": "f-dolan",
+   "name": "Dolan family",
+   "type": "family",
+   "note": "Family of Cablevision founder Charles Dolan; also controls Madison Square Garden companies."
+  },
+  {
+   "id": "a-e-global-media",
+   "name": "A+E Global Media",
+   "type": "company",
+   "note": "Owner of A&E, History and Lifetime, long a 50-50 joint venture of Disney and Hearst.",
+   "sec": "media"
+  },
+  {
+   "id": "hearst",
+   "name": "Hearst",
+   "type": "company",
+   "note": "Privately held New York media company (magazines, newspapers, TV stations, Fitch Ratings), owned by the Hearst Family Trust.",
+   "sec": "media"
+  },
+  {
+   "id": "hearst-family-trust",
+   "name": "Hearst Family Trust",
+   "type": "trust",
+   "note": "Trust set up under William Randolph Hearst's will; owns Hearst Communications."
+  },
+  {
+   "id": "advance",
+   "name": "Advance Publications",
+   "type": "company",
+   "note": "Privately held Newhouse family company that owns Condé Nast and Advance Local newspapers and is a large Reddit shareholder.",
+   "sec": "media"
+  },
+  {
+   "id": "f-newhouse",
+   "name": "Newhouse family",
+   "type": "family",
+   "note": "Descendants of Samuel I. Newhouse, who built Advance Publications."
+  },
+  {
+   "id": "conde-nast",
+   "name": "Condé Nast",
+   "type": "company",
+   "note": "Magazine publisher of Vogue, The New Yorker and Vanity Fair, owned by Advance Publications.",
+   "sec": "media"
+  },
+  {
+   "id": "penske-media",
+   "name": "Penske Media Corporation",
+   "type": "company",
+   "note": "Privately held publisher of Variety, Rolling Stone, Billboard and The Hollywood Reporter, run by founder Jay Penske.",
+   "sec": "media"
+  },
+  {
+   "id": "p-jay-penske",
+   "name": "Jay Penske",
+   "type": "person",
+   "note": "Founded Penske Media Corporation; son of Roger Penske."
+  },
+  {
+   "id": "people-inc",
+   "name": "People Inc.",
+   "type": "company",
+   "note": "Publisher of People, Allrecipes and Better Homes & Gardens (formerly Dotdash Meredith); its parent IAC took the name People Inc. in 2026.",
+   "sec": "media"
+  }
+ ],
+ "links": [
+  {
+   "from": "anta-sports",
+   "to": "puma",
+   "kind": "shares",
+   "pct": 29.06,
+   "maj": false,
+   "src": "anta_puma",
+   "basis": "2026-10",
+   "note": "Bought from the Pinault family's Artémis for €1.5 billion; largest shareholder"
+  },
+  {
+   "from": "f-ding",
+   "to": "anta-sports",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "anta_ir",
+   "basis": "2026",
+   "note": "Founding family; Ding Shizhong is chairman. Exact stake not captured"
+  },
+  {
+   "from": "f-haas",
+   "to": "levi-strauss",
+   "kind": "votes",
+   "pct": null,
+   "maj": true,
+   "src": "levi_proxy",
+   "basis": "2026-02-27",
+   "note": "Founding-family descendants hold the Class B shares that carry most of the votes"
+  },
+  {
+   "from": "gildan",
+   "to": "hanesbrands",
+   "kind": "shares",
+   "pct": 100,
+   "maj": false,
+   "src": "gil_hbi",
+   "basis": "2025-12-01",
+   "note": "Acquired on Dec 1, 2025"
+  },
+  {
+   "from": "f-prada-bertelli",
+   "to": "prada-group",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "prada_ar",
+   "basis": "2025-12-31",
+   "note": "Controls the group through Prada Holding S.p.A.; exact stake not captured"
+  },
+  {
+   "from": "p-kevin-plank",
+   "to": "under-armour",
+   "kind": "votes",
+   "pct": 64.6,
+   "maj": false,
+   "src": "ua_proxy",
+   "basis": "2026-05-29",
+   "note": "Combined voting power through Class B shares (10 votes each)"
+  },
+  {
+   "from": "3g-capital",
+   "to": "skechers",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "skx_3g",
+   "basis": "2025-09-12",
+   "note": "Acquired the company, which left the NYSE on Sep 12, 2025"
+  },
+  {
+   "from": "general-atlantic",
+   "to": "authentic-brands",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "abg_ga",
+   "basis": "2023-06",
+   "note": "Invested $500 million in 2023; one of several private investors. Stake not disclosed"
+  },
+  {
+   "from": "f-arnault",
+   "to": "lvmh",
+   "kind": "shares",
+   "pct": 50.01,
+   "maj": false,
+   "src": "lvmh_50",
+   "basis": "2026-02",
+   "note": "Crossed 50% of share capital in February 2026"
+  },
+  {
+   "from": "f-arnault",
+   "to": "lvmh",
+   "kind": "votes",
+   "pct": 65.94,
+   "maj": false,
+   "src": "lvmh_50",
+   "basis": "2026-02",
+   "note": "Voting rights, including double votes on long-held shares"
+  },
+  {
+   "from": "artemis",
+   "to": "kering",
+   "kind": "shares",
+   "pct": 42.3,
+   "maj": false,
+   "src": "kering_own",
+   "basis": "2025",
+   "note": "Share of capital"
+  },
+  {
+   "from": "artemis",
+   "to": "kering",
+   "kind": "votes",
+   "pct": 59.3,
+   "maj": false,
+   "src": "kering_own",
+   "basis": "2025",
+   "note": "Voting rights, including double votes"
+  },
+  {
+   "from": "f-pinault",
+   "to": "artemis",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "kering_own",
+   "basis": "2025",
+   "note": "Family holding company"
+  },
+  {
+   "from": "compagnie-financiere-rupert",
+   "to": "richemont",
+   "kind": "shares",
+   "pct": 10.18,
+   "maj": false,
+   "src": "cfr_cap",
+   "basis": "2026-03-31",
+   "note": "Share of capital (A and B shares)"
+  },
+  {
+   "from": "compagnie-financiere-rupert",
+   "to": "richemont",
+   "kind": "votes",
+   "pct": 50.6,
+   "maj": false,
+   "src": "cfr_cap",
+   "basis": "2026-03-31",
+   "note": "Voting rights; the B shares carry one tenth of the A shares' economic rights but equal votes"
+  },
+  {
+   "from": "p-johann-rupert",
+   "to": "compagnie-financiere-rupert",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "cfr_gov",
+   "basis": "2026-03-31",
+   "note": "General managing partner of the partnership"
+  },
+  {
+   "from": "h51",
+   "to": "hermes",
+   "kind": "shares",
+   "pct": 54.3,
+   "maj": false,
+   "src": "hermes_fam",
+   "basis": "2025-12-31",
+   "note": "Family holding company"
+  },
+  {
+   "from": "f-hermes",
+   "to": "hermes",
+   "kind": "shares",
+   "pct": 66.7,
+   "maj": false,
+   "src": "hermes_fam",
+   "basis": "2025-12-31",
+   "note": "Whole family group, including H51 and direct holdings"
+  },
+  {
+   "from": "f-hermes",
+   "to": "h51",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "hermes_fam",
+   "basis": "2025-12-31",
+   "note": "Family-owned holding company"
+  },
+  {
+   "from": "f-wertheimer",
+   "to": "chanel",
+   "kind": "shares",
+   "pct": 100,
+   "maj": false,
+   "src": "chanel_fortune",
+   "basis": "2022",
+   "note": "Each brother owns half, through a holding company"
+  },
+  {
+   "from": "hans-wilsdorf-foundation",
+   "to": "rolex",
+   "kind": "shares",
+   "pct": 100,
+   "maj": false,
+   "src": "rolex_found",
+   "basis": "2026",
+   "note": "Sole owner"
+  },
+  {
+   "from": "f-exor",
+   "to": "stellantis",
+   "kind": "votes",
+   "pct": 24.86,
+   "maj": false,
+   "src": "stla_afm",
+   "basis": "2024-01-19",
+   "note": "Via Exor N.V., held by Giovanni Agnelli B.V.; includes special voting shares"
+  },
+  {
+   "from": "f-peugeot",
+   "to": "stellantis",
+   "kind": "shares",
+   "pct": 7.7,
+   "maj": false,
+   "src": "stla_soldi",
+   "basis": "2026-12",
+   "note": "Second-largest shareholder"
+  },
+  {
+   "from": "bpifrance",
+   "to": "stellantis",
+   "kind": "shares",
+   "pct": 6.6,
+   "maj": false,
+   "src": "stla_soldi",
+   "basis": "2026-12",
+   "note": "French state investment bank"
+  },
+  {
+   "from": "f-exor",
+   "to": "ferrari",
+   "kind": "shares",
+   "pct": 21.2,
+   "maj": false,
+   "src": "race_sh",
+   "basis": "2025-03-03",
+   "note": "Share of common shares"
+  },
+  {
+   "from": "f-exor",
+   "to": "ferrari",
+   "kind": "votes",
+   "pct": 32.17,
+   "maj": false,
+   "src": "race_sh",
+   "basis": "2025-03-03",
+   "note": "Voting rights, with loyalty voting shares"
+  },
+  {
+   "from": "trust-piero-ferrari",
+   "to": "ferrari",
+   "kind": "shares",
+   "pct": 10.61,
+   "maj": false,
+   "src": "race_sh",
+   "basis": "2025-03-03",
+   "note": "Share of common shares"
+  },
+  {
+   "from": "trust-piero-ferrari",
+   "to": "ferrari",
+   "kind": "votes",
+   "pct": 16.09,
+   "maj": false,
+   "src": "race_sh",
+   "basis": "2025-03-03",
+   "note": "Voting rights, with loyalty voting shares"
+  },
+  {
+   "from": "p-piero-ferrari",
+   "to": "trust-piero-ferrari",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "race_sh",
+   "basis": "2025-03-03",
+   "note": "His holding vehicle"
+  },
+  {
+   "from": "hyundai-mobis",
+   "to": "hyundai-motor",
+   "kind": "shares",
+   "pct": 17.25,
+   "maj": false,
+   "src": "hmg_sed",
+   "basis": "2026-05-01",
+   "note": "Largest shareholder"
+  },
+  {
+   "from": "hyundai-mobis",
+   "to": "hyundai-motor",
+   "kind": "votes",
+   "pct": 22.36,
+   "maj": false,
+   "src": "hmg_sed",
+   "basis": "2026-05-01",
+   "note": "Voting-rights basis"
+  },
+  {
+   "from": "hyundai-motor",
+   "to": "kia-corp",
+   "kind": "shares",
+   "pct": 35.17,
+   "maj": false,
+   "src": "hmg_sed",
+   "basis": "2026-05-01",
+   "note": "Largest shareholder"
+  },
+  {
+   "from": "kia-corp",
+   "to": "hyundai-mobis",
+   "kind": "shares",
+   "pct": 18.1,
+   "maj": false,
+   "src": "hmg_sed",
+   "basis": "2026-05-01",
+   "note": "Largest shareholder, completing the group's circular cross-holding"
+  },
+  {
+   "from": "p-chung-eui-sun",
+   "to": "hyundai-motor",
+   "kind": "shares",
+   "pct": 2.11,
+   "maj": false,
+   "src": "hmg_sed",
+   "basis": "2026-05-01",
+   "note": "Direct stake; controls the group as chairman"
+  },
+  {
+   "from": "renault",
+   "to": "nissan",
+   "kind": "shares",
+   "pct": 17.0,
+   "maj": false,
+   "src": "nissan_sh",
+   "basis": "2026-09-30",
+   "note": "633.1 million of 3.714 billion shares held directly. A further 18.7% sits in a French trust (Natixis, Fiducie Newton) for Renault's benefit"
+  },
+  {
+   "from": "p-stefan-quandt",
+   "to": "bmw",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "bmw_conv",
+   "basis": "2026",
+   "note": "Largest shareholder, directly and through AQTON; exact 2026 stake not captured"
+  },
+  {
+   "from": "p-susanne-klatten",
+   "to": "bmw",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "bmw_conv",
+   "basis": "2026",
+   "note": "Second-largest shareholder, directly and through SKion; exact 2026 stake not captured"
+  },
+  {
+   "from": "baic",
+   "to": "mercedes-benz",
+   "kind": "shares",
+   "pct": 9.98,
+   "maj": false,
+   "src": "mbg_sh",
+   "basis": "2026-06-30",
+   "note": "Largest known shareholder"
+  },
+  {
+   "from": "p-li-shufu",
+   "to": "mercedes-benz",
+   "kind": "shares",
+   "pct": 9.69,
+   "maj": false,
+   "src": "mbg_sh",
+   "basis": "2026-06-30",
+   "note": "Through Tenaciou3 Prospect Investment Limited"
+  },
+  {
+   "from": "kuwait-ia",
+   "to": "mercedes-benz",
+   "kind": "shares",
+   "pct": 5.33,
+   "maj": false,
+   "src": "mbg_sh",
+   "basis": "2026-06-30",
+   "note": "Kuwait Investment Authority"
+  },
+  {
+   "from": "vw",
+   "to": "rivian",
+   "kind": "shares",
+   "pct": 15.9,
+   "maj": false,
+   "src": "rivn_vw",
+   "basis": "2026-05",
+   "note": "Largest shareholder since May 2026, through a joint venture investment"
+  },
+  {
+   "from": "amazon",
+   "to": "rivian",
+   "kind": "shares",
+   "pct": 12.28,
+   "maj": false,
+   "src": "rivn_vw",
+   "basis": "2026-05",
+   "note": "Early backer and buyer of Rivian delivery vans"
+  },
+  {
+   "from": "toyota",
+   "to": "subaru",
+   "kind": "shares",
+   "pct": 20,
+   "maj": false,
+   "src": "subaru_20",
+   "basis": "2019-09",
+   "note": "Raised to 20% in 2019, making Subaru an equity-method affiliate"
+  },
+  {
+   "from": "toyota",
+   "to": "mazda",
+   "kind": "shares",
+   "pct": 5,
+   "maj": false,
+   "src": "mazda_5",
+   "basis": "2017-10",
+   "note": "Capital alliance, with a joint US plant in Alabama"
+  },
+  {
+   "from": "p-li-shufu",
+   "to": "geely-holding",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "geely_wiki",
+   "basis": "2026",
+   "note": "Founder and controlling shareholder"
+  },
+  {
+   "from": "geely-holding",
+   "to": "volvo-cars",
+   "kind": "shares",
+   "pct": 78.65,
+   "maj": false,
+   "src": "volvo_ms",
+   "basis": "2026",
+   "note": "Majority owner"
+  },
+  {
+   "from": "saudi",
+   "to": "lucid",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "lucid_pif",
+   "basis": "2023-06",
+   "note": "Through the Public Investment Fund, majority stockholder"
+  },
+  {
+   "from": "p-brian-roberts",
+   "to": "versant",
+   "kind": "votes",
+   "pct": 33.33,
+   "maj": false,
+   "src": "vsnt_10k",
+   "basis": "2026-02-20",
+   "note": "Owns all Class B shares, which carry a non-dilutable 33⅓% of votes"
+  },
+  {
+   "from": "p-daniel-ek",
+   "to": "spotify",
+   "kind": "votes",
+   "pct": null,
+   "maj": false,
+   "src": "spot_bb",
+   "basis": "2018",
+   "note": "Co-founder; holds beneficiary certificates carrying extra votes"
+  },
+  {
+   "from": "p-martin-lorentzon",
+   "to": "spotify",
+   "kind": "votes",
+   "pct": null,
+   "maj": false,
+   "src": "spot_bb",
+   "basis": "2018",
+   "note": "Co-founder; holds beneficiary certificates carrying extra votes"
+  },
+  {
+   "from": "soros-fund-management",
+   "to": "audacy",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "audacy_soros",
+   "basis": "2024",
+   "note": "Took control after the 2024 bankruptcy reorganization"
+  },
+  {
+   "from": "f-smith-sinclair",
+   "to": "sinclair",
+   "kind": "votes",
+   "pct": null,
+   "maj": true,
+   "src": "sbgi_proxy",
+   "basis": "2026",
+   "note": "Hold the Class B shares, with 10 votes each, giving control"
+  },
+  {
+   "from": "sinclair",
+   "to": "ew-scripps",
+   "kind": "shares",
+   "pct": 8.2,
+   "maj": false,
+   "src": "sbgi_scripps",
+   "basis": "2025-11",
+   "note": "Stake built while pursuing a merger"
+  },
+  {
+   "from": "nexstar",
+   "to": "tegna",
+   "kind": "shares",
+   "pct": 100,
+   "maj": false,
+   "src": "nxst_tgna",
+   "basis": "2026-03-19",
+   "note": "Acquired for $6.2 billion"
+  },
+  {
+   "from": "f-dolan",
+   "to": "amc-networks",
+   "kind": "votes",
+   "pct": null,
+   "maj": true,
+   "src": "amcx_10k",
+   "basis": "2025-12-31",
+   "note": "Holds the Class B shares, which elect most of the board"
+  },
+  {
+   "from": "disney",
+   "to": "a-e-global-media",
+   "kind": "shares",
+   "pct": 50,
+   "maj": false,
+   "src": "ae_wiki",
+   "basis": "2026",
+   "note": "Agreed in 2026 to sell this stake to Hearst for $1.2 billion"
+  },
+  {
+   "from": "hearst",
+   "to": "a-e-global-media",
+   "kind": "shares",
+   "pct": 50,
+   "maj": false,
+   "src": "ae_hearst",
+   "basis": "2026",
+   "note": "Agreed in 2026 to buy Disney's 50%, which would give it full ownership"
+  },
+  {
+   "from": "hearst-family-trust",
+   "to": "hearst",
+   "kind": "shares",
+   "pct": 100,
+   "maj": false,
+   "src": "hearst_fam",
+   "basis": "2026",
+   "note": "Sole owner, run by family and non-family trustees"
+  },
+  {
+   "from": "f-newhouse",
+   "to": "advance",
+   "kind": "shares",
+   "pct": 100,
+   "maj": false,
+   "src": "adv_wiki",
+   "basis": "2026",
+   "note": "Family-owned"
+  },
+  {
+   "from": "advance",
+   "to": "conde-nast",
+   "kind": "shares",
+   "pct": 100,
+   "maj": false,
+   "src": "adv_wiki",
+   "basis": "2026",
+   "note": "Wholly owned"
+  },
+  {
+   "from": "p-jay-penske",
+   "to": "penske-media",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "pmc_wiki",
+   "basis": "2026",
+   "note": "Founder, chairman and CEO; controlling owner"
+  },
+  {
+   "from": "p-barry-diller",
+   "to": "people-inc",
+   "kind": "votes",
+   "pct": null,
+   "maj": false,
+   "src": "people_letter",
+   "basis": "2026",
+   "note": "Chairman; holds high-vote Class B shares. Exact voting share not captured"
+  }
+ ],
+ "roles": [
+  {
+   "person": "p-kevin-plank",
+   "org": "under-armour",
+   "orgName": "Under Armour",
+   "title": "Founder, President and CEO",
+   "src": "ua_proxy"
+  },
+  {
+   "person": "p-jamie-salter",
+   "org": "authentic-brands",
+   "orgName": "Authentic Brands Group",
+   "title": "Founder and Executive Chairman",
+   "src": "abg_ga"
+  },
+  {
+   "person": "p-johann-rupert",
+   "org": "richemont",
+   "orgName": "Richemont",
+   "title": "Chairman",
+   "src": "cfr_gov"
+  },
+  {
+   "person": "p-chung-eui-sun",
+   "org": "hyundai-motor",
+   "orgName": "Hyundai Motor Group",
+   "title": "Executive Chairman",
+   "src": "hmg_sed"
+  },
+  {
+   "person": "p-li-shufu",
+   "org": "geely-holding",
+   "orgName": "Zhejiang Geely Holding Group",
+   "title": "Founder and Chairman",
+   "src": "geely_wiki"
+  },
+  {
+   "person": "p-jay-penske",
+   "org": "penske-media",
+   "orgName": "Penske Media Corporation",
+   "title": "Founder, Chairman and CEO",
+   "src": "pmc_wiki"
+  }
+ ],
+ "gaps": [
+  "Hanesbrands: confirmed owned by Gildan since Dec 1, 2025; Champion was sold to Authentic Brands in 2024, so it is listed under Authentic.",
+  "Ding family stake in Anta Sports (said to be over 50% via Anta International) not read in a filing; link left with pct null.",
+  "Levi Strauss: the Haas-family Class B voting share is in the 2026 proxy but the table could not be read; set maj with pct null.",
+  "Columbia Sportswear: Tim Boyle family stake (13G/A 2026 exists) not read.",
+  "Authentic Brands Group: ownership split (Salter, General Atlantic, Blackstone, CVC, Leonard Green and others) not sourced.",
+  "Prada Holding's exact stake in Prada S.p.A. (about 80%) not read.",
+  "BMW: Quandt/Klatten stakes after the 2026 preferred-share conversion not captured.",
+  "Renault: French state stake in Renault not sourced; Nissan stake computed from Nissan's official share counts.",
+  "Spotify: current voting power of Ek and Lorentzon, and Tencent's stake, not captured.",
+  "People Inc. (ex-IAC): Diller's voting power and the MGM Resorts stake not captured.",
+  "A+E Global Media: closing of Hearst's purchase of Disney's 50% not confirmed.",
+  "Gray Media, iHeartMedia, Lionsgate, Starz, Nexstar, Adidas, Honda, Harley-Davidson: no 5%+ controller sourced.",
+  "Advance's Reddit stake, Hearst's 20% of ESPN and Exor's Juventus/Philips holdings not added.",
+  "Tata Motors / Jaguar Land Rover not added (2025 demerger structure not verified).",
+  "Sinclair–Scripps: no completed merger found as of late 2026; only the 8.2% stake is recorded.",
+  "Revenue figures not added except for Versant."
+ ]
+}

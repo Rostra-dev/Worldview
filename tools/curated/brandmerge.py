@@ -21,12 +21,14 @@ for e in D['entities']:
     if e['type']=='brand':byname[e['name'].lower()].append(e['id'])
 owner={l['to']:l['from'] for l in D['links'] if l['kind']=='brand'}
 added=0;skipped=[];removed=0
+REMOVED=set()
 files=sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),'brands','*.json')))+sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),'brands2','*.json')))
 for f in files:
     if f.endswith('_targets.json'):continue
     d=json.load(open(f))
     for co,v in d.items():
         for r in v.get('remove',[]):
+            REMOVED.add((co,r['brand'].strip().replace("'",'’').lower()))
             for bid in byname.get(r['brand'].lower(),[]):
                 if owner.get(bid)==co:D['links'][:]=[l for l in D['links'] if not(l['from']==co and l['to']==bid and l['kind']=='brand')];owner.pop(bid,None);removed+=1
 for f in files:
@@ -36,7 +38,8 @@ for f in files:
         if co not in E:print('no company',co);continue
         for b in v.get('add',[]):
             nm=b['brand'].strip().replace("'",'’')
-            if nm in SKIP or nm.lower()==E[co]['name'].lower() or not b.get('src','').startswith('http'):continue
+            if (co,nm.lower()) in REMOVED:continue
+            if nm in SKIP or nm.lower().replace('’',"'")==E[co]['name'].lower().replace('’',"'") or not b.get('src','').startswith('http'):continue
             ids=byname.get(nm.lower(),[])
             bid=next((i for i in ids if owner.get(i) in(None,co)),None)
             if ids and not bid:skipped.append((nm,co,owner.get(ids[0])));continue
@@ -89,3 +92,9 @@ for co,name,note in [('altria','Marlboro','In the US; Philip Morris Internationa
     if k and bid and not any(l['from']==co and l['to']==bid for l in D['links']):D['links'].append({'from':co,'to':bid,'kind':'brand','src':k,'note':note})
 json.dump(D,open(DATA,'w'),ensure_ascii=False,separators=(',',':'))
 print('extras done')
+# Drop brand entries that only repeat their owner's own name (e.g. "Kohl’s" under "Kohl's").
+D=json.load(open(DATA));E={e['id']:e for e in D['entities']}
+nn=lambda x:re.sub(r'[^a-z0-9+]','',x.lower())
+drop={l['to'] for l in D['links'] if l['kind']=='brand' and E[l['to']]['type']=='brand' and nn(E[l['from']]['name'])==nn(E[l['to']]['name']) and sum(1 for m in D['links'] if m['to']==l['to'] or m['from']==l['to'])==1}
+D['entities']=[e for e in D['entities'] if e['id'] not in drop];D['links']=[l for l in D['links'] if l['to'] not in drop and l['from'] not in drop]
+json.dump(D,open(DATA,'w'),ensure_ascii=False,separators=(',',':'));print('dropped duplicate-name brands',len(drop))

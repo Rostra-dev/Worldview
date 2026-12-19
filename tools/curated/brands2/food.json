@@ -1,0 +1,2471 @@
+{
+ "wendys": {
+  "add": [
+   {
+    "brand": "Wendy's",
+    "src": "https://www.sec.gov/Archives/edgar/data/30697/000119312526140220/d79835ddef14a.htm",
+    "title": "Wendy's 2026 proxy statement"
+   },
+   {
+    "brand": "Frosty",
+    "src": "https://www.sec.gov/Archives/edgar/data/30697/000119312526140220/d79835ddef14a.htm",
+    "title": "Wendy's 2026 proxy statement"
+   }
+  ]
+ },
+ "papa-johns": {
+  "add": [
+   {
+    "brand": "Papa John's",
+    "src": "https://www.sec.gov/Archives/edgar/data/901491/000162828026021204/pzza-20260325.htm",
+    "title": "Papa John's 2026 proxy statement"
+   }
+  ]
+ },
+ "wingstop": {
+  "add": [
+   {
+    "brand": "Wingstop",
+    "src": "https://www.sec.gov/Archives/edgar/data/1636222/000119312526140360/d49901ddef14a.htm",
+    "title": "Wingstop 2026 proxy statement"
+   }
+  ]
+ },
+ "jack-in-the-box": {
+  "add": [
+   {
+    "brand": "Jack in the Box",
+    "src": "https://www.sec.gov/Archives/edgar/data/807882/000080788225000004/jack-20250127.htm",
+    "title": "Jack in the Box proxy statement"
+   }
+  ]
+ },
+ "dutch-bros": {
+  "add": [
+   {
+    "brand": "Dutch Bros",
+    "src": "https://www.sec.gov/Archives/edgar/data/1866581/000186658126000055/bros-20260331.htm",
+    "title": "Dutch Bros 2026 proxy statement"
+   }
+  ]
+ },
+ "domino-s": {
+  "add": [
+   {
+    "brand": "Domino's",
+    "src": "https://www.sec.gov/Archives/edgar/data/1286681/000128668126000012/dpz-20260309.htm",
+    "title": "Domino's 2026 proxy statement"
+   }
+  ]
+ },
+ "shake-shack": {
+  "add": [
+   {
+    "brand": "Shake Shack",
+    "src": "https://www.sec.gov/Archives/edgar/data/1620533/000110465926051572/tm261375-1_def14a.htm",
+    "title": "Shake Shack 2026 proxy statement"
+   }
+  ]
+ },
+ "cava": {
+  "add": [
+   {
+    "brand": "CAVA",
+    "src": "https://www.sec.gov/Archives/edgar/data/1639438/000162828026027224/cava-20260424.htm",
+    "title": "CAVA 2026 proxy statement"
+   }
+  ]
+ },
+ "sweetgreen": {
+  "add": [
+   {
+    "brand": "Sweetgreen",
+    "src": "https://www.sec.gov/Archives/edgar/data/1477815/000114036126016260/edge20065938x1_def14a.htm",
+    "title": "Sweetgreen 2026 proxy statement"
+   }
+  ]
+ },
+ "biglari-holdings": {
+  "add": [
+   {
+    "brand": "Steak n Shake",
+    "src": "https://www.sec.gov/Archives/edgar/data/1726173/000162828026016859/bh-20260311.htm",
+    "title": "Biglari Holdings 2026 proxy statement"
+   },
+   {
+    "brand": "Western Sizzlin",
+    "src": "https://www.sec.gov/Archives/edgar/data/1726173/000162828026016859/bh-20260311.htm",
+    "title": "Biglari Holdings 2026 proxy statement"
+   }
+  ]
+ },
+ "inspire-brands": {
+  "add": [
+   {
+    "brand": "Arby's",
+    "src": "https://www.restaurantdive.com/news/inspire-brands-files-for-ipo/819819/",
+    "title": "Restaurant Dive: Inspire Brands files for IPO (May 2026)"
+   },
+   {
+    "brand": "Buffalo Wild Wings",
+    "src": "https://www.restaurantdive.com/news/inspire-brands-files-for-ipo/819819/",
+    "title": "Restaurant Dive: Inspire Brands files for IPO (May 2026)"
+   },
+   {
+    "brand": "Sonic Drive-In",
+    "src": "https://www.restaurantdive.com/news/inspire-brands-files-for-ipo/819819/",
+    "title": "Restaurant Dive: Inspire Brands files for IPO (May 2026)"
+   },
+   {
+    "brand": "Jimmy John's",
+    "src": "https://www.restaurantdive.com/news/inspire-brands-files-for-ipo/819819/",
+    "title": "Restaurant Dive: Inspire Brands files for IPO (May 2026)"
+   },
+   {
+    "brand": "Dunkin'",
+    "src": "https://www.restaurantdive.com/news/inspire-brands-files-for-ipo/819819/",
+    "title": "Restaurant Dive: Inspire Brands files for IPO (May 2026)"
+   },
+   {
+    "brand": "Baskin-Robbins",
+    "src": "https://www.restaurantdive.com/news/inspire-brands-files-for-ipo/819819/",
+    "title": "Restaurant Dive: Inspire Brands files for IPO (May 2026)"
+   }
+  ]
+ },
+ "subway": {
+  "add": [
+   {
+    "brand": "Subway",
+    "src": "https://newsroom.subway.com/2024-04-30-Subway-R-Sale-to-Roark-is-Complete",
+    "title": "Subway newsroom: sale to Roark complete"
+   }
+  ]
+ },
+ "goto-foods": {
+  "add": [
+   {
+    "brand": "Auntie Anne's",
+    "src": "https://gotofoods.com/about",
+    "title": "GoTo Foods: about"
+   },
+   {
+    "brand": "Carvel",
+    "src": "https://gotofoods.com/about",
+    "title": "GoTo Foods: about"
+   },
+   {
+    "brand": "Cinnabon",
+    "src": "https://gotofoods.com/about",
+    "title": "GoTo Foods: about"
+   },
+   {
+    "brand": "Jamba",
+    "src": "https://gotofoods.com/about",
+    "title": "GoTo Foods: about"
+   },
+   {
+    "brand": "McAlister's Deli",
+    "src": "https://gotofoods.com/about",
+    "title": "GoTo Foods: about"
+   },
+   {
+    "brand": "Moe's Southwest Grill",
+    "src": "https://gotofoods.com/about",
+    "title": "GoTo Foods: about"
+   },
+   {
+    "brand": "Schlotzsky's",
+    "src": "https://gotofoods.com/about",
+    "title": "GoTo Foods: about"
+   }
+  ]
+ },
+ "cke": {
+  "add": [
+   {
+    "brand": "Carl's Jr.",
+    "src": "https://www.qsrweb.com/news/roark-capital-adds-carls-jr-hardees-to-portfolio-with-cke-acquisition/",
+    "title": "QSR Web: Roark adds Carl's Jr., Hardee's with CKE acquisition"
+   },
+   {
+    "brand": "Hardee's",
+    "src": "https://www.qsrweb.com/news/roark-capital-adds-carls-jr-hardees-to-portfolio-with-cke-acquisition/",
+    "title": "QSR Web: Roark adds Carl's Jr., Hardee's with CKE acquisition"
+   }
+  ]
+ },
+ "daves-hot-chicken": {
+  "add": [
+   {
+    "brand": "Dave's Hot Chicken",
+    "src": "https://www.restaurantdive.com/news/daves-hot-chicken-majority-stake-roark-capital/740951/",
+    "title": "Restaurant Dive: Roark takes majority stake in Dave's Hot Chicken"
+   }
+  ]
+ },
+ "pizza-hut": {
+  "add": [
+   {
+    "brand": "Pizza Hut",
+    "src": "https://www.qsrmagazine.com/news/yum-brands-completes-sale-of-pizza-hut-to-longrange-capital/",
+    "title": "QSR Magazine: Yum completes sale of Pizza Hut to LongRange Capital"
+   }
+  ]
+ },
+ "o-yum-brands": {
+  "add": [],
+  "remove": [
+   {
+    "brand": "Pizza Hut",
+    "why": "Sold to LongRange Capital in 2026",
+    "src": "https://www.qsrmagazine.com/news/yum-brands-completes-sale-of-pizza-hut-to-longrange-capital/"
+   }
+  ]
+ },
+ "krispy-kreme": {
+  "add": [
+   {
+    "brand": "Krispy Kreme",
+    "src": "https://www.sec.gov/Archives/edgar/data/1857154/000119312526182138/d90101ddef14a.htm",
+    "title": "Krispy Kreme 2026 proxy statement"
+   }
+  ]
+ },
+ "panera-brands": {
+  "add": [
+   {
+    "brand": "Panera Bread",
+    "src": "https://www.restaurantbusinessonline.com/leadership/paul-carbone-named-permanent-ceo-panera-brands",
+    "title": "Restaurant Business: Panera Brands"
+   },
+   {
+    "brand": "Caribou Coffee",
+    "src": "https://www.restaurantbusinessonline.com/leadership/paul-carbone-named-permanent-ceo-panera-brands",
+    "title": "Restaurant Business: Panera Brands"
+   },
+   {
+    "brand": "Einstein Bros. Bagels",
+    "src": "https://www.restaurantbusinessonline.com/leadership/paul-carbone-named-permanent-ceo-panera-brands",
+    "title": "Restaurant Business: Panera Brands"
+   },
+   {
+    "brand": "Bruegger's Bagels",
+    "src": "https://www.restaurantbusinessonline.com/leadership/paul-carbone-named-permanent-ceo-panera-brands",
+    "title": "Restaurant Business: Panera Brands"
+   },
+   {
+    "brand": "Noah's New York Bagels",
+    "src": "https://www.restaurantbusinessonline.com/leadership/paul-carbone-named-permanent-ceo-panera-brands",
+    "title": "Restaurant Business: Panera Brands"
+   },
+   {
+    "brand": "Manhattan Bagel",
+    "src": "https://www.restaurantbusinessonline.com/leadership/paul-carbone-named-permanent-ceo-panera-brands",
+    "title": "Restaurant Business: Panera Brands"
+   }
+  ]
+ },
+ "pret": {
+  "add": [
+   {
+    "brand": "Pret A Manger",
+    "src": "https://www.grocerygazette.co.uk/2026/04/13/pret-owner-jab-swings-back-to-profit-after-13-7bn-jde-peets-deal/",
+    "title": "Grocery Gazette: Pret owner JAB"
+   }
+  ]
+ },
+ "pernod-ricard": {
+  "add": [
+   {
+    "brand": "Absolut",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Jameson",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Malibu",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Kahlúa",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Beefeater",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Chivas Regal",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "The Glenlivet",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Martell",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Mumm",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Perrier-Jouët",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Royal Salute",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Ballantine’s",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Jefferson’s",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Rabbit Hole",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Smooth Ambler",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "TX Whiskey",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Código 1530",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Monkey 47",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Malfy",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Lillet",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Redbreast",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Midleton Very Rare",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Powers",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Plymouth Gin",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Seagram’s Gin",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Aberlour",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Del Maguey",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Altos Tequila",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Italicus",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Ricard",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Pernod",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   },
+   {
+    "brand": "Mumm Napa",
+    "src": "https://pernod-ricard.com/en/house-brands",
+    "title": "Pernod Ricard: House of Brands"
+   }
+  ]
+ },
+ "bacardi": {
+  "add": [
+   {
+    "brand": "Bacardí",
+    "src": "https://www.bacardilimited.com/our-brands",
+    "title": "Bacardi Limited: our brands"
+   },
+   {
+    "brand": "Grey Goose",
+    "src": "https://www.bacardilimited.com/our-brands",
+    "title": "Bacardi Limited: our brands"
+   },
+   {
+    "brand": "Patrón",
+    "src": "https://www.bacardilimited.com/our-brands",
+    "title": "Bacardi Limited: our brands"
+   },
+   {
+    "brand": "Martini",
+    "src": "https://www.bacardilimited.com/our-brands",
+    "title": "Bacardi Limited: our brands"
+   },
+   {
+    "brand": "Dewar’s",
+    "src": "https://www.bacardilimited.com/our-brands",
+    "title": "Bacardi Limited: our brands"
+   },
+   {
+    "brand": "Bombay Sapphire",
+    "src": "https://www.bacardilimited.com/our-brands",
+    "title": "Bacardi Limited: our brands"
+   }
+  ]
+ },
+ "heineken": {
+  "add": [
+   {
+    "brand": "Heineken",
+    "src": "https://3blmedia.com/Profiles/HEINEKEN-USA",
+    "title": "3BL Media: HEINEKEN USA brands"
+   },
+   {
+    "brand": "Dos Equis",
+    "src": "https://3blmedia.com/Profiles/HEINEKEN-USA",
+    "title": "3BL Media: HEINEKEN USA brands"
+   },
+   {
+    "brand": "Tecate",
+    "src": "https://3blmedia.com/Profiles/HEINEKEN-USA",
+    "title": "3BL Media: HEINEKEN USA brands"
+   },
+   {
+    "brand": "Strongbow",
+    "src": "https://3blmedia.com/Profiles/HEINEKEN-USA",
+    "title": "3BL Media: HEINEKEN USA brands"
+   },
+   {
+    "brand": "Amstel Light",
+    "src": "https://3blmedia.com/Profiles/HEINEKEN-USA",
+    "title": "3BL Media: HEINEKEN USA brands"
+   },
+   {
+    "brand": "Newcastle Brown Ale",
+    "src": "https://3blmedia.com/Profiles/HEINEKEN-USA",
+    "title": "3BL Media: HEINEKEN USA brands"
+   },
+   {
+    "brand": "Red Stripe",
+    "src": "https://3blmedia.com/Profiles/HEINEKEN-USA",
+    "title": "3BL Media: HEINEKEN USA brands"
+   },
+   {
+    "brand": "Sol",
+    "src": "https://3blmedia.com/Profiles/HEINEKEN-USA",
+    "title": "3BL Media: HEINEKEN USA brands"
+   },
+   {
+    "brand": "Indio",
+    "src": "https://3blmedia.com/Profiles/HEINEKEN-USA",
+    "title": "3BL Media: HEINEKEN USA brands"
+   },
+   {
+    "brand": "Carta Blanca",
+    "src": "https://3blmedia.com/Profiles/HEINEKEN-USA",
+    "title": "3BL Media: HEINEKEN USA brands"
+   },
+   {
+    "brand": "Bohemia",
+    "src": "https://3blmedia.com/Profiles/HEINEKEN-USA",
+    "title": "3BL Media: HEINEKEN USA brands"
+   }
+  ]
+ },
+ "lactalis": {
+  "add": [
+   {
+    "brand": "Yoplait",
+    "src": "https://www.lactalis.com/wp-content/uploads/2025/07/20250630-Lactalis-USA-Midwest-Yogurt-Closing-Acquisition-Release.pdf",
+    "title": "Lactalis USA: brands (June 2025 release)"
+   },
+   {
+    "brand": "Go-Gurt",
+    "src": "https://www.lactalis.com/wp-content/uploads/2025/07/20250630-Lactalis-USA-Midwest-Yogurt-Closing-Acquisition-Release.pdf",
+    "title": "Lactalis USA: brands (June 2025 release)"
+   },
+   {
+    "brand": "Oui",
+    "src": "https://www.lactalis.com/wp-content/uploads/2025/07/20250630-Lactalis-USA-Midwest-Yogurt-Closing-Acquisition-Release.pdf",
+    "title": "Lactalis USA: brands (June 2025 release)"
+   },
+   {
+    "brand": "Mountain High",
+    "src": "https://www.lactalis.com/wp-content/uploads/2025/07/20250630-Lactalis-USA-Midwest-Yogurt-Closing-Acquisition-Release.pdf",
+    "title": "Lactalis USA: brands (June 2025 release)"
+   },
+   {
+    "brand": ":ratio",
+    "src": "https://www.lactalis.com/wp-content/uploads/2025/07/20250630-Lactalis-USA-Midwest-Yogurt-Closing-Acquisition-Release.pdf",
+    "title": "Lactalis USA: brands (June 2025 release)"
+   },
+   {
+    "brand": "Galbani",
+    "src": "https://www.lactalis.com/wp-content/uploads/2025/07/20250630-Lactalis-USA-Midwest-Yogurt-Closing-Acquisition-Release.pdf",
+    "title": "Lactalis USA: brands (June 2025 release)"
+   },
+   {
+    "brand": "Président",
+    "src": "https://www.lactalis.com/wp-content/uploads/2025/07/20250630-Lactalis-USA-Midwest-Yogurt-Closing-Acquisition-Release.pdf",
+    "title": "Lactalis USA: brands (June 2025 release)"
+   },
+   {
+    "brand": "Black Diamond",
+    "src": "https://www.lactalis.com/wp-content/uploads/2025/07/20250630-Lactalis-USA-Midwest-Yogurt-Closing-Acquisition-Release.pdf",
+    "title": "Lactalis USA: brands (June 2025 release)"
+   },
+   {
+    "brand": "Parmalat",
+    "src": "https://www.lactalis.com/wp-content/uploads/2025/07/20250630-Lactalis-USA-Midwest-Yogurt-Closing-Acquisition-Release.pdf",
+    "title": "Lactalis USA: brands (June 2025 release)"
+   },
+   {
+    "brand": "siggi’s",
+    "src": "https://www.lactalis.com/wp-content/uploads/2025/07/20250630-Lactalis-USA-Midwest-Yogurt-Closing-Acquisition-Release.pdf",
+    "title": "Lactalis USA: brands (June 2025 release)"
+   },
+   {
+    "brand": "Stonyfield Organic",
+    "src": "https://www.lactalis.com/wp-content/uploads/2025/07/20250630-Lactalis-USA-Midwest-Yogurt-Closing-Acquisition-Release.pdf",
+    "title": "Lactalis USA: brands (June 2025 release)"
+   },
+   {
+    "brand": "Brown Cow",
+    "src": "https://www.lactalis.com/wp-content/uploads/2025/07/20250630-Lactalis-USA-Midwest-Yogurt-Closing-Acquisition-Release.pdf",
+    "title": "Lactalis USA: brands (June 2025 release)"
+   },
+   {
+    "brand": "Green Mountain Creamery",
+    "src": "https://www.lactalis.com/wp-content/uploads/2025/07/20250630-Lactalis-USA-Midwest-Yogurt-Closing-Acquisition-Release.pdf",
+    "title": "Lactalis USA: brands (June 2025 release)"
+   },
+   {
+    "brand": "Breakstone’s",
+    "src": "https://www.lactalis.com/wp-content/uploads/2025/07/20250630-Lactalis-USA-Midwest-Yogurt-Closing-Acquisition-Release.pdf",
+    "title": "Lactalis USA: brands (June 2025 release)"
+   },
+   {
+    "brand": "Cracker Barrel cheese",
+    "src": "https://www.lactalis.com/wp-content/uploads/2025/07/20250630-Lactalis-USA-Midwest-Yogurt-Closing-Acquisition-Release.pdf",
+    "title": "Lactalis USA: brands (June 2025 release)"
+   },
+   {
+    "brand": "Karoun",
+    "src": "https://www.lactalis.com/wp-content/uploads/2025/07/20250630-Lactalis-USA-Midwest-Yogurt-Closing-Acquisition-Release.pdf",
+    "title": "Lactalis USA: brands (June 2025 release)"
+   },
+   {
+    "brand": "Knudsen",
+    "src": "https://www.businesswire.com/news/home/20200915006042/en/Lactalis-Group-Announces-Agreement-to-Acquire-Kraft-Heinz%E2%80%99s-Natural-Cheese-Division",
+    "title": "Business Wire: Lactalis to acquire Kraft Heinz natural cheese"
+   },
+   {
+    "brand": "Polly-O",
+    "src": "https://www.businesswire.com/news/home/20200915006042/en/Lactalis-Group-Announces-Agreement-to-Acquire-Kraft-Heinz%E2%80%99s-Natural-Cheese-Division",
+    "title": "Business Wire: Lactalis to acquire Kraft Heinz natural cheese"
+   },
+   {
+    "brand": "Athenos",
+    "src": "https://www.businesswire.com/news/home/20200915006042/en/Lactalis-Group-Announces-Agreement-to-Acquire-Kraft-Heinz%E2%80%99s-Natural-Cheese-Division",
+    "title": "Business Wire: Lactalis to acquire Kraft Heinz natural cheese"
+   }
+  ]
+ },
+ "dfa": {
+  "add": [],
+  "remove": [
+   {
+    "brand": "Breakstone’s",
+    "why": "The Breakstone’s brand belongs to Lactalis, which bought it from Kraft Heinz in 2021",
+    "src": "https://www.businesswire.com/news/home/20200915006042/en/Lactalis-Group-Announces-Agreement-to-Acquire-Kraft-Heinz%E2%80%99s-Natural-Cheese-Division"
+   }
+  ]
+ },
+ "jbs": {
+  "add": [
+   {
+    "brand": "Swift",
+    "src": "https://www.sec.gov/Archives/edgar/data/0001791942/000121390026034213/ea0282342-20f_jbsnv.htm",
+    "title": "JBS N.V. 2025 Form 20-F"
+   }
+  ]
+ },
+ "pepsico": {
+  "add": [
+   {
+    "brand": "PopCorners",
+    "src": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+    "title": "PepsiCo 2025 Form 10-K: our brands and intellectual property rights"
+   },
+   {
+    "brand": "Grandma’s",
+    "src": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+    "title": "PepsiCo 2025 Form 10-K: our brands and intellectual property rights"
+   },
+   {
+    "brand": "Pasta Roni",
+    "src": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+    "title": "PepsiCo 2025 Form 10-K: our brands and intellectual property rights"
+   },
+   {
+    "brand": "Quaker Chewy",
+    "src": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+    "title": "PepsiCo 2025 Form 10-K: our brands and intellectual property rights"
+   },
+   {
+    "brand": "Munchies",
+    "src": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+    "title": "PepsiCo 2025 Form 10-K: our brands and intellectual property rights"
+   },
+   {
+    "brand": "Mountain Dew Kickstart",
+    "src": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+    "title": "PepsiCo 2025 Form 10-K: our brands and intellectual property rights"
+   },
+   {
+    "brand": "Diet Pepsi",
+    "src": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+    "title": "PepsiCo 2025 Form 10-K: our brands and intellectual property rights"
+   },
+   {
+    "brand": "SoBe",
+    "src": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+    "title": "PepsiCo 2025 Form 10-K: our brands and intellectual property rights"
+   },
+   {
+    "brand": "Manzanita Sol",
+    "src": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+    "title": "PepsiCo 2025 Form 10-K: our brands and intellectual property rights"
+   },
+   {
+    "brand": "Amp Energy",
+    "src": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+    "title": "PepsiCo 2025 Form 10-K: our brands and intellectual property rights"
+   },
+   {
+    "brand": "Near East",
+    "src": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+    "title": "PepsiCo 2025 Form 10-K: our brands and intellectual property rights"
+   },
+   {
+    "brand": "Health Warrior",
+    "src": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+    "title": "PepsiCo 2025 Form 10-K: our brands and intellectual property rights"
+   },
+   {
+    "brand": "Stubborn Soda",
+    "src": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+    "title": "PepsiCo 2025 Form 10-K: our brands and intellectual property rights"
+   },
+   {
+    "brand": "Santitas",
+    "src": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+    "title": "PepsiCo 2025 Form 10-K: our brands and intellectual property rights"
+   },
+   {
+    "brand": "Frito-Lay",
+    "src": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+    "title": "PepsiCo 2025 Form 10-K: our brands and intellectual property rights"
+   },
+   {
+    "brand": "Quaker Simply Granola",
+    "src": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+    "title": "PepsiCo 2025 Form 10-K: our brands and intellectual property rights"
+   }
+  ]
+ },
+ "cocacola": {
+  "add": [
+   {
+    "brand": "Barq’s",
+    "src": "https://www.coca-cola.com/us/en/sitemap",
+    "title": "Coca-Cola US: brands (site map)"
+   },
+   {
+    "brand": "Mello Yello",
+    "src": "https://www.coca-cola.com/us/en/sitemap",
+    "title": "Coca-Cola US: brands (site map)"
+   },
+   {
+    "brand": "Mr. Pibb",
+    "src": "https://www.coca-cola.com/us/en/sitemap",
+    "title": "Coca-Cola US: brands (site map)"
+   },
+   {
+    "brand": "Hi-C",
+    "src": "https://www.coca-cola.com/us/en/sitemap",
+    "title": "Coca-Cola US: brands (site map)"
+   },
+   {
+    "brand": "Seagram’s ginger ale",
+    "src": "https://www.coca-cola.com/us/en/sitemap",
+    "title": "Coca-Cola US: brands (site map)"
+   },
+   {
+    "brand": "Hubert’s Lemonade",
+    "src": "https://www.coca-cola.com/us/en/sitemap",
+    "title": "Coca-Cola US: brands (site map)"
+   },
+   {
+    "brand": "Moxie",
+    "src": "https://www.coca-cola.com/us/en/sitemap",
+    "title": "Coca-Cola US: brands (site map)"
+   },
+   {
+    "brand": "Coca-Cola Zero Sugar",
+    "src": "https://www.coca-cola.com/us/en/sitemap",
+    "title": "Coca-Cola US: brands (site map)"
+   },
+   {
+    "brand": "fairlife Core Power",
+    "src": "https://www.coca-cola.com/us/en/sitemap",
+    "title": "Coca-Cola US: brands (site map)"
+   }
+  ]
+ },
+ "hershey": {
+  "add": [
+   {
+    "brand": "Almond Joy",
+    "src": "https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "Mounds",
+    "src": "https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "York",
+    "src": "https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "Heath",
+    "src": "https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "Whoppers",
+    "src": "https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "Milk Duds",
+    "src": "https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "Payday",
+    "src": "https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "Good & Plenty",
+    "src": "https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "Rolo",
+    "src": "https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "Zero",
+    "src": "https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "Jolly Rancher",
+    "src": "https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "ONE",
+    "src": "https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   },
+   {
+    "brand": "Fulfil",
+    "src": "https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm",
+    "title": "Hershey 2025 Form 10-K"
+   }
+  ]
+ },
+ "mondelez": {
+  "add": [
+   {
+    "brand": "Nabisco",
+    "src": "https://www.sec.gov/Archives/edgar/data/1103982/000162828026005345/mdlz-20251231.htm",
+    "title": "Mondelez 2025 Form 10-K"
+   },
+   {
+    "brand": "Premium",
+    "src": "https://www.sec.gov/Archives/edgar/data/1103982/000162828026005345/mdlz-20251231.htm",
+    "title": "Mondelez 2025 Form 10-K"
+   }
+  ]
+ },
+ "kraft": {
+  "add": [
+   {
+    "brand": "Kraft Mac & Cheese",
+    "src": "https://www.kraftheinz.com/products",
+    "title": "Kraft Heinz: our beloved products"
+   },
+   {
+    "brand": "Kraft Singles",
+    "src": "https://www.kraftheinz.com/products",
+    "title": "Kraft Heinz: our beloved products"
+   },
+   {
+    "brand": "Stove Top",
+    "src": "https://www.kraftheinz.com/products",
+    "title": "Kraft Heinz: our beloved products"
+   },
+   {
+    "brand": "MiO",
+    "src": "https://www.kraftheinz.com/products",
+    "title": "Kraft Heinz: our beloved products"
+   },
+   {
+    "brand": "Delimex",
+    "src": "https://www.kraftheinz.com/products",
+    "title": "Kraft Heinz: our beloved products"
+   },
+   {
+    "brand": "Sure-Jell",
+    "src": "https://www.kraftheinz.com/products",
+    "title": "Kraft Heinz: our beloved products"
+   },
+   {
+    "brand": "Capri Sun",
+    "src": "https://www.sec.gov/Archives/edgar/data/1637459/000163745926000009/khc-20251227.htm",
+    "title": "Kraft Heinz 2025 Form 10-K"
+   },
+   {
+    "brand": "Cool Whip",
+    "src": "https://www.sec.gov/Archives/edgar/data/1637459/000163745926000009/khc-20251227.htm",
+    "title": "Kraft Heinz 2025 Form 10-K"
+   },
+   {
+    "brand": "Bagel Bites",
+    "src": "https://www.sec.gov/Archives/edgar/data/1637459/000163745926000009/khc-20251227.htm",
+    "title": "Kraft Heinz 2025 Form 10-K"
+   }
+  ]
+ },
+ "generalmills": {
+  "add": [
+   {
+    "brand": "Nudges",
+    "src": "https://www.sec.gov/Archives/edgar/data/40704/000162828026046466/gis-20260531.htm",
+    "title": "General Mills fiscal 2026 Form 10-K: trademarks"
+   },
+   {
+    "brand": "Wilderness",
+    "src": "https://www.sec.gov/Archives/edgar/data/40704/000162828026046466/gis-20260531.htm",
+    "title": "General Mills fiscal 2026 Form 10-K: trademarks"
+   }
+  ]
+ },
+ "smucker": {
+  "add": [
+   {
+    "brand": "1850",
+    "src": "https://www.sec.gov/Archives/edgar/data/91419/000009141926000050/sjm-20260430.htm",
+    "title": "Smucker fiscal 2026 Form 10-K"
+   }
+  ]
+ },
+ "campbells": {
+  "add": [
+   {
+    "brand": "Chunky",
+    "src": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000026/cpb-20260802.htm",
+    "title": "Campbell’s fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Milano",
+    "src": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000026/cpb-20260802.htm",
+    "title": "Campbell’s fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Pretzel Crisps",
+    "src": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000026/cpb-20260802.htm",
+    "title": "Campbell’s fiscal 2026 Form 10-K"
+   }
+  ]
+ },
+ "conagra-brands": {
+  "add": [
+   {
+    "brand": "PAM",
+    "src": "https://www.sec.gov/Archives/edgar/data/23217/000110465926083905/tmb-20260531x10k.htm",
+    "title": "Conagra fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Earth Balance",
+    "src": "https://www.sec.gov/Archives/edgar/data/23217/000110465926083905/tmb-20260531x10k.htm",
+    "title": "Conagra fiscal 2026 Form 10-K"
+   }
+  ]
+ },
+ "post-holdings": {
+  "add": [
+   {
+    "brand": "Pebbles",
+    "src": "https://www.sec.gov/Archives/edgar/data/1530950/000153095026000101/post-20260930.htm",
+    "title": "Post Holdings fiscal 2026 Form 10-K: trademarks"
+   },
+   {
+    "brand": "Bob Evans",
+    "src": "https://www.sec.gov/Archives/edgar/data/1530950/000153095026000101/post-20260930.htm",
+    "title": "Post Holdings fiscal 2026 Form 10-K: trademarks"
+   },
+   {
+    "brand": "Better Oats",
+    "src": "https://www.sec.gov/Archives/edgar/data/1530950/000153095026000101/post-20260930.htm",
+    "title": "Post Holdings fiscal 2026 Form 10-K: trademarks"
+   },
+   {
+    "brand": "Spoon Size Shredded Wheat",
+    "src": "https://www.sec.gov/Archives/edgar/data/1530950/000153095026000101/post-20260930.htm",
+    "title": "Post Holdings fiscal 2026 Form 10-K: trademarks"
+   },
+   {
+    "brand": "Post Bran Flakes",
+    "src": "https://www.sec.gov/Archives/edgar/data/1530950/000153095026000101/post-20260930.htm",
+    "title": "Post Holdings fiscal 2026 Form 10-K: trademarks"
+   }
+  ]
+ },
+ "hormel": {
+  "add": [
+   {
+    "brand": "Hormel",
+    "src": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000071/hrl-20261025.htm",
+    "title": "Hormel fiscal 2026 Form 10-K: trademarks"
+   },
+   {
+    "brand": "Wholly",
+    "src": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000071/hrl-20261025.htm",
+    "title": "Hormel fiscal 2026 Form 10-K: trademarks"
+   },
+   {
+    "brand": "Don Miguel",
+    "src": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000071/hrl-20261025.htm",
+    "title": "Hormel fiscal 2026 Form 10-K: trademarks"
+   },
+   {
+    "brand": "Square Table",
+    "src": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000071/hrl-20261025.htm",
+    "title": "Hormel fiscal 2026 Form 10-K: trademarks"
+   },
+   {
+    "brand": "Old Smokehouse",
+    "src": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000071/hrl-20261025.htm",
+    "title": "Hormel fiscal 2026 Form 10-K: trademarks"
+   },
+   {
+    "brand": "Bacon 1",
+    "src": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000071/hrl-20261025.htm",
+    "title": "Hormel fiscal 2026 Form 10-K: trademarks"
+   }
+  ]
+ },
+ "constellation-brands": {
+  "add": [
+   {
+    "brand": "Ruffino",
+    "src": "https://www.sec.gov/Archives/edgar/data/16918/000001691826000011/stz-20260228.htm",
+    "title": "Constellation Brands fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "My Favorite Neighbor",
+    "src": "https://www.sec.gov/Archives/edgar/data/16918/000001691826000011/stz-20260228.htm",
+    "title": "Constellation Brands fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Mi Campo",
+    "src": "https://www.sec.gov/Archives/edgar/data/16918/000001691826000011/stz-20260228.htm",
+    "title": "Constellation Brands fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Mount Veeder",
+    "src": "https://www.sec.gov/Archives/edgar/data/16918/000001691826000011/stz-20260228.htm",
+    "title": "Constellation Brands fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Sea Smoke",
+    "src": "https://www.sec.gov/Archives/edgar/data/16918/000001691826000011/stz-20260228.htm",
+    "title": "Constellation Brands fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Nelson’s Green Brier",
+    "src": "https://www.sec.gov/Archives/edgar/data/16918/000001691826000011/stz-20260228.htm",
+    "title": "Constellation Brands fiscal 2026 Form 10-K"
+   }
+  ]
+ },
+ "monster-beverage": {
+  "add": [
+   {
+    "brand": "Java Monster",
+    "src": "https://www.sec.gov/Archives/edgar/data/865752/000110465926020831/mnst-20251231x10k.htm",
+    "title": "Monster Beverage 2025 Form 10-K"
+   },
+   {
+    "brand": "Juice Monster",
+    "src": "https://www.sec.gov/Archives/edgar/data/865752/000110465926020831/mnst-20251231x10k.htm",
+    "title": "Monster Beverage 2025 Form 10-K"
+   },
+   {
+    "brand": "Oskar Blues",
+    "src": "https://www.sec.gov/Archives/edgar/data/865752/000110465926020831/mnst-20251231x10k.htm",
+    "title": "Monster Beverage 2025 Form 10-K"
+   },
+   {
+    "brand": "Cigar City Brewing",
+    "src": "https://www.sec.gov/Archives/edgar/data/865752/000110465926020831/mnst-20251231x10k.htm",
+    "title": "Monster Beverage 2025 Form 10-K"
+   },
+   {
+    "brand": "Deep Ellum Brewing",
+    "src": "https://www.sec.gov/Archives/edgar/data/865752/000110465926020831/mnst-20251231x10k.htm",
+    "title": "Monster Beverage 2025 Form 10-K"
+   },
+   {
+    "brand": "Wasatch Brewery",
+    "src": "https://www.sec.gov/Archives/edgar/data/865752/000110465926020831/mnst-20251231x10k.htm",
+    "title": "Monster Beverage 2025 Form 10-K"
+   },
+   {
+    "brand": "Squatters Craft Beers",
+    "src": "https://www.sec.gov/Archives/edgar/data/865752/000110465926020831/mnst-20251231x10k.htm",
+    "title": "Monster Beverage 2025 Form 10-K"
+   },
+   {
+    "brand": "Perrin Brewing",
+    "src": "https://www.sec.gov/Archives/edgar/data/865752/000110465926020831/mnst-20251231x10k.htm",
+    "title": "Monster Beverage 2025 Form 10-K"
+   },
+   {
+    "brand": "Wild Basin",
+    "src": "https://www.sec.gov/Archives/edgar/data/865752/000110465926020831/mnst-20251231x10k.htm",
+    "title": "Monster Beverage 2025 Form 10-K"
+   }
+  ]
+ },
+ "celsius": {
+  "add": [
+   {
+    "brand": "Celsius",
+    "src": "https://www.sec.gov/Archives/edgar/data/1341766/000119312526154918/d907156ddef14a.htm",
+    "title": "Celsius 2026 proxy statement"
+   },
+   {
+    "brand": "Alani Nu",
+    "src": "https://www.sec.gov/Archives/edgar/data/1341766/000119312526154918/d907156ddef14a.htm",
+    "title": "Celsius 2026 proxy statement"
+   },
+   {
+    "brand": "Rockstar Energy",
+    "src": "https://www.sec.gov/Archives/edgar/data/1341766/000119312526154918/d907156ddef14a.htm",
+    "title": "Celsius 2026 proxy statement"
+   }
+  ]
+ },
+ "primo-brands": {
+  "add": [
+   {
+    "brand": "Poland Spring",
+    "src": "https://www.sec.gov/Archives/edgar/data/2042694/000162828026012779/prmb-20251231.htm",
+    "title": "Primo Brands 2025 Form 10-K"
+   },
+   {
+    "brand": "Deer Park",
+    "src": "https://www.sec.gov/Archives/edgar/data/2042694/000162828026012779/prmb-20251231.htm",
+    "title": "Primo Brands 2025 Form 10-K"
+   },
+   {
+    "brand": "Ozarka",
+    "src": "https://www.sec.gov/Archives/edgar/data/2042694/000162828026012779/prmb-20251231.htm",
+    "title": "Primo Brands 2025 Form 10-K"
+   },
+   {
+    "brand": "Zephyrhills",
+    "src": "https://www.sec.gov/Archives/edgar/data/2042694/000162828026012779/prmb-20251231.htm",
+    "title": "Primo Brands 2025 Form 10-K"
+   },
+   {
+    "brand": "Arrowhead",
+    "src": "https://www.sec.gov/Archives/edgar/data/2042694/000162828026012779/prmb-20251231.htm",
+    "title": "Primo Brands 2025 Form 10-K"
+   },
+   {
+    "brand": "Ice Mountain",
+    "src": "https://www.sec.gov/Archives/edgar/data/2042694/000162828026012779/prmb-20251231.htm",
+    "title": "Primo Brands 2025 Form 10-K"
+   },
+   {
+    "brand": "Pure Life",
+    "src": "https://www.sec.gov/Archives/edgar/data/2042694/000162828026012779/prmb-20251231.htm",
+    "title": "Primo Brands 2025 Form 10-K"
+   },
+   {
+    "brand": "Saratoga",
+    "src": "https://www.sec.gov/Archives/edgar/data/2042694/000162828026012779/prmb-20251231.htm",
+    "title": "Primo Brands 2025 Form 10-K"
+   },
+   {
+    "brand": "Splash Refresher",
+    "src": "https://www.sec.gov/Archives/edgar/data/2042694/000162828026012779/prmb-20251231.htm",
+    "title": "Primo Brands 2025 Form 10-K"
+   },
+   {
+    "brand": "Primo Water",
+    "src": "https://www.sec.gov/Archives/edgar/data/2042694/000162828026012779/prmb-20251231.htm",
+    "title": "Primo Brands 2025 Form 10-K"
+   },
+   {
+    "brand": "Sparkletts",
+    "src": "https://www.sec.gov/Archives/edgar/data/2042694/000162828026012779/prmb-20251231.htm",
+    "title": "Primo Brands 2025 Form 10-K"
+   },
+   {
+    "brand": "Mountain Valley",
+    "src": "https://www.sec.gov/Archives/edgar/data/2042694/000162828026012779/prmb-20251231.htm",
+    "title": "Primo Brands 2025 Form 10-K"
+   }
+  ]
+ },
+ "simply-good-foods": {
+  "add": [
+   {
+    "brand": "Atkins",
+    "src": "https://www.sec.gov/Archives/edgar/data/1702744/000170274426000031/atk-20260829.htm",
+    "title": "Simply Good Foods fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Quest",
+    "src": "https://www.sec.gov/Archives/edgar/data/1702744/000170274426000031/atk-20260829.htm",
+    "title": "Simply Good Foods fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "OWYN",
+    "src": "https://www.sec.gov/Archives/edgar/data/1702744/000170274426000031/atk-20260829.htm",
+    "title": "Simply Good Foods fiscal 2026 Form 10-K"
+   }
+  ]
+ },
+ "mccormick": {
+  "add": [
+   {
+    "brand": "McCormick",
+    "src": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000037/mkc-20251130.htm",
+    "title": "McCormick fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "French's",
+    "src": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000037/mkc-20251130.htm",
+    "title": "McCormick fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Frank's RedHot",
+    "src": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000037/mkc-20251130.htm",
+    "title": "McCormick fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Cholula",
+    "src": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000037/mkc-20251130.htm",
+    "title": "McCormick fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Lawry's",
+    "src": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000037/mkc-20251130.htm",
+    "title": "McCormick fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Old Bay",
+    "src": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000037/mkc-20251130.htm",
+    "title": "McCormick fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Zatarain's",
+    "src": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000037/mkc-20251130.htm",
+    "title": "McCormick fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Simply Asia",
+    "src": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000037/mkc-20251130.htm",
+    "title": "McCormick fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Thai Kitchen",
+    "src": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000037/mkc-20251130.htm",
+    "title": "McCormick fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Stubb's",
+    "src": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000037/mkc-20251130.htm",
+    "title": "McCormick fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Gourmet Garden",
+    "src": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000037/mkc-20251130.htm",
+    "title": "McCormick fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Club House",
+    "src": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000037/mkc-20251130.htm",
+    "title": "McCormick fiscal 2025 Form 10-K"
+   }
+  ]
+ },
+ "flowers-foods": {
+  "add": [
+   {
+    "brand": "Nature's Own",
+    "src": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526071441/flo-20260103.htm",
+    "title": "Flowers Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Dave's Killer Bread",
+    "src": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526071441/flo-20260103.htm",
+    "title": "Flowers Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Wonder",
+    "src": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526071441/flo-20260103.htm",
+    "title": "Flowers Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Canyon Bakehouse",
+    "src": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526071441/flo-20260103.htm",
+    "title": "Flowers Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Tastykake",
+    "src": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526071441/flo-20260103.htm",
+    "title": "Flowers Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Simple Mills",
+    "src": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526071441/flo-20260103.htm",
+    "title": "Flowers Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Sunbeam bread",
+    "src": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526071441/flo-20260103.htm",
+    "title": "Flowers Foods fiscal 2025 Form 10-K"
+   }
+  ]
+ },
+ "bg-foods": {
+  "add": [
+   {
+    "brand": "Green Giant",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Crisco",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Ortega",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Cream of Wheat",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Maple Grove Farms",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Polaner",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Dash",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "B&M",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Bear Creek",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Clabber Girl",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Las Palmas",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Underwood",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Vermont Maid",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Spice Islands",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Weber seasonings",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Durkee",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Ac’cent",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Baker’s Joy",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Mama Mary’s",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "New York Style",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Static Guard",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "SugarTwin",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Grandma’s Molasses",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Brer Rabbit",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Wright’s",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Regina",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Trappey’s",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "McCann's",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   },
+   {
+    "brand": "Tone's",
+    "src": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926022961/bgs-20260103x10k.htm",
+    "title": "B&G Foods fiscal 2025 Form 10-K"
+   }
+  ]
+ },
+ "lamb-weston": {
+  "add": [
+   {
+    "brand": "Grown in Idaho",
+    "src": "https://www.sec.gov/Archives/edgar/data/1679273/000167927326000026/lw-20260531.htm",
+    "title": "Lamb Weston fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Alexia",
+    "src": "https://www.sec.gov/Archives/edgar/data/1679273/000167927326000026/lw-20260531.htm",
+    "title": "Lamb Weston fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Lamb Weston",
+    "src": "https://www.sec.gov/Archives/edgar/data/1679273/000167927326000026/lw-20260531.htm",
+    "title": "Lamb Weston fiscal 2026 Form 10-K"
+   }
+  ]
+ },
+ "jj-snack-foods": {
+  "add": [
+   {
+    "brand": "SuperPretzel",
+    "src": "https://www.sec.gov/Archives/edgar/data/785956/000143774926038299/jjsf20260926_10k.htm",
+    "title": "J&J Snack Foods fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "ICEE",
+    "src": "https://www.sec.gov/Archives/edgar/data/785956/000143774926038299/jjsf20260926_10k.htm",
+    "title": "J&J Snack Foods fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Dippin’ Dots",
+    "src": "https://www.sec.gov/Archives/edgar/data/785956/000143774926038299/jjsf20260926_10k.htm",
+    "title": "J&J Snack Foods fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Brauhaus",
+    "src": "https://www.sec.gov/Archives/edgar/data/785956/000143774926038299/jjsf20260926_10k.htm",
+    "title": "J&J Snack Foods fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Luigi’s",
+    "src": "https://www.sec.gov/Archives/edgar/data/785956/000143774926038299/jjsf20260926_10k.htm",
+    "title": "J&J Snack Foods fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Whole Fruit",
+    "src": "https://www.sec.gov/Archives/edgar/data/785956/000143774926038299/jjsf20260926_10k.htm",
+    "title": "J&J Snack Foods fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Mary B’s",
+    "src": "https://www.sec.gov/Archives/edgar/data/785956/000143774926038299/jjsf20260926_10k.htm",
+    "title": "J&J Snack Foods fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Daddy Ray’s",
+    "src": "https://www.sec.gov/Archives/edgar/data/785956/000143774926038299/jjsf20260926_10k.htm",
+    "title": "J&J Snack Foods fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "California Churros",
+    "src": "https://www.sec.gov/Archives/edgar/data/785956/000143774926038299/jjsf20260926_10k.htm",
+    "title": "J&J Snack Foods fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Philly Swirl",
+    "src": "https://www.sec.gov/Archives/edgar/data/785956/000143774926038299/jjsf20260926_10k.htm",
+    "title": "J&J Snack Foods fiscal 2026 Form 10-K"
+   }
+  ]
+ },
+ "boston-beer": {
+  "add": [
+   {
+    "brand": "Samuel Adams",
+    "src": "https://www.sec.gov/Archives/edgar/data/949870/000119312526067467/sam-20251227.htm",
+    "title": "Boston Beer 2025 Form 10-K"
+   },
+   {
+    "brand": "Twisted Tea",
+    "src": "https://www.sec.gov/Archives/edgar/data/949870/000119312526067467/sam-20251227.htm",
+    "title": "Boston Beer 2025 Form 10-K"
+   },
+   {
+    "brand": "Truly",
+    "src": "https://www.sec.gov/Archives/edgar/data/949870/000119312526067467/sam-20251227.htm",
+    "title": "Boston Beer 2025 Form 10-K"
+   },
+   {
+    "brand": "Angry Orchard",
+    "src": "https://www.sec.gov/Archives/edgar/data/949870/000119312526067467/sam-20251227.htm",
+    "title": "Boston Beer 2025 Form 10-K"
+   },
+   {
+    "brand": "Dogfish Head",
+    "src": "https://www.sec.gov/Archives/edgar/data/949870/000119312526067467/sam-20251227.htm",
+    "title": "Boston Beer 2025 Form 10-K"
+   },
+   {
+    "brand": "Sun Cruiser",
+    "src": "https://www.sec.gov/Archives/edgar/data/949870/000119312526067467/sam-20251227.htm",
+    "title": "Boston Beer 2025 Form 10-K"
+   }
+  ]
+ },
+ "bloomin-brands": {
+  "add": [
+   {
+    "brand": "Outback Steakhouse",
+    "src": "https://www.sec.gov/Archives/edgar/data/1546417/000154641726000009/blmn-20251228.htm",
+    "title": "Bloomin’ Brands 2025 Form 10-K"
+   },
+   {
+    "brand": "Carrabba’s Italian Grill",
+    "src": "https://www.sec.gov/Archives/edgar/data/1546417/000154641726000009/blmn-20251228.htm",
+    "title": "Bloomin’ Brands 2025 Form 10-K"
+   },
+   {
+    "brand": "Bonefish Grill",
+    "src": "https://www.sec.gov/Archives/edgar/data/1546417/000154641726000009/blmn-20251228.htm",
+    "title": "Bloomin’ Brands 2025 Form 10-K"
+   },
+   {
+    "brand": "Fleming’s Prime Steakhouse & Wine Bar",
+    "src": "https://www.sec.gov/Archives/edgar/data/1546417/000154641726000009/blmn-20251228.htm",
+    "title": "Bloomin’ Brands 2025 Form 10-K"
+   },
+   {
+    "brand": "Aussie Grill",
+    "src": "https://www.sec.gov/Archives/edgar/data/1546417/000154641726000009/blmn-20251228.htm",
+    "title": "Bloomin’ Brands 2025 Form 10-K"
+   }
+  ]
+ },
+ "brinker": {
+  "add": [
+   {
+    "brand": "Chili’s",
+    "src": "https://www.sec.gov/Archives/edgar/data/703351/000070335126000029/eat-20260624.htm",
+    "title": "Brinker fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Maggiano’s Little Italy",
+    "src": "https://www.sec.gov/Archives/edgar/data/703351/000070335126000029/eat-20260624.htm",
+    "title": "Brinker fiscal 2026 Form 10-K"
+   }
+  ]
+ },
+ "dine-brands": {
+  "add": [
+   {
+    "brand": "Applebee’s",
+    "src": "https://www.sec.gov/Archives/edgar/data/49754/000162828026011393/din-20251228.htm",
+    "title": "Dine Brands 2025 Form 10-K"
+   },
+   {
+    "brand": "IHOP",
+    "src": "https://www.sec.gov/Archives/edgar/data/49754/000162828026011393/din-20251228.htm",
+    "title": "Dine Brands 2025 Form 10-K"
+   },
+   {
+    "brand": "Fuzzy’s Taco Shop",
+    "src": "https://www.sec.gov/Archives/edgar/data/49754/000162828026011393/din-20251228.htm",
+    "title": "Dine Brands 2025 Form 10-K"
+   }
+  ]
+ },
+ "texas-roadhouse": {
+  "add": [
+   {
+    "brand": "Texas Roadhouse",
+    "src": "https://www.sec.gov/Archives/edgar/data/1289460/000110465926021292/txrh-20251230x10k.htm",
+    "title": "Texas Roadhouse 2025 Form 10-K"
+   },
+   {
+    "brand": "Bubba’s 33",
+    "src": "https://www.sec.gov/Archives/edgar/data/1289460/000110465926021292/txrh-20251230x10k.htm",
+    "title": "Texas Roadhouse 2025 Form 10-K"
+   },
+   {
+    "brand": "Jaggers",
+    "src": "https://www.sec.gov/Archives/edgar/data/1289460/000110465926021292/txrh-20251230x10k.htm",
+    "title": "Texas Roadhouse 2025 Form 10-K"
+   }
+  ]
+ },
+ "cracker-barrel": {
+  "add": [
+   {
+    "brand": "Cracker Barrel",
+    "src": "https://www.sec.gov/Archives/edgar/data/1067294/000110465926110772/cbrl-20260731x10k.htm",
+    "title": "Cracker Barrel fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Maple Street Biscuit Company",
+    "src": "https://www.sec.gov/Archives/edgar/data/1067294/000110465926110772/cbrl-20260731x10k.htm",
+    "title": "Cracker Barrel fiscal 2026 Form 10-K"
+   }
+  ]
+ },
+ "cheesecake-factory": {
+  "add": [
+   {
+    "brand": "The Cheesecake Factory",
+    "src": "https://www.sec.gov/Archives/edgar/data/887596/000110465926018643/cake-20251230x10k.htm",
+    "title": "Cheesecake Factory 2025 Form 10-K"
+   },
+   {
+    "brand": "North Italia",
+    "src": "https://www.sec.gov/Archives/edgar/data/887596/000110465926018643/cake-20251230x10k.htm",
+    "title": "Cheesecake Factory 2025 Form 10-K"
+   },
+   {
+    "brand": "Flower Child",
+    "src": "https://www.sec.gov/Archives/edgar/data/887596/000110465926018643/cake-20251230x10k.htm",
+    "title": "Cheesecake Factory 2025 Form 10-K"
+   },
+   {
+    "brand": "Grand Lux Cafe",
+    "src": "https://www.sec.gov/Archives/edgar/data/887596/000110465926018643/cake-20251230x10k.htm",
+    "title": "Cheesecake Factory 2025 Form 10-K"
+   },
+   {
+    "brand": "Culinary Dropout",
+    "src": "https://www.sec.gov/Archives/edgar/data/887596/000110465926018643/cake-20251230x10k.htm",
+    "title": "Cheesecake Factory 2025 Form 10-K"
+   }
+  ]
+ },
+ "starbucks": {
+  "add": [
+   {
+    "brand": "Frappuccino",
+    "src": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+    "title": "Starbucks fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Starbucks Doubleshot",
+    "src": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+    "title": "Starbucks fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Princi",
+    "src": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+    "title": "Starbucks fiscal 2026 Form 10-K"
+   },
+   {
+    "brand": "Starbucks Reserve Roastery",
+    "src": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+    "title": "Starbucks fiscal 2026 Form 10-K"
+   }
+  ]
+ },
+ "magnum": {
+  "add": [
+   {
+    "brand": "Talenti",
+    "src": "https://www.fooddive.com/news/magnum-ice-cream-innovation-post-unilever-split/825094/",
+    "title": "Food Dive: Magnum Ice Cream after the Unilever split (Aug 24, 2026)"
+   },
+   {
+    "brand": "Yasso",
+    "src": "https://www.fooddive.com/news/magnum-ice-cream-innovation-post-unilever-split/825094/",
+    "title": "Food Dive: Magnum Ice Cream after the Unilever split (Aug 24, 2026)"
+   },
+   {
+    "brand": "Good Humor",
+    "src": "https://www.fooddive.com/news/magnum-ice-cream-innovation-post-unilever-split/825094/",
+    "title": "Food Dive: Magnum Ice Cream after the Unilever split (Aug 24, 2026)"
+   },
+   {
+    "brand": "Breyers",
+    "src": "https://www.fooddive.com/news/magnum-ice-cream-innovation-post-unilever-split/825094/",
+    "title": "Food Dive: Magnum Ice Cream after the Unilever split (Aug 24, 2026)"
+   },
+   {
+    "brand": "Cornetto",
+    "src": "https://corporate.magnumicecream.com/en/our-company.html",
+    "title": "The Magnum Ice Cream Company: our company"
+   }
+  ]
+ },
+ "danone": {
+  "add": [
+   {
+    "brand": "Oikos",
+    "src": "https://careers.danone.com/us/en/Brands.html",
+    "title": "Danone North America: our brands"
+   },
+   {
+    "brand": "Silk",
+    "src": "https://careers.danone.com/us/en/Brands.html",
+    "title": "Danone North America: our brands"
+   },
+   {
+    "brand": "Dannon",
+    "src": "https://careers.danone.com/us/en/Brands.html",
+    "title": "Danone North America: our brands"
+   },
+   {
+    "brand": "International Delight",
+    "src": "https://careers.danone.com/us/en/Brands.html",
+    "title": "Danone North America: our brands"
+   },
+   {
+    "brand": "Activia",
+    "src": "https://careers.danone.com/us/en/Brands.html",
+    "title": "Danone North America: our brands"
+   },
+   {
+    "brand": "STōK",
+    "src": "https://careers.danone.com/us/en/Brands.html",
+    "title": "Danone North America: our brands"
+   },
+   {
+    "brand": "Danimals",
+    "src": "https://careers.danone.com/us/en/Brands.html",
+    "title": "Danone North America: our brands"
+   },
+   {
+    "brand": "Light + Fit",
+    "src": "https://careers.danone.com/us/en/Brands.html",
+    "title": "Danone North America: our brands"
+   },
+   {
+    "brand": "evian",
+    "src": "https://careers.danone.com/us/en/Brands.html",
+    "title": "Danone North America: our brands"
+   },
+   {
+    "brand": "Happy Family",
+    "src": "https://careers.danone.com/us/en/Brands.html",
+    "title": "Danone North America: our brands"
+   },
+   {
+    "brand": "So Delicious",
+    "src": "https://careers.danone.com/us/en/Brands.html",
+    "title": "Danone North America: our brands"
+   },
+   {
+    "brand": "Too Good & Co.",
+    "src": "https://careers.danone.com/us/en/Brands.html",
+    "title": "Danone North America: our brands"
+   },
+   {
+    "brand": "YoCrunch",
+    "src": "https://careers.danone.com/us/en/Brands.html",
+    "title": "Danone North America: our brands"
+   },
+   {
+    "brand": "Aptamil",
+    "src": "https://careers.danone.com/us/en/Brands.html",
+    "title": "Danone North America: our brands"
+   }
+  ]
+ },
+ "campari": {
+  "add": [
+   {
+    "brand": "Aperol",
+    "src": "https://www.camparigroup.com/sites/default/files/homepage/Corporate%20Presentation%202024_%20Final_3.pdf",
+    "title": "Campari Group corporate presentation"
+   },
+   {
+    "brand": "Campari",
+    "src": "https://www.camparigroup.com/sites/default/files/homepage/Corporate%20Presentation%202024_%20Final_3.pdf",
+    "title": "Campari Group corporate presentation"
+   },
+   {
+    "brand": "Wild Turkey",
+    "src": "https://www.camparigroup.com/sites/default/files/homepage/Corporate%20Presentation%202024_%20Final_3.pdf",
+    "title": "Campari Group corporate presentation"
+   },
+   {
+    "brand": "Grand Marnier",
+    "src": "https://www.camparigroup.com/sites/default/files/homepage/Corporate%20Presentation%202024_%20Final_3.pdf",
+    "title": "Campari Group corporate presentation"
+   },
+   {
+    "brand": "Espolòn",
+    "src": "https://www.camparigroup.com/sites/default/files/homepage/Corporate%20Presentation%202024_%20Final_3.pdf",
+    "title": "Campari Group corporate presentation"
+   },
+   {
+    "brand": "Courvoisier",
+    "src": "https://www.camparigroup.com/sites/default/files/homepage/Corporate%20Presentation%202024_%20Final_3.pdf",
+    "title": "Campari Group corporate presentation"
+   },
+   {
+    "brand": "Appleton Estate",
+    "src": "https://www.camparigroup.com/sites/default/files/homepage/Corporate%20Presentation%202024_%20Final_3.pdf",
+    "title": "Campari Group corporate presentation"
+   }
+  ]
+ },
+ "suntory-global-spirits": {
+  "add": [
+   {
+    "brand": "Jim Beam",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Maker’s Mark",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Knob Creek",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Basil Hayden",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Booker’s",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Baker’s Bourbon",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Legent",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Yamazaki",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Hakushu",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Hibiki",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Toki",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Canadian Club",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Laphroaig",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Bowmore",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Auchentoshan",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Teacher’s",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Kilbeggan",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Connemara",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "DeKuyper",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Midori",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Roku Gin",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Sipsmith",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Cruzan",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Hornitos",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Sauza",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "El Tesoro",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Tres Generaciones",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Haku",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "EFFEN",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "Pinnacle",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "On The Rocks",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   },
+   {
+    "brand": "-196",
+    "src": "https://www.suntoryglobalspirits.com/brands",
+    "title": "Suntory Global Spirits: our brands"
+   }
+  ]
+ },
+ "sazerac": {
+  "add": [
+   {
+    "brand": "Buffalo Trace",
+    "src": "https://finance.yahoo.com/markets/stocks/articles/look-inside-sazerac-modern-drinks-021946966.html",
+    "title": "Forbes: inside Sazerac’s drinks empire (May 2026)"
+   },
+   {
+    "brand": "Pappy Van Winkle",
+    "src": "https://finance.yahoo.com/markets/stocks/articles/look-inside-sazerac-modern-drinks-021946966.html",
+    "title": "Forbes: inside Sazerac’s drinks empire (May 2026)"
+   },
+   {
+    "brand": "E.H. Taylor",
+    "src": "https://finance.yahoo.com/markets/stocks/articles/look-inside-sazerac-modern-drinks-021946966.html",
+    "title": "Forbes: inside Sazerac’s drinks empire (May 2026)"
+   },
+   {
+    "brand": "Weller",
+    "src": "https://finance.yahoo.com/markets/stocks/articles/look-inside-sazerac-modern-drinks-021946966.html",
+    "title": "Forbes: inside Sazerac’s drinks empire (May 2026)"
+   },
+   {
+    "brand": "1792 Bourbon",
+    "src": "https://finance.yahoo.com/markets/stocks/articles/look-inside-sazerac-modern-drinks-021946966.html",
+    "title": "Forbes: inside Sazerac’s drinks empire (May 2026)"
+   },
+   {
+    "brand": "Stagg Bourbon",
+    "src": "https://finance.yahoo.com/markets/stocks/articles/look-inside-sazerac-modern-drinks-021946966.html",
+    "title": "Forbes: inside Sazerac’s drinks empire (May 2026)"
+   },
+   {
+    "brand": "Eagle Rare",
+    "src": "https://finance.yahoo.com/markets/stocks/articles/look-inside-sazerac-modern-drinks-021946966.html",
+    "title": "Forbes: inside Sazerac’s drinks empire (May 2026)"
+   },
+   {
+    "brand": "BuzzBallz",
+    "src": "https://finance.yahoo.com/markets/stocks/articles/look-inside-sazerac-modern-drinks-021946966.html",
+    "title": "Forbes: inside Sazerac’s drinks empire (May 2026)"
+   },
+   {
+    "brand": "Svedka",
+    "src": "https://finance.yahoo.com/markets/stocks/articles/look-inside-sazerac-modern-drinks-021946966.html",
+    "title": "Forbes: inside Sazerac’s drinks empire (May 2026)"
+   },
+   {
+    "brand": "Herbsaint",
+    "src": "https://finance.yahoo.com/markets/stocks/articles/look-inside-sazerac-modern-drinks-021946966.html",
+    "title": "Forbes: inside Sazerac’s drinks empire (May 2026)"
+   },
+   {
+    "brand": "Peychaud’s",
+    "src": "https://finance.yahoo.com/markets/stocks/articles/look-inside-sazerac-modern-drinks-021946966.html",
+    "title": "Forbes: inside Sazerac’s drinks empire (May 2026)"
+   },
+   {
+    "brand": "Myers’s Rum",
+    "src": "https://finance.yahoo.com/markets/stocks/articles/look-inside-sazerac-modern-drinks-021946966.html",
+    "title": "Forbes: inside Sazerac’s drinks empire (May 2026)"
+   },
+   {
+    "brand": "Goldschläger",
+    "src": "https://finance.yahoo.com/markets/stocks/articles/look-inside-sazerac-modern-drinks-021946966.html",
+    "title": "Forbes: inside Sazerac’s drinks empire (May 2026)"
+   },
+   {
+    "brand": "Fireball",
+    "src": "https://finance.yahoo.com/markets/stocks/articles/look-inside-sazerac-modern-drinks-021946966.html",
+    "title": "Forbes: inside Sazerac’s drinks empire (May 2026)"
+   },
+   {
+    "brand": "Southern Comfort",
+    "src": "https://finance.yahoo.com/markets/stocks/articles/look-inside-sazerac-modern-drinks-021946966.html",
+    "title": "Forbes: inside Sazerac’s drinks empire (May 2026)"
+   },
+   {
+    "brand": "Fris",
+    "src": "https://finance.yahoo.com/markets/stocks/articles/look-inside-sazerac-modern-drinks-021946966.html",
+    "title": "Forbes: inside Sazerac’s drinks empire (May 2026)"
+   },
+   {
+    "brand": "Caribou Crossing",
+    "src": "https://finance.yahoo.com/markets/stocks/articles/look-inside-sazerac-modern-drinks-021946966.html",
+    "title": "Forbes: inside Sazerac’s drinks empire (May 2026)"
+   },
+   {
+    "brand": "Paul John",
+    "src": "https://finance.yahoo.com/markets/stocks/articles/look-inside-sazerac-modern-drinks-021946966.html",
+    "title": "Forbes: inside Sazerac’s drinks empire (May 2026)"
+   }
+  ]
+ },
+ "gallo": {
+  "add": [
+   {
+    "brand": "André",
+    "src": "https://gallo.com/",
+    "title": "E. & J. Gallo Winery: brands"
+   },
+   {
+    "brand": "Carlo Rossi",
+    "src": "https://gallo.com/",
+    "title": "E. & J. Gallo Winery: brands"
+   },
+   {
+    "brand": "Bartles & Jaymes",
+    "src": "https://gallo.com/",
+    "title": "E. & J. Gallo Winery: brands"
+   },
+   {
+    "brand": "Gallo Family Vineyards",
+    "src": "https://gallo.com/",
+    "title": "E. & J. Gallo Winery: brands"
+   },
+   {
+    "brand": "Ecco Domani",
+    "src": "https://gallo.com/",
+    "title": "E. & J. Gallo Winery: brands"
+   },
+   {
+    "brand": "Barefoot",
+    "src": "https://gallo.com/",
+    "title": "E. & J. Gallo Winery: brands"
+   },
+   {
+    "brand": "Mirassou",
+    "src": "https://gallo.com/",
+    "title": "E. & J. Gallo Winery: brands"
+   },
+   {
+    "brand": "Louis M. Martini",
+    "src": "https://gallo.com/",
+    "title": "E. & J. Gallo Winery: brands"
+   },
+   {
+    "brand": "William Hill",
+    "src": "https://gallo.com/",
+    "title": "E. & J. Gallo Winery: brands"
+   },
+   {
+    "brand": "Columbia Winery",
+    "src": "https://gallo.com/",
+    "title": "E. & J. Gallo Winery: brands"
+   },
+   {
+    "brand": "J Vineyards & Winery",
+    "src": "https://gallo.com/",
+    "title": "E. & J. Gallo Winery: brands"
+   },
+   {
+    "brand": "Orin Swift",
+    "src": "https://gallo.com/",
+    "title": "E. & J. Gallo Winery: brands"
+   },
+   {
+    "brand": "Rombauer",
+    "src": "https://gallo.com/",
+    "title": "E. & J. Gallo Winery: brands"
+   },
+   {
+    "brand": "Hahn Family Wines",
+    "src": "https://gallo.com/",
+    "title": "E. & J. Gallo Winery: brands"
+   },
+   {
+    "brand": "Pahlmeyer",
+    "src": "https://gallo.com/",
+    "title": "E. & J. Gallo Winery: brands"
+   },
+   {
+    "brand": "E&J Brandy",
+    "src": "https://gallo.com/",
+    "title": "E. & J. Gallo Winery: brands"
+   },
+   {
+    "brand": "New Amsterdam",
+    "src": "https://gallo.com/",
+    "title": "E. & J. Gallo Winery: brands"
+   },
+   {
+    "brand": "Four Roses",
+    "src": "https://gallo.com/",
+    "title": "E. & J. Gallo Winery: brands"
+   },
+   {
+    "brand": "RumChata",
+    "src": "https://gallo.com/",
+    "title": "E. & J. Gallo Winery: brands"
+   },
+   {
+    "brand": "Fishers Island Lemonade",
+    "src": "https://gallo.com/",
+    "title": "E. & J. Gallo Winery: brands"
+   },
+   {
+    "brand": "Montucky Cold Snacks",
+    "src": "https://gallo.com/",
+    "title": "E. & J. Gallo Winery: brands"
+   },
+   {
+    "brand": "Horse Soldier Bourbon",
+    "src": "https://gallo.com/",
+    "title": "E. & J. Gallo Winery: brands"
+   }
+  ]
+ },
+ "grupo-bimbo": {
+  "add": [
+   {
+    "brand": "Sara Lee bread",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   },
+   {
+    "brand": "Thomas’",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   },
+   {
+    "brand": "Entenmann’s",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   },
+   {
+    "brand": "Arnold",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   },
+   {
+    "brand": "Oroweat",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   },
+   {
+    "brand": "Brownberry",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   },
+   {
+    "brand": "Little Bites",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   },
+   {
+    "brand": "Takis",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   },
+   {
+    "brand": "Barcel",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   },
+   {
+    "brand": "Mrs Baird’s",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   },
+   {
+    "brand": "Stroehmann",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   },
+   {
+    "brand": "Freihofer’s",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   },
+   {
+    "brand": "Nature’s Harvest",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   },
+   {
+    "brand": "Boboli",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   },
+   {
+    "brand": "Bimbo",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   },
+   {
+    "brand": "Marinela",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   },
+   {
+    "brand": "Francisco",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   },
+   {
+    "brand": "Bays",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   },
+   {
+    "brand": "Lender’s",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   },
+   {
+    "brand": "Tía Rosa",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   },
+   {
+    "brand": "Rainbo",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   },
+   {
+    "brand": "Alfaro’s",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   },
+   {
+    "brand": "Sanissimo",
+    "src": "https://grupobimbo.com/en/brands/north-america",
+    "title": "Grupo Bimbo: brands, North America"
+   }
+  ]
+ },
+ "in-n-out": {
+  "add": [
+   {
+    "brand": "In-N-Out Burger",
+    "src": "https://fortune.com/2026/11/07/in-n-out-billionaire-owner-lynsi-snyder-california-exodus-dumbest-business-decision-ever-tennessee-move/",
+    "title": "Fortune: In-N-Out owner Lynsi Snyder"
+   }
+  ]
+ },
+ "abinbev": {
+  "add": [
+   {
+    "brand": "Michelob",
+    "src": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526088105/d65314d20f.htm",
+    "title": "AB InBev 2025 Form 20-F"
+   },
+   {
+    "brand": "Kona Big Wave",
+    "src": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526088105/d65314d20f.htm",
+    "title": "AB InBev 2025 Form 20-F"
+   },
+   {
+    "brand": "Elysian Brewing",
+    "src": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526088105/d65314d20f.htm",
+    "title": "AB InBev 2025 Form 20-F"
+   },
+   {
+    "brand": "Golden Road Brewing",
+    "src": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526088105/d65314d20f.htm",
+    "title": "AB InBev 2025 Form 20-F"
+   },
+   {
+    "brand": "Wicked Weed",
+    "src": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526088105/d65314d20f.htm",
+    "title": "AB InBev 2025 Form 20-F"
+   },
+   {
+    "brand": "Karbach Brewing",
+    "src": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526088105/d65314d20f.htm",
+    "title": "AB InBev 2025 Form 20-F"
+   },
+   {
+    "brand": "Spaten",
+    "src": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526088105/d65314d20f.htm",
+    "title": "AB InBev 2025 Form 20-F"
+   },
+   {
+    "brand": "Rolling Rock",
+    "src": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526088105/d65314d20f.htm",
+    "title": "AB InBev 2025 Form 20-F"
+   },
+   {
+    "brand": "Landshark",
+    "src": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526088105/d65314d20f.htm",
+    "title": "AB InBev 2025 Form 20-F"
+   },
+   {
+    "brand": "Löwenbräu",
+    "src": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526088105/d65314d20f.htm",
+    "title": "AB InBev 2025 Form 20-F"
+   },
+   {
+    "brand": "Franziskaner",
+    "src": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526088105/d65314d20f.htm",
+    "title": "AB InBev 2025 Form 20-F"
+   }
+  ]
+ },
+ "o-diageo": {
+  "add": [
+   {
+    "brand": "Lobos 1707",
+    "src": "https://www.fooddive.com/news/diageo-ciroc-ownership-diddy-combs-swaps-trades-lobos-1707-tequila-lebron-joint-venture-main-street/744751/",
+    "title": "Food Dive: Diageo trades North American Cîroc rights for majority of Lobos 1707 (Apr 2025)"
+   }
+  ]
+ },
+ "dennys": {
+  "add": [
+   {
+    "brand": "Denny’s",
+    "src": "https://www.restaurantbusinessonline.com/financing/dennys-completes-620m-sale-following-shareholder-ok",
+    "title": "Restaurant Business: Denny’s completes sale"
+   },
+   {
+    "brand": "Keke’s Breakfast Cafe",
+    "src": "https://www.restaurantbusinessonline.com/financing/dennys-completes-620m-sale-following-shareholder-ok",
+    "title": "Restaurant Business: Denny’s completes sale"
+   }
+  ]
+ },
+ "jersey-mikes": {
+  "add": [
+   {
+    "brand": "Jersey Mike’s",
+    "src": "https://njbiz.com/blackstone-completes-jersey-mikes-subs-acquisition/",
+    "title": "NJBIZ: Blackstone completes Jersey Mike’s acquisition"
+   }
+  ]
+ },
+ "whataburger": {
+  "add": [
+   {
+    "brand": "Whataburger",
+    "src": "https://www.restaurantbusinessonline.com/financing/founding-family-sells-control-whataburger",
+    "title": "Restaurant Business: Whataburger"
+   }
+  ]
+ }
+}

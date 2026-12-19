@@ -1,0 +1,1695 @@
+{
+ "levi-strauss": {
+  "add": [
+   {
+    "brand": "Levi’s",
+    "src": "https://www.businesswire.com/news/home/20260303955355/en/",
+    "title": "Business Wire: Levi Strauss & Co. completes sale of Dockers to Authentic Brands Group (Mar 3, 2026)"
+   },
+   {
+    "brand": "Beyond Yoga",
+    "src": "https://www.businesswire.com/news/home/20260303955355/en/",
+    "title": "Business Wire: Levi Strauss & Co. completes sale of Dockers to Authentic Brands Group (Mar 3, 2026)"
+   },
+   {
+    "brand": "Denizen",
+    "src": "https://www.businesswire.com/news/home/20260303955355/en/",
+    "title": "Business Wire: Levi Strauss & Co. completes sale of Dockers to Authentic Brands Group (Mar 3, 2026)"
+   },
+   {
+    "brand": "Signature by Levi Strauss & Co.",
+    "src": "https://www.businesswire.com/news/home/20260303955355/en/",
+    "title": "Business Wire: Levi Strauss & Co. completes sale of Dockers to Authentic Brands Group (Mar 3, 2026)"
+   }
+  ]
+ },
+ "authentic-brands": {
+  "add": [
+   {
+    "brand": "Dockers",
+    "src": "https://www.businesswire.com/news/home/20260303955355/en/",
+    "title": "Business Wire: Levi Strauss & Co. completes sale of Dockers to Authentic Brands Group (Mar 3, 2026)"
+   },
+   {
+    "brand": "Guess",
+    "src": "https://www.barchart.com/story/news/37196150/authentic-and-guess-co-founders-maurice-and-paul-marciano-complete-transaction-to-take-guess-private",
+    "title": "Barchart/Business Wire: Authentic and Guess co-founders complete transaction to take Guess private"
+   },
+   {
+    "brand": "Marciano",
+    "src": "https://www.barchart.com/story/news/37196150/authentic-and-guess-co-founders-maurice-and-paul-marciano-complete-transaction-to-take-guess-private",
+    "title": "Barchart/Business Wire: Authentic and Guess co-founders complete transaction to take Guess private"
+   },
+   {
+    "brand": "O’Neill",
+    "src": "https://www.webull.com/news/15973919113462784",
+    "title": "Webull/Business Wire: Authentic acquires O'Neill"
+   },
+   {
+    "brand": "Reebok",
+    "src": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+    "title": "Wikiwand: Authentic Brands Group (brand portfolio)"
+   },
+   {
+    "brand": "Champion",
+    "src": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+    "title": "Wikiwand: Authentic Brands Group (brand portfolio)"
+   },
+   {
+    "brand": "Sperry",
+    "src": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+    "title": "Wikiwand: Authentic Brands Group (brand portfolio)"
+   },
+   {
+    "brand": "Brooks Brothers",
+    "src": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+    "title": "Wikiwand: Authentic Brands Group (brand portfolio)"
+   },
+   {
+    "brand": "Nautica",
+    "src": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+    "title": "Wikiwand: Authentic Brands Group (brand portfolio)"
+   },
+   {
+    "brand": "Eddie Bauer",
+    "src": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+    "title": "Wikiwand: Authentic Brands Group (brand portfolio)"
+   },
+   {
+    "brand": "Juicy Couture",
+    "src": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+    "title": "Wikiwand: Authentic Brands Group (brand portfolio)"
+   },
+   {
+    "brand": "Aéropostale",
+    "src": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+    "title": "Wikiwand: Authentic Brands Group (brand portfolio)"
+   },
+   {
+    "brand": "Vince Camuto",
+    "src": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+    "title": "Wikiwand: Authentic Brands Group (brand portfolio)"
+   },
+   {
+    "brand": "Nine West",
+    "src": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+    "title": "Wikiwand: Authentic Brands Group (brand portfolio)"
+   },
+   {
+    "brand": "Lucky Brand",
+    "src": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+    "title": "Wikiwand: Authentic Brands Group (brand portfolio)"
+   },
+   {
+    "brand": "Volcom",
+    "src": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+    "title": "Wikiwand: Authentic Brands Group (brand portfolio)"
+   },
+   {
+    "brand": "Billabong",
+    "src": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+    "title": "Wikiwand: Authentic Brands Group (brand portfolio)"
+   },
+   {
+    "brand": "Quiksilver",
+    "src": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+    "title": "Wikiwand: Authentic Brands Group (brand portfolio)"
+   },
+   {
+    "brand": "Roxy",
+    "src": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+    "title": "Wikiwand: Authentic Brands Group (brand portfolio)"
+   },
+   {
+    "brand": "Hunter",
+    "src": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+    "title": "Wikiwand: Authentic Brands Group (brand portfolio)"
+   },
+   {
+    "brand": "Ted Baker",
+    "src": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+    "title": "Wikiwand: Authentic Brands Group (brand portfolio)"
+   },
+   {
+    "brand": "Izod",
+    "src": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+    "title": "Wikiwand: Authentic Brands Group (brand portfolio)"
+   },
+   {
+    "brand": "Van Heusen",
+    "src": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+    "title": "Wikiwand: Authentic Brands Group (brand portfolio)"
+   },
+   {
+    "brand": "Arrow",
+    "src": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+    "title": "Wikiwand: Authentic Brands Group (brand portfolio)"
+   },
+   {
+    "brand": "Frye",
+    "src": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+    "title": "Wikiwand: Authentic Brands Group (brand portfolio)"
+   },
+   {
+    "brand": "Jones New York",
+    "src": "https://www.wikiwand.com/en/articles/Authentic_Brands_Group",
+    "title": "Wikiwand: Authentic Brands Group (brand portfolio)"
+   }
+  ]
+ },
+ "gildan": {
+  "add": [
+   {
+    "brand": "Comfort Colors",
+    "src": "https://gildancorp.com/en/company/",
+    "title": "Gildan: company overview and brands"
+   },
+   {
+    "brand": "American Apparel",
+    "src": "https://gildancorp.com/en/company/",
+    "title": "Gildan: company overview and brands"
+   },
+   {
+    "brand": "Gold Toe",
+    "src": "https://gildancorp.com/en/company/",
+    "title": "Gildan: company overview and brands"
+   }
+  ]
+ },
+ "hanesbrands": {
+  "add": [
+   {
+    "brand": "Hanes",
+    "src": "https://gildancorp.com/en/media/news/gildan-completes-acquisition-of-hanesbrands/",
+    "title": "Gildan: Gildan completes the acquisition of HanesBrands (Dec 1, 2025)"
+   },
+   {
+    "brand": "Bali",
+    "src": "https://gildancorp.com/en/media/news/gildan-completes-acquisition-of-hanesbrands/",
+    "title": "Gildan: Gildan completes the acquisition of HanesBrands (Dec 1, 2025)"
+   },
+   {
+    "brand": "Maidenform",
+    "src": "https://gildancorp.com/en/media/news/gildan-completes-acquisition-of-hanesbrands/",
+    "title": "Gildan: Gildan completes the acquisition of HanesBrands (Dec 1, 2025)"
+   },
+   {
+    "brand": "Playtex",
+    "src": "https://gildancorp.com/en/media/news/gildan-completes-acquisition-of-hanesbrands/",
+    "title": "Gildan: Gildan completes the acquisition of HanesBrands (Dec 1, 2025)"
+   }
+  ]
+ },
+ "capri": {
+  "add": [
+   {
+    "brand": "Michael Kors",
+    "src": "https://investors.capriholdings.com/news/news-details/2025/Capri-Holdings-Completes-Sale-of-Versace/default.aspx",
+    "title": "Capri Holdings: Capri Holdings completes sale of Versace (Dec 2025)"
+   },
+   {
+    "brand": "Jimmy Choo",
+    "src": "https://investors.capriholdings.com/news/news-details/2025/Capri-Holdings-Completes-Sale-of-Versace/default.aspx",
+    "title": "Capri Holdings: Capri Holdings completes sale of Versace (Dec 2025)"
+   }
+  ]
+ },
+ "prada-group": {
+  "add": [
+   {
+    "brand": "Versace",
+    "src": "https://www.pradagroup.com/content/dam/pradagroup/documents/Shareholderinformation/2025/e-Discloseable%20Transaction%20in%20relation%20to%20the%20Completion%20of%20the%20Acquisition%20of%20the%20Versace%20Group.pdf",
+    "title": "Prada Group: completion of the acquisition of the Versace Group (Dec 2025)"
+   },
+   {
+    "brand": "Prada",
+    "src": "https://www.pradagroup.com/content/dam/pradagroup/documents/Shareholderinformation/2026/inglese/e_Annual_Report_2025.pdf",
+    "title": "Prada Group: Annual Report 2025"
+   },
+   {
+    "brand": "Miu Miu",
+    "src": "https://www.pradagroup.com/content/dam/pradagroup/documents/Shareholderinformation/2026/inglese/e_Annual_Report_2025.pdf",
+    "title": "Prada Group: Annual Report 2025"
+   },
+   {
+    "brand": "Church’s",
+    "src": "https://www.pradagroup.com/content/dam/pradagroup/documents/Shareholderinformation/2026/inglese/e_Annual_Report_2025.pdf",
+    "title": "Prada Group: Annual Report 2025"
+   },
+   {
+    "brand": "Car Shoe",
+    "src": "https://www.pradagroup.com/content/dam/pradagroup/documents/Shareholderinformation/2026/inglese/e_Annual_Report_2025.pdf",
+    "title": "Prada Group: Annual Report 2025"
+   },
+   {
+    "brand": "Marchesi 1824",
+    "src": "https://www.pradagroup.com/content/dam/pradagroup/documents/Shareholderinformation/2026/inglese/e_Annual_Report_2025.pdf",
+    "title": "Prada Group: Annual Report 2025"
+   }
+  ]
+ },
+ "under-armour": {
+  "add": [
+   {
+    "brand": "Under Armour",
+    "src": "https://www.sec.gov/Archives/edgar/data/1336917/000133691725000078/ua-20250331.htm",
+    "title": "Under Armour Form 10-K (fiscal 2025)"
+   },
+   {
+    "brand": "Curry Brand",
+    "src": "https://www.sec.gov/Archives/edgar/data/1336917/000133691725000078/ua-20250331.htm",
+    "title": "Under Armour Form 10-K (fiscal 2025)"
+   }
+  ]
+ },
+ "deckers": {
+  "add": [
+   {
+    "brand": "UGG",
+    "src": "https://deckers.com/brands",
+    "title": "Deckers Brands: our brands"
+   },
+   {
+    "brand": "HOKA",
+    "src": "https://deckers.com/brands",
+    "title": "Deckers Brands: our brands"
+   },
+   {
+    "brand": "Teva",
+    "src": "https://deckers.com/brands",
+    "title": "Deckers Brands: our brands"
+   },
+   {
+    "brand": "AHNU",
+    "src": "https://deckers.com/brands",
+    "title": "Deckers Brands: our brands"
+   }
+  ]
+ },
+ "crocs": {
+  "add": [
+   {
+    "brand": "HEYDUDE",
+    "src": "https://investors.crocs.com/news-and-events/press-releases/press-release-details/2026/Crocs-Inc--Reports-Fourth-Quarter-and-Full-Year-2025-Results-Issues-First-Quarter-and-Full-Year-2026-Outlook/",
+    "title": "Crocs Inc.: fourth-quarter and full-year 2025 results (Crocs and HEYDUDE brands)"
+   },
+   {
+    "brand": "Jibbitz",
+    "src": "https://investors.crocs.com/news-and-events/press-releases/press-release-details/2026/Crocs-Inc--Reports-Fourth-Quarter-and-Full-Year-2025-Results-Issues-First-Quarter-and-Full-Year-2026-Outlook/",
+    "title": "Crocs Inc.: fourth-quarter and full-year 2025 results (Crocs and HEYDUDE brands)"
+   }
+  ]
+ },
+ "columbia-sportswear": {
+  "add": [
+   {
+    "brand": "Columbia",
+    "src": "https://www.sec.gov/Archives/edgar/data/1050797/000105079726000028/colm-20251231.htm",
+    "title": "Columbia Sportswear Form 10-K for 2025"
+   },
+   {
+    "brand": "SOREL",
+    "src": "https://www.sec.gov/Archives/edgar/data/1050797/000105079726000028/colm-20251231.htm",
+    "title": "Columbia Sportswear Form 10-K for 2025"
+   },
+   {
+    "brand": "Mountain Hardwear",
+    "src": "https://www.sec.gov/Archives/edgar/data/1050797/000105079726000028/colm-20251231.htm",
+    "title": "Columbia Sportswear Form 10-K for 2025"
+   },
+   {
+    "brand": "prAna",
+    "src": "https://www.sec.gov/Archives/edgar/data/1050797/000105079726000028/colm-20251231.htm",
+    "title": "Columbia Sportswear Form 10-K for 2025"
+   }
+  ]
+ },
+ "wolverine": {
+  "add": [
+   {
+    "brand": "Merrell",
+    "src": "https://wolverineworldwide.com/brands",
+    "title": "Wolverine Worldwide: our brands"
+   },
+   {
+    "brand": "Saucony",
+    "src": "https://wolverineworldwide.com/brands",
+    "title": "Wolverine Worldwide: our brands"
+   },
+   {
+    "brand": "Sweaty Betty",
+    "src": "https://wolverineworldwide.com/brands",
+    "title": "Wolverine Worldwide: our brands"
+   },
+   {
+    "brand": "Wolverine",
+    "src": "https://wolverineworldwide.com/brands",
+    "title": "Wolverine Worldwide: our brands"
+   },
+   {
+    "brand": "Chaco",
+    "src": "https://wolverineworldwide.com/brands",
+    "title": "Wolverine Worldwide: our brands"
+   },
+   {
+    "brand": "Bates",
+    "src": "https://wolverineworldwide.com/brands",
+    "title": "Wolverine Worldwide: our brands"
+   },
+   {
+    "brand": "HyTest",
+    "src": "https://wolverineworldwide.com/brands",
+    "title": "Wolverine Worldwide: our brands"
+   },
+   {
+    "brand": "Hush Puppies",
+    "src": "https://wolverineworldwide.com/brands",
+    "title": "Wolverine Worldwide: our brands"
+   }
+  ]
+ },
+ "lvmh": {
+  "add": [
+   {
+    "brand": "Louis Vuitton",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Dior",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Fendi",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Celine",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Loewe",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Givenchy",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Kenzo",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Loro Piana",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Berluti",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Rimowa",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Patou",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Emilio Pucci",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Tiffany & Co.",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Bulgari",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "TAG Heuer",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Hublot",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Zenith",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Chaumet",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Fred",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Sephora",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "DFS",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Le Bon Marché",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Moët & Chandon",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Dom Pérignon",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Veuve Clicquot",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Krug",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Ruinart",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Mercier",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Chandon",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Château d’Yquem",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Hennessy",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Glenmorangie",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Ardbeg",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Belvedere",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Volcán de mi Tierra",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Guerlain",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Parfums Christian Dior",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Givenchy Beauty",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Benefit Cosmetics",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Make Up For Ever",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Fresh",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Acqua di Parma",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Maison Francis Kurkdjian",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Belmond",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   },
+   {
+    "brand": "Cheval Blanc",
+    "src": "https://www.lvmh.com/en/houses",
+    "title": "LVMH: our Houses"
+   }
+  ]
+ },
+ "kering": {
+  "add": [
+   {
+    "brand": "Gucci",
+    "src": "https://fashionunited.com/i/company/kering",
+    "title": "FashionUnited: Kering company profile and houses"
+   },
+   {
+    "brand": "Saint Laurent",
+    "src": "https://fashionunited.com/i/company/kering",
+    "title": "FashionUnited: Kering company profile and houses"
+   },
+   {
+    "brand": "Bottega Veneta",
+    "src": "https://fashionunited.com/i/company/kering",
+    "title": "FashionUnited: Kering company profile and houses"
+   },
+   {
+    "brand": "Balenciaga",
+    "src": "https://fashionunited.com/i/company/kering",
+    "title": "FashionUnited: Kering company profile and houses"
+   },
+   {
+    "brand": "Alexander McQueen",
+    "src": "https://fashionunited.com/i/company/kering",
+    "title": "FashionUnited: Kering company profile and houses"
+   },
+   {
+    "brand": "Brioni",
+    "src": "https://fashionunited.com/i/company/kering",
+    "title": "FashionUnited: Kering company profile and houses"
+   },
+   {
+    "brand": "Boucheron",
+    "src": "https://fashionunited.com/i/company/kering",
+    "title": "FashionUnited: Kering company profile and houses"
+   },
+   {
+    "brand": "Pomellato",
+    "src": "https://fashionunited.com/i/company/kering",
+    "title": "FashionUnited: Kering company profile and houses"
+   },
+   {
+    "brand": "DoDo",
+    "src": "https://fashionunited.com/i/company/kering",
+    "title": "FashionUnited: Kering company profile and houses"
+   },
+   {
+    "brand": "Qeelin",
+    "src": "https://fashionunited.com/i/company/kering",
+    "title": "FashionUnited: Kering company profile and houses"
+   },
+   {
+    "brand": "Ginori 1735",
+    "src": "https://fashionunited.com/i/company/kering",
+    "title": "FashionUnited: Kering company profile and houses"
+   }
+  ]
+ },
+ "richemont": {
+  "add": [
+   {
+    "brand": "Cartier",
+    "src": "https://thebrandhopper.com/brand/richemont-brands-who-owns-what/?amp=1",
+    "title": "The Brand Hopper: Richemont brands, who owns what"
+   },
+   {
+    "brand": "Van Cleef & Arpels",
+    "src": "https://thebrandhopper.com/brand/richemont-brands-who-owns-what/?amp=1",
+    "title": "The Brand Hopper: Richemont brands, who owns what"
+   },
+   {
+    "brand": "Buccellati",
+    "src": "https://thebrandhopper.com/brand/richemont-brands-who-owns-what/?amp=1",
+    "title": "The Brand Hopper: Richemont brands, who owns what"
+   },
+   {
+    "brand": "Vhernier",
+    "src": "https://thebrandhopper.com/brand/richemont-brands-who-owns-what/?amp=1",
+    "title": "The Brand Hopper: Richemont brands, who owns what"
+   },
+   {
+    "brand": "IWC Schaffhausen",
+    "src": "https://thebrandhopper.com/brand/richemont-brands-who-owns-what/?amp=1",
+    "title": "The Brand Hopper: Richemont brands, who owns what"
+   },
+   {
+    "brand": "Jaeger-LeCoultre",
+    "src": "https://thebrandhopper.com/brand/richemont-brands-who-owns-what/?amp=1",
+    "title": "The Brand Hopper: Richemont brands, who owns what"
+   },
+   {
+    "brand": "Panerai",
+    "src": "https://thebrandhopper.com/brand/richemont-brands-who-owns-what/?amp=1",
+    "title": "The Brand Hopper: Richemont brands, who owns what"
+   },
+   {
+    "brand": "Piaget",
+    "src": "https://thebrandhopper.com/brand/richemont-brands-who-owns-what/?amp=1",
+    "title": "The Brand Hopper: Richemont brands, who owns what"
+   },
+   {
+    "brand": "Vacheron Constantin",
+    "src": "https://thebrandhopper.com/brand/richemont-brands-who-owns-what/?amp=1",
+    "title": "The Brand Hopper: Richemont brands, who owns what"
+   },
+   {
+    "brand": "A. Lange & Söhne",
+    "src": "https://thebrandhopper.com/brand/richemont-brands-who-owns-what/?amp=1",
+    "title": "The Brand Hopper: Richemont brands, who owns what"
+   },
+   {
+    "brand": "Montblanc",
+    "src": "https://thebrandhopper.com/brand/richemont-brands-who-owns-what/?amp=1",
+    "title": "The Brand Hopper: Richemont brands, who owns what"
+   },
+   {
+    "brand": "Chloé",
+    "src": "https://thebrandhopper.com/brand/richemont-brands-who-owns-what/?amp=1",
+    "title": "The Brand Hopper: Richemont brands, who owns what"
+   },
+   {
+    "brand": "Alaïa",
+    "src": "https://thebrandhopper.com/brand/richemont-brands-who-owns-what/?amp=1",
+    "title": "The Brand Hopper: Richemont brands, who owns what"
+   },
+   {
+    "brand": "Gianvito Rossi",
+    "src": "https://thebrandhopper.com/brand/richemont-brands-who-owns-what/?amp=1",
+    "title": "The Brand Hopper: Richemont brands, who owns what"
+   },
+   {
+    "brand": "Delvaux",
+    "src": "https://thebrandhopper.com/brand/richemont-brands-who-owns-what/?amp=1",
+    "title": "The Brand Hopper: Richemont brands, who owns what"
+   },
+   {
+    "brand": "Serapian",
+    "src": "https://thebrandhopper.com/brand/richemont-brands-who-owns-what/?amp=1",
+    "title": "The Brand Hopper: Richemont brands, who owns what"
+   }
+  ]
+ },
+ "stellantis": {
+  "add": [
+   {
+    "brand": "Jeep",
+    "src": "https://www.stellantis.com/en/company/about-us",
+    "title": "Stellantis: about us (brands)"
+   },
+   {
+    "brand": "Ram",
+    "src": "https://www.stellantis.com/en/company/about-us",
+    "title": "Stellantis: about us (brands)"
+   },
+   {
+    "brand": "Dodge",
+    "src": "https://www.stellantis.com/en/company/about-us",
+    "title": "Stellantis: about us (brands)"
+   },
+   {
+    "brand": "Chrysler",
+    "src": "https://www.stellantis.com/en/company/about-us",
+    "title": "Stellantis: about us (brands)"
+   },
+   {
+    "brand": "Fiat",
+    "src": "https://www.stellantis.com/en/company/about-us",
+    "title": "Stellantis: about us (brands)"
+   },
+   {
+    "brand": "Alfa Romeo",
+    "src": "https://www.stellantis.com/en/company/about-us",
+    "title": "Stellantis: about us (brands)"
+   },
+   {
+    "brand": "Maserati",
+    "src": "https://www.stellantis.com/en/company/about-us",
+    "title": "Stellantis: about us (brands)"
+   },
+   {
+    "brand": "Peugeot",
+    "src": "https://www.stellantis.com/en/company/about-us",
+    "title": "Stellantis: about us (brands)"
+   },
+   {
+    "brand": "Citroën",
+    "src": "https://www.stellantis.com/en/company/about-us",
+    "title": "Stellantis: about us (brands)"
+   },
+   {
+    "brand": "Opel",
+    "src": "https://www.stellantis.com/en/company/about-us",
+    "title": "Stellantis: about us (brands)"
+   },
+   {
+    "brand": "Vauxhall",
+    "src": "https://www.stellantis.com/en/company/about-us",
+    "title": "Stellantis: about us (brands)"
+   },
+   {
+    "brand": "DS Automobiles",
+    "src": "https://www.stellantis.com/en/company/about-us",
+    "title": "Stellantis: about us (brands)"
+   },
+   {
+    "brand": "Lancia",
+    "src": "https://www.stellantis.com/en/company/about-us",
+    "title": "Stellantis: about us (brands)"
+   },
+   {
+    "brand": "Abarth",
+    "src": "https://www.stellantis.com/en/company/about-us",
+    "title": "Stellantis: about us (brands)"
+   },
+   {
+    "brand": "Mopar",
+    "src": "https://www.stellantis.com/en/company/about-us",
+    "title": "Stellantis: about us (brands)"
+   }
+  ]
+ },
+ "honda": {
+  "add": [
+   {
+    "brand": "Acura",
+    "src": "https://www.motor1.com/features/803276/who-owns-every-car-brand/",
+    "title": "Motor1: who owns every car brand"
+   }
+  ]
+ },
+ "hyundai-motor": {
+  "add": [
+   {
+    "brand": "Genesis",
+    "src": "https://www.hyundaimotorgroup.com/about-us/CONT0000000000002126",
+    "title": "Hyundai Motor Group: launches premium brand Genesis"
+   },
+   {
+    "brand": "Hyundai",
+    "src": "https://www.motor1.com/features/803276/who-owns-every-car-brand/",
+    "title": "Motor1: who owns every car brand"
+   }
+  ]
+ },
+ "kia-corp": {
+  "add": [
+   {
+    "brand": "Kia",
+    "src": "https://www.motor1.com/features/803276/who-owns-every-car-brand/",
+    "title": "Motor1: who owns every car brand"
+   }
+  ]
+ },
+ "nissan": {
+  "add": [
+   {
+    "brand": "Nissan",
+    "src": "https://www.motor1.com/features/803276/who-owns-every-car-brand/",
+    "title": "Motor1: who owns every car brand"
+   },
+   {
+    "brand": "Infiniti",
+    "src": "https://www.motor1.com/features/803276/who-owns-every-car-brand/",
+    "title": "Motor1: who owns every car brand"
+   }
+  ]
+ },
+ "bmw": {
+  "add": [
+   {
+    "brand": "BMW",
+    "src": "https://www.bmwgroup.com/en/company/brands-products.html",
+    "title": "BMW Group: brands and products"
+   },
+   {
+    "brand": "MINI",
+    "src": "https://www.bmwgroup.com/en/company/brands-products.html",
+    "title": "BMW Group: brands and products"
+   },
+   {
+    "brand": "Rolls-Royce Motor Cars",
+    "src": "https://www.bmwgroup.com/en/company/brands-products.html",
+    "title": "BMW Group: brands and products"
+   },
+   {
+    "brand": "BMW Motorrad",
+    "src": "https://www.bmwgroup.com/en/company/brands-products.html",
+    "title": "BMW Group: brands and products"
+   }
+  ]
+ },
+ "mercedes-benz": {
+  "add": [
+   {
+    "brand": "Mercedes-Benz",
+    "src": "https://www.motor1.com/features/803276/who-owns-every-car-brand/",
+    "title": "Motor1: who owns every car brand"
+   },
+   {
+    "brand": "Mercedes-AMG",
+    "src": "https://www.motor1.com/features/803276/who-owns-every-car-brand/",
+    "title": "Motor1: who owns every car brand"
+   },
+   {
+    "brand": "Mercedes-Maybach",
+    "src": "https://www.motor1.com/features/803276/who-owns-every-car-brand/",
+    "title": "Motor1: who owns every car brand"
+   }
+  ]
+ },
+ "geely-holding": {
+  "add": [
+   {
+    "brand": "Polestar",
+    "src": "https://carexpert.com.au/car-news/the-geely-empire-what-do-volvo-polestar-and-lotus-have-in-common",
+    "title": "CarExpert: the Geely empire, Volvo, Polestar and Lotus"
+   },
+   {
+    "brand": "Lotus",
+    "src": "https://carexpert.com.au/car-news/the-geely-empire-what-do-volvo-polestar-and-lotus-have-in-common",
+    "title": "CarExpert: the Geely empire, Volvo, Polestar and Lotus"
+   },
+   {
+    "brand": "Zeekr",
+    "src": "https://carexpert.com.au/car-news/the-geely-empire-what-do-volvo-polestar-and-lotus-have-in-common",
+    "title": "CarExpert: the Geely empire, Volvo, Polestar and Lotus"
+   },
+   {
+    "brand": "Lynk & Co",
+    "src": "https://carexpert.com.au/car-news/the-geely-empire-what-do-volvo-polestar-and-lotus-have-in-common",
+    "title": "CarExpert: the Geely empire, Volvo, Polestar and Lotus"
+   }
+  ]
+ },
+ "subaru": {
+  "add": [
+   {
+    "brand": "Subaru",
+    "src": "https://paultan.org/cn/2019/10/02/toyota-increased-thei-shareholder-to-20-percent-in-subaru-motors",
+    "title": "Paultan: Toyota increased its shareholding to 20% in Subaru (Oct 2019)"
+   }
+  ]
+ },
+ "mazda": {
+  "add": [
+   {
+    "brand": "Mazda",
+    "src": "https://pressroom.toyota.com/toyota-mazda-enter-business-capital-alliance/",
+    "title": "Toyota: Toyota and Mazda enter business and capital alliance (Aug 4, 2017)"
+   }
+  ]
+ },
+ "volvo-cars": {
+  "add": [
+   {
+    "brand": "Volvo",
+    "src": "https://www.marketscreener.com/quote/stock/VOLVO-CARS-128506374/company-shareholders/",
+    "title": "MarketScreener: Volvo Cars shareholders (Zhejiang Geely Holding 78.65%)"
+   }
+  ]
+ },
+ "versant": {
+  "add": [
+   {
+    "brand": "MS NOW",
+    "src": "https://www.sec.gov/Archives/edgar/data/2067876/000206787626000010/vsnt-20251231.htm",
+    "title": "Versant Media Group Form 10-K for 2025 (Class B voting power, networks, revenue)"
+   },
+   {
+    "brand": "CNBC",
+    "src": "https://www.sec.gov/Archives/edgar/data/2067876/000206787626000010/vsnt-20251231.htm",
+    "title": "Versant Media Group Form 10-K for 2025 (Class B voting power, networks, revenue)"
+   },
+   {
+    "brand": "USA Network",
+    "src": "https://www.sec.gov/Archives/edgar/data/2067876/000206787626000010/vsnt-20251231.htm",
+    "title": "Versant Media Group Form 10-K for 2025 (Class B voting power, networks, revenue)"
+   },
+   {
+    "brand": "Golf Channel",
+    "src": "https://www.sec.gov/Archives/edgar/data/2067876/000206787626000010/vsnt-20251231.htm",
+    "title": "Versant Media Group Form 10-K for 2025 (Class B voting power, networks, revenue)"
+   },
+   {
+    "brand": "E!",
+    "src": "https://www.sec.gov/Archives/edgar/data/2067876/000206787626000010/vsnt-20251231.htm",
+    "title": "Versant Media Group Form 10-K for 2025 (Class B voting power, networks, revenue)"
+   },
+   {
+    "brand": "Syfy",
+    "src": "https://www.sec.gov/Archives/edgar/data/2067876/000206787626000010/vsnt-20251231.htm",
+    "title": "Versant Media Group Form 10-K for 2025 (Class B voting power, networks, revenue)"
+   },
+   {
+    "brand": "Oxygen True Crime",
+    "src": "https://www.sec.gov/Archives/edgar/data/2067876/000206787626000010/vsnt-20251231.htm",
+    "title": "Versant Media Group Form 10-K for 2025 (Class B voting power, networks, revenue)"
+   },
+   {
+    "brand": "Fandango",
+    "src": "https://www.sec.gov/Archives/edgar/data/2067876/000206787626000010/vsnt-20251231.htm",
+    "title": "Versant Media Group Form 10-K for 2025 (Class B voting power, networks, revenue)"
+   },
+   {
+    "brand": "Rotten Tomatoes",
+    "src": "https://www.sec.gov/Archives/edgar/data/2067876/000206787626000010/vsnt-20251231.htm",
+    "title": "Versant Media Group Form 10-K for 2025 (Class B voting power, networks, revenue)"
+   },
+   {
+    "brand": "GolfNow",
+    "src": "https://www.sec.gov/Archives/edgar/data/2067876/000206787626000010/vsnt-20251231.htm",
+    "title": "Versant Media Group Form 10-K for 2025 (Class B voting power, networks, revenue)"
+   },
+   {
+    "brand": "GolfPass",
+    "src": "https://www.sec.gov/Archives/edgar/data/2067876/000206787626000010/vsnt-20251231.htm",
+    "title": "Versant Media Group Form 10-K for 2025 (Class B voting power, networks, revenue)"
+   },
+   {
+    "brand": "SportsEngine",
+    "src": "https://www.sec.gov/Archives/edgar/data/2067876/000206787626000010/vsnt-20251231.htm",
+    "title": "Versant Media Group Form 10-K for 2025 (Class B voting power, networks, revenue)"
+   }
+  ]
+ },
+ "nexstar": {
+  "add": [
+   {
+    "brand": "NewsNation",
+    "src": "https://www.nexstar.tv/networks/",
+    "title": "Nexstar: networks (The CW, NewsNation)"
+   },
+   {
+    "brand": "The Hill",
+    "src": "https://www.nexstar.tv/networks/",
+    "title": "Nexstar: networks (The CW, NewsNation)"
+   },
+   {
+    "brand": "WGN-TV",
+    "src": "https://www.nexstar.tv/networks/",
+    "title": "Nexstar: networks (The CW, NewsNation)"
+   },
+   {
+    "brand": "The CW",
+    "src": "https://www.nexstar.tv/nexstar-closes-acquisition-of-the-cw-netwo",
+    "title": "Nexstar: Nexstar Media closes acquisition of The CW Network (75%, Oct 2022)"
+   }
+  ]
+ },
+ "sinclair": {
+  "add": [
+   {
+    "brand": "Tennis Channel",
+    "src": "https://www.sportsvideo.org/2016/01/27/sinclair-broadcast-group-acquires-tennis-channel-for-350-million/",
+    "title": "Sports Video Group: Sinclair acquires Tennis Channel (Jan 2016)"
+   }
+  ]
+ },
+ "amc-networks": {
+  "add": [
+   {
+    "brand": "AMC",
+    "src": "https://www.amcnetworks.com/?p=59145",
+    "title": "AMC Networks: AMC+, Acorn TV, BBC America, HIDIVE, ALLBLK, WE tv, Shudder, Sundance Now"
+   },
+   {
+    "brand": "AMC+",
+    "src": "https://www.amcnetworks.com/?p=59145",
+    "title": "AMC Networks: AMC+, Acorn TV, BBC America, HIDIVE, ALLBLK, WE tv, Shudder, Sundance Now"
+   },
+   {
+    "brand": "BBC America",
+    "src": "https://www.amcnetworks.com/?p=59145",
+    "title": "AMC Networks: AMC+, Acorn TV, BBC America, HIDIVE, ALLBLK, WE tv, Shudder, Sundance Now"
+   },
+   {
+    "brand": "IFC",
+    "src": "https://www.amcnetworks.com/?p=59145",
+    "title": "AMC Networks: AMC+, Acorn TV, BBC America, HIDIVE, ALLBLK, WE tv, Shudder, Sundance Now"
+   },
+   {
+    "brand": "SundanceTV",
+    "src": "https://www.amcnetworks.com/?p=59145",
+    "title": "AMC Networks: AMC+, Acorn TV, BBC America, HIDIVE, ALLBLK, WE tv, Shudder, Sundance Now"
+   },
+   {
+    "brand": "WE tv",
+    "src": "https://www.amcnetworks.com/?p=59145",
+    "title": "AMC Networks: AMC+, Acorn TV, BBC America, HIDIVE, ALLBLK, WE tv, Shudder, Sundance Now"
+   },
+   {
+    "brand": "Shudder",
+    "src": "https://www.amcnetworks.com/?p=59145",
+    "title": "AMC Networks: AMC+, Acorn TV, BBC America, HIDIVE, ALLBLK, WE tv, Shudder, Sundance Now"
+   },
+   {
+    "brand": "Acorn TV",
+    "src": "https://www.amcnetworks.com/?p=59145",
+    "title": "AMC Networks: AMC+, Acorn TV, BBC America, HIDIVE, ALLBLK, WE tv, Shudder, Sundance Now"
+   },
+   {
+    "brand": "ALLBLK",
+    "src": "https://www.amcnetworks.com/?p=59145",
+    "title": "AMC Networks: AMC+, Acorn TV, BBC America, HIDIVE, ALLBLK, WE tv, Shudder, Sundance Now"
+   },
+   {
+    "brand": "HIDIVE",
+    "src": "https://www.amcnetworks.com/?p=59145",
+    "title": "AMC Networks: AMC+, Acorn TV, BBC America, HIDIVE, ALLBLK, WE tv, Shudder, Sundance Now"
+   },
+   {
+    "brand": "Sundance Now",
+    "src": "https://www.amcnetworks.com/?p=59145",
+    "title": "AMC Networks: AMC+, Acorn TV, BBC America, HIDIVE, ALLBLK, WE tv, Shudder, Sundance Now"
+   },
+   {
+    "brand": "IFC Films",
+    "src": "https://www.amcnetworks.com/?p=59145",
+    "title": "AMC Networks: AMC+, Acorn TV, BBC America, HIDIVE, ALLBLK, WE tv, Shudder, Sundance Now"
+   }
+  ]
+ },
+ "a-e-global-media": {
+  "add": [
+   {
+    "brand": "A&E",
+    "src": "https://en.wikipedia.org/wiki/A%2BE_Global_Media",
+    "title": "Wikipedia: A+E Global Media (networks, Disney/Hearst joint venture)"
+   },
+   {
+    "brand": "History",
+    "src": "https://en.wikipedia.org/wiki/A%2BE_Global_Media",
+    "title": "Wikipedia: A+E Global Media (networks, Disney/Hearst joint venture)"
+   },
+   {
+    "brand": "Lifetime",
+    "src": "https://en.wikipedia.org/wiki/A%2BE_Global_Media",
+    "title": "Wikipedia: A+E Global Media (networks, Disney/Hearst joint venture)"
+   },
+   {
+    "brand": "LMN",
+    "src": "https://en.wikipedia.org/wiki/A%2BE_Global_Media",
+    "title": "Wikipedia: A+E Global Media (networks, Disney/Hearst joint venture)"
+   },
+   {
+    "brand": "FYI",
+    "src": "https://en.wikipedia.org/wiki/A%2BE_Global_Media",
+    "title": "Wikipedia: A+E Global Media (networks, Disney/Hearst joint venture)"
+   }
+  ]
+ },
+ "hearst": {
+  "add": [
+   {
+    "brand": "Cosmopolitan",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "Esquire",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "Elle",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "Harper’s Bazaar",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "Good Housekeeping",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "Men’s Health",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "Women’s Health",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "Car and Driver",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "Popular Mechanics",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "Town & Country",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "Delish",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "Runner’s World",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "Prevention",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "Seventeen",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "House Beautiful",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "Elle Decor",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "Veranda",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "Road & Track",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "Oprah Daily",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "Bicycling",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "San Francisco Chronicle",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "Houston Chronicle",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "San Antonio Express-News",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "Times Union",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "Connecticut Post",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "SFGATE",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   },
+   {
+    "brand": "Hearst Television",
+    "src": "https://Www.Wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Corporation",
+    "title": "Wikipedia: list of assets owned by Hearst Communications"
+   }
+  ]
+ },
+ "conde-nast": {
+  "add": [
+   {
+    "brand": "Vogue",
+    "src": "https://wikiwand.com/en/Cond%C3%A9_Nast",
+    "title": "Wikiwand: Condé Nast (brands)"
+   },
+   {
+    "brand": "The New Yorker",
+    "src": "https://wikiwand.com/en/Cond%C3%A9_Nast",
+    "title": "Wikiwand: Condé Nast (brands)"
+   },
+   {
+    "brand": "Vanity Fair",
+    "src": "https://wikiwand.com/en/Cond%C3%A9_Nast",
+    "title": "Wikiwand: Condé Nast (brands)"
+   },
+   {
+    "brand": "GQ",
+    "src": "https://wikiwand.com/en/Cond%C3%A9_Nast",
+    "title": "Wikiwand: Condé Nast (brands)"
+   },
+   {
+    "brand": "Wired",
+    "src": "https://wikiwand.com/en/Cond%C3%A9_Nast",
+    "title": "Wikiwand: Condé Nast (brands)"
+   },
+   {
+    "brand": "Bon Appétit",
+    "src": "https://wikiwand.com/en/Cond%C3%A9_Nast",
+    "title": "Wikiwand: Condé Nast (brands)"
+   },
+   {
+    "brand": "Architectural Digest",
+    "src": "https://wikiwand.com/en/Cond%C3%A9_Nast",
+    "title": "Wikiwand: Condé Nast (brands)"
+   },
+   {
+    "brand": "Condé Nast Traveler",
+    "src": "https://wikiwand.com/en/Cond%C3%A9_Nast",
+    "title": "Wikiwand: Condé Nast (brands)"
+   },
+   {
+    "brand": "Glamour",
+    "src": "https://wikiwand.com/en/Cond%C3%A9_Nast",
+    "title": "Wikiwand: Condé Nast (brands)"
+   },
+   {
+    "brand": "Allure",
+    "src": "https://wikiwand.com/en/Cond%C3%A9_Nast",
+    "title": "Wikiwand: Condé Nast (brands)"
+   },
+   {
+    "brand": "Self",
+    "src": "https://wikiwand.com/en/Cond%C3%A9_Nast",
+    "title": "Wikiwand: Condé Nast (brands)"
+   },
+   {
+    "brand": "Teen Vogue",
+    "src": "https://wikiwand.com/en/Cond%C3%A9_Nast",
+    "title": "Wikiwand: Condé Nast (brands)"
+   },
+   {
+    "brand": "Epicurious",
+    "src": "https://wikiwand.com/en/Cond%C3%A9_Nast",
+    "title": "Wikiwand: Condé Nast (brands)"
+   },
+   {
+    "brand": "Pitchfork",
+    "src": "https://wikiwand.com/en/Cond%C3%A9_Nast",
+    "title": "Wikiwand: Condé Nast (brands)"
+   },
+   {
+    "brand": "Ars Technica",
+    "src": "https://wikiwand.com/en/Cond%C3%A9_Nast",
+    "title": "Wikiwand: Condé Nast (brands)"
+   },
+   {
+    "brand": "Them",
+    "src": "https://wikiwand.com/en/Cond%C3%A9_Nast",
+    "title": "Wikiwand: Condé Nast (brands)"
+   }
+  ]
+ },
+ "advance": {
+  "add": [
+   {
+    "brand": "The Oregonian",
+    "src": "https://www.freepress.net/who-owns-media/newspaper-publishing/who-owns-media-advance",
+    "title": "Free Press: who owns media, Advance Publications"
+   },
+   {
+    "brand": "The Plain Dealer",
+    "src": "https://www.freepress.net/who-owns-media/newspaper-publishing/who-owns-media-advance",
+    "title": "Free Press: who owns media, Advance Publications"
+   },
+   {
+    "brand": "NJ.com",
+    "src": "https://www.freepress.net/who-owns-media/newspaper-publishing/who-owns-media-advance",
+    "title": "Free Press: who owns media, Advance Publications"
+   },
+   {
+    "brand": "The Star-Ledger",
+    "src": "https://www.freepress.net/who-owns-media/newspaper-publishing/who-owns-media-advance",
+    "title": "Free Press: who owns media, Advance Publications"
+   },
+   {
+    "brand": "AL.com",
+    "src": "https://www.freepress.net/who-owns-media/newspaper-publishing/who-owns-media-advance",
+    "title": "Free Press: who owns media, Advance Publications"
+   },
+   {
+    "brand": "MLive",
+    "src": "https://www.freepress.net/who-owns-media/newspaper-publishing/who-owns-media-advance",
+    "title": "Free Press: who owns media, Advance Publications"
+   },
+   {
+    "brand": "Syracuse.com",
+    "src": "https://www.freepress.net/who-owns-media/newspaper-publishing/who-owns-media-advance",
+    "title": "Free Press: who owns media, Advance Publications"
+   },
+   {
+    "brand": "PennLive",
+    "src": "https://www.freepress.net/who-owns-media/newspaper-publishing/who-owns-media-advance",
+    "title": "Free Press: who owns media, Advance Publications"
+   },
+   {
+    "brand": "Bizjournals",
+    "src": "https://www.freepress.net/who-owns-media/newspaper-publishing/who-owns-media-advance",
+    "title": "Free Press: who owns media, Advance Publications"
+   }
+  ]
+ },
+ "penske-media": {
+  "add": [
+   {
+    "brand": "Rolling Stone",
+    "src": "https://en.wikipedia.org/wiki/Penske_Media_Corporation",
+    "title": "Wikipedia: Penske Media Corporation (Jay Penske, brands)"
+   },
+   {
+    "brand": "Variety",
+    "src": "https://en.wikipedia.org/wiki/Penske_Media_Corporation",
+    "title": "Wikipedia: Penske Media Corporation (Jay Penske, brands)"
+   },
+   {
+    "brand": "Billboard",
+    "src": "https://en.wikipedia.org/wiki/Penske_Media_Corporation",
+    "title": "Wikipedia: Penske Media Corporation (Jay Penske, brands)"
+   },
+   {
+    "brand": "The Hollywood Reporter",
+    "src": "https://en.wikipedia.org/wiki/Penske_Media_Corporation",
+    "title": "Wikipedia: Penske Media Corporation (Jay Penske, brands)"
+   },
+   {
+    "brand": "Deadline",
+    "src": "https://en.wikipedia.org/wiki/Penske_Media_Corporation",
+    "title": "Wikipedia: Penske Media Corporation (Jay Penske, brands)"
+   },
+   {
+    "brand": "WWD",
+    "src": "https://en.wikipedia.org/wiki/Penske_Media_Corporation",
+    "title": "Wikipedia: Penske Media Corporation (Jay Penske, brands)"
+   },
+   {
+    "brand": "IndieWire",
+    "src": "https://en.wikipedia.org/wiki/Penske_Media_Corporation",
+    "title": "Wikipedia: Penske Media Corporation (Jay Penske, brands)"
+   },
+   {
+    "brand": "Vibe",
+    "src": "https://en.wikipedia.org/wiki/Penske_Media_Corporation",
+    "title": "Wikipedia: Penske Media Corporation (Jay Penske, brands)"
+   },
+   {
+    "brand": "Robb Report",
+    "src": "https://en.wikipedia.org/wiki/Penske_Media_Corporation",
+    "title": "Wikipedia: Penske Media Corporation (Jay Penske, brands)"
+   },
+   {
+    "brand": "ARTnews",
+    "src": "https://en.wikipedia.org/wiki/Penske_Media_Corporation",
+    "title": "Wikipedia: Penske Media Corporation (Jay Penske, brands)"
+   },
+   {
+    "brand": "Footwear News",
+    "src": "https://en.wikipedia.org/wiki/Penske_Media_Corporation",
+    "title": "Wikipedia: Penske Media Corporation (Jay Penske, brands)"
+   },
+   {
+    "brand": "SheKnows",
+    "src": "https://en.wikipedia.org/wiki/Penske_Media_Corporation",
+    "title": "Wikipedia: Penske Media Corporation (Jay Penske, brands)"
+   },
+   {
+    "brand": "Gold Derby",
+    "src": "https://en.wikipedia.org/wiki/Penske_Media_Corporation",
+    "title": "Wikipedia: Penske Media Corporation (Jay Penske, brands)"
+   },
+   {
+    "brand": "TVLine",
+    "src": "https://en.wikipedia.org/wiki/Penske_Media_Corporation",
+    "title": "Wikipedia: Penske Media Corporation (Jay Penske, brands)"
+   },
+   {
+    "brand": "BGR",
+    "src": "https://en.wikipedia.org/wiki/Penske_Media_Corporation",
+    "title": "Wikipedia: Penske Media Corporation (Jay Penske, brands)"
+   },
+   {
+    "brand": "Sportico",
+    "src": "https://en.wikipedia.org/wiki/Penske_Media_Corporation",
+    "title": "Wikipedia: Penske Media Corporation (Jay Penske, brands)"
+   }
+  ]
+ },
+ "people-inc": {
+  "add": [
+   {
+    "brand": "People",
+    "src": "https://iac.com/brands/people",
+    "title": "IAC: People brand page"
+   },
+   {
+    "brand": "People en Español",
+    "src": "https://www.iac.com/brands/people-en-espanol",
+    "title": "IAC: People en Español brand page"
+   },
+   {
+    "brand": "Better Homes & Gardens",
+    "src": "https://ddmcontentlicensing.com/?p=493",
+    "title": "Dotdash Meredith content licensing: meet our brands"
+   },
+   {
+    "brand": "Allrecipes",
+    "src": "https://ddmcontentlicensing.com/?p=493",
+    "title": "Dotdash Meredith content licensing: meet our brands"
+   },
+   {
+    "brand": "Food & Wine",
+    "src": "https://ddmcontentlicensing.com/?p=493",
+    "title": "Dotdash Meredith content licensing: meet our brands"
+   },
+   {
+    "brand": "Travel + Leisure",
+    "src": "https://ddmcontentlicensing.com/?p=493",
+    "title": "Dotdash Meredith content licensing: meet our brands"
+   },
+   {
+    "brand": "Investopedia",
+    "src": "https://ddmcontentlicensing.com/?p=493",
+    "title": "Dotdash Meredith content licensing: meet our brands"
+   },
+   {
+    "brand": "Verywell Health",
+    "src": "https://ddmcontentlicensing.com/?p=493",
+    "title": "Dotdash Meredith content licensing: meet our brands"
+   },
+   {
+    "brand": "Southern Living",
+    "src": "https://ddmcontentlicensing.com/?p=493",
+    "title": "Dotdash Meredith content licensing: meet our brands"
+   },
+   {
+    "brand": "Real Simple",
+    "src": "https://ddmcontentlicensing.com/?p=493",
+    "title": "Dotdash Meredith content licensing: meet our brands"
+   },
+   {
+    "brand": "InStyle",
+    "src": "https://ddmcontentlicensing.com/?p=493",
+    "title": "Dotdash Meredith content licensing: meet our brands"
+   },
+   {
+    "brand": "Entertainment Weekly",
+    "src": "https://ddmcontentlicensing.com/?p=493",
+    "title": "Dotdash Meredith content licensing: meet our brands"
+   },
+   {
+    "brand": "Parents",
+    "src": "https://ddmcontentlicensing.com/?p=493",
+    "title": "Dotdash Meredith content licensing: meet our brands"
+   },
+   {
+    "brand": "Martha Stewart Living",
+    "src": "https://ddmcontentlicensing.com/?p=493",
+    "title": "Dotdash Meredith content licensing: meet our brands"
+   },
+   {
+    "brand": "Serious Eats",
+    "src": "https://ddmcontentlicensing.com/?p=493",
+    "title": "Dotdash Meredith content licensing: meet our brands"
+   },
+   {
+    "brand": "The Spruce",
+    "src": "https://ddmcontentlicensing.com/?p=493",
+    "title": "Dotdash Meredith content licensing: meet our brands"
+   },
+   {
+    "brand": "Simply Recipes",
+    "src": "https://ddmcontentlicensing.com/?p=493",
+    "title": "Dotdash Meredith content licensing: meet our brands"
+   },
+   {
+    "brand": "EatingWell",
+    "src": "https://ddmcontentlicensing.com/?p=493",
+    "title": "Dotdash Meredith content licensing: meet our brands"
+   },
+   {
+    "brand": "Shape",
+    "src": "https://ddmcontentlicensing.com/?p=493",
+    "title": "Dotdash Meredith content licensing: meet our brands"
+   },
+   {
+    "brand": "Health",
+    "src": "https://ddmcontentlicensing.com/?p=493",
+    "title": "Dotdash Meredith content licensing: meet our brands"
+   },
+   {
+    "brand": "Lifewire",
+    "src": "https://ddmcontentlicensing.com/?p=493",
+    "title": "Dotdash Meredith content licensing: meet our brands"
+   },
+   {
+    "brand": "Brides",
+    "src": "https://ddmcontentlicensing.com/?p=493",
+    "title": "Dotdash Meredith content licensing: meet our brands"
+   },
+   {
+    "brand": "Byrdie",
+    "src": "https://ddmcontentlicensing.com/?p=493",
+    "title": "Dotdash Meredith content licensing: meet our brands"
+   }
+  ]
+ },
+ "fox-corporation": {
+  "add": [
+   {
+    "brand": "FOX",
+    "src": "https://foxcorporation.com/businesses/",
+    "title": "Fox Corporation: Fox businesses"
+   },
+   {
+    "brand": "Fox Business",
+    "src": "https://foxcorporation.com/businesses/",
+    "title": "Fox Corporation: Fox businesses"
+   },
+   {
+    "brand": "FS1",
+    "src": "https://foxcorporation.com/businesses/",
+    "title": "Fox Corporation: Fox businesses"
+   },
+   {
+    "brand": "FS2",
+    "src": "https://foxcorporation.com/businesses/",
+    "title": "Fox Corporation: Fox businesses"
+   },
+   {
+    "brand": "Fox Deportes",
+    "src": "https://foxcorporation.com/businesses/",
+    "title": "Fox Corporation: Fox businesses"
+   },
+   {
+    "brand": "Fox Weather",
+    "src": "https://foxcorporation.com/businesses/",
+    "title": "Fox Corporation: Fox businesses"
+   },
+   {
+    "brand": "Fox Nation",
+    "src": "https://foxcorporation.com/businesses/",
+    "title": "Fox Corporation: Fox businesses"
+   },
+   {
+    "brand": "Tubi",
+    "src": "https://foxcorporation.com/businesses/",
+    "title": "Fox Corporation: Fox businesses"
+   },
+   {
+    "brand": "Big Ten Network",
+    "src": "https://foxcorporation.com/businesses/",
+    "title": "Fox Corporation: Fox businesses"
+   },
+   {
+    "brand": "Fox Television Stations",
+    "src": "https://foxcorporation.com/businesses/",
+    "title": "Fox Corporation: Fox businesses"
+   },
+   {
+    "brand": "FOX One",
+    "src": "https://www.foxcorporation.com/?p=6518",
+    "title": "Fox Corporation: FOX One now available to stream"
+   }
+  ]
+ },
+ "paramount-skydance": {
+  "add": [
+   {
+    "brand": "TNT Sports",
+    "src": "https://cordcuttersnews.com/its-done-paramount-completes-warner-bros-discovery-acquisition-launches-combined-company-as-skydance/?amp=1",
+    "title": "Cord Cutters News: Paramount completes Warner Bros. Discovery acquisition, combined company named Skydance (Oct 6, 2026)"
+   }
+  ]
+ }
+}

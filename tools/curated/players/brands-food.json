@@ -1,0 +1,2436 @@
+{
+ "lane": "brands-food",
+ "sources": {
+  "wen26": {
+   "title": "Wendy's Co. 2026 proxy statement (DEF 14A), beneficial ownership as of Mar 23, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/30697/000119312526140220/d79835ddef14a.htm",
+   "official": true
+  },
+  "pzza26": {
+   "title": "Papa John's 2026 proxy statement (DEF 14A), 5% owners",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026021204/pzza-20260325.htm",
+   "official": true
+  },
+  "din26": {
+   "title": "Dine Brands 2026 proxy statement (DEF 14A), 5% owners as of Mar 18, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/49754/000119312526127555/d93744ddef14a.htm",
+   "official": true
+  },
+  "blmn26": {
+   "title": "Bloomin' Brands 2026 proxy statement (DEF 14A), 5% owners as of Feb 6, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1546417/000154641726000015/blmn-20260302.htm",
+   "official": true
+  },
+  "eat26": {
+   "title": "Brinker International 2026 proxy statement (DEF 14A), ownership as of Sep 8, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/703351/000119312526402857/d86754ddef14a.htm",
+   "official": true
+  },
+  "wing26": {
+   "title": "Wingstop 2026 proxy statement (DEF 14A), ownership as of Feb 28, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1636222/000119312526140360/d49901ddef14a.htm",
+   "official": true
+  },
+  "jack25": {
+   "title": "Jack in the Box 2025 proxy statement (DEF 14A), 5% owners as of Jan 3, 2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/807882/000080788225000004/jack-20250127.htm",
+   "official": true
+  },
+  "jack13d": {
+   "title": "GreenWood Investors Schedule 13D/A on Jack in the Box, Sep 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/807882/000090266426003887/xslSCHEDULE_13D_X02/primary_doc.xml",
+   "official": true
+  },
+  "txrh26": {
+   "title": "Texas Roadhouse 2026 proxy statement (DEF 14A), 5% owners",
+   "url": "https://www.sec.gov/Archives/edgar/data/1289460/000110465926041771/txrh-20260521xdef14a.htm",
+   "official": true
+  },
+  "cbrl26": {
+   "title": "Cracker Barrel 2026 proxy statement (DEF 14A), 5% owners as of Sep 28, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067294/000110465926114062/tm2625024-1_def14a.htm",
+   "official": true
+  },
+  "bros26": {
+   "title": "Dutch Bros 2026 proxy statement (DEF 14A), ownership and voting power",
+   "url": "https://www.sec.gov/Archives/edgar/data/1866581/000186658126000055/bros-20260331.htm",
+   "official": true
+  },
+  "dpz26": {
+   "title": "Domino's Pizza 2026 proxy statement (DEF 14A), 5% owners as of Dec 31, 2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/1286681/000128668126000012/dpz-20260309.htm",
+   "official": true
+  },
+  "shak26": {
+   "title": "Shake Shack 2026 proxy statement (DEF 14A), ownership and voting power",
+   "url": "https://www.sec.gov/Archives/edgar/data/1620533/000110465926051572/tm261375-1_def14a.htm",
+   "official": true
+  },
+  "cava26": {
+   "title": "CAVA Group 2026 proxy statement (DEF 14A), 5% owners",
+   "url": "https://www.sec.gov/Archives/edgar/data/1639438/000162828026027224/cava-20260424.htm",
+   "official": true
+  },
+  "sg26": {
+   "title": "Sweetgreen 2026 proxy statement (DEF 14A), ownership and voting power as of Apr 1, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1477815/000114036126016260/edge20065938x1_def14a.htm",
+   "official": true
+  },
+  "cake26": {
+   "title": "Cheesecake Factory 2026 proxy statement (DEF 14A), ownership as of Mar 16, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/887596/000110465926042016/tm261408-1_def14a.htm",
+   "official": true
+  },
+  "bh26": {
+   "title": "Biglari Holdings 2026 proxy statement (DEF 14A), 5% owners of Class A",
+   "url": "https://www.sec.gov/Archives/edgar/data/1726173/000162828026016859/bh-20260311.htm",
+   "official": true
+  },
+  "flo26": {
+   "title": "Flowers Foods 2026 proxy statement (DEF 14A), principal shareholders",
+   "url": "https://www.sec.gov/Archives/edgar/data/1128928/000110465926043025/tm2519497-4_def14a.htm",
+   "official": true
+  },
+  "lw26": {
+   "title": "Lamb Weston 2026 proxy statement (DEF 14A), 5% owners as of Jul 24, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1679273/000167927326000036/lw-20260730.htm",
+   "official": true
+  },
+  "jjsf26": {
+   "title": "J&J Snack Foods 2026 proxy statement (DEF 14A), ownership as of Dec 15, 2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/785956/000114036126000149/ny20057911x1_def14a.htm",
+   "official": true
+  },
+  "bgs26": {
+   "title": "B&G Foods 2026 proxy statement (DEF 14A), ownership as of Mar 24, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1278027/000110465926039621/tm261447-1_def14a.htm",
+   "official": true
+  },
+  "hain25": {
+   "title": "Hain Celestial 2025 proxy statement (DEF 14A), ownership as of Sep 2, 2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/910406/000119312525207370/hain-20250918.htm",
+   "official": true
+  },
+  "sam26": {
+   "title": "Boston Beer 2026 proxy statement (DEF 14A), ownership",
+   "url": "https://www.sec.gov/Archives/edgar/data/949870/000130817926000249/sam014821-def14a.htm",
+   "official": true
+  },
+  "brbr26": {
+   "title": "BellRing Brands 2026 proxy statement (DEF 14A), 5% owners as of Nov 14, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1772016/000119312526497633/d38226ddef14a.htm",
+   "official": true
+  },
+  "nrnaronson": {
+   "title": "Nation's Restaurant News: Power List No. 4, Neal Aronson, founder of Roark Capital (Jan 2014)",
+   "url": "https://www.nrn.com/restaurant-segments/the-power-list-no-4-neal-aronson",
+   "official": false
+  },
+  "ajcinspire": {
+   "title": "Atlanta Journal-Constitution: Atlanta-based owner of Arby's, Dunkin' files for IPO (May 8, 2026)",
+   "url": "https://ajc.com/business/2026/05/atlanta-based-owner-of-arbys-dunkin-files-for-ipo/",
+   "official": false
+  },
+  "rdinspire": {
+   "title": "Restaurant Dive: Inspire Brands files for IPO (May 11, 2026)",
+   "url": "https://www.restaurantdive.com/news/inspire-brands-files-for-ipo/819819/",
+   "official": false
+  },
+  "rddaves": {
+   "title": "Restaurant Dive: Roark Capital takes majority stake in Dave's Hot Chicken (Jun 2, 2025)",
+   "url": "https://www.restaurantdive.com/news/daves-hot-chicken-majority-stake-roark-capital/740951/",
+   "official": false
+  },
+  "subwayroark": {
+   "title": "Subway newsroom: Subway sale to Roark is complete (Apr 30, 2024)",
+   "url": "https://newsroom.subway.com/2024-04-30-Subway-R-Sale-to-Roark-is-Complete",
+   "official": true
+  },
+  "gotoabout": {
+   "title": "GoTo Foods: about, its seven brands",
+   "url": "https://gotofoods.com/about",
+   "official": true
+  },
+  "qsrcke": {
+   "title": "QSR Web: Roark Capital adds Carl's Jr., Hardee's to portfolio with CKE acquisition",
+   "url": "https://www.qsrweb.com/news/roark-capital-adds-carls-jr-hardees-to-portfolio-with-cke-acquisition/",
+   "official": false
+  },
+  "nrnph": {
+   "title": "Nation’s Restaurant News: Pizza Hut to be sold to LongRange Capital (Jun 16, 2026)",
+   "url": "https://www.nrn.com/restaurant-finance/pizza-hut-sold-to-longrange-capital",
+   "official": false
+  },
+  "qsrph": {
+   "title": "QSR Magazine: Yum Brands completes sale of Pizza Hut to LongRange Capital (Sep 1, 2026)",
+   "url": "https://www.qsrmagazine.com/news/yum-brands-completes-sale-of-pizza-hut-to-longrange-capital/",
+   "official": false
+  },
+  "dnut26": {
+   "title": "Krispy Kreme 2026 proxy statement (DEF 14A), 5% owners as of Apr 7, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1857154/000119312526182138/d90101ddef14a.htm",
+   "official": true
+  },
+  "jab13d": {
+   "title": "JAB entities (JAB Indulgence, JAB Holding Company, Agnaten SE, Lucresca SE) Schedule 13D/A No. 15 on Krispy Kreme (Jun 16, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1857154/000110465926074587/xslSCHEDULE_13D_X02/primary_doc.xml",
+   "official": true
+  },
+  "ggjab": {
+   "title": "Grocery Gazette: Pret owner JAB swings back to profit after JDE Peet’s deal (Apr 13, 2026)",
+   "url": "https://www.grocerygazette.co.uk/2026/04/13/pret-owner-jab-swings-back-to-profit-after-13-7bn-jde-peets-deal/",
+   "official": false
+  },
+  "rbpanera": {
+   "title": "Restaurant Business: Paul Carbone named permanent CEO of Panera Brands (Mar 25, 2025)",
+   "url": "https://www.restaurantbusinessonline.com/leadership/paul-carbone-named-permanent-ceo-panera-brands",
+   "official": false
+  },
+  "prgov25": {
+   "title": "Pernod Ricard: Report of the Board on Corporate Governance FY25 (Corporate Officers’ interests at Jun 30, 2025)",
+   "url": "https://www.pernod-ricard.com/sites/default/files/inline-files/Report%20of%20the%20Board%20on%20Corporate%20Governance%20FY25.PDF",
+   "official": true
+  },
+  "bacabout": {
+   "title": "Bacardi Limited: About us (family owned for seven generations)",
+   "url": "https://www.bacardilimited.com/our-company/about-us",
+   "official": true
+  },
+  "afmheio": {
+   "title": "AFM register: C.L. de Carvalho-Heineken substantial holding in Heineken Holding N.V. (52.63%, page updated Jun 2026)",
+   "url": "https://www.afm.nl/en/sector/registers/meldingenregisters/substantiele-deelnemingen/details?id=57105",
+   "official": true
+  },
+  "heistruct": {
+   "title": "Heineken N.V.: shareholding structure adjusted (press release, Mar 2, 2007)",
+   "url": "https://www.globenewswire.com/news-release/2007/03/02/1851817/0/en/heineken-n-v-announces-shareholding-structure-adjusted.html",
+   "official": true
+  },
+  "heiusa": {
+   "title": "3BL Media: HEINEKEN USA profile, brands imported into the US",
+   "url": "https://3blmedia.com/Profiles/HEINEKEN-USA",
+   "official": false
+  },
+  "lacyog": {
+   "title": "Lactalis USA: closing of General Mills US yogurt acquisition (Jun 30, 2025)",
+   "url": "https://www.lactalis.com/wp-content/uploads/2025/07/20250630-Lactalis-USA-Midwest-Yogurt-Closing-Acquisition-Release.pdf",
+   "official": true
+  },
+  "lackraft": {
+   "title": "Business Wire: Lactalis Group to acquire Kraft Heinz’s natural cheese division (Sep 15, 2020)",
+   "url": "https://www.businesswire.com/news/home/20200915006042/en/Lactalis-Group-Announces-Agreement-to-Acquire-Kraft-Heinz%E2%80%99s-Natural-Cheese-Division",
+   "official": true
+  },
+  "jbs20f": {
+   "title": "JBS N.V. annual report on Form 20-F for 2025 (filed 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001791942/000121390026034213/ea0282342-20f_jbsnv.htm",
+   "official": true
+  },
+  "celh26": {
+   "title": "Celsius Holdings 2026 proxy statement (DEF 14A), 5% owners",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341766/000119312526154918/d907156ddef14a.htm",
+   "official": true
+  },
+  "prmb26": {
+   "title": "Primo Brands 2026 proxy statement (DEF 14A), ownership as of Mar 5, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042694/000114036126009985/ny20064072x2_def14a.htm",
+   "official": true
+  },
+  "smpl26": {
+   "title": "Simply Good Foods 2026 proxy statement (DEF 14A), 5% owners as of Nov 23, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702744/000110465926135848/tm2630432-1_def14a.htm",
+   "official": true
+  },
+  "bf26": {
+   "title": "Brown-Forman 2026 proxy statement (DEF 14A), owners of more than 5% of Class A voting stock as of Jun 9, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/14693/000119312526275853/d39207ddef14a.htm",
+   "official": true
+  },
+  "afmcpr": {
+   "title": "AFM register: L. Garavoglia (through Lagfin S.C.A.) substantial holding in Davide Campari-Milano N.V., 84.09% of votes (page updated Jun 2026)",
+   "url": "https://www.afm.nl/en/sector/registers/meldingenregisters/substantiele-deelnemingen/details?id=146957",
+   "official": true
+  },
+  "sazforbes": {
+   "title": "Forbes via Yahoo Finance: A look inside Sazerac’s modern drinks empire (May 7, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/look-inside-sazerac-modern-drinks-021946966.html",
+   "official": false
+  },
+  "gallo": {
+   "title": "E. & J. Gallo Winery: home page (family-owned company, brand list)",
+   "url": "https://gallo.com/",
+   "official": true
+  },
+  "innout": {
+   "title": "Fortune: In-N-Out owner Lynsi Snyder (Nov 7, 2026)",
+   "url": "https://fortune.com/2026/11/07/in-n-out-billionaire-owner-lynsi-snyder-california-exodus-dumbest-business-decision-ever-tennessee-move/",
+   "official": false
+  },
+  "rbdennys": {
+   "title": "Restaurant Business: Denny’s completes $620M sale following shareholder OK (Jan 20, 2026)",
+   "url": "https://www.restaurantbusinessonline.com/financing/dennys-completes-620m-sale-following-shareholder-ok",
+   "official": false
+  },
+  "njjm": {
+   "title": "NJBIZ: Blackstone completes Jersey Mike’s Subs acquisition (Mar 11, 2025)",
+   "url": "https://njbiz.com/blackstone-completes-jersey-mikes-subs-acquisition/",
+   "official": false
+  },
+  "rbwhata": {
+   "title": "Restaurant Business: founding family sells control of Whataburger (Jun 14, 2019)",
+   "url": "https://www.restaurantbusinessonline.com/financing/founding-family-sells-control-whataburger",
+   "official": false
+  }
+ },
+ "entities": [
+  {
+   "id": "wendys",
+   "name": "The Wendy's Company",
+   "type": "company",
+   "note": "Owner and franchisor of the Wendy's hamburger chain, based in Dublin, Ohio.",
+   "sec": "retail",
+   "tk": "WEN",
+   "cik": "30697"
+  },
+  {
+   "id": "p-peter-may",
+   "name": "Peter May",
+   "type": "person",
+   "note": "Co-founder of Trian Fund Management."
+  },
+  {
+   "id": "trian",
+   "name": "Trian Fund Management",
+   "type": "financial",
+   "note": "New York investment firm founded by Nelson Peltz, Peter May and Ed Garden.",
+   "sec": "fin"
+  },
+  {
+   "id": "papa-johns",
+   "name": "Papa John's International",
+   "type": "company",
+   "note": "Pizza delivery chain founded in 1984 in Jeffersonville, Indiana; based in Atlanta.",
+   "sec": "retail",
+   "tk": "PZZA",
+   "cik": "901491"
+  },
+  {
+   "id": "dine-brands",
+   "name": "Dine Brands Global",
+   "type": "company",
+   "note": "Franchisor of Applebee’s, IHOP and Fuzzy’s Taco Shop, based in Pasadena, California.",
+   "sec": "retail",
+   "tk": "DIN",
+   "cik": "49754"
+  },
+  {
+   "id": "bloomin-brands",
+   "name": "Bloomin' Brands",
+   "type": "company",
+   "note": "Owner of Outback Steakhouse, Carrabba’s Italian Grill, Bonefish Grill and Fleming’s, based in Tampa.",
+   "sec": "retail",
+   "tk": "BLMN",
+   "cik": "1546417"
+  },
+  {
+   "id": "starboard",
+   "name": "Starboard Value",
+   "type": "financial",
+   "note": "New York activist investment firm led by Jeff Smith.",
+   "sec": "fin"
+  },
+  {
+   "id": "brinker",
+   "name": "Brinker International",
+   "type": "company",
+   "note": "Owner of Chili’s Grill & Bar and Maggiano’s Little Italy, based in Dallas.",
+   "sec": "retail",
+   "tk": "EAT",
+   "cik": "703351"
+  },
+  {
+   "id": "wingstop",
+   "name": "Wingstop",
+   "type": "company",
+   "note": "Chicken-wing restaurant chain based in Dallas.",
+   "sec": "retail",
+   "tk": "WING",
+   "cik": "1636222"
+  },
+  {
+   "id": "jack-in-the-box",
+   "name": "Jack in the Box",
+   "type": "company",
+   "note": "Hamburger chain based in San Diego.",
+   "sec": "retail",
+   "tk": "JACK",
+   "cik": "807882"
+  },
+  {
+   "id": "greenwood-investors",
+   "name": "GreenWood Investors",
+   "type": "financial",
+   "note": "New York investment adviser run by Steven Wood.",
+   "sec": "fin"
+  },
+  {
+   "id": "texas-roadhouse",
+   "name": "Texas Roadhouse",
+   "type": "company",
+   "note": "Steakhouse chain based in Louisville, Kentucky; also runs Bubba’s 33 and Jaggers.",
+   "sec": "retail",
+   "tk": "TXRH",
+   "cik": "1289460"
+  },
+  {
+   "id": "cracker-barrel",
+   "name": "Cracker Barrel Old Country Store",
+   "type": "company",
+   "note": "Restaurant and gift-store chain based in Lebanon, Tennessee; also owns Maple Street Biscuit Company.",
+   "sec": "retail",
+   "tk": "CBRL",
+   "cik": "1067294"
+  },
+  {
+   "id": "dutch-bros",
+   "name": "Dutch Bros",
+   "type": "company",
+   "note": "Drive-through coffee chain founded in Grants Pass, Oregon, in 1992; based in Tempe, Arizona.",
+   "sec": "retail",
+   "tk": "BROS",
+   "cik": "1866581"
+  },
+  {
+   "id": "p-travis-boersma",
+   "name": "Travis Boersma",
+   "type": "person",
+   "note": "Co-founder and executive chairman of Dutch Bros."
+  },
+  {
+   "id": "domino-s",
+   "name": "Domino's",
+   "type": "company",
+   "note": "Pizza delivery chain based in Ann Arbor, Michigan.",
+   "sec": "retail",
+   "tk": "DPZ",
+   "cik": "1286681"
+  },
+  {
+   "id": "shake-shack",
+   "name": "Shake Shack",
+   "type": "company",
+   "note": "Burger chain that grew out of a hot-dog cart in Madison Square Park, New York, in 2001.",
+   "sec": "retail",
+   "tk": "SHAK",
+   "cik": "1620533"
+  },
+  {
+   "id": "p-danny-meyer",
+   "name": "Danny Meyer",
+   "type": "person",
+   "note": "Restaurateur; founder of Union Square Hospitality Group and Shake Shack."
+  },
+  {
+   "id": "cava",
+   "name": "CAVA Group",
+   "type": "company",
+   "note": "Mediterranean fast-casual chain based in Washington, D.C.",
+   "sec": "retail",
+   "tk": "CAVA",
+   "cik": "1639438"
+  },
+  {
+   "id": "artal",
+   "name": "Artal Participations",
+   "type": "financial",
+   "note": "Luxembourg investment company linked to the Invus Group.",
+   "sec": "fin"
+  },
+  {
+   "id": "sweetgreen",
+   "name": "Sweetgreen",
+   "type": "company",
+   "note": "Salad chain founded in Washington, D.C., in 2007; based in Los Angeles.",
+   "sec": "retail",
+   "tk": "SG",
+   "cik": "1477815"
+  },
+  {
+   "id": "p-jonathan-neman",
+   "name": "Jonathan Neman",
+   "type": "person",
+   "note": "Co-founder of Sweetgreen."
+  },
+  {
+   "id": "p-nathaniel-ru",
+   "name": "Nathaniel Ru",
+   "type": "person",
+   "note": "Co-founder of Sweetgreen."
+  },
+  {
+   "id": "p-nicolas-jammet",
+   "name": "Nicolas Jammet",
+   "type": "person",
+   "note": "Co-founder of Sweetgreen."
+  },
+  {
+   "id": "cheesecake-factory",
+   "name": "The Cheesecake Factory",
+   "type": "company",
+   "note": "Restaurant company based in Calabasas Hills, California; also owns North Italia, Flower Child and Grand Lux Cafe.",
+   "sec": "retail",
+   "tk": "CAKE",
+   "cik": "887596"
+  },
+  {
+   "id": "p-david-overton",
+   "name": "David Overton",
+   "type": "person",
+   "note": "Founder, chairman and CEO of The Cheesecake Factory."
+  },
+  {
+   "id": "biglari-holdings",
+   "name": "Biglari Holdings",
+   "type": "company",
+   "note": "Holding company that owns Steak n Shake and Western Sizzlin, based in San Antonio.",
+   "sec": "retail",
+   "tk": "BH",
+   "cik": "1726173"
+  },
+  {
+   "id": "p-sardar-biglari",
+   "name": "Sardar Biglari",
+   "type": "person",
+   "note": "Chairman and CEO of Biglari Holdings and Biglari Capital."
+  },
+  {
+   "id": "biglari-capital",
+   "name": "Biglari Capital",
+   "type": "financial",
+   "note": "Investment firm run by Sardar Biglari; general partner of The Lion Fund.",
+   "sec": "fin"
+  },
+  {
+   "id": "flowers-foods",
+   "name": "Flowers Foods",
+   "type": "company",
+   "note": "Bakery company based in Thomasville, Georgia; maker of Nature’s Own, Dave’s Killer Bread and Wonder.",
+   "sec": "cons",
+   "tk": "FLO",
+   "cik": "1128928"
+  },
+  {
+   "id": "lamb-weston",
+   "name": "Lamb Weston",
+   "type": "company",
+   "note": "Frozen potato maker based in Eagle, Idaho; supplies fries to restaurants and sells Grown in Idaho and Alexia in stores.",
+   "sec": "cons",
+   "tk": "LW",
+   "cik": "1679273"
+  },
+  {
+   "id": "jj-snack-foods",
+   "name": "J&J Snack Foods",
+   "type": "company",
+   "note": "Snack maker based in Pennsauken, New Jersey; owns SuperPretzel, ICEE and Dippin’ Dots.",
+   "sec": "cons",
+   "tk": "JJSF",
+   "cik": "785956"
+  },
+  {
+   "id": "p-gerald-shreiber",
+   "name": "Gerald Shreiber",
+   "type": "person",
+   "note": "Founded J&J Snack Foods in 1971."
+  },
+  {
+   "id": "bg-foods",
+   "name": "B&G Foods",
+   "type": "company",
+   "note": "Packaged-food company based in Parsippany, New Jersey; owns Green Giant, Crisco and Ortega.",
+   "sec": "cons",
+   "tk": "BGS",
+   "cik": "1278027"
+  },
+  {
+   "id": "hain-celestial",
+   "name": "The Hain Celestial Group",
+   "type": "company",
+   "note": "Natural and organic food company based in Hoboken, New Jersey.",
+   "sec": "cons",
+   "tk": "HAIN",
+   "cik": "910406"
+  },
+  {
+   "id": "boston-beer",
+   "name": "The Boston Beer Company",
+   "type": "company",
+   "note": "Brewer of Samuel Adams, Twisted Tea and Truly, based in Boston.",
+   "sec": "cons",
+   "tk": "SAM",
+   "cik": "949870"
+  },
+  {
+   "id": "p-jim-koch",
+   "name": "Jim Koch",
+   "type": "person",
+   "note": "Founded the Boston Beer Company in 1984."
+  },
+  {
+   "id": "bellring",
+   "name": "BellRing Brands",
+   "type": "company",
+   "note": "Maker of Premier Protein and Dymatize, spun off from Post Holdings; based in St. Louis.",
+   "sec": "cons",
+   "tk": "BRBR",
+   "cik": "1772016"
+  },
+  {
+   "id": "roark",
+   "name": "Roark Capital",
+   "type": "financial",
+   "note": "Atlanta private-equity firm founded in 2001 by Neal Aronson; owns Inspire Brands, Subway, GoTo Foods and CKE.",
+   "sec": "fin"
+  },
+  {
+   "id": "p-neal-aronson",
+   "name": "Neal Aronson",
+   "type": "person",
+   "note": "Founder and managing partner of Roark Capital."
+  },
+  {
+   "id": "inspire-brands",
+   "name": "Inspire Brands",
+   "type": "company",
+   "note": "Atlanta restaurant group formed in 2018; owns Arby's, Buffalo Wild Wings, Sonic, Jimmy John's, Dunkin' and Baskin-Robbins. Filed confidentially for a US IPO in May 2026.",
+   "sec": "retail"
+  },
+  {
+   "id": "subway",
+   "name": "Subway",
+   "type": "company",
+   "note": "Sandwich chain founded in 1965 in Connecticut; bought by Roark Capital in April 2024.",
+   "sec": "retail"
+  },
+  {
+   "id": "goto-foods",
+   "name": "GoTo Foods",
+   "type": "company",
+   "note": "Atlanta franchisor formerly called Focus Brands, renamed in 2024.",
+   "sec": "retail"
+  },
+  {
+   "id": "cke",
+   "name": "CKE Restaurants",
+   "type": "company",
+   "note": "Parent of Carl's Jr. and Hardee's, based in Franklin, Tennessee.",
+   "sec": "retail"
+  },
+  {
+   "id": "daves-hot-chicken",
+   "name": "Dave's Hot Chicken",
+   "type": "company",
+   "note": "Nashville-style hot chicken chain founded in Los Angeles in 2017.",
+   "sec": "retail"
+  },
+  {
+   "id": "longrange-capital",
+   "name": "LongRange Capital",
+   "type": "financial",
+   "note": "Private-equity firm founded in 2019; bought Pizza Hut outside China from Yum! Brands in 2026.",
+   "sec": "fin"
+  },
+  {
+   "id": "pizza-hut",
+   "name": "Pizza Hut",
+   "type": "company",
+   "note": "Pizza chain founded in Wichita, Kansas, in 1958. Yum! Brands sold it outside China to LongRange Capital for about $1.5 billion in 2026; Yum China bought Pizza Hut China.",
+   "sec": "retail"
+  },
+  {
+   "id": "jab",
+   "name": "JAB Holding Company",
+   "type": "financial",
+   "note": "Luxembourg investment firm that manages the wealth of Germany’s Reimann family; owns Panera Brands, Pret A Manger and 43% of Krispy Kreme. Sold its JDE Peet’s stake to Keurig Dr Pepper in 2026, keeping about 5% of the enlarged business.",
+   "sec": "fin"
+  },
+  {
+   "id": "agnaten",
+   "name": "Agnaten SE",
+   "type": "trust",
+   "note": "Reimann family holding entity at the top of the JAB chain, alongside Lucresca SE."
+  },
+  {
+   "id": "f-reimann",
+   "name": "Reimann family",
+   "type": "family",
+   "note": "German family descended from the founders of chemicals maker Joh. A. Benckiser."
+  },
+  {
+   "id": "krispy-kreme",
+   "name": "Krispy Kreme",
+   "type": "company",
+   "note": "Doughnut chain founded in 1937 in Winston-Salem, North Carolina; based in Charlotte.",
+   "sec": "retail",
+   "tk": "DNUT",
+   "cik": "1857154"
+  },
+  {
+   "id": "f-bnp-paribas",
+   "name": "BNP Paribas",
+   "type": "financial",
+   "note": "French bank.",
+   "sec": "fin"
+  },
+  {
+   "id": "panera-brands",
+   "name": "Panera Brands",
+   "type": "company",
+   "note": "JAB-owned restaurant group formed in 2021.",
+   "sec": "retail"
+  },
+  {
+   "id": "pret",
+   "name": "Pret A Manger",
+   "type": "company",
+   "note": "London-based sandwich and coffee chain.",
+   "sec": "retail"
+  },
+  {
+   "id": "pernod-ricard",
+   "name": "Pernod Ricard",
+   "type": "company",
+   "note": "French wine and spirits group, the world’s second-largest; maker of Absolut, Jameson and Malibu.",
+   "sec": "cons"
+  },
+  {
+   "id": "societe-paul-ricard",
+   "name": "Société Paul Ricard",
+   "type": "company",
+   "note": "Holding company of the Ricard family, represented on Pernod Ricard’s board by Patricia Ricard Giron.",
+   "sec": "fin"
+  },
+  {
+   "id": "f-ricard",
+   "name": "Ricard family",
+   "type": "family",
+   "note": "Descendants of Paul Ricard, who founded Ricard in 1932."
+  },
+  {
+   "id": "bacardi",
+   "name": "Bacardi Limited",
+   "type": "company",
+   "note": "Largest privately held spirits company, headquartered in Hamilton, Bermuda; founded in Cuba in 1862.",
+   "sec": "cons"
+  },
+  {
+   "id": "f-bacardi",
+   "name": "Bacardi family",
+   "type": "family",
+   "note": "Descendants of Facundo Bacardí Massó, who founded the company in Santiago de Cuba in 1862."
+  },
+  {
+   "id": "heineken",
+   "name": "Heineken N.V.",
+   "type": "company",
+   "note": "Dutch brewer, the world’s second-largest; based in Amsterdam.",
+   "sec": "cons"
+  },
+  {
+   "id": "heineken-holding",
+   "name": "Heineken Holding N.V.",
+   "type": "company",
+   "note": "Listed holding company whose only business is its controlling stake in Heineken N.V.",
+   "sec": "fin"
+  },
+  {
+   "id": "p-charlene-de-carvalho-heineken",
+   "name": "Charlene de Carvalho-Heineken",
+   "type": "person",
+   "note": "Daughter of Freddy Heineken; the Heineken family’s controlling shareholder."
+  },
+  {
+   "id": "lactalis",
+   "name": "Lactalis",
+   "type": "company",
+   "note": "The world’s largest dairy company, a French family business founded in 1933 in Laval.",
+   "sec": "cons"
+  },
+  {
+   "id": "f-besnier",
+   "name": "Besnier family",
+   "type": "family",
+   "note": "Family of André Besnier, who founded Lactalis in 1933; chairman Emmanuel Besnier is his grandson."
+  },
+  {
+   "id": "jbs",
+   "name": "JBS N.V.",
+   "type": "company",
+   "note": "The world’s largest meat company, Brazilian-founded and listed in New York since June 2025; owns about 82% of Pilgrim’s Pride.",
+   "sec": "cons",
+   "tk": "JBS",
+   "cik": "1791942"
+  },
+  {
+   "id": "f-batista",
+   "name": "Batista family",
+   "type": "family",
+   "note": "Family of José Batista Sobrinho, who founded JBS in Brazil in 1953; controls it through J&F Investimentos and LuxCo."
+  },
+  {
+   "id": "bndespar",
+   "name": "BNDESPar",
+   "type": "state",
+   "note": "Investment arm of Brazil’s national development bank, BNDES."
+  },
+  {
+   "id": "celsius",
+   "name": "Celsius Holdings",
+   "type": "company",
+   "note": "Energy-drink company based in Boca Raton, Florida; bought Alani Nu in 2025 and the US and Canadian rights to Rockstar Energy from PepsiCo, which distributes its drinks.",
+   "sec": "cons",
+   "tk": "CELH",
+   "cik": "1341766"
+  },
+  {
+   "id": "alani-holdings",
+   "name": "Alani Holdings",
+   "type": "company",
+   "note": "Holding company of Alani Nu founders Max Clemons and Trey Steiger, who received Celsius shares when Celsius bought the brand in 2025.",
+   "sec": "fin"
+  },
+  {
+   "id": "p-chau-hoi-shuen",
+   "name": "Chau Hoi Shuen",
+   "type": "person",
+   "note": "Hong Kong investor."
+  },
+  {
+   "id": "f-desantis",
+   "name": "DeSantis family (CD Financial)",
+   "type": "family",
+   "note": "Carl DeSantis, an early backer of Celsius, and his family, holding through CD Financial and family trusts."
+  },
+  {
+   "id": "p-william-milmoe",
+   "name": "William Milmoe",
+   "type": "person",
+   "note": "Celsius director and long-time investor."
+  },
+  {
+   "id": "primo-brands",
+   "name": "Primo Brands",
+   "type": "company",
+   "note": "Bottled-water company formed in 2024 from the merger of BlueTriton Brands and Primo Water; owns Poland Spring and Deer Park; based in Tampa and Stamford.",
+   "sec": "cons",
+   "tk": "PRMB",
+   "cik": "2042694"
+  },
+  {
+   "id": "one-rock",
+   "name": "One Rock Capital Partners",
+   "type": "financial",
+   "note": "New York private-equity firm; its managing members include R. Scott Spielvogel and Tony W. Lee.",
+   "sec": "fin"
+  },
+  {
+   "id": "simply-good-foods",
+   "name": "The Simply Good Foods Company",
+   "type": "company",
+   "note": "Maker of Atkins, Quest and OWYN nutrition products, based in Denver.",
+   "sec": "cons",
+   "tk": "SMPL",
+   "cik": "1702744"
+  },
+  {
+   "id": "mccormick",
+   "name": "McCormick",
+   "type": "company",
+   "note": "Spice and condiment maker based in Hunt Valley, Maryland.",
+   "sec": "cons",
+   "tk": "MKC",
+   "cik": "63754"
+  },
+  {
+   "id": "f-brown",
+   "name": "Brown family (Brown-Forman)",
+   "type": "family",
+   "note": "Descendants of George Garvin Brown, who founded Brown-Forman in Louisville in 1870."
+  },
+  {
+   "id": "wolf-pen-branch",
+   "name": "Wolf Pen Branch, LP",
+   "type": "trust",
+   "note": "Brown family partnership that holds most of the family’s Brown-Forman voting shares."
+  },
+  {
+   "id": "danone",
+   "name": "Danone",
+   "type": "company",
+   "note": "French dairy, plant-based and water company; its US arm, Danone North America, is based in White Plains, New York.",
+   "sec": "cons"
+  },
+  {
+   "id": "campari",
+   "name": "Campari Group",
+   "type": "company",
+   "note": "Italian spirits group (Davide Campari-Milano N.V.); owns Aperol, Wild Turkey and Espolòn.",
+   "sec": "cons"
+  },
+  {
+   "id": "lagfin",
+   "name": "Lagfin",
+   "type": "company",
+   "note": "Luxembourg holding company of the Garavoglia family, Campari’s controlling shareholder.",
+   "sec": "fin"
+  },
+  {
+   "id": "f-garavoglia",
+   "name": "Garavoglia family",
+   "type": "family",
+   "note": "Italian family that has controlled Campari since 1982."
+  },
+  {
+   "id": "suntory-global-spirits",
+   "name": "Suntory Global Spirits",
+   "type": "company",
+   "note": "Spirits arm of Japan’s Suntory group, formerly Beam Suntory; based in Chicago.",
+   "sec": "cons"
+  },
+  {
+   "id": "sazerac",
+   "name": "Sazerac Company",
+   "type": "company",
+   "note": "Privately held spirits company based in New Orleans and Louisville; owns Buffalo Trace and Fireball.",
+   "sec": "cons"
+  },
+  {
+   "id": "f-goldring",
+   "name": "Goldring family",
+   "type": "family",
+   "note": "Family of Sazerac chairman William Goldring."
+  },
+  {
+   "id": "gallo",
+   "name": "E. & J. Gallo Winery",
+   "type": "company",
+   "note": "The largest US winery by volume, founded in 1933 in Modesto, California.",
+   "sec": "cons"
+  },
+  {
+   "id": "f-gallo",
+   "name": "Gallo family",
+   "type": "family",
+   "note": "Descendants of Ernest and Julio Gallo, who founded the winery in 1933."
+  },
+  {
+   "id": "grupo-bimbo",
+   "name": "Grupo Bimbo",
+   "type": "company",
+   "note": "Mexican baking company, the world’s largest; its US arm is Bimbo Bakeries USA.",
+   "sec": "cons"
+  },
+  {
+   "id": "in-n-out",
+   "name": "In-N-Out Burger",
+   "type": "company",
+   "note": "Family-owned hamburger chain founded in 1948 in Baldwin Park, California.",
+   "sec": "retail"
+  },
+  {
+   "id": "p-lynsi-snyder",
+   "name": "Lynsi Snyder",
+   "type": "person",
+   "note": "President and owner of In-N-Out Burger; granddaughter of its founders, Harry and Esther Snyder."
+  },
+  {
+   "id": "dennys",
+   "name": "Denny’s",
+   "type": "company",
+   "note": "Family-dining chain based in Spartanburg, South Carolina; taken private in January 2026.",
+   "sec": "retail"
+  },
+  {
+   "id": "triartisan",
+   "name": "TriArtisan Capital Advisors",
+   "type": "financial",
+   "note": "New York private-equity firm; led the 2026 take-private of Denny’s.",
+   "sec": "fin"
+  },
+  {
+   "id": "yadav-enterprises",
+   "name": "Yadav Enterprises",
+   "type": "company",
+   "note": "California restaurant franchisee and owner of Del Taco, run by Anand Gala.",
+   "sec": "retail"
+  },
+  {
+   "id": "treville",
+   "name": "Treville Capital Group",
+   "type": "financial",
+   "note": "Investment firm; co-investor in the 2026 Denny’s take-private.",
+   "sec": "fin"
+  },
+  {
+   "id": "jersey-mikes",
+   "name": "Jersey Mike’s Subs",
+   "type": "company",
+   "note": "Sub sandwich chain based in Manasquan, New Jersey.",
+   "sec": "retail"
+  },
+  {
+   "id": "p-peter-cancro",
+   "name": "Peter Cancro",
+   "type": "person",
+   "note": "Bought Jersey Mike’s in 1975 as a teenager; still its CEO."
+  },
+  {
+   "id": "whataburger",
+   "name": "Whataburger",
+   "type": "company",
+   "note": "Hamburger chain founded in Corpus Christi, Texas, in 1950; based in San Antonio.",
+   "sec": "retail"
+  },
+  {
+   "id": "bdt-msd",
+   "name": "BDT & MSD Partners",
+   "type": "financial",
+   "note": "Chicago merchant bank founded by Byron Trott as BDT Capital Partners; merged with Michael Dell’s MSD Partners in 2023.",
+   "sec": "fin"
+  },
+  {
+   "id": "f-dobson",
+   "name": "Dobson family",
+   "type": "family",
+   "note": "Family of Harmon Dobson, who founded Whataburger in 1950."
+  }
+ ],
+ "links": [
+  {
+   "from": "p-nelson-peltz",
+   "to": "wendys",
+   "kind": "shares",
+   "pct": 16.2,
+   "maj": false,
+   "src": "wen26",
+   "basis": "2026-03-23",
+   "note": "Includes shares held by Trian funds and family; Peltz and May vote these shares together under a 2004 voting agreement."
+  },
+  {
+   "from": "p-peter-may",
+   "to": "wendys",
+   "kind": "shares",
+   "pct": 16.1,
+   "maj": false,
+   "src": "wen26",
+   "basis": "2026-03-23",
+   "note": "Includes shares held by Trian funds; Peltz and May vote these shares together under a 2004 voting agreement."
+  },
+  {
+   "from": "trian",
+   "to": "wendys",
+   "kind": "shares",
+   "pct": 7.9,
+   "maj": false,
+   "src": "wen26",
+   "basis": "2026-03-23",
+   "note": "Shares held by Trian funds, counted within the Peltz and May totals."
+  },
+  {
+   "from": "p-nelson-peltz",
+   "to": "trian",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "wen26",
+   "basis": "2026",
+   "note": "Co-founder."
+  },
+  {
+   "from": "blackrock",
+   "to": "wendys",
+   "kind": "shares",
+   "pct": 12.1,
+   "maj": false,
+   "src": "wen26",
+   "basis": "2026-03-23",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "vanguard",
+   "to": "wendys",
+   "kind": "shares",
+   "pct": 9.8,
+   "maj": false,
+   "src": "wen26",
+   "basis": "2026-03-23",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "f-aqr-capital-management",
+   "to": "wendys",
+   "kind": "shares",
+   "pct": 6.2,
+   "maj": false,
+   "src": "wen26",
+   "basis": "2026-03-23",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "harrisassoc",
+   "to": "wendys",
+   "kind": "shares",
+   "pct": 5.8,
+   "maj": false,
+   "src": "wen26",
+   "basis": "2026-03-23",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "blackrock",
+   "to": "papa-johns",
+   "kind": "shares",
+   "pct": 14.3,
+   "maj": false,
+   "src": "pzza26",
+   "basis": "2026-03",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "vanguard",
+   "to": "papa-johns",
+   "kind": "shares",
+   "pct": 11.0,
+   "maj": false,
+   "src": "pzza26",
+   "basis": "2026-03",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "f-earnest-partners",
+   "to": "papa-johns",
+   "kind": "shares",
+   "pct": 5.9,
+   "maj": false,
+   "src": "pzza26",
+   "basis": "2026-03",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "f-deprince-race-and-zollo",
+   "to": "papa-johns",
+   "kind": "shares",
+   "pct": 5.0,
+   "maj": false,
+   "src": "pzza26",
+   "basis": "2026-03",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "f-alliancebernstein",
+   "to": "dine-brands",
+   "kind": "shares",
+   "pct": 10.37,
+   "maj": false,
+   "src": "din26",
+   "basis": "2025-03-31",
+   "note": "Per Schedule 13G/A."
+  },
+  {
+   "from": "blackrock",
+   "to": "dine-brands",
+   "kind": "shares",
+   "pct": 9.12,
+   "maj": false,
+   "src": "din26",
+   "basis": "2025-03-31",
+   "note": "Per Schedule 13G/A."
+  },
+  {
+   "from": "vanguard",
+   "to": "dine-brands",
+   "kind": "shares",
+   "pct": 7.49,
+   "maj": false,
+   "src": "din26",
+   "basis": "2024-12-31",
+   "note": "Per Schedule 13G/A."
+  },
+  {
+   "from": "morganstanley",
+   "to": "dine-brands",
+   "kind": "shares",
+   "pct": 5.91,
+   "maj": false,
+   "src": "din26",
+   "basis": "2025-12-31",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "blackrock",
+   "to": "bloomin-brands",
+   "kind": "shares",
+   "pct": 13.85,
+   "maj": false,
+   "src": "blmn26",
+   "basis": "2024-09-30",
+   "note": "Per Schedule 13G/A."
+  },
+  {
+   "from": "starboard",
+   "to": "bloomin-brands",
+   "kind": "shares",
+   "pct": 9.36,
+   "maj": false,
+   "src": "blmn26",
+   "basis": "2026-02-05",
+   "note": "Reported to the company in February 2026."
+  },
+  {
+   "from": "vanguard",
+   "to": "bloomin-brands",
+   "kind": "shares",
+   "pct": 7.94,
+   "maj": false,
+   "src": "blmn26",
+   "basis": "2026-02",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "blackrock",
+   "to": "brinker",
+   "kind": "shares",
+   "pct": 15.63,
+   "maj": false,
+   "src": "eat26",
+   "basis": "2025-03-31",
+   "note": "Per Schedule 13G/A."
+  },
+  {
+   "from": "fidelity",
+   "to": "brinker",
+   "kind": "shares",
+   "pct": 15.58,
+   "maj": false,
+   "src": "eat26",
+   "basis": "2026-09-08",
+   "note": "FMR LLC, per Schedule 13G."
+  },
+  {
+   "from": "vanguard",
+   "to": "brinker",
+   "kind": "shares",
+   "pct": 11.4,
+   "maj": false,
+   "src": "eat26",
+   "basis": "2026-09-08",
+   "note": "Vanguard Portfolio Management 5.97% plus Vanguard Capital Management 5.43%."
+  },
+  {
+   "from": "blackrock",
+   "to": "wingstop",
+   "kind": "shares",
+   "pct": 9.96,
+   "maj": false,
+   "src": "wing26",
+   "basis": "2025",
+   "note": "Per Schedule 13G/A filed Apr 2025."
+  },
+  {
+   "from": "t-rowe-price",
+   "to": "wingstop",
+   "kind": "shares",
+   "pct": 7.83,
+   "maj": false,
+   "src": "wing26",
+   "basis": "2025",
+   "note": "T. Rowe Price Associates, per Schedule 13G/A filed Aug 2025."
+  },
+  {
+   "from": "lone-pine-capital",
+   "to": "wingstop",
+   "kind": "shares",
+   "pct": 5.43,
+   "maj": false,
+   "src": "wing26",
+   "basis": "2026-02-28",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "f-mfs",
+   "to": "wingstop",
+   "kind": "shares",
+   "pct": 5.12,
+   "maj": false,
+   "src": "wing26",
+   "basis": "2026-02-28",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "greenwood-investors",
+   "to": "jack-in-the-box",
+   "kind": "shares",
+   "pct": 7.1,
+   "maj": false,
+   "src": "jack13d",
+   "basis": "2026-09-17",
+   "note": "Schedule 13D/A; Steven Wood reports the same shares."
+  },
+  {
+   "from": "blackrock",
+   "to": "jack-in-the-box",
+   "kind": "shares",
+   "pct": 15.95,
+   "maj": false,
+   "src": "jack25",
+   "basis": "2024-09-30",
+   "note": "From Form 13F, as cited in the 2025 proxy."
+  },
+  {
+   "from": "vanguard",
+   "to": "jack-in-the-box",
+   "kind": "shares",
+   "pct": 12.53,
+   "maj": false,
+   "src": "jack25",
+   "basis": "2024-09-30",
+   "note": "From Form 13F, as cited in the 2025 proxy."
+  },
+  {
+   "from": "capitalworld",
+   "to": "jack-in-the-box",
+   "kind": "shares",
+   "pct": 8.52,
+   "maj": false,
+   "src": "jack25",
+   "basis": "2024-09-30",
+   "note": "From Form 13F, as cited in the 2025 proxy."
+  },
+  {
+   "from": "vanguard",
+   "to": "texas-roadhouse",
+   "kind": "shares",
+   "pct": 9.6,
+   "maj": false,
+   "src": "txrh26",
+   "basis": "2026-03-20",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "blackrock",
+   "to": "texas-roadhouse",
+   "kind": "shares",
+   "pct": 9.3,
+   "maj": false,
+   "src": "txrh26",
+   "basis": "2026-03-20",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "blackrock",
+   "to": "cracker-barrel",
+   "kind": "shares",
+   "pct": 14.8,
+   "maj": false,
+   "src": "cbrl26",
+   "basis": "2025",
+   "note": "Per Schedule 13G/A filed Apr 2025."
+  },
+  {
+   "from": "f-d-e-shaw-and-co",
+   "to": "cracker-barrel",
+   "kind": "shares",
+   "pct": 7.3,
+   "maj": false,
+   "src": "cbrl26",
+   "basis": "2026-07",
+   "note": "Per Schedule 13G amendment filed Jul 13, 2026."
+  },
+  {
+   "from": "vanguard",
+   "to": "cracker-barrel",
+   "kind": "shares",
+   "pct": 5.1,
+   "maj": false,
+   "src": "cbrl26",
+   "basis": "2026-09-28",
+   "note": "Vanguard Capital Management."
+  },
+  {
+   "from": "p-travis-boersma",
+   "to": "dutch-bros",
+   "kind": "votes",
+   "pct": 73.1,
+   "maj": true,
+   "src": "bros26",
+   "basis": "2026-03",
+   "note": "With affiliated entities; holds all Class B shares, which carry extra votes."
+  },
+  {
+   "from": "p-travis-boersma",
+   "to": "dutch-bros",
+   "kind": "shares",
+   "pct": 38.8,
+   "maj": false,
+   "src": "bros26",
+   "basis": "2026-03",
+   "note": "Economic stake including Class A common units, with affiliated entities."
+  },
+  {
+   "from": "vanguard",
+   "to": "dutch-bros",
+   "kind": "shares",
+   "pct": 7.9,
+   "maj": false,
+   "src": "bros26",
+   "basis": "2026-03",
+   "note": "Of Class A stock."
+  },
+  {
+   "from": "fidelity",
+   "to": "dutch-bros",
+   "kind": "shares",
+   "pct": 5.1,
+   "maj": false,
+   "src": "bros26",
+   "basis": "2026-03",
+   "note": "FMR LLC, of Class A stock."
+  },
+  {
+   "from": "berkshire",
+   "to": "domino-s",
+   "kind": "shares",
+   "pct": 9.96,
+   "maj": false,
+   "src": "dpz26",
+   "basis": "2025-12-31",
+   "note": "3,350,000 shares, per Schedule 13G/A filed Feb 17, 2026."
+  },
+  {
+   "from": "vanguard",
+   "to": "domino-s",
+   "kind": "shares",
+   "pct": 11.53,
+   "maj": false,
+   "src": "dpz26",
+   "basis": "2023-12-29",
+   "note": "Per Schedule 13G/A."
+  },
+  {
+   "from": "blackrock",
+   "to": "domino-s",
+   "kind": "shares",
+   "pct": 6.74,
+   "maj": false,
+   "src": "dpz26",
+   "basis": "2025-06-30",
+   "note": "Per Schedule 13G/A."
+  },
+  {
+   "from": "p-danny-meyer",
+   "to": "shake-shack",
+   "kind": "votes",
+   "pct": 8.1,
+   "maj": false,
+   "src": "shak26",
+   "basis": "2026",
+   "note": "Holds 76.6% of Class B shares; 8.1% of combined voting power."
+  },
+  {
+   "from": "blackrock",
+   "to": "shake-shack",
+   "kind": "shares",
+   "pct": 14.2,
+   "maj": false,
+   "src": "shak26",
+   "basis": "2026",
+   "note": "Of Class A stock."
+  },
+  {
+   "from": "wellington",
+   "to": "shake-shack",
+   "kind": "shares",
+   "pct": 5.3,
+   "maj": false,
+   "src": "shak26",
+   "basis": "2026",
+   "note": "Of Class A stock."
+  },
+  {
+   "from": "artal",
+   "to": "cava",
+   "kind": "shares",
+   "pct": 8.2,
+   "maj": false,
+   "src": "cava26",
+   "basis": "2024-12-31",
+   "note": "Per Schedule 13G/A."
+  },
+  {
+   "from": "vanguard",
+   "to": "cava",
+   "kind": "shares",
+   "pct": 8.0,
+   "maj": false,
+   "src": "cava26",
+   "basis": "2026-03",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "blackrock",
+   "to": "cava",
+   "kind": "shares",
+   "pct": 7.9,
+   "maj": false,
+   "src": "cava26",
+   "basis": "2026-03",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "capresearch",
+   "to": "cava",
+   "kind": "shares",
+   "pct": 7.3,
+   "maj": false,
+   "src": "cava26",
+   "basis": "2026-03",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "f-alliancebernstein",
+   "to": "cava",
+   "kind": "shares",
+   "pct": 6.4,
+   "maj": false,
+   "src": "cava26",
+   "basis": "2026-03",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "p-jonathan-neman",
+   "to": "sweetgreen",
+   "kind": "votes",
+   "pct": 20.3,
+   "maj": false,
+   "src": "sg26",
+   "basis": "2026-04-01",
+   "note": "Voting power with affiliates, mostly through Class B shares (10 votes each)."
+  },
+  {
+   "from": "p-nathaniel-ru",
+   "to": "sweetgreen",
+   "kind": "votes",
+   "pct": 18.1,
+   "maj": false,
+   "src": "sg26",
+   "basis": "2026-04-01",
+   "note": "Voting power with affiliates, mostly through Class B shares (10 votes each)."
+  },
+  {
+   "from": "p-nicolas-jammet",
+   "to": "sweetgreen",
+   "kind": "votes",
+   "pct": 17.9,
+   "maj": false,
+   "src": "sg26",
+   "basis": "2026-04-01",
+   "note": "Voting power with affiliates, mostly through Class B shares (10 votes each)."
+  },
+  {
+   "from": "f-baillie-gifford",
+   "to": "sweetgreen",
+   "kind": "shares",
+   "pct": 10.3,
+   "maj": false,
+   "src": "sg26",
+   "basis": "2026-04-01",
+   "note": "Of Class A stock."
+  },
+  {
+   "from": "vanguard",
+   "to": "sweetgreen",
+   "kind": "shares",
+   "pct": 7.8,
+   "maj": false,
+   "src": "sg26",
+   "basis": "2026-04-01",
+   "note": "Of Class A stock."
+  },
+  {
+   "from": "blackrock",
+   "to": "sweetgreen",
+   "kind": "shares",
+   "pct": 6.6,
+   "maj": false,
+   "src": "sg26",
+   "basis": "2026-04-01",
+   "note": "Of Class A stock."
+  },
+  {
+   "from": "p-david-overton",
+   "to": "cheesecake-factory",
+   "kind": "shares",
+   "pct": 7.0,
+   "maj": false,
+   "src": "cake26",
+   "basis": "2026-03-16",
+   "note": "Founder."
+  },
+  {
+   "from": "fidelity",
+   "to": "cheesecake-factory",
+   "kind": "shares",
+   "pct": 14.9,
+   "maj": false,
+   "src": "cake26",
+   "basis": "2026-03-16",
+   "note": "FMR LLC."
+  },
+  {
+   "from": "blackrock",
+   "to": "cheesecake-factory",
+   "kind": "shares",
+   "pct": 14.1,
+   "maj": false,
+   "src": "cake26",
+   "basis": "2026-03-16",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "vanguard",
+   "to": "cheesecake-factory",
+   "kind": "shares",
+   "pct": 11.0,
+   "maj": false,
+   "src": "cake26",
+   "basis": "2026-03-16",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "biglari-capital",
+   "to": "biglari-holdings",
+   "kind": "votes",
+   "pct": 73.1,
+   "maj": true,
+   "src": "bh26",
+   "basis": "2026-02-26",
+   "note": "Class A (voting) shares held by The Lion Fund and Biglari Capital."
+  },
+  {
+   "from": "p-sardar-biglari",
+   "to": "biglari-capital",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "bh26",
+   "basis": "2026",
+   "note": "Chairman and CEO; holds sole power to vote and dispose of its shares."
+  },
+  {
+   "from": "biglari-capital",
+   "to": "jack-in-the-box",
+   "kind": "shares",
+   "pct": 5.7,
+   "maj": false,
+   "src": "jack25",
+   "basis": "2024-09-30",
+   "note": "From Form 13F, as cited in Jack in the Box’s 2025 proxy."
+  },
+  {
+   "from": "blackrock",
+   "to": "flowers-foods",
+   "kind": "shares",
+   "pct": 8.69,
+   "maj": false,
+   "src": "flo26",
+   "basis": "2024-01",
+   "note": "Per Schedule 13G/A filed Jan 2024."
+  },
+  {
+   "from": "f-fuller-and-thaler-asset-management",
+   "to": "flowers-foods",
+   "kind": "shares",
+   "pct": 6.08,
+   "maj": false,
+   "src": "flo26",
+   "basis": "2025-08",
+   "note": "Per Schedule 13G filed Aug 2025."
+  },
+  {
+   "from": "blackrock",
+   "to": "lamb-weston",
+   "kind": "shares",
+   "pct": 11.9,
+   "maj": false,
+   "src": "lw26",
+   "basis": "2026-03-31",
+   "note": "Per Schedule 13G/A."
+  },
+  {
+   "from": "vanguard",
+   "to": "lamb-weston",
+   "kind": "shares",
+   "pct": 11.3,
+   "maj": false,
+   "src": "lw26",
+   "basis": "2026",
+   "note": "Vanguard Portfolio Management 6.0% plus Vanguard Capital Management 5.3%."
+  },
+  {
+   "from": "t-rowe-price",
+   "to": "lamb-weston",
+   "kind": "shares",
+   "pct": 7.1,
+   "maj": false,
+   "src": "lw26",
+   "basis": "2026",
+   "note": "T. Rowe Price Associates."
+  },
+  {
+   "from": "jpm",
+   "to": "lamb-weston",
+   "kind": "shares",
+   "pct": 5.1,
+   "maj": false,
+   "src": "lw26",
+   "basis": "2025-12-31",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "p-gerald-shreiber",
+   "to": "jj-snack-foods",
+   "kind": "shares",
+   "pct": 20.3,
+   "maj": false,
+   "src": "jjsf26",
+   "basis": "2025-12-15",
+   "note": "Founder; mostly through the 2021 Irrevocable Trust for Gerald B. Shreiber (18.4%)."
+  },
+  {
+   "from": "blackrock",
+   "to": "jj-snack-foods",
+   "kind": "shares",
+   "pct": 11.5,
+   "maj": false,
+   "src": "jjsf26",
+   "basis": "2025-12-15",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "vanguard",
+   "to": "jj-snack-foods",
+   "kind": "shares",
+   "pct": 10.4,
+   "maj": false,
+   "src": "jjsf26",
+   "basis": "2025-12-15",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "f-allspring-global-investments-holdings",
+   "to": "jj-snack-foods",
+   "kind": "shares",
+   "pct": 8.5,
+   "maj": false,
+   "src": "jjsf26",
+   "basis": "2025-12-15",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "blackrock",
+   "to": "bg-foods",
+   "kind": "shares",
+   "pct": 6.9,
+   "maj": false,
+   "src": "bgs26",
+   "basis": "2026-03-24",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "vanguard",
+   "to": "bg-foods",
+   "kind": "shares",
+   "pct": 6.6,
+   "maj": false,
+   "src": "bgs26",
+   "basis": "2026-03-24",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "blackrock",
+   "to": "hain-celestial",
+   "kind": "shares",
+   "pct": 7.37,
+   "maj": false,
+   "src": "hain25",
+   "basis": "2025-09-02",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "vanguard",
+   "to": "hain-celestial",
+   "kind": "shares",
+   "pct": 7.19,
+   "maj": false,
+   "src": "hain25",
+   "basis": "2025-09-02",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "f-millennium-management",
+   "to": "hain-celestial",
+   "kind": "shares",
+   "pct": 5.16,
+   "maj": false,
+   "src": "hain25",
+   "basis": "2025-09-02",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "p-jim-koch",
+   "to": "boston-beer",
+   "kind": "shares",
+   "pct": 21.8,
+   "maj": false,
+   "src": "sam26",
+   "basis": "2026",
+   "note": "Founder; holds all Class B shares, which elect most of the board."
+  },
+  {
+   "from": "p-jim-koch",
+   "to": "boston-beer",
+   "kind": "votes",
+   "pct": null,
+   "maj": true,
+   "src": "sam26",
+   "basis": "2026",
+   "note": "All 2,068,000 Class B shares; Class B holders elect a majority of directors."
+  },
+  {
+   "from": "vanguard",
+   "to": "boston-beer",
+   "kind": "shares",
+   "pct": 12.1,
+   "maj": false,
+   "src": "sam26",
+   "basis": "2026",
+   "note": "Of Class A stock."
+  },
+  {
+   "from": "blackrock",
+   "to": "boston-beer",
+   "kind": "shares",
+   "pct": 8.2,
+   "maj": false,
+   "src": "sam26",
+   "basis": "2026",
+   "note": "Of Class A stock."
+  },
+  {
+   "from": "fidelity",
+   "to": "boston-beer",
+   "kind": "shares",
+   "pct": 5.2,
+   "maj": false,
+   "src": "sam26",
+   "basis": "2026",
+   "note": "FMR LLC, of Class A stock."
+  },
+  {
+   "from": "f-aqr-capital-management",
+   "to": "boston-beer",
+   "kind": "shares",
+   "pct": 5.1,
+   "maj": false,
+   "src": "sam26",
+   "basis": "2026",
+   "note": "Of Class A stock."
+  },
+  {
+   "from": "blackrock",
+   "to": "bellring",
+   "kind": "shares",
+   "pct": 7.7,
+   "maj": false,
+   "src": "brbr26",
+   "basis": "2026-09-30",
+   "note": "Per Schedule 13G/A."
+  },
+  {
+   "from": "goldman",
+   "to": "bellring",
+   "kind": "shares",
+   "pct": 6.7,
+   "maj": false,
+   "src": "brbr26",
+   "basis": "2026-09-30",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "vanguard",
+   "to": "bellring",
+   "kind": "shares",
+   "pct": 10.3,
+   "maj": false,
+   "src": "brbr26",
+   "basis": "2026",
+   "note": "Vanguard Capital Management 5.2% plus Vanguard Portfolio Management 5.1%."
+  },
+  {
+   "from": "p-neal-aronson",
+   "to": "roark",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "nrnaronson",
+   "basis": "2014",
+   "note": "Founder and managing partner; ownership of the firm not disclosed."
+  },
+  {
+   "from": "roark",
+   "to": "inspire-brands",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "ajcinspire",
+   "basis": "May 2026",
+   "note": "Owner; exact stake not published."
+  },
+  {
+   "from": "roark",
+   "to": "subway",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "subwayroark",
+   "basis": "2024-04-30",
+   "note": "Bought from the founding DeLuca and Buck families."
+  },
+  {
+   "from": "roark",
+   "to": "goto-foods",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "rddaves",
+   "basis": "2025",
+   "note": "Listed among Roark’s restaurant holdings."
+  },
+  {
+   "from": "roark",
+   "to": "cke",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "qsrcke",
+   "basis": "2013-12",
+   "note": "Acquired from Apollo Global Management."
+  },
+  {
+   "from": "roark",
+   "to": "daves-hot-chicken",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "rddaves",
+   "basis": "2025-06-02",
+   "note": "Majority stake; the deal was reported at about $1 billion."
+  },
+  {
+   "from": "longrange-capital",
+   "to": "pizza-hut",
+   "kind": "shares",
+   "pct": 100,
+   "maj": true,
+   "src": "qsrph",
+   "basis": "2026-09",
+   "note": "Bought from Yum! Brands; sale completed by September 2026."
+  },
+  {
+   "from": "agnaten",
+   "to": "jab",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "jab13d",
+   "basis": "2026-06",
+   "note": "Agnaten SE and Lucresca SE sit above JAB Holding Company in the reporting chain."
+  },
+  {
+   "from": "f-reimann",
+   "to": "agnaten",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "ggjab",
+   "basis": "2026",
+   "note": "JAB manages the Reimann family’s wealth."
+  },
+  {
+   "from": "jab",
+   "to": "krispy-kreme",
+   "kind": "shares",
+   "pct": 43.03,
+   "maj": false,
+   "src": "jab13d",
+   "basis": "2026-04-30",
+   "note": "Held through JAB Indulgence B.V."
+  },
+  {
+   "from": "f-bnp-paribas",
+   "to": "krispy-kreme",
+   "kind": "shares",
+   "pct": 8.9,
+   "maj": false,
+   "src": "dnut26",
+   "basis": "2025-12-31",
+   "note": "Per Schedule 13G filed Feb 2026."
+  },
+  {
+   "from": "jab",
+   "to": "panera-brands",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "rbpanera",
+   "basis": "2025",
+   "note": "Owner."
+  },
+  {
+   "from": "jab",
+   "to": "pret",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "ggjab",
+   "basis": "2026",
+   "note": "Owner."
+  },
+  {
+   "from": "societe-paul-ricard",
+   "to": "pernod-ricard",
+   "kind": "shares",
+   "pct": 14.29,
+   "maj": false,
+   "src": "prgov25",
+   "basis": "2025-06-30",
+   "note": "Including shares held by related entities Le Garlaban and Le Delos Invest I, II and III."
+  },
+  {
+   "from": "societe-paul-ricard",
+   "to": "pernod-ricard",
+   "kind": "votes",
+   "pct": 20.64,
+   "maj": false,
+   "src": "prgov25",
+   "basis": "2025-06-30",
+   "note": "Shares held for at least ten years carry double voting rights."
+  },
+  {
+   "from": "f-ricard",
+   "to": "societe-paul-ricard",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "prgov25",
+   "basis": "2025",
+   "note": "Family holding company."
+  },
+  {
+   "from": "f-bacardi",
+   "to": "bacardi",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "bacabout",
+   "basis": "2026",
+   "note": "Family owned for seven generations; how shares divide among family members is not published."
+  },
+  {
+   "from": "heineken-holding",
+   "to": "heineken",
+   "kind": "shares",
+   "pct": 50.005,
+   "maj": true,
+   "src": "heistruct",
+   "basis": "2007-03",
+   "note": "Controlling stake."
+  },
+  {
+   "from": "p-charlene-de-carvalho-heineken",
+   "to": "heineken-holding",
+   "kind": "shares",
+   "pct": 52.63,
+   "maj": true,
+   "src": "afmheio",
+   "basis": "2018-04-20",
+   "note": "Mostly held indirectly through L’Arche Green N.V. and L’Arche Holding B.V.; same share of votes."
+  },
+  {
+   "from": "f-besnier",
+   "to": "lactalis",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "lacyog",
+   "basis": "2025",
+   "note": "Lactalis describes itself as a family company; shares are not publicly traded."
+  },
+  {
+   "from": "f-batista",
+   "to": "jbs",
+   "kind": "votes",
+   "pct": 85.68,
+   "maj": true,
+   "src": "jbs20f",
+   "basis": "2026",
+   "note": "Joesley and Wesley Batista, through LuxCo, hold all Class B shares (10 votes each) and 31.28% of Class A shares."
+  },
+  {
+   "from": "bndespar",
+   "to": "jbs",
+   "kind": "shares",
+   "pct": 18.61,
+   "maj": false,
+   "src": "jbs20f",
+   "basis": "2026-03-18",
+   "note": "Of total issued capital."
+  },
+  {
+   "from": "jbs",
+   "to": "pilgrims-pride",
+   "kind": "shares",
+   "pct": 82,
+   "maj": true,
+   "src": "jbs20f",
+   "basis": "2026",
+   "note": "About 82% of outstanding shares."
+  },
+  {
+   "from": "alani-holdings",
+   "to": "celsius",
+   "kind": "shares",
+   "pct": 8.74,
+   "maj": false,
+   "src": "celh26",
+   "basis": "2026",
+   "note": "Shares received in the Alani Nu acquisition."
+  },
+  {
+   "from": "p-chau-hoi-shuen",
+   "to": "celsius",
+   "kind": "shares",
+   "pct": 8.97,
+   "maj": false,
+   "src": "celh26",
+   "basis": "2026",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "f-desantis",
+   "to": "celsius",
+   "kind": "shares",
+   "pct": 7.62,
+   "maj": false,
+   "src": "celh26",
+   "basis": "2026",
+   "note": "Deborah DeSantis 7.62% and Dean DeSantis 7.58% largely overlap, including CD Financial’s 5.40%."
+  },
+  {
+   "from": "p-william-milmoe",
+   "to": "celsius",
+   "kind": "shares",
+   "pct": 6.0,
+   "maj": false,
+   "src": "celh26",
+   "basis": "2026-02",
+   "note": "Per Schedule 13G/A."
+  },
+  {
+   "from": "f-alliancebernstein",
+   "to": "celsius",
+   "kind": "shares",
+   "pct": 6.27,
+   "maj": false,
+   "src": "celh26",
+   "basis": "2026",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "blackrock",
+   "to": "celsius",
+   "kind": "shares",
+   "pct": 5.64,
+   "maj": false,
+   "src": "celh26",
+   "basis": "2026",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "one-rock",
+   "to": "primo-brands",
+   "kind": "shares",
+   "pct": 32.0,
+   "maj": false,
+   "src": "prmb26",
+   "basis": "2026-03-05",
+   "note": "Held through Triton Water Equity Holdings and Triton Water Forward Holdings; the shares are pledged."
+  },
+  {
+   "from": "fidelity",
+   "to": "primo-brands",
+   "kind": "shares",
+   "pct": 10.0,
+   "maj": false,
+   "src": "prmb26",
+   "basis": "2026-03-05",
+   "note": "FMR LLC."
+  },
+  {
+   "from": "vanguard",
+   "to": "primo-brands",
+   "kind": "shares",
+   "pct": 6.3,
+   "maj": false,
+   "src": "prmb26",
+   "basis": "2026-03-05",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "blackrock",
+   "to": "simply-good-foods",
+   "kind": "shares",
+   "pct": 16.0,
+   "maj": false,
+   "src": "smpl26",
+   "basis": "2026-11-23",
+   "note": "Per Schedule 13G."
+  },
+  {
+   "from": "vanguard",
+   "to": "simply-good-foods",
+   "kind": "shares",
+   "pct": 6.46,
+   "maj": false,
+   "src": "smpl26",
+   "basis": "2026-11-23",
+   "note": "Vanguard Portfolio Management."
+  },
+  {
+   "from": "f-brown",
+   "to": "o-brown-forman",
+   "kind": "votes",
+   "pct": 71.1,
+   "maj": true,
+   "src": "bf26",
+   "basis": "2026-06-09",
+   "note": "Class A (voting) shares held by entities controlled by Brown family members; Class B shares carry no votes."
+  },
+  {
+   "from": "wolf-pen-branch",
+   "to": "o-brown-forman",
+   "kind": "votes",
+   "pct": 60.3,
+   "maj": true,
+   "src": "bf26",
+   "basis": "2026-06-09",
+   "note": "Of Class A voting stock; counted within the Brown family total."
+  },
+  {
+   "from": "f-brown",
+   "to": "wolf-pen-branch",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "bf26",
+   "basis": "2026",
+   "note": "Controlled by Brown family members."
+  },
+  {
+   "from": "lagfin",
+   "to": "campari",
+   "kind": "votes",
+   "pct": 84.09,
+   "maj": true,
+   "src": "afmcpr",
+   "basis": "2023-08-04",
+   "note": "Share of voting rights, which include Campari’s loyalty shares with extra votes; Lagfin’s share of capital is lower."
+  },
+  {
+   "from": "f-garavoglia",
+   "to": "lagfin",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "afmcpr",
+   "basis": "2023",
+   "note": "Notified in the name of L. Garavoglia."
+  },
+  {
+   "from": "f-goldring",
+   "to": "sazerac",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "sazforbes",
+   "basis": "2026-05",
+   "note": "Owned by William Goldring and his family; stakes not published."
+  },
+  {
+   "from": "f-gallo",
+   "to": "gallo",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "gallo",
+   "basis": "2026",
+   "note": "The company says it is and will remain family-owned; stakes not published."
+  },
+  {
+   "from": "p-lynsi-snyder",
+   "to": "in-n-out",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "innout",
+   "basis": "2026-11",
+   "note": "President and owner; she gained full control in 2017 under her family’s trusts."
+  },
+  {
+   "from": "yadav-enterprises",
+   "to": "dennys",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "rbdennys",
+   "basis": "2026-01",
+   "note": "One of three buyers that took Denny’s private; split of stakes not published."
+  },
+  {
+   "from": "treville",
+   "to": "dennys",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "rbdennys",
+   "basis": "2026-01",
+   "note": "One of three buyers that took Denny’s private; split of stakes not published."
+  },
+  {
+   "from": "triartisan",
+   "to": "dennys",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "rbdennys",
+   "basis": "2026-01",
+   "note": "Led the buying group; split of stakes not published."
+  },
+  {
+   "from": "blackstone",
+   "to": "jersey-mikes",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "njjm",
+   "basis": "2025-01-16",
+   "note": "Majority stake; the deal was reportedly valued at $8 billion."
+  },
+  {
+   "from": "p-peter-cancro",
+   "to": "jersey-mikes",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "njjm",
+   "basis": "2025-01",
+   "note": "Kept a significant equity stake and continues to lead the business."
+  },
+  {
+   "from": "bdt-msd",
+   "to": "whataburger",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "rbwhata",
+   "basis": "2019",
+   "note": "Majority stake bought from the founding Dobson family (as BDT Capital Partners)."
+  },
+  {
+   "from": "f-dobson",
+   "to": "whataburger",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "rbwhata",
+   "basis": "2019",
+   "note": "Stayed on as minority investors."
+  }
+ ],
+ "roles": [
+  {
+   "person": "p-travis-boersma",
+   "org": "dutch-bros",
+   "orgName": "Dutch Bros",
+   "title": "Co-founder and executive chairman",
+   "src": "bros26"
+  },
+  {
+   "person": "p-david-overton",
+   "org": "cheesecake-factory",
+   "orgName": "The Cheesecake Factory",
+   "title": "Founder, chairman and CEO",
+   "src": "cake26"
+  },
+  {
+   "person": "p-sardar-biglari",
+   "org": "biglari-holdings",
+   "orgName": "Biglari Holdings",
+   "title": "Chairman and CEO",
+   "src": "bh26"
+  },
+  {
+   "person": "p-jim-koch",
+   "org": "boston-beer",
+   "orgName": "The Boston Beer Company",
+   "title": "Founder and chairman",
+   "src": "sam26"
+  },
+  {
+   "person": "p-neal-aronson",
+   "org": "roark",
+   "orgName": "Roark Capital",
+   "title": "Founder and managing partner",
+   "src": "nrnaronson"
+  },
+  {
+   "person": "p-lynsi-snyder",
+   "org": "in-n-out",
+   "orgName": "In-N-Out Burger",
+   "title": "President and owner",
+   "src": "innout"
+  },
+  {
+   "person": "p-peter-cancro",
+   "org": "jersey-mikes",
+   "orgName": "Jersey Mike’s Subs",
+   "title": "CEO",
+   "src": "njjm"
+  }
+ ],
+ "gaps": [
+  "Roark Capital's own ownership split among its partners is not published; Roark's minority stake in Culver's is reported but its size is not.",
+  "Danone: no shareholder above 5% was found in a 2026 source, so no owners are linked.",
+  "Suntory Global Spirits: its parent chain (Suntory Holdings and the founding Torii/Saji family’s holding company) could not be sourced in this round, so no owner link was added.",
+  "Grupo Bimbo: control by the Servitje and Mata families could not be confirmed from a fetchable 2026 source, so no owner link was added.",
+  "Papa John's: TriArtisan-led and Irth Capital buyout talks were reported in March 2026, but no signed deal was found, so it is treated as still public.",
+  "Keurig Dr Pepper: completed its JDE Peet's purchase in 2026; the planned split into a beverage company and a global coffee company was not found to be complete as of December 2026.",
+  "Nestlé: agreed in July 2026 to sell half of its water business (Perrier, S.Pellegrino) to Platinum Equity in a 50-50 joint venture, and in September 2026 to sell Nature's Bounty and other vitamin brands to Yellow Wood Partners; neither had closed when checked, so those brands were left under Nestlé.",
+  "Coca-Cola: was exploring a sale of Costa Coffee again in October 2026; no deal was found, so Costa stays with Coca-Cola.",
+  "Inspire Brands filed confidentially for a US IPO in May 2026; no completed IPO was found.",
+  "Heineken Holding's 50.005% stake in Heineken N.V. comes from a 2007 company release; no newer official figure was fetched.",
+  "Kit Kat is made in the US by Hershey under licence but is listed under Nestlé, the trademark owner; Cadbury, Rolo and Almond Joy-style US licences were handled the same way.",
+  "Not completed this round: full US line-ups for Nestlé USA, Mars and Ferrero beyond the existing lists; Conagra's full brand page; Froneri (Nestlé–PAI ice-cream joint venture: Drumstick, Dreyer's/Edy's, Outshine); Panda Restaurant Group, Little Caesars (Ilitch), Culver's, Zaxby's, Bojangles, Five Guys, Red Lobster, TGI Fridays; Rémy Cointreau, LVMH wines and spirits, Treasury Wine, The Wine Group, Ste. Michelle; Ocean Spray, Welch's, Tillamook, Blue Diamond co-ops; Chobani, Perdue, Koch Foods; Utz, Marzetti, TreeHouse, Vital Farms.",
+  "Yadav Enterprises owns Del Taco (bought from Jack in the Box in 2025), but a source was not fetched, so Del Taco was not added."
+ ]
+}

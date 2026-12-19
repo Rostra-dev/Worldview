@@ -10,7 +10,7 @@ used={'pro','map','council','about','owners','money','lobbying','og','img','api'
 es=sorted(d['entities'],key=lambda e:(PRI.get(e['type'],9),-(e.get('rev') or 0),e['id']))
 ids={e['id'] for e in es}
 for e in es:
-  used2=used
+  used2=used|(ids-{e['id']})
   b=sl(e['name']) or e['id'].lower();s=b
   if s in used2: s=f"{b}-{e['type']}"
   k=2

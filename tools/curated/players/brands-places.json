@@ -1,0 +1,1006 @@
+{
+ "lane": "brands-places",
+ "sources": {
+  "ka-wiki": {
+   "title": "Wikipedia: Karl Albrecht Jr. (Siepmann-Stiftung controls Aldi Süd), 2026",
+   "url": "https://en.wikipedia.org/wiki/Karl_Albrecht_Jr.",
+   "official": false
+  },
+  "dtde": {
+   "title": "deutschland.de: Aldi and Trader Joe's growth in the US (Aldi 2,600+ US stores Feb 2026; Trader Joe's part of Aldi Nord since 1979), 2026",
+   "url": "https://www.deutschland.de/en/topic/business/aldi-trader-joes-usa-growth",
+   "official": false
+  },
+  "rose": {
+   "title": "Rose & Partner: Aldi Nord holding structure; Markus-, Lukas- and Jakobus-Stiftung hold Aldi Nord and Trader Joe's in varying proportions, Jan 31 2023",
+   "url": "https://www.rosepartner.de/blog/aldi-streit-stiftung-holding-struktur.html",
+   "official": false
+  },
+  "pbm": {
+   "title": "Private Banking Magazin: family foundations behind Aldi Nord (Markus, Lukas, Jakobus), Feb 6 2023",
+   "url": "https://www.private-banking-magazin.de/familienstiftung-aldi-nord-familie-albrecht-holding-streit-versoehnung/",
+   "official": false
+  },
+  "tj-wiki": {
+   "title": "Wikipedia: Theo Albrecht Jr. (inherited Aldi Nord and Trader Joe's), 2026",
+   "url": "https://en.wikipedia.org/wiki/Theo_Albrecht_Jr.",
+   "official": false
+  },
+  "aldi-pkg": {
+   "title": "ALDI US: packaging refresh press release (Clancy's, Simply Nature, Specially Selected kept), Sep 24 2025",
+   "url": "https://corporate.aldi.us/newsroom/news/packaging-refresh-press-release",
+   "official": true
+  },
+  "ds-wiki": {
+   "title": "Wikipedia: Dieter Schwarz (shares in Lidl and Kaufland transferred to the Dieter Schwarz Stiftung), 2026",
+   "url": "https://en.wikipedia.org/wiki/Dieter_Schwarz",
+   "official": false
+  },
+  "schwarz-wiki": {
+   "title": "Wikipedia: Schwarz Group (FY2025 revenue EUR 185.6bn / US$219.51bn), 2026",
+   "url": "https://en.wikipedia.org/wiki/Schwarz_Group",
+   "official": false
+  },
+  "lz-schwarz": {
+   "title": "Lebensmittel Zeitung: Schwarz group 'belongs to itself' - capital and voting rights split in a four-level structure",
+   "url": "https://www.lebensmittelzeitung.net/handel/nachrichten/Schwarz-Gruppe-Gehoert-sich-selbst-21850",
+   "official": false
+  },
+  "giga-lidl": {
+   "title": "GIGA: who owns Lidl - Schwarz Unternehmens-Treuhand KG, 2025",
+   "url": "https://www.giga.de/tech/wem-gehoert-lidl-diese-eigentuemer-stecken-hinter-dem-beruehmten-unternehmen--01K3G9ET72MVNPSEB2VS4JGER2",
+   "official": false
+  },
+  "lidl-about": {
+   "title": "Lidl US: about us",
+   "url": "https://www.lidl.com/about-us",
+   "official": true
+  },
+  "lidl-ps": {
+   "title": "Lidl US: Lidl Preferred Selection range",
+   "url": "https://www.lidl.com/c/lidl-preferred-selection/s10093877",
+   "official": true
+  },
+  "ad-brands": {
+   "title": "Ahold Delhaize: our brands (US: Food Lion, The GIANT Company, Giant Food, Hannaford, Stop & Shop), 2026",
+   "url": "https://aholddelhaize.com/brands",
+   "official": true
+  },
+  "adusa-pl": {
+   "title": "Store Brands: inside Ahold Delhaize USA and its private brands",
+   "url": "https://storebrands.com/inside-newly-formed-ahold-delhaize-usa-featuring-its-private-brands",
+   "official": false
+  },
+  "afm-amundi": {
+   "title": "AFM register: Amundi Asset Management in Koninklijke Ahold Delhaize N.V., 3.05% capital, Aug 26 2026",
+   "url": "https://www.afm.nl/en/sector/registers/meldingenregisters/substantiele-deelnemingen/details?id=199373",
+   "official": true
+  },
+  "7i-yuho": {
+   "title": "Seven & i Holdings annual securities report FY ended Feb 28 2026 (major shareholders; operating revenue JPY 10.43tn), filed May 20 2026",
+   "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y4VB.pdf",
+   "official": true
+  },
+  "7i-ipo": {
+   "title": "Nippon.com/Jiji: Seven & i to postpone US unit IPO to fiscal 2027 or later, Apr 9 2026",
+   "url": "https://www.nippon.com/en/news/yjj2026040900804",
+   "official": false
+  },
+  "fortune-ito": {
+   "title": "Fortune: founding Ito family's bid to take 7-Eleven's Japanese owner private, Nov 13 2024",
+   "url": "https://fortune.com/asia/2024/11/13/founding-family-7-eleven-japanese-owner-bid-take-private-alimentation-couche-tard/",
+   "official": false
+  },
+  "7e-brands": {
+   "title": "7-Eleven, Inc.: our brand story",
+   "url": "https://corp.7-eleven.com/corp/our-brand-story",
+   "official": true
+  },
+  "7e-speedway": {
+   "title": "7-Eleven, Inc.: completes acquisition of 3,800 Speedway stores (2021)",
+   "url": "https://corp.7-eleven.com/corp-press-releases/7-eleven-inc-completes-acquisition-of-3-800-speedway-stores",
+   "official": true
+  },
+  "7e-rest": {
+   "title": "7-Eleven, Inc. restaurants (Laredo Taco Company, Raise the Roost) value menus, Sep 24 2026",
+   "url": "https://www.morningstar.com/news/pr-newswire/20260924da55763/7-eleven-inc-restaurants-make-mealtime-easier-with-new-value-menus",
+   "official": false
+  },
+  "sw-atd": {
+   "title": "Simply Wall St: Alimentation Couche-Tard top shareholders (Développements Orano 12.00%, FMR 5.75%), Dec 17 2026",
+   "url": "https://simplywall.st/stocks/ca/consumer-retailing/tsx-atd/alimentation-couche-tard-shares/ownership",
+   "official": false
+  },
+  "lapresse-atd": {
+   "title": "La Presse (via IGOPP): Couche-Tard co-founders lose voting majority as multiple-voting shares end Dec 8 2021; Dév. Orano is Alain Bouchard's holding company",
+   "url": "https://igopp.org/wp-content/uploads/2021/12/La-Presse_Les-cofondateurs-de-Couche-Tard-perdent-leur-majorit%C3%A9_D%C3%A9cembre-2021.pdf",
+   "official": false
+  },
+  "getgo": {
+   "title": "C-Store Dive: Couche-Tard closes $1.6bn GetGo acquisition from Giant Eagle, Jul 1 2025",
+   "url": "https://www.cstoredive.com/news/couche-tard-closes-getgo-acquisition-giant-eagle/752001/",
+   "official": false
+  },
+  "ck-global": {
+   "title": "Couche-Tard: launch of the global Circle K brand",
+   "url": "https://www.couche-tard.com/global-launch",
+   "official": true
+  },
+  "qt-wiki": {
+   "title": "Wikipedia: QuikTrip (owned by Cadieux family and employees, ~20% employee-owned; FY2024 revenue $14.16bn)",
+   "url": "https://en.wikipedia.org/wiki/QuikTrip",
+   "official": false
+  },
+  "bp-us": {
+   "title": "bp US: our brands",
+   "url": "https://www.bp.com/en-US/about-us/who-we-are/our-brands",
+   "official": true
+  },
+  "bp-usconv": {
+   "title": "bp US: convenience and mobility (ampm, Thorntons, TravelCenters of America)",
+   "url": "https://www.bp.com/en-US/about-us/what-we-do/fuels-convenience-and-ev-charging/us-convenience-and-mobility",
+   "official": true
+  },
+  "bp-elliott": {
+   "title": "CNBC/NBC: Elliott discloses 5.006% stake in BP, Apr 22 2025",
+   "url": "https://www.nbcphiladelphia.com/news/business/money-report/bp-shares-jump-as-activist-investor-elliott-discloses-5-stake-build/4166803/",
+   "official": false
+  },
+  "ihg-ar": {
+   "title": "IHG Annual Report 2025, additional information: major institutional shareholders as at Feb 12 2026; 2025 revenue $5,189m",
+   "url": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/annual-report/2025/ihg-ar25-additionalinformation-p249-302.pdf",
+   "official": true
+  },
+  "ihg-brands": {
+   "title": "IHG: our brands",
+   "url": "https://www.ihgplc.com/en/our-brands",
+   "official": true
+  },
+  "wh-proxy": {
+   "title": "Wyndham Hotels & Resorts 2026 proxy statement: 5% holders (shares out. Mar 15 2026)",
+   "url": "https://d1io3yog0oux5.cloudfront.net/_edf941c415034114fc361aac106e8143/wyndhamhotels/files/2026_Proxy_Statement.pdf",
+   "official": true
+  },
+  "wh-brands": {
+   "title": "Wyndham Hotels & Resorts: about us / our brands",
+   "url": "https://www.wyndhamhotels.com/trademark/about-us",
+   "official": true
+  },
+  "chh-proxy": {
+   "title": "Choice Hotels DEF 14A 2026: Stewart Bainum Jr. ~21%; he, his family and affiliates ~43% (record date Mar 23 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001046311/000104631126000013/chh-20260422.htm",
+   "official": true
+  },
+  "chh-brands": {
+   "title": "Choice Hotels: our brands",
+   "url": "https://www.choicehotels.com/about/brands",
+   "official": true
+  },
+  "accor-sh": {
+   "title": "Accor: shareholding structure at Jun 30 2026 (Parvus 14.9%, Kingdom Holding 7%, QIA 6.6%, Wellington 5.7%, BlackRock 5.2%)",
+   "url": "https://group.accor.com/en/finance/accor-share/shareholding-and-dividend",
+   "official": true
+  },
+  "bw-brands": {
+   "title": "Best Western Hotels & Resorts / WorldHotels: brand portfolio, 2026",
+   "url": "https://www.bestwestern.com/en_US/hotels/discover-best-western/brands.html",
+   "official": true
+  },
+  "bw-wiki": {
+   "title": "Wikipedia (Mar 2026 snapshot): Best Western, nonprofit owned by its franchisee members; parent BWH Hotel Group",
+   "url": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Best_Western",
+   "official": false
+  },
+  "bw-rename": {
+   "title": "Hotel Dive: BWH Hotels rebrands as WorldHotels, Oct 27 2026",
+   "url": "https://www.hoteldive.com/news/bwh-hotels-rebrands-to-worldhotels/872908/",
+   "official": false
+  },
+  "msc": {
+   "title": "MSC Group press area: about MSC Group (privately owned by the Aponte family; cruise division MSC Cruises and Explora Journeys)",
+   "url": "https://mscpressarea.com/corporate-information/about-msc-group/",
+   "official": true
+  },
+  "msc-heirs": {
+   "title": "Maritime Executive: Gianluigi Aponte transfers MSC to his children",
+   "url": "https://maritime-executive.com/index.php/article/gianluigi-aponte-transfers-world-s-largest-container-line-to-his-children",
+   "official": false
+  },
+  "jwn-done": {
+   "title": "Chain Store Age: Nordstrom family (50.1%) and El Puerto de Liverpool (49.9%) complete take-private, May 20 2025",
+   "url": "https://chainstoreage.com/done-deal-nordstrom-completes-acquisition-nordstrom-family-and-liverpool",
+   "official": false
+  },
+  "jwn-brands": {
+   "title": "Reviewed: Nordstrom's own brands (Zella, BP., Caslon, Halogen...)",
+   "url": "https://reviewed.com/lifestyle/features/nordstroms-own-brands-shop-zella-caslon-leith-and-halogen",
+   "official": false
+  },
+  "jwn-openedit": {
+   "title": "Nordstrom: introducing our newest brand, Open Edit",
+   "url": "https://investor.nordstrom.com/news-releases/news-release-details/introducing-our-newest-brand-open-edit",
+   "official": true
+  },
+  "liv-owner": {
+   "title": "Expansión: who owns Liverpool (Michel family), Dec 1 2025",
+   "url": "https://expansion.mx/empresas/2025/12/01/quien-es-el-dueno-de-liverpool",
+   "official": false
+  },
+  "liv-board": {
+   "title": "El Puerto de Liverpool annual report 2025: board of directors",
+   "url": "https://elpuertodeliverpool.mx/docs/informes-anuales/ia2025/en/consejo.html",
+   "official": true
+  },
+  "dltr-fd": {
+   "title": "Dollar Tree: completes sale of Family Dollar to Brigade Capital Management and Macellum Capital Management, Jul 7 2025",
+   "url": "https://corporate.dollartree.com/news-media/press-releases/detail/288",
+   "official": true
+  }
+ },
+ "entities": [
+  {
+   "id": "aldi-sud",
+   "name": "Aldi Süd",
+   "type": "company",
+   "note": "German discount grocer founded by Karl Albrecht; runs the ALDI stores in the US (2,600+ stores in 40 states, Feb 2026).",
+   "sec": "retail"
+  },
+  {
+   "id": "siepmann-stiftung",
+   "name": "Siepmann-Stiftung",
+   "type": "trust",
+   "note": "Albrecht family foundation that controls Aldi Süd and holds its trademark rights; controlled by Karl Albrecht Jr. and Beate Heister."
+  },
+  {
+   "id": "f-albrecht-karl",
+   "name": "Albrecht family (Karl Albrecht line)",
+   "type": "family",
+   "note": "Heirs of Aldi Süd founder Karl Albrecht (d. 2014), including Karl Albrecht Jr. and Beate Heister."
+  },
+  {
+   "id": "aldi-nord",
+   "name": "Aldi Nord",
+   "type": "company",
+   "note": "German discount grocer founded by Theo Albrecht; sister company of Trader Joe's.",
+   "sec": "retail"
+  },
+  {
+   "id": "trader-joes",
+   "name": "Trader Joe's",
+   "type": "company",
+   "note": "US grocery chain bought by Theo Albrecht in 1979; 631 stores in 43 states (Jan 2026).",
+   "sec": "retail"
+  },
+  {
+   "id": "markus-stiftung",
+   "name": "Markus-Stiftung",
+   "type": "trust",
+   "note": "Foundation set up by Aldi Nord founder Theo Albrecht Sr.; holds shares of Aldi Nord and Trader Joe's."
+  },
+  {
+   "id": "lukas-stiftung",
+   "name": "Lukas-Stiftung",
+   "type": "trust",
+   "note": "Foundation of the Theo Albrecht Jr. family line; holds shares of Aldi Nord and Trader Joe's."
+  },
+  {
+   "id": "jakobus-stiftung",
+   "name": "Jakobus-Stiftung",
+   "type": "trust",
+   "note": "Foundation of the Berthold Albrecht family line; holds shares of Aldi Nord and Trader Joe's."
+  },
+  {
+   "id": "f-albrecht-theo",
+   "name": "Albrecht family (Theo Albrecht line)",
+   "type": "family",
+   "note": "Heirs of Aldi Nord founder Theo Albrecht (d. 2010): Theo Albrecht Jr. and the heirs of Berthold Albrecht (d. 2012)."
+  },
+  {
+   "id": "schwarz-group",
+   "name": "Schwarz Group",
+   "type": "company",
+   "note": "German retail group that owns Lidl (including Lidl US) and Kaufland.",
+   "sec": "retail",
+   "rev": 219.51,
+   "revSrc": "schwarz-wiki",
+   "revNote": "FY2025, EUR 185.6bn as converted by Wikipedia"
+  },
+  {
+   "id": "dieter-schwarz-stiftung",
+   "name": "Dieter Schwarz Stiftung",
+   "type": "trust",
+   "note": "Tax-exempt foundation (gGmbH) into which Dieter Schwarz transferred his shares in Lidl and Kaufland in 1999."
+  },
+  {
+   "id": "schwarz-treuhand",
+   "name": "Schwarz Unternehmens-Treuhand KG",
+   "type": "trust",
+   "note": "Entity that holds the voting control of the Schwarz Group, separate from the foundation's capital stake."
+  },
+  {
+   "id": "p-dieter-schwarz",
+   "name": "Dieter Schwarz",
+   "type": "person",
+   "note": "Led Lidl and Kaufland as owner from 1963 to 2004."
+  },
+  {
+   "id": "ahold-delhaize",
+   "name": "Ahold Delhaize",
+   "type": "company",
+   "note": "Dutch-Belgian grocery group listed in Amsterdam; its US arm runs Food Lion, Stop & Shop, Giant Food, The GIANT Company and Hannaford.",
+   "sec": "retail",
+   "tk": "AD"
+  },
+  {
+   "id": "seven-i",
+   "name": "Seven & i Holdings",
+   "type": "company",
+   "note": "Tokyo-listed owner of 7-Eleven; its US unit 7-Eleven, Inc. also runs Speedway and Stripes. A planned US IPO was delayed to fiscal 2027 or later.",
+   "sec": "retail",
+   "tk": "3382"
+  },
+  {
+   "id": "ito-kogyo",
+   "name": "Ito-Kogyo",
+   "type": "financial",
+   "note": "Asset management company of the founding Ito family of Seven & i.",
+   "sec": "fin"
+  },
+  {
+   "id": "f-ito",
+   "name": "Ito family (Seven & i)",
+   "type": "family",
+   "note": "Founding family of Ito-Yokado and Seven & i; made a buyout bid in 2024 that it later withdrew."
+  },
+  {
+   "id": "couche-tard",
+   "name": "Alimentation Couche-Tard",
+   "type": "company",
+   "note": "Quebec-based owner of Circle K; bought GetGo from Giant Eagle in 2025. Its founders' multiple-voting shares ended in Dec 2021.",
+   "sec": "retail",
+   "tk": "ATD"
+  },
+  {
+   "id": "dev-orano",
+   "name": "Développements Orano",
+   "type": "financial",
+   "note": "Holding company of Couche-Tard co-founder Alain Bouchard.",
+   "sec": "fin"
+  },
+  {
+   "id": "p-alain-bouchard",
+   "name": "Alain Bouchard",
+   "type": "person",
+   "note": "Co-founder and executive chairman of Alimentation Couche-Tard."
+  },
+  {
+   "id": "quiktrip",
+   "name": "QuikTrip",
+   "type": "company",
+   "note": "Tulsa-based convenience store and fuel chain.",
+   "sec": "retail",
+   "rev": 14.16,
+   "revSrc": "qt-wiki",
+   "revNote": "FY2024, Wikipedia"
+  },
+  {
+   "id": "f-cadieux",
+   "name": "Cadieux family",
+   "type": "family",
+   "note": "Family of QuikTrip co-founder Chester Cadieux; Chet Cadieux Jr. is president and CEO."
+  },
+  {
+   "id": "quiktripemp",
+   "name": "QuikTrip employees",
+   "type": "crowd",
+   "note": "Employees who own about 20% of QuikTrip."
+  },
+  {
+   "id": "bp",
+   "name": "BP",
+   "type": "company",
+   "note": "London-listed oil company; US brands include bp, Amoco, ampm, Thorntons and TravelCenters of America. Sold 65% of Castrol to Stonepeak in 2026.",
+   "sec": "energy",
+   "tk": "BP"
+  },
+  {
+   "id": "ihg",
+   "name": "IHG Hotels & Resorts",
+   "type": "company",
+   "note": "London-listed hotel company (InterContinental, Holiday Inn, Kimpton).",
+   "sec": "media",
+   "tk": "IHG",
+   "rev": 5.189,
+   "revSrc": "ihg-ar",
+   "revNote": "2025"
+  },
+  {
+   "id": "pinestone",
+   "name": "PineStone Asset Management",
+   "type": "financial",
+   "note": "Montreal-based investment manager.",
+   "sec": "fin"
+  },
+  {
+   "id": "boron-investments",
+   "name": "Boron Investments B.V.",
+   "type": "financial",
+   "note": "Dutch investment company that notified IHG of a 5% holding.",
+   "sec": "fin"
+  },
+  {
+   "id": "wyndham-hotels",
+   "name": "Wyndham Hotels & Resorts",
+   "type": "company",
+   "note": "US hotel franchisor (Days Inn, Super 8, La Quinta, Ramada).",
+   "sec": "media",
+   "tk": "WH"
+  },
+  {
+   "id": "choice-hotels",
+   "name": "Choice Hotels",
+   "type": "company",
+   "note": "US hotel franchisor (Comfort, Quality Inn, Radisson Americas).",
+   "sec": "media",
+   "tk": "CHH"
+  },
+  {
+   "id": "f-bainum",
+   "name": "Bainum family",
+   "type": "family",
+   "note": "Family of Choice Hotels chairman Stewart Bainum Jr."
+  },
+  {
+   "id": "p-stewart-bainum-jr",
+   "name": "Stewart Bainum Jr.",
+   "type": "person",
+   "note": "Chairman of Choice Hotels."
+  },
+  {
+   "id": "accor",
+   "name": "Accor",
+   "type": "company",
+   "note": "Paris-listed hotel group (Fairmont, Sofitel, Novotel, ibis, Raffles).",
+   "sec": "media",
+   "tk": "AC"
+  },
+  {
+   "id": "kingdom-holding",
+   "name": "Kingdom Holding Company",
+   "type": "company",
+   "note": "Saudi investment company chaired by Prince Alwaleed bin Talal.",
+   "sec": "fin"
+  },
+  {
+   "id": "worldhotels",
+   "name": "WorldHotels (Best Western)",
+   "type": "company",
+   "note": "Parent of Best Western Hotels & Resorts, renamed from BWH Hotels in Oct 2026; independently owned member hotels.",
+   "sec": "media"
+  },
+  {
+   "id": "bwmembers",
+   "name": "Best Western member hotel owners",
+   "type": "crowd",
+   "note": "Independent hotel owners who are members of the Best Western system."
+  },
+  {
+   "id": "msc-group",
+   "name": "MSC Group",
+   "type": "company",
+   "note": "Geneva-based shipping and cruise group; owns MSC Cruises and Explora Journeys.",
+   "sec": "move"
+  },
+  {
+   "id": "f-aponte",
+   "name": "Aponte family",
+   "type": "family",
+   "note": "Family of MSC founder Gianluigi Aponte and Rafaela Aponte-Diamant; ownership passed to their children Diego and Alexa."
+  },
+  {
+   "id": "nordstrom",
+   "name": "Nordstrom",
+   "type": "company",
+   "note": "Seattle department store chain, taken private in May 2025.",
+   "sec": "retail"
+  },
+  {
+   "id": "f-nordstrom",
+   "name": "Nordstrom family",
+   "type": "family",
+   "note": "Founding family; Erik and Pete Nordstrom are co-CEOs."
+  },
+  {
+   "id": "liverpool",
+   "name": "El Puerto de Liverpool",
+   "type": "company",
+   "note": "Mexican department store group listed in Mexico City.",
+   "sec": "retail",
+   "tk": "LIVEPOL"
+  },
+  {
+   "id": "f-michel",
+   "name": "Michel family (Liverpool)",
+   "type": "family",
+   "note": "Founding family of El Puerto de Liverpool; Max David Michel chairs the board."
+  },
+  {
+   "id": "family-dollar",
+   "name": "Family Dollar",
+   "type": "company",
+   "note": "US discount store chain sold by Dollar Tree in July 2025.",
+   "sec": "retail"
+  },
+  {
+   "id": "brigade-capital",
+   "name": "Brigade Capital Management",
+   "type": "financial",
+   "note": "New York credit investment firm.",
+   "sec": "fin"
+  },
+  {
+   "id": "macellum",
+   "name": "Macellum Capital Management",
+   "type": "financial",
+   "note": "New York investment firm focused on retail.",
+   "sec": "fin"
+  }
+ ],
+ "links": [
+  {
+   "from": "siepmann-stiftung",
+   "to": "aldi-sud",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "ka-wiki",
+   "basis": "2026",
+   "note": "Family foundation that controls Aldi Süd; stake not published."
+  },
+  {
+   "from": "f-albrecht-karl",
+   "to": "siepmann-stiftung",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "ka-wiki",
+   "basis": "2026",
+   "note": "Karl Albrecht Jr. and Beate Heister control the foundation."
+  },
+  {
+   "from": "markus-stiftung",
+   "to": "aldi-nord",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "rose",
+   "basis": "Jan 2023",
+   "note": "One of three family foundations holding Aldi Nord in varying proportions; split not published."
+  },
+  {
+   "from": "markus-stiftung",
+   "to": "trader-joes",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "rose",
+   "basis": "Jan 2023",
+   "note": "One of three family foundations holding Trader Joe's in varying proportions; split not published."
+  },
+  {
+   "from": "lukas-stiftung",
+   "to": "aldi-nord",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "rose",
+   "basis": "Jan 2023",
+   "note": "One of three family foundations holding Aldi Nord in varying proportions; split not published."
+  },
+  {
+   "from": "lukas-stiftung",
+   "to": "trader-joes",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "rose",
+   "basis": "Jan 2023",
+   "note": "One of three family foundations holding Trader Joe's in varying proportions; split not published."
+  },
+  {
+   "from": "jakobus-stiftung",
+   "to": "aldi-nord",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "rose",
+   "basis": "Jan 2023",
+   "note": "One of three family foundations holding Aldi Nord in varying proportions; split not published."
+  },
+  {
+   "from": "jakobus-stiftung",
+   "to": "trader-joes",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "rose",
+   "basis": "Jan 2023",
+   "note": "One of three family foundations holding Trader Joe's in varying proportions; split not published."
+  },
+  {
+   "from": "f-albrecht-theo",
+   "to": "lukas-stiftung",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "pbm",
+   "basis": "Feb 2023",
+   "note": "Foundation of the Theo Albrecht Jr. family line."
+  },
+  {
+   "from": "f-albrecht-theo",
+   "to": "jakobus-stiftung",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "pbm",
+   "basis": "Feb 2023",
+   "note": "Foundation of the Berthold Albrecht family line."
+  },
+  {
+   "from": "f-albrecht-theo",
+   "to": "markus-stiftung",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "pbm",
+   "basis": "Feb 2023",
+   "note": "Founded by Theo Albrecht Sr.; a 2023 family plan would put Aldi Nord under one holding owned equally by the two family lines."
+  },
+  {
+   "from": "dieter-schwarz-stiftung",
+   "to": "schwarz-group",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "ds-wiki",
+   "basis": "2026",
+   "note": "Holds the Schwarz family's capital in Lidl and Kaufland; exact share not published."
+  },
+  {
+   "from": "schwarz-treuhand",
+   "to": "schwarz-group",
+   "kind": "votes",
+   "pct": null,
+   "maj": true,
+   "src": "giga-lidl",
+   "basis": "2025",
+   "note": "Capital and voting rights are split; this entity holds the votes."
+  },
+  {
+   "from": "p-dieter-schwarz",
+   "to": "dieter-schwarz-stiftung",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "ds-wiki",
+   "basis": "2026",
+   "note": "Founder; decides how much of the profits go to the foundation."
+  },
+  {
+   "from": "ito-kogyo",
+   "to": "seven-i",
+   "kind": "shares",
+   "pct": 9.16,
+   "maj": false,
+   "src": "7i-yuho",
+   "basis": "Feb 28 2026",
+   "note": "Second-largest shareholder after a custody trust account."
+  },
+  {
+   "from": "f-ito",
+   "to": "ito-kogyo",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fortune-ito",
+   "basis": "Nov 2024",
+   "note": "Family asset management company."
+  },
+  {
+   "from": "dev-orano",
+   "to": "couche-tard",
+   "kind": "shares",
+   "pct": 12.0,
+   "maj": false,
+   "src": "sw-atd",
+   "basis": "Dec 2026",
+   "note": "Largest shareholder."
+  },
+  {
+   "from": "p-alain-bouchard",
+   "to": "dev-orano",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "lapresse-atd",
+   "basis": "Dec 2021",
+   "note": "Bouchard's holding company."
+  },
+  {
+   "from": "fidelity",
+   "to": "couche-tard",
+   "kind": "shares",
+   "pct": 5.75,
+   "maj": false,
+   "src": "sw-atd",
+   "basis": "Dec 2026",
+   "note": "FMR LLC."
+  },
+  {
+   "from": "f-cadieux",
+   "to": "quiktrip",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "qt-wiki",
+   "basis": "2026",
+   "note": "Family-controlled; exact stake not published."
+  },
+  {
+   "from": "quiktripemp",
+   "to": "quiktrip",
+   "kind": "shares",
+   "pct": 20,
+   "maj": false,
+   "src": "qt-wiki",
+   "basis": "2026",
+   "note": "About 20%."
+  },
+  {
+   "from": "elliott-management",
+   "to": "bp",
+   "kind": "shares",
+   "pct": 5.006,
+   "maj": false,
+   "src": "bp-elliott",
+   "basis": "Apr 2025",
+   "note": "Activist stake disclosed in April 2025; later changes not checked."
+  },
+  {
+   "from": "pinestone",
+   "to": "ihg",
+   "kind": "shares",
+   "pct": 8.07,
+   "maj": false,
+   "src": "ihg-ar",
+   "basis": "Feb 12 2026",
+   "note": "Notified voting rights; IHG believes Fiera Capital's 4.38% is included."
+  },
+  {
+   "from": "blackrock",
+   "to": "ihg",
+   "kind": "shares",
+   "pct": 6.14,
+   "maj": false,
+   "src": "ihg-ar",
+   "basis": "Feb 12 2026",
+   "note": "Includes financial instruments with voting rights."
+  },
+  {
+   "from": "boron-investments",
+   "to": "ihg",
+   "kind": "shares",
+   "pct": 5.01,
+   "maj": false,
+   "src": "ihg-ar",
+   "basis": "Feb 12 2026",
+   "note": "Notified voting rights."
+  },
+  {
+   "from": "fidelity",
+   "to": "ihg",
+   "kind": "shares",
+   "pct": 5.01,
+   "maj": false,
+   "src": "ihg-ar",
+   "basis": "Feb 12 2026",
+   "note": "FMR LLC."
+  },
+  {
+   "from": "vanguard",
+   "to": "wyndham-hotels",
+   "kind": "shares",
+   "pct": 11.05,
+   "maj": false,
+   "src": "wh-proxy",
+   "basis": "Mar 2024 filing",
+   "note": "As listed in the 2026 proxy."
+  },
+  {
+   "from": "blackrock",
+   "to": "wyndham-hotels",
+   "kind": "shares",
+   "pct": 9.42,
+   "maj": false,
+   "src": "wh-proxy",
+   "basis": "Dec 2023 filing",
+   "note": "As listed in the 2026 proxy."
+  },
+  {
+   "from": "t-rowe-price",
+   "to": "wyndham-hotels",
+   "kind": "shares",
+   "pct": 6.13,
+   "maj": false,
+   "src": "wh-proxy",
+   "basis": "Sep 2025 filing",
+   "note": "T. Rowe Price Investment Management."
+  },
+  {
+   "from": "f-bainum",
+   "to": "choice-hotels",
+   "kind": "shares",
+   "pct": 43,
+   "maj": true,
+   "src": "chh-proxy",
+   "basis": "Mar 23 2026",
+   "note": "Stewart Bainum Jr., his family and affiliated entities own about 43%."
+  },
+  {
+   "from": "p-stewart-bainum-jr",
+   "to": "choice-hotels",
+   "kind": "shares",
+   "pct": 21,
+   "maj": false,
+   "src": "chh-proxy",
+   "basis": "Mar 23 2026",
+   "note": "Beneficial ownership; part of the family's ~43%."
+  },
+  {
+   "from": "f-parvus-asset-management-jersey",
+   "to": "accor",
+   "kind": "shares",
+   "pct": 14.9,
+   "maj": false,
+   "src": "accor-sh",
+   "basis": "Jun 30 2026",
+   "note": "Share of capital."
+  },
+  {
+   "from": "kingdom-holding",
+   "to": "accor",
+   "kind": "shares",
+   "pct": 7,
+   "maj": false,
+   "src": "accor-sh",
+   "basis": "Jun 30 2026",
+   "note": "Share of capital."
+  },
+  {
+   "from": "f-qia",
+   "to": "accor",
+   "kind": "shares",
+   "pct": 6.6,
+   "maj": false,
+   "src": "accor-sh",
+   "basis": "Jun 30 2026",
+   "note": "Share of capital."
+  },
+  {
+   "from": "wellington",
+   "to": "accor",
+   "kind": "shares",
+   "pct": 5.7,
+   "maj": false,
+   "src": "accor-sh",
+   "basis": "Jun 30 2026",
+   "note": "Share of capital."
+  },
+  {
+   "from": "blackrock",
+   "to": "accor",
+   "kind": "shares",
+   "pct": 5.2,
+   "maj": false,
+   "src": "accor-sh",
+   "basis": "Jun 30 2026",
+   "note": "Share of capital."
+  },
+  {
+   "from": "bwmembers",
+   "to": "worldhotels",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "bw-wiki",
+   "basis": "2018",
+   "note": "Run as a nonprofit owned by its franchisee members."
+  },
+  {
+   "from": "f-aponte",
+   "to": "msc-group",
+   "kind": "shares",
+   "pct": 100,
+   "maj": true,
+   "src": "msc",
+   "basis": "2026",
+   "note": "Privately owned by the Aponte family."
+  },
+  {
+   "from": "f-nordstrom",
+   "to": "nordstrom",
+   "kind": "shares",
+   "pct": 50.1,
+   "maj": true,
+   "src": "jwn-done",
+   "basis": "May 2025",
+   "note": "Family share after the take-private."
+  },
+  {
+   "from": "liverpool",
+   "to": "nordstrom",
+   "kind": "shares",
+   "pct": 49.9,
+   "maj": true,
+   "src": "jwn-done",
+   "basis": "May 2025",
+   "note": "Liverpool share after the take-private."
+  },
+  {
+   "from": "f-michel",
+   "to": "liverpool",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "liv-owner",
+   "basis": "Dec 2025",
+   "note": "Reported as the controlling family; stake not checked."
+  },
+  {
+   "from": "brigade-capital",
+   "to": "family-dollar",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "dltr-fd",
+   "basis": "Jul 2025",
+   "note": "Co-buyer for about $1bn with Macellum; split not disclosed."
+  },
+  {
+   "from": "macellum",
+   "to": "family-dollar",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "dltr-fd",
+   "basis": "Jul 2025",
+   "note": "Co-buyer with Brigade; split not disclosed."
+  }
+ ],
+ "roles": [
+  {
+   "person": "p-alain-bouchard",
+   "org": "couche-tard",
+   "orgName": "Alimentation Couche-Tard",
+   "title": "Co-founder",
+   "src": "lapresse-atd"
+  },
+  {
+   "person": "p-stewart-bainum-jr",
+   "org": "choice-hotels",
+   "orgName": "Choice Hotels",
+   "title": "Chairman",
+   "src": "chh-proxy"
+  }
+ ],
+ "gaps": [
+  "Aldi Nord / Trader Joe's: the split among Markus-, Lukas- and Jakobus-Stiftung (often quoted 61/19.5/19.5) not confirmed from a source read.",
+  "Schwarz Group: exact capital share of the Dieter Schwarz Stiftung and the owners of Schwarz Unternehmens-Treuhand KG not published.",
+  "Ahold Delhaize: no 5%+ holder found (largest checked: Amundi 3.05%, Aug 2026); 2025 revenue not added.",
+  "BP: current Elliott stake after Apr 2025 and other 5% holders not checked; Castrol (now 65% Stonepeak) left to another lane.",
+  "Liverpool: Michel family stake not confirmed; Seven & i, Couche-Tard, BP, Accor, Wyndham, Choice revenues not added.",
+  "Brigade/Macellum split of Family Dollar not disclosed. Best Western membership-ownership source dates from 2018.",
+  "Not covered: Giant Eagle, RaceTrac, Southeastern Grocers, Spirit/Frontier airlines, Jiffy Lube (sold by Shell to Monomoy in 2026)."
+ ]
+}

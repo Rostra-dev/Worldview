@@ -1,0 +1,955 @@
+{
+ "lane": "brands-home",
+ "sources": {
+  "chd-proxy26": {
+   "title": "Church & Dwight 2026 proxy statement (DEF 14A): 5% holders as of Mar 4, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/313927/000119312526115994/chd-20260319.htm",
+   "official": true
+  },
+  "chd-10k25": {
+   "title": "Church & Dwight 10-K for 2025 (Touchland acquisition, VMS divestiture)",
+   "url": "https://www.sec.gov/Archives/edgar/data/313927/000119312526048139/chd-20251231.htm",
+   "official": true
+  },
+  "spb-proxy26": {
+   "title": "Spectrum Brands Holdings 2026 proxy statement (DEF 14A): 5% holders as of Jun 12, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/109177/000010917726000030/spb-20260626.htm",
+   "official": true
+  },
+  "spb-10k26": {
+   "title": "Spectrum Brands Holdings 10-K for fiscal 2026 (Oaktree 27.3% of HPC business)",
+   "url": "https://www.sec.gov/Archives/edgar/data/109177/000010917726000044/spb-20260930.htm",
+   "official": true
+  },
+  "epc-proxy25": {
+   "title": "Edgewell Personal Care 2025 proxy statement (DEF 14A): 5% holders as of Nov 28, 2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/1096752/000110465925123567/tm2526468-1_def14a.htm",
+   "official": true
+  },
+  "epc-10k26": {
+   "title": "Edgewell Personal Care 10-K for fiscal 2026 (sale of feminine care to Essity, Feb 2, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1096752/000162828026073923/epc-20260930.htm",
+   "official": true
+  },
+  "coty-proxy26": {
+   "title": "Coty 2026 proxy statement (DEF 14A): JAB Beauty B.V. 51.3% as of Sep 10, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1024305/000102430526000060/coty-20260924.htm",
+   "official": true
+  },
+  "elf-proxy26": {
+   "title": "e.l.f. Beauty 2026 proxy statement (DEF 14A): 5% holders as of Jun 26, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1600033/000160003326000030/elf-20260706.htm",
+   "official": true
+  },
+  "prgo-proxy26": {
+   "title": "Perrigo 2026 proxy statement (DEF 14A): 5% holders as of Mar 2, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585364/000158536426000024/prgo-20260320.htm",
+   "official": true
+  },
+  "pbh-proxy26": {
+   "title": "Prestige Consumer Healthcare 2026 proxy statement (DEF 14A): 5% holders as of Jun 10, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1295947/000129594726000021/pbh-20260625.htm",
+   "official": true
+  },
+  "has-proxy26": {
+   "title": "Hasbro 2026 proxy statement (DEF 14A): 5% holders as of Mar 31, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/46080/000119312526160426/d36474ddef14a.htm",
+   "official": true
+  },
+  "mat-proxy26": {
+   "title": "Mattel 2026 proxy statement (DEF 14A): 5% holders as of Mar 17, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/63276/000130817926000276/mat-20260414.htm",
+   "official": true
+  },
+  "cdr-opella": {
+   "title": "CD&R: Sanofi and CD&R close Opella transaction (Apr 30, 2025)",
+   "url": "https://www.cdr.com/news/sanofi-and-cd-and-r-close-opella-transaction-create-global-consumer-healthcare-leader",
+   "official": true
+  },
+  "essity-edgewell": {
+   "title": "Essity: completes acquisition of Edgewell's feminine care business (Feb 2, 2026)",
+   "url": "https://www.essity.com/media/press-release/essity-completes-the-acquisition-of-edgewell-s-feminine-care-business/1e5711f0c39ae458",
+   "official": true
+  },
+  "sny-20f25": {
+   "title": "Sanofi Form 20-F 2025: Opella 48.2% stake, Gold Bond retained, L'Oréal 7.27%/13.10% votes",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000162828026008403/sny-20251231.htm",
+   "official": true
+  },
+  "hln-20f25": {
+   "title": "Haleon Annual Report and Form 20-F 2025: significant shareholders and brands",
+   "url": "https://www.sec.gov/Archives/edgar/data/1900304/000110465926027443/hln-20251231x20f.htm",
+   "official": true
+  },
+  "henkel-shares": {
+   "title": "Henkel: shares and shareholder structure (family pool 61.85% of ordinary shares, Mar 19, 2026)",
+   "url": "https://www.henkel.com/investors-and-analysts/shares",
+   "official": true
+  },
+  "henkel-purex": {
+   "title": "Henkel: Purex rebrand press release (2026), with North America brand portfolio",
+   "url": "https://www.henkel.com/resource/blob/2143148/9d35089229290c3b60c2cc1042d8ca2f/data/purex-rebrand-2026-press-release.pdf",
+   "official": true
+  },
+  "reckitt-us": {
+   "title": "Reckitt US: our brands",
+   "url": "https://reckitt.com/us/our-brands",
+   "official": true
+  },
+  "advent-eh": {
+   "title": "Advent: to acquire 70% stake in Reckitt's Essential Home portfolio (Jul 18, 2025)",
+   "url": "https://www.adventinternational.com/news/advent-to-acquire-majority-stake-in-reckitts-essential-home-portfolio/",
+   "official": true
+  },
+  "ajbell-eh": {
+   "title": "AJ Bell / Alliance News: Reckitt completes divestment of Essential Home (Dec 31, 2025)",
+   "url": "https://www.ajbell.co.uk/news/articles/reckitt-benckiser-completes-divestment-essential-home-business",
+   "official": false
+  },
+  "toy-aif25": {
+   "title": "Spin Master 2025 Annual Information Form (Mar 17, 2026): principal shareholders and brands",
+   "url": "https://assets.ctfassets.net/r3qu44etwf9a/6u47Kiryq9MHZs2oX0xU7t/ea551f33cd75450924010a7fb181a3c3/TOY_2025_Annual_Information_Form.pdf",
+   "official": true
+  },
+  "inderes-essity": {
+   "title": "Inderes (Millistream data): Essity major owners",
+   "url": "https://www.inderes.se/en/companies/Essity/ownership",
+   "official": false
+  },
+  "indu-owners": {
+   "title": "Industrivärden: ownership structure, Sep 30, 2026",
+   "url": "https://www.industrivarden.se/en-gb/investors/industrivardens-stock/share-data/ownership-structure/",
+   "official": true
+  }
+ },
+ "entities": [
+  {
+   "id": "church-dwight",
+   "name": "Church & Dwight",
+   "type": "company",
+   "note": "Maker of Arm & Hammer, OxiClean, Trojan and Batiste, based in Ewing, New Jersey.",
+   "sec": "cons",
+   "tk": "CHD",
+   "cik": "0000313927"
+  },
+  {
+   "id": "spectrum-brands",
+   "name": "Spectrum Brands",
+   "type": "company",
+   "note": "Maker of Tetra, Nature's Miracle, Spectracide, Hot Shot and Remington, based in Middleton, Wisconsin.",
+   "sec": "cons",
+   "tk": "SPB",
+   "cik": "0000109177"
+  },
+  {
+   "id": "f-callodine",
+   "name": "Callodine Capital Management",
+   "type": "financial",
+   "note": "Boston-based investment manager.",
+   "sec": "fin"
+  },
+  {
+   "id": "spectrum-hpc",
+   "name": "Spectrum Brands Home & Personal Care",
+   "type": "company",
+   "note": "Spectrum Brands' small-appliance and personal-care business (Remington, Russell Hobbs, George Foreman, PowerXL); Oaktree took a minority stake in May 2026.",
+   "sec": "cons"
+  },
+  {
+   "id": "edgewell",
+   "name": "Edgewell Personal Care",
+   "type": "company",
+   "note": "Maker of Schick, Banana Boat, Hawaiian Tropic, Billie and Wet Ones, based in Shelton, Connecticut. Sold its feminine care business to Essity in February 2026.",
+   "sec": "cons",
+   "tk": "EPC",
+   "cik": "0001096752"
+  },
+  {
+   "id": "coty",
+   "name": "Coty",
+   "type": "company",
+   "note": "Fragrance and cosmetics company (CoverGirl, Rimmel, Sally Hansen, Kylie Cosmetics, licensed fragrances such as Burberry and Hugo Boss), majority-owned by JAB.",
+   "sec": "cons",
+   "tk": "COTY",
+   "cik": "0001024305"
+  },
+  {
+   "id": "jab-beauty",
+   "name": "JAB Beauty B.V.",
+   "type": "financial",
+   "note": "JAB holding subsidiary (formerly Cottage Holdco B.V.) that holds the Coty stake.",
+   "sec": "fin"
+  },
+  {
+   "id": "jab-holding",
+   "name": "JAB Holding",
+   "type": "financial",
+   "note": "Luxembourg-based investment group controlled by the Reimann family through Agnaten SE and Lucresca SE.",
+   "sec": "fin"
+  },
+  {
+   "id": "f-reimann",
+   "name": "Reimann family",
+   "type": "family",
+   "note": "German family whose holding entities Agnaten SE and Lucresca SE control JAB."
+  },
+  {
+   "id": "elf-beauty",
+   "name": "e.l.f. Beauty",
+   "type": "company",
+   "note": "Oakland, California cosmetics and skincare company (e.l.f. Cosmetics, Naturium, rhode).",
+   "sec": "cons",
+   "tk": "ELF",
+   "cik": "0001600033"
+  },
+  {
+   "id": "perrigo",
+   "name": "Perrigo",
+   "type": "company",
+   "note": "Dublin-domiciled maker of store-brand over-the-counter medicines and brands such as Opill and Mederma.",
+   "sec": "health",
+   "tk": "PRGO",
+   "cik": "0001585364"
+  },
+  {
+   "id": "prestige-consumer",
+   "name": "Prestige Consumer Healthcare",
+   "type": "company",
+   "note": "Tarrytown, New York maker of over-the-counter brands such as Monistat, Dramamine, Clear Eyes and Summer's Eve.",
+   "sec": "health",
+   "tk": "PBH",
+   "cik": "0001295947"
+  },
+  {
+   "id": "hasbro",
+   "name": "Hasbro",
+   "type": "company",
+   "note": "Toy and game company (Monopoly, Nerf, Play-Doh, Transformers, Magic: The Gathering), based in Pawtucket, Rhode Island.",
+   "sec": "cons",
+   "tk": "HAS",
+   "cik": "0000046080"
+  },
+  {
+   "id": "mattel",
+   "name": "Mattel",
+   "type": "company",
+   "note": "Toy company (Barbie, Hot Wheels, Fisher-Price, American Girl, UNO), based in El Segundo, California.",
+   "sec": "cons",
+   "tk": "MAT",
+   "cik": "0000063276"
+  },
+  {
+   "id": "opella",
+   "name": "Opella",
+   "type": "company",
+   "note": "Consumer health company carved out of Sanofi (Allegra, Dulcolax, Gold Bond, Icy Hot); CD&R took control in April 2025.",
+   "sec": "health"
+  },
+  {
+   "id": "f-cdr",
+   "name": "Clayton, Dubilier & Rice",
+   "type": "financial",
+   "note": "New York private-equity firm founded in 1978.",
+   "sec": "fin"
+  },
+  {
+   "id": "sanofi",
+   "name": "Sanofi",
+   "type": "company",
+   "note": "Paris-based pharmaceutical company.",
+   "sec": "health",
+   "tk": "SNY"
+  },
+  {
+   "id": "bpifrance",
+   "name": "Bpifrance",
+   "type": "state",
+   "note": "French state investment bank."
+  },
+  {
+   "id": "essity",
+   "name": "Essity",
+   "type": "company",
+   "note": "Stockholm-based hygiene and health company; bought Edgewell's North American feminine care brands (Stayfree, Carefree, o.b., Playtex) in February 2026.",
+   "sec": "cons"
+  },
+  {
+   "id": "haleon",
+   "name": "Haleon",
+   "type": "company",
+   "note": "UK consumer health company spun off from GSK in 2022 (Advil, Sensodyne, Centrum, Tums); Pfizer sold its last shares in March 2025.",
+   "sec": "health",
+   "tk": "HLN",
+   "cik": "0001900304"
+  },
+  {
+   "id": "henkel",
+   "name": "Henkel",
+   "type": "company",
+   "note": "Düsseldorf maker of consumer brands (Persil, Dial, all, Snuggle, Schwarzkopf) and adhesives (Loctite); controlled by the Henkel family.",
+   "sec": "cons"
+  },
+  {
+   "id": "f-henkel",
+   "name": "Henkel family",
+   "type": "family",
+   "note": "Descendants of founder Fritz Henkel, bound by a share-pooling agreement."
+  },
+  {
+   "id": "reckitt",
+   "name": "Reckitt",
+   "type": "company",
+   "note": "UK maker of Lysol, Finish, Mucinex, Durex and Enfamil (Mead Johnson); sold 70% of its Essential Home unit (Air Wick, Woolite) to Advent in December 2025.",
+   "sec": "cons"
+  },
+  {
+   "id": "essential-home",
+   "name": "Essential Home",
+   "type": "company",
+   "note": "Home care business carved out of Reckitt (Air Wick, Calgon, Woolite, Cillit Bang); 70% owned by Advent since Dec 31, 2025.",
+   "sec": "cons"
+  },
+  {
+   "id": "f-advent",
+   "name": "Advent International",
+   "type": "financial",
+   "note": "Boston-based private-equity firm.",
+   "sec": "fin"
+  },
+  {
+   "id": "spin-master",
+   "name": "Spin Master",
+   "type": "company",
+   "note": "Toronto toy and entertainment company (PAW Patrol, Melissa & Doug, Hatchimals, Rubik's, GUND), controlled by its founders.",
+   "sec": "cons",
+   "tk": "TOY"
+  },
+  {
+   "id": "p-ronnen-harary",
+   "name": "Ronnen Harary",
+   "type": "person",
+   "note": "Co-founder of Spin Master in 1994."
+  },
+  {
+   "id": "p-anton-rabie",
+   "name": "Anton Rabie",
+   "type": "person",
+   "note": "Co-founder of Spin Master in 1994 and its chair."
+  },
+  {
+   "id": "p-ben-varadi",
+   "name": "Ben Varadi",
+   "type": "person",
+   "note": "Co-founder of Spin Master and its chief creative officer."
+  },
+  {
+   "id": "industrivarden",
+   "name": "Industrivärden",
+   "type": "financial",
+   "note": "Swedish listed investment company with large stakes in Volvo, Sandvik, Handelsbanken, Essity and SCA.",
+   "sec": "fin"
+  },
+  {
+   "id": "lundbergforetagen",
+   "name": "L E Lundbergföretagen",
+   "type": "financial",
+   "note": "Swedish listed investment company associated with Fredrik Lundberg.",
+   "sec": "fin"
+  },
+  {
+   "id": "f-cevian",
+   "name": "Cevian Capital",
+   "type": "financial",
+   "note": "Swedish activist investment firm.",
+   "sec": "fin"
+  }
+ ],
+ "links": [
+  {
+   "from": "blackrock",
+   "to": "church-dwight",
+   "kind": "shares",
+   "pct": 9.3,
+   "maj": false,
+   "src": "chd-proxy26",
+   "basis": "Mar 4, 2026",
+   "note": "Largest holders are index and fund managers; no controlling shareholder."
+  },
+  {
+   "from": "vanguard",
+   "to": "church-dwight",
+   "kind": "shares",
+   "pct": 12.8,
+   "maj": false,
+   "src": "chd-proxy26",
+   "basis": "Mar 4, 2026",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "statestreet",
+   "to": "church-dwight",
+   "kind": "shares",
+   "pct": 5.4,
+   "maj": false,
+   "src": "chd-proxy26",
+   "basis": "Mar 4, 2026",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "f-pzena-investment-management",
+   "to": "spectrum-brands",
+   "kind": "shares",
+   "pct": 10.7,
+   "maj": false,
+   "src": "spb-proxy26",
+   "basis": "Jun 12, 2026",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "f-callodine",
+   "to": "spectrum-brands",
+   "kind": "shares",
+   "pct": 9.0,
+   "maj": false,
+   "src": "spb-proxy26",
+   "basis": "Jun 12, 2026",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "blackrock",
+   "to": "spectrum-brands",
+   "kind": "shares",
+   "pct": 8.3,
+   "maj": false,
+   "src": "spb-proxy26",
+   "basis": "Jun 12, 2026",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "f-american-century-investment-management",
+   "to": "spectrum-brands",
+   "kind": "shares",
+   "pct": 7.3,
+   "maj": false,
+   "src": "spb-proxy26",
+   "basis": "Jun 12, 2026",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "vanguard",
+   "to": "spectrum-brands",
+   "kind": "shares",
+   "pct": 11.6,
+   "maj": false,
+   "src": "spb-proxy26",
+   "basis": "Jun 12, 2026",
+   "note": "Sum of two Vanguard units reported separately after its 2026 realignment: Vanguard Portfolio Management 6.4% and Vanguard Capital Management 5.2%."
+  },
+  {
+   "from": "spectrum-brands",
+   "to": "spectrum-hpc",
+   "kind": "shares",
+   "pct": 72.7,
+   "maj": true,
+   "src": "spb-10k26",
+   "basis": "Sep 30, 2026",
+   "note": "Spectrum continues to consolidate the business; Oaktree holds the remaining 27.3%."
+  },
+  {
+   "from": "f-oaktree",
+   "to": "spectrum-hpc",
+   "kind": "shares",
+   "pct": 27.3,
+   "maj": false,
+   "src": "spb-10k26",
+   "basis": "Sep 30, 2026",
+   "note": "Convertible preferred equity bought for $67 million in May 2026, with a minority board position."
+  },
+  {
+   "from": "blackrock",
+   "to": "edgewell",
+   "kind": "shares",
+   "pct": 14.9,
+   "maj": false,
+   "src": "epc-proxy25",
+   "basis": "Nov 28, 2025",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "vanguard",
+   "to": "edgewell",
+   "kind": "shares",
+   "pct": 12.6,
+   "maj": false,
+   "src": "epc-proxy25",
+   "basis": "Nov 28, 2025",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "f-brandes-investment-partners",
+   "to": "edgewell",
+   "kind": "shares",
+   "pct": 10.9,
+   "maj": false,
+   "src": "epc-proxy25",
+   "basis": "Nov 28, 2025",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "f-american-century-investment-management",
+   "to": "edgewell",
+   "kind": "shares",
+   "pct": 8.5,
+   "maj": false,
+   "src": "epc-proxy25",
+   "basis": "Nov 28, 2025",
+   "note": "Reported 5% holder (American Century Companies, controlled by the Stowers Institute for Medical Research)."
+  },
+  {
+   "from": "f-dimensional-fund-advisors",
+   "to": "edgewell",
+   "kind": "shares",
+   "pct": 7.1,
+   "maj": false,
+   "src": "epc-proxy25",
+   "basis": "Nov 28, 2025",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "jab-beauty",
+   "to": "coty",
+   "kind": "shares",
+   "pct": 51.3,
+   "maj": true,
+   "src": "coty-proxy26",
+   "basis": "Sep 10, 2026",
+   "note": "Majority holder of Class A common stock."
+  },
+  {
+   "from": "jab-holding",
+   "to": "jab-beauty",
+   "kind": "shares",
+   "pct": 100,
+   "maj": true,
+   "src": "coty-proxy26",
+   "basis": "Sep 10, 2026",
+   "note": "JAB Beauty B.V. is a direct subsidiary of JAB Holdings B.V."
+  },
+  {
+   "from": "f-reimann",
+   "to": "jab-holding",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "coty-proxy26",
+   "basis": "Sep 10, 2026",
+   "note": "Agnaten SE and Lucresca SE, managed by members including Stefan, Mathias and Oliver Reimann-Andersen, have indirect voting and investment control."
+  },
+  {
+   "from": "blackrock",
+   "to": "coty",
+   "kind": "shares",
+   "pct": 6.4,
+   "maj": false,
+   "src": "coty-proxy26",
+   "basis": "Sep 10, 2026",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "f-baillie-gifford",
+   "to": "elf-beauty",
+   "kind": "shares",
+   "pct": 12.5,
+   "maj": false,
+   "src": "elf-proxy26",
+   "basis": "Jun 26, 2026",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "blackrock",
+   "to": "elf-beauty",
+   "kind": "shares",
+   "pct": 8.6,
+   "maj": false,
+   "src": "elf-proxy26",
+   "basis": "Jun 26, 2026",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "vanguard",
+   "to": "elf-beauty",
+   "kind": "shares",
+   "pct": 5.1,
+   "maj": false,
+   "src": "elf-proxy26",
+   "basis": "Jun 26, 2026",
+   "note": "Reported as Vanguard Capital Management LLC."
+  },
+  {
+   "from": "t-rowe-price",
+   "to": "perrigo",
+   "kind": "shares",
+   "pct": 12.3,
+   "maj": false,
+   "src": "prgo-proxy26",
+   "basis": "Mar 2, 2026",
+   "note": "Reported 5% holder (T. Rowe Price Associates)."
+  },
+  {
+   "from": "blackrock",
+   "to": "perrigo",
+   "kind": "shares",
+   "pct": 11.6,
+   "maj": false,
+   "src": "prgo-proxy26",
+   "basis": "Mar 2, 2026",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "vanguard",
+   "to": "perrigo",
+   "kind": "shares",
+   "pct": 10.9,
+   "maj": false,
+   "src": "prgo-proxy26",
+   "basis": "Mar 2, 2026",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "f-fuller-and-thaler-asset-management",
+   "to": "perrigo",
+   "kind": "shares",
+   "pct": 5.7,
+   "maj": false,
+   "src": "prgo-proxy26",
+   "basis": "Mar 2, 2026",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "f-neuberger-berman-group",
+   "to": "perrigo",
+   "kind": "shares",
+   "pct": 5.5,
+   "maj": false,
+   "src": "prgo-proxy26",
+   "basis": "Mar 2, 2026",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "statestreet",
+   "to": "perrigo",
+   "kind": "shares",
+   "pct": 5.3,
+   "maj": false,
+   "src": "prgo-proxy26",
+   "basis": "Mar 2, 2026",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "f-dimensional-fund-advisors",
+   "to": "perrigo",
+   "kind": "shares",
+   "pct": 5.1,
+   "maj": false,
+   "src": "prgo-proxy26",
+   "basis": "Mar 2, 2026",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "blackrock",
+   "to": "prestige-consumer",
+   "kind": "shares",
+   "pct": 15.9,
+   "maj": false,
+   "src": "pbh-proxy26",
+   "basis": "Jun 10, 2026",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "f-ariel-investments",
+   "to": "prestige-consumer",
+   "kind": "shares",
+   "pct": 8.7,
+   "maj": false,
+   "src": "pbh-proxy26",
+   "basis": "Jun 10, 2026",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "f-dimensional-fund-advisors",
+   "to": "prestige-consumer",
+   "kind": "shares",
+   "pct": 6.1,
+   "maj": false,
+   "src": "pbh-proxy26",
+   "basis": "Jun 10, 2026",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "vanguard",
+   "to": "prestige-consumer",
+   "kind": "shares",
+   "pct": 11.2,
+   "maj": false,
+   "src": "pbh-proxy26",
+   "basis": "Jun 10, 2026",
+   "note": "Sum of two Vanguard units reported separately: Vanguard Portfolio Management 6.0% and Vanguard Capital Management 5.2%."
+  },
+  {
+   "from": "blackrock",
+   "to": "hasbro",
+   "kind": "shares",
+   "pct": 11.6,
+   "maj": false,
+   "src": "has-proxy26",
+   "basis": "Mar 31, 2026",
+   "note": "Reported 5% holder. Vanguard (10.7% as last reported jointly) now reports through separate units."
+  },
+  {
+   "from": "f-edgepoint-investment-group",
+   "to": "mattel",
+   "kind": "shares",
+   "pct": 16.3,
+   "maj": false,
+   "src": "mat-proxy26",
+   "basis": "Mar 17, 2026",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "vanguard",
+   "to": "mattel",
+   "kind": "shares",
+   "pct": 11.9,
+   "maj": false,
+   "src": "mat-proxy26",
+   "basis": "Mar 17, 2026",
+   "note": "As last reported jointly in 2024, before Vanguard split its reporting into separate units in 2026."
+  },
+  {
+   "from": "f-primecap",
+   "to": "mattel",
+   "kind": "shares",
+   "pct": 11.4,
+   "maj": false,
+   "src": "mat-proxy26",
+   "basis": "Mar 17, 2026",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "blackrock",
+   "to": "mattel",
+   "kind": "shares",
+   "pct": 10.5,
+   "maj": false,
+   "src": "mat-proxy26",
+   "basis": "Mar 17, 2026",
+   "note": "Reported 5% holder."
+  },
+  {
+   "from": "f-cdr",
+   "to": "opella",
+   "kind": "shares",
+   "pct": 50.0,
+   "maj": true,
+   "src": "cdr-opella",
+   "basis": "Apr 30, 2025",
+   "note": "Controlling stake bought from Sanofi."
+  },
+  {
+   "from": "sanofi",
+   "to": "opella",
+   "kind": "shares",
+   "pct": 48.2,
+   "maj": false,
+   "src": "cdr-opella",
+   "basis": "Apr 30, 2025",
+   "note": "Retained stake."
+  },
+  {
+   "from": "bpifrance",
+   "to": "opella",
+   "kind": "shares",
+   "pct": 1.8,
+   "maj": false,
+   "src": "cdr-opella",
+   "basis": "Apr 30, 2025",
+   "note": "Minority stake with a board seat."
+  },
+  {
+   "from": "loreal",
+   "to": "sanofi",
+   "kind": "shares",
+   "pct": 7.27,
+   "maj": false,
+   "src": "sny-20f25",
+   "basis": "Dec 31, 2025",
+   "note": "Largest shareholder; also holds 13.10% of effective voting rights."
+  },
+  {
+   "from": "loreal",
+   "to": "sanofi",
+   "kind": "votes",
+   "pct": 13.1,
+   "maj": false,
+   "src": "sny-20f25",
+   "basis": "Dec 31, 2025",
+   "note": "Effective voting rights (double voting rights on long-held shares)."
+  },
+  {
+   "from": "blackrock",
+   "to": "haleon",
+   "kind": "shares",
+   "pct": 5.22,
+   "maj": false,
+   "src": "hln-20f25",
+   "basis": "Jan 16, 2025",
+   "note": "Largest notified shareholder; no controlling owner after Pfizer exited on Mar 21, 2025."
+  },
+  {
+   "from": "f-henkel",
+   "to": "henkel",
+   "kind": "votes",
+   "pct": 61.85,
+   "maj": true,
+   "src": "henkel-shares",
+   "basis": "Mar 19, 2026",
+   "note": "Held by members of the Henkel family share-pooling agreement; ordinary shares carry the votes (preferred shares have none)."
+  },
+  {
+   "from": "f-advent",
+   "to": "essential-home",
+   "kind": "shares",
+   "pct": 70,
+   "maj": true,
+   "src": "advent-eh",
+   "basis": "Dec 31, 2025",
+   "note": "Bought from Reckitt; deal completed Dec 31, 2025."
+  },
+  {
+   "from": "reckitt",
+   "to": "essential-home",
+   "kind": "shares",
+   "pct": 30,
+   "maj": false,
+   "src": "advent-eh",
+   "basis": "Dec 31, 2025",
+   "note": "Retained minority stake after the sale to Advent."
+  },
+  {
+   "from": "p-ronnen-harary",
+   "to": "spin-master",
+   "kind": "votes",
+   "pct": 42.7,
+   "maj": true,
+   "src": "toy-aif25",
+   "basis": "Mar 17, 2026",
+   "note": "Share of multiple voting shares (10 votes each), held through Marathon Investment Holdings; with Rabie jointly controls all founder voting shares, and insiders hold about 95.8% of votes."
+  },
+  {
+   "from": "p-anton-rabie",
+   "to": "spin-master",
+   "kind": "votes",
+   "pct": 41.3,
+   "maj": true,
+   "src": "toy-aif25",
+   "basis": "Mar 17, 2026",
+   "note": "Share of multiple voting shares, held through Trumbanick Investments; jointly controls founder voting shares with Harary."
+  },
+  {
+   "from": "p-ben-varadi",
+   "to": "spin-master",
+   "kind": "votes",
+   "pct": 10.8,
+   "maj": false,
+   "src": "toy-aif25",
+   "basis": "Mar 17, 2026",
+   "note": "Share of multiple voting shares, held through LentilBerry Inc."
+  },
+  {
+   "from": "industrivarden",
+   "to": "essity",
+   "kind": "votes",
+   "pct": 29.0,
+   "maj": true,
+   "src": "inderes-essity",
+   "basis": "2026",
+   "note": "Largest holder by votes (A shares carry 10 votes); 12.2% of capital."
+  },
+  {
+   "from": "industrivarden",
+   "to": "essity",
+   "kind": "shares",
+   "pct": 12.2,
+   "maj": false,
+   "src": "inderes-essity",
+   "basis": "2026",
+   "note": "Share of capital."
+  },
+  {
+   "from": "f-cevian",
+   "to": "essity",
+   "kind": "shares",
+   "pct": 6.1,
+   "maj": false,
+   "src": "inderes-essity",
+   "basis": "2026",
+   "note": "Share of capital (3.5% of votes)."
+  },
+  {
+   "from": "lundbergforetagen",
+   "to": "industrivarden",
+   "kind": "votes",
+   "pct": 26.5,
+   "maj": true,
+   "src": "indu-owners",
+   "basis": "Sep 30, 2026",
+   "note": "Largest holder by votes; 21.8% of capital."
+  },
+  {
+   "from": "lundbergforetagen",
+   "to": "industrivarden",
+   "kind": "shares",
+   "pct": 21.8,
+   "maj": false,
+   "src": "indu-owners",
+   "basis": "Sep 30, 2026",
+   "note": "Share of capital."
+  }
+ ],
+ "roles": [
+  {
+   "person": "p-anton-rabie",
+   "org": "spin-master",
+   "orgName": "Spin Master",
+   "title": "Chair and co-founder",
+   "src": "toy-aif25"
+  },
+  {
+   "person": "p-ronnen-harary",
+   "org": "spin-master",
+   "orgName": "Spin Master",
+   "title": "Director and co-founder",
+   "src": "toy-aif25"
+  },
+  {
+   "person": "p-ben-varadi",
+   "org": "spin-master",
+   "orgName": "Spin Master",
+   "title": "Executive Vice President, Chief Creative Officer and co-founder",
+   "src": "toy-aif25"
+  }
+ ],
+ "gaps": [
+  "Reckitt: no 5%+ shareholder notification found in a source I could read; left without upstream owners.",
+  "L E Lundbergföretagen: control by Fredrik Lundberg and family not sourced here; Industrivärden lists \"Fredrik Lundberg incl companies\" separately at 3.8%.",
+  "Essity ownership figures come from Inderes/Millistream (undated 2026 snapshot); Essity's own ownership page did not render.",
+  "Hasbro: Vanguard (10.7% as last reported jointly) now files through separate units; only BlackRock is listed in the 2026 proxy table.",
+  "Opella: no 2026 change found to the April 2025 split (CD&R 50%, Sanofi 48.2%, Bpifrance 1.8%); Sanofi kept Gold Bond in the US through Gold Bond LLC.",
+  "Spin Master: exact share of total votes per founder not published; percentages are of the multiple voting share class.",
+  "Coty: the fiscal 2026 10-K names an interim CEO and plans to simplify Consumer Beauty; no completed sale of CoverGirl, Rimmel or Sally Hansen found as of Dec 2026.",
+  "Church & Dwight sold its vitamins business (vitafusion, L'il Critters) on Dec 31, 2025; buyer not named in the 10-K, so those brands were not re-homed.",
+  "Not added for lack of a readable source (sites blocked automated access): extra Purina lines (Merrick, Zuke's, Purina Beyond, Moist & Meaty), extra Mars Petcare brands (Crave, Wisdom Panel, BluePearl), more Bayer US brands (Flintstones, Lotrimin, Midol, Coricidin, Citracal), more Opella US brands (Nasacort, ACT, Cortizone-10, Selsun Blue), Kenvue's Lactaid and Bengay, Henkel's got2b, Right Guard, Dry Idea, Tone, Renuzit and Zout, and new L'Oréal brands.",
+  "US-rights splits left unchanged: Surf and Sunlight (Henkel in the US, Unilever elsewhere) and Pepsodent and Close-Up (Church & Dwight in the US, Unilever elsewhere) remain under Unilever.",
+  "J.M. Smucker pet: its fiscal 2026 10-K lists only Meow Mix, Milk-Bone, Pup-Peroni and Canine Carry Outs, all already on the site."
+ ]
+}
