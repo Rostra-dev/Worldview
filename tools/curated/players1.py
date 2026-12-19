@@ -12,7 +12,8 @@ SRC={
 'pltrpx26':('Palantir 2026 proxy statement (SEC)','https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000019/pltr-20260423.htm'),
 'x10k-pltr':('Palantir annual report, fiscal 2025 (SEC filing data)','https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1321655&type=10-K'),
 }
-for k,(t,u) in SRC.items():S[k]={'title':t,'url':u}
+SECONDARY={'an13d26','eclown','fs26','gftmsft','gftrustee'}
+for k,(t,u) in SRC.items():S[k]={'title':t,'url':u,**({'q':'s'} if k in SECONDARY else {})}
 def ent(i,name,type,**kw):
     if i not in E:E[i]={'id':i,'name':name,'type':type};D['entities'].append(E[i])
     E[i].update(kw);return E[i]

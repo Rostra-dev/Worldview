@@ -533,7 +533,7 @@ function pacItem(n){const p=n.pac;if(!p)return'';
   t+='A company PAC is funded by employees’ voluntary donations; the company itself may not give to federal candidates.';
   return `<div class="item"><div class="ih"><strong>PAC giving, ${esc(p.cycle)} election cycle</strong><span class="pct">${p.toc!=null?usd(p.toc):(p.cp>=1?'$'+p.cp.toFixed(1)+' million':usd(p.cp))}</span></div>${p.rs!=null?split(p.rs):''}<p>${t} ${f}${p.rs!=null?(f?' · ':'')+sl('dmpm'):''}</p></div>`}
 const SECQ=/boardroomalpha|stocktitan|wikipedia|wikiwand|malaymail|bruegel|fourweekmba|thebrandhopper|tikr|davemanuel|opensecrets|github\.com|reuters|bloomberg|nysun|forbes/i,STATEQ=/chinadaily/i;
-const srcQ=u=>SECQ.test(u)?'s':STATEQ.test(u)?'m':'o';
+let SECU=null;const srcQ=u=>{if(!SECU&&typeof D!=='undefined'&&D&&D.sources)SECU=new Set(Object.values(D.sources).filter(x=>x.q==='s').map(x=>x.url));return SECQ.test(u)||(SECU&&SECU.has(u))?'s':STATEQ.test(u)?'m':'o'};
 const SQL={o:['Official','A company filing or report, or a government record'],m:['State media','Published by a government-run outlet'],s:['Secondary','A summary, database or press report, not the original filing']};
 const sl=k=>{if(!S[k])return'';const q=srcQ(S[k].url);return `<a href="${esc(S[k].url)}" target="_blank" rel="noopener">${esc(S[k].title)}</a><span class="sq sq-${q}" title="${SQL[q][1]}">${SQL[q][0]}</span>`};
 
