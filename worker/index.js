@@ -231,7 +231,7 @@ async function page(request, env, id) {
     .on(drop, { element(el) { el.remove(); } })
     .on('head', { element(el) { el.append(tags, { html: true }); } })
     .transform(page);
-  const h = new Headers(out.headers); h.set('cache-control', 'public, max-age=60, must-revalidate'); h.delete('content-length'); h.delete('etag');
+  const h = new Headers(out.headers); h.set('cache-control', 'public, max-age=60, must-revalidate'); h.set('x-robots-tag', 'noindex'); h.delete('content-length'); h.delete('etag');
   return new Response(out.body, { status: 200, headers: h });
 }
 async function sitemap(env, request) {
@@ -281,6 +281,7 @@ export default {
     if (p.startsWith('/o/')) return Response.redirect(new URL('/' + p.slice(3).replace(/\/$/, ''), url).href, 301);
     if (p.startsWith('/api/')) return json({ error: 'not_found' }, 404);
     if (p === '/sitemap.xml') return sitemap(env, request);
+    // Quiet beta: pages carry noindex (meta tag in site/index.html and the x-robots-tag header below). To launch, remove both.
     if (p === '/robots.txt') return new Response(`User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /admin\nSitemap: ${new URL('/sitemap.xml', url).href}\n`, { headers: { 'content-type': 'text/plain' } });
     if ((request.method === 'GET' || request.method === 'HEAD') && /^\/[^/.]*\/?$/.test(p)) return page(request, env, decodeURIComponent(p.slice(1)).replace(/\/$/, ''));
     return env.ASSETS.fetch(request);

@@ -14,3 +14,4 @@ python3 tools/boardmerge.py
 
 python3 tools/dedupe_people.py
 python3 tools/slugs.py
+python3 tools/curated/estimates.py
