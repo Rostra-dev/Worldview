@@ -268,6 +268,10 @@ async function adminWaitlist(request, env) {
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    if (url.hostname === 'worldview.rostralabs.app') {
+      const to = 'https://worldview.rostrata.app' + url.pathname + url.search;
+      return Response.redirect(to, request.method === 'GET' || request.method === 'HEAD' ? 301 : 308);
+    }
     const p = url.pathname;
     if (p === '/api/status') return json({ lookups: !!env.ANTHROPIC_API_KEY });
     if (p === '/api/research' && request.method === 'GET') return approved(env);

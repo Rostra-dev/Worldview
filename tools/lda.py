@@ -1,6 +1,6 @@
 import os,sys;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));from common import *
 import json,re,time,urllib.request,urllib.parse,os,sys,unicodedata
-UA={'User-Agent':'Worldview research corrections@rostralabs.app'}
+UA={'User-Agent':'Worldview research corrections@rostrata.app'}
 d=json.load(open(DATA))
 def n(s):
   s=unicodedata.normalize('NFKD',s or '').encode('ascii','ignore').decode().lower().replace('&',' and ').replace("'",'').replace('’','')

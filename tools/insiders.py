@@ -1,6 +1,6 @@
 import os,sys;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));from common import *
 import json,re,time,urllib.request,os,sys
-UA={'User-Agent':'Worldview research corrections@rostralabs.app'}
+UA={'User-Agent':'Worldview research corrections@rostrata.app'}
 def get(u):
     for t in range(4):
         try:return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=60).read()

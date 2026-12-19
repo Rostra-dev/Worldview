@@ -4,7 +4,7 @@ TOOLS=os.path.dirname(os.path.abspath(__file__))
 ROOT=os.environ.get('WV_ROOT') or os.path.dirname(TOOLS)
 DATA=os.path.join(ROOT,'site','data.json')
 CACHE=os.path.join(TOOLS,'cache');os.makedirs(CACHE,exist_ok=True)
-UA={'User-Agent':'Worldview research corrections@rostralabs.app'}
+UA={'User-Agent':'Worldview research corrections@rostrata.app'}
 def FECKEY():
     k=os.environ.get('FEC_API_KEY')
     if k:return k.strip()

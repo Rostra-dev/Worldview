@@ -22,7 +22,7 @@ def get(q):
   u='https://api.open.fec.gov/v1/schedules/schedule_a/?'+urllib.parse.urlencode(q,doseq=True)
   for t in range(4):
     try:
-      with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Worldview research corrections@rostralabs.app'}),timeout=60) as r:return json.load(r)
+      with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Worldview research corrections@rostrata.app'}),timeout=60) as r:return json.load(r)
     except urllib.error.HTTPError as e:
       print('err',e.code,q.get('contributor_name'),q.get('contributor_employer'),file=sys.stderr)
       if e.code in (400,422):return None

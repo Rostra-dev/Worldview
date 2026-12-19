@@ -1,7 +1,7 @@
 # Directors and top officers from SEC Forms 3/4 (2025-06 onward). Writes cache/boards/<cik>.json per company.
 import os,sys;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));from common import *
 import json,re,time,urllib.request,threading,concurrent.futures as cf
-UA={'User-Agent':'Worldview research cato@rostralabs.app'};lock=threading.Lock();last=[0]
+UA={'User-Agent':'Worldview research cato@rostrata.app'};lock=threading.Lock();last=[0]
 def get(u):
     for t in range(5):
         with lock:

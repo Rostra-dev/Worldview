@@ -1,6 +1,6 @@
 # Scan Schedule 13G/13D filings (2025+) for each issuer CIK; writes cache/13g/<cik>.json
 import json,urllib.request,time,re,os,sys,concurrent.futures as cf,threading
-UA={'User-Agent':'Worldview research cato@rostralabs.app'};lock=threading.Lock();last=[0]
+UA={'User-Agent':'Worldview research cato@rostrata.app'};lock=threading.Lock();last=[0]
 def get(u):
     for t in range(5):
         with lock:
