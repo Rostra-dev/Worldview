@@ -21,7 +21,7 @@ for e in D['entities']:
     if e['type']=='brand':byname[e['name'].lower()].append(e['id'])
 owner={l['to']:l['from'] for l in D['links'] if l['kind']=='brand'}
 added=0;skipped=[];removed=0
-files=sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),'brands','*.json')))
+files=sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),'brands','*.json')))+sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),'brands2','*.json')))
 for f in files:
     if f.endswith('_targets.json'):continue
     d=json.load(open(f))

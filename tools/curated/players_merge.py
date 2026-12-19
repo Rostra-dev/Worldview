@@ -2,7 +2,7 @@
 # Checks every fact has a known source, every link end exists, percentages are sane; reports what it skipped.
 import os,sys,json,glob,re;sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'));from common import *
 D=json.load(open(DATA));E={e['id']:e for e in D['entities']};S=D['sources']
-TYPES={'person','company','financial','family','trust','state'};SECS={'fin','tech','media','cons','retail','health','ind','energy','move','other'}
+TYPES={'person','company','financial','family','trust','state','crowd'};SECS={'fin','tech','media','cons','retail','health','ind','energy','move','other'}
 byname={}
 for e in D['entities']:byname.setdefault(re.sub(r'[^a-z0-9]','',e['name'].lower()),e['id'])
 skip=[];n={'ent':0,'upd':0,'link':0,'role':0,'src':0}

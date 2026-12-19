@@ -6,8 +6,9 @@ python3 tools/curated/private1.py
 python3 tools/curated/private2.py
 python3 tools/curated/brands1.py
 python3 tools/curated/private3.py
-python3 tools/curated/brandmerge.py
 python3 tools/curated/players1.py
+python3 tools/curated/players_merge.py
+python3 tools/curated/brandmerge.py
 python3 tools/boardmerge.py
 
 python3 tools/dedupe_people.py
