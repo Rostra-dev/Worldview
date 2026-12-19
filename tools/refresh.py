@@ -47,4 +47,4 @@ for k,v in before.items():
     print(f'  {k:22} {v:>6} -> {after[k]:>6}')
     if v and after[k]<v*0.75:bad.append(f'{k} fell from {v} to {after[k]}')
 if bad:fail('; '.join(bad)+' (more than 25% drop: check the source before publishing)')
-os.remove(backup);print('\nREFRESH OK:',mode,', '.join(steps))
+os.remove(backup);run('snapshot.py');print('\nREFRESH OK:',mode,', '.join(steps))

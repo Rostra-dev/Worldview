@@ -192,6 +192,7 @@ const SPECIAL = {
   about: ['How Worldview works', 'What control means, where every figure comes from, and what the labels mean.', 'home'],
   owners: ['Ownership · Worldview', 'The families, governments, founders and foundations at the top of every chain, how they keep control, and the index funds that own a little of everything.', 'home'],
   lobbying: ['How Washington lobbying works · Worldview', 'Who lobbies for the companies on Worldview, the laws that govern lobbying, the grey areas, and the Third House of lobbyists.', 'home'],
+  pro: ['Worldview Pro · Worldview', 'Watchlists, change alerts, bulk lookups, dossiers and exports for journalists, researchers and due-diligence teams. Join the waitlist.', 'home'],
   money: ['Follow the money · Worldview', 'Company lobbying, PAC donations to Congress, and the revolving door between government and business, from official filings.', 'home'],
 };
 async function data(env, base) {
@@ -241,6 +242,29 @@ async function sitemap(env, request) {
   return new Response(body, { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=3600' } });
 }
 
+const ROLES = ['Journalist or researcher', 'Compliance or due diligence', 'Investor or analyst', 'Campaign, advocacy or non-profit', 'Government or procurement', 'Student or teacher', 'Curious citizen', 'Other'];
+async function waitlist(request, env) {
+  let b; try { b = await request.json(); } catch { return json({ error: 'bad_request' }, 400); }
+  const email = String(b.email || '').trim().toLowerCase().slice(0, 254);
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return json({ error: 'email' }, 400);
+  if (b.website) return json({ ok: true });
+  const role = ROLES.includes(b.role) ? b.role : 'Other';
+  const use = String(b.use || '').trim().slice(0, 600), org = String(b.org || '').trim().slice(0, 120);
+  const day = new Date().toISOString().slice(0, 10), ip = request.headers.get('cf-connecting-ip') || '';
+  const h = [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(ip + day)))].slice(0, 8).map((x) => x.toString(16).padStart(2, '0')).join('');
+  await env.DB.prepare('CREATE TABLE IF NOT EXISTS waitlist(email TEXT PRIMARY KEY, role TEXT, use TEXT, org TEXT, at TEXT, k TEXT)').run();
+  const n = await env.DB.prepare('SELECT COUNT(*) AS n FROM waitlist WHERE k=?').bind(h).first();
+  if ((n?.n || 0) >= 5) return json({ error: 'limit' }, 429);
+  await env.DB.prepare('INSERT INTO waitlist(email,role,use,org,at,k) VALUES(?,?,?,?,?,?) ON CONFLICT(email) DO UPDATE SET role=excluded.role,use=excluded.use,org=excluded.org').bind(email, role, use, org, new Date().toISOString(), h).run();
+  return json({ ok: true });
+}
+async function adminWaitlist(request, env) {
+  if (!isAdmin(request, env)) return json({ error: 'unauthorized' }, 401);
+  await env.DB.prepare('CREATE TABLE IF NOT EXISTS waitlist(email TEXT PRIMARY KEY, role TEXT, use TEXT, org TEXT, at TEXT, k TEXT)').run();
+  const { results } = await env.DB.prepare('SELECT email,role,use,org,at FROM waitlist ORDER BY at DESC').all();
+  return json({ n: results.length, results });
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -248,6 +272,8 @@ export default {
     if (p === '/api/status') return json({ lookups: !!env.ANTHROPIC_API_KEY });
     if (p === '/api/research' && request.method === 'GET') return approved(env);
     if (p === '/api/lookup' && request.method === 'POST') return lookup(request, env, ctx);
+    if (p === '/api/waitlist' && request.method === 'POST') return waitlist(request, env);
+    if (p === '/api/admin/waitlist' && request.method === 'GET') return adminWaitlist(request, env);
     if (p === '/api/admin/lookups' && request.method === 'GET') return adminList(request, env);
     if (p === '/api/admin/approve' && request.method === 'POST') return adminSet(request, env, 'approved');
     if (p === '/api/admin/reject' && request.method === 'POST') return adminSet(request, env, 'rejected');

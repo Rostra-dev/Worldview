@@ -336,6 +336,8 @@ footer .copy{margin-top:14px;padding-top:12px;border-top:1px solid color-mix(in 
 #pathout .trace{margin-top:clamp(28px,4vw,44px)}#pathout .tcard.end{padding:18px 30px 20px}#pathout .tcard.end b{font-size:clamp(22px,3vw,28px)}
 .chap{padding-block:clamp(56px,8vw,110px)}
 .chap .sec-h p a{color:var(--acc)}
+.pro{max-width:760px}.pfeat{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:14px}.pfeat li{display:grid;gap:4px;padding:16px 18px;border-radius:16px;background:var(--card)}.pfeat b{font-size:17px}.pfeat span{color:var(--mute)}
+.wl{display:grid;gap:8px;margin-top:36px;padding:24px;border-radius:20px;background:var(--card)}.wl h2{margin:0}.wl label{font-weight:600;font-size:14px;margin-top:8px}.wl input,.wl select,.wl textarea{font:inherit;font-size:16px;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}.wl .cta{margin-top:12px;justify-self:start;font:inherit;font-weight:600;padding:12px 22px;border-radius:99px;border:0;background:var(--ink);color:var(--bg);cursor:pointer;min-height:44px}.wl .cta:disabled{opacity:.5}.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .cco.cap:not(.open)>.pill:nth-child(n+31),.shgrid.cap:not(.open):not(.filt)>.shc:nth-child(n+7),.fbars.cap:not(.open)>.fb:nth-child(n+9),.lobt.cap:not(.open)>.lr:nth-child(n+7){display:none}
 .bgrp{margin:0 0 18px}.bgh{font-size:14px;color:var(--mute);margin:0 0 8px;text-align:center}.bgh a{color:var(--ink)}.nexts .more{font-size:13px;color:var(--mute);align-self:center}
 .gxhint{background:rgba(6,9,22,.72);padding:4px 10px;border-radius:99px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
@@ -458,7 +460,7 @@ i.lit{background:var(--acc)}i.checked{background:color-mix(in srgb,var(--acc) 35
 <div class="find"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input id="q" class="qin" type="search" placeholder="Search" autocomplete="off" aria-label="Search a company, brand or person"><ul id="hits" class="hitl"></ul></div>
 </div></header>
 <main id="app"><section class="band"><div class="wrap"><p class="lede">Loading ownership data…</p></div></section></main>
-<footer class="band"><div class="wrap" id="foot"><p id="fresh" class="meta"></p><p>Control means holding more than 25% of a company’s votes or shares, the line UK and EU beneficial-ownership rules use. Every figure links to its source, marked as an official filing or record, state media, or a secondary summary.</p><p class="copy"><a href="/about">How Worldview works</a> · Questions or press: <a href="mailto:cato@rostralabs.app">cato@rostralabs.app</a> · Spot an error? <a href="mailto:corrections@rostralabs.app">corrections@rostralabs.app</a>. © 2026 Rostra Labs. Ownership facts come from public filings and are free to use. The site’s design, text and code are not; ask before copying them.</p></div></footer>
+<footer class="band"><div class="wrap" id="foot"><p id="fresh" class="meta"></p><p>Control means holding more than 25% of a company’s votes or shares, the line UK and EU beneficial-ownership rules use. Every figure links to its source, marked as an official filing or record, state media, or a secondary summary.</p><p class="copy"><a href="/about">How Worldview works</a> · <a href="/pro">Worldview Pro (waitlist)</a> · Questions or press: <a href="mailto:cato@rostralabs.app">cato@rostralabs.app</a> · Spot an error? <a href="mailto:corrections@rostralabs.app">corrections@rostralabs.app</a>. © 2026 Rostra Labs. Ownership facts come from public filings and are free to use. The site’s design, text and code are not; ask before copying them.</p></div></footer>
 
 <script>
 {
@@ -982,6 +984,26 @@ document.addEventListener('input',e=>{if(!GX||e.target.id!=='gxq')return;const v
   h.innerHTML=GX.nodes.filter(n=>norm(n.e.name).includes(v)).sort((a,b)=>b.r-a.r).slice(0,6).map(n=>`<li><a href="#" data-gxpick="${esc(n.id)}"><i class="dot" style="background:${GXC[n.type]}"></i>${esc(n.e.name)}<small>${esc(TL[n.e.type])}</small></a></li>`).join('')});
 document.addEventListener('keydown',e=>{if(!GX)return;if(e.key==='Escape')GX.selectNode(null);if(e.key==='Enter'&&e.target.id==='gxq'){const f=e.target.parentElement.querySelector('[data-gxpick]');if(f){e.preventDefault();f.click()}}});
 
+function proPage(){document.title='Worldview Pro · Worldview';document.body.classList.remove('home');
+  const F=[['Watchlists and change alerts','Follow up to 100 companies. Get an email when someone crosses 5%, control changes hands, a director joins or leaves, or a new lobbying report is filed.'],['Bulk lookup','Upload a list of names, such as your suppliers, and get back who ultimately owns each one, how they control it, and the filings behind it.'],['Company dossiers','One click for a cited PDF: the full ownership chain, board ties, lobbying, federal money and penalties.'],['Ownership history','See who controlled a company on any past date.'],['Exports and an API','The same data as spreadsheets, or fed straight into your own tools.']];
+  const R=['Journalist or researcher','Compliance or due diligence','Investor or analyst','Campaign, advocacy or non-profit','Government or procurement','Student or teacher','Curious citizen','Other'];
+  app.innerHTML=`<section class="band ehead"><div class="wrap"><a class="crumb" href="/">‹ Worldview</a><p class="eyebrow">Coming next</p><h1 tabindex="-1">Worldview Pro.</h1>
+  <p class="verdict">The public site answers “who owns this?” for one company at a time. Pro is for people who need that answer for many companies, over time, in a form they can use at work.</p></div></section>
+  <section class="band"><div class="wrap pro"><ul class="pfeat">${F.map(([t,d])=>`<li><b>${t}</b><span>${d}</span></li>`).join('')}</ul>
+  <p class="meta">Everything on the public site stays free. Pro only saves professionals time. Paid features are built on official public records: SEC filings, federal spending and lobbying disclosures, and company reports.</p>
+  <form id="wl" class="wl" novalidate><h2>Join the waitlist.</h2><p>We’ll email you once, when Pro opens. Discounts for students, independent journalists and small non-profits.</p>
+  <label for="wl-email">Email</label><input id="wl-email" name="email" type="email" autocomplete="email" required>
+  <label for="wl-role">What best describes you?</label><select id="wl-role" name="role">${R.map(r=>`<option>${r}</option>`).join('')}</select>
+  <label for="wl-org">Organisation <span class="meta">(optional)</span></label><input id="wl-org" name="org" autocomplete="organization">
+  <label for="wl-use">What would you use it for? <span class="meta">(optional)</span></label><textarea id="wl-use" name="use" rows="3" maxlength="600"></textarea>
+  <input name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+  <button type="submit" class="cta">Join the waitlist</button><p id="wl-msg" role="status" class="meta"></p>
+  <p class="meta">We keep your answers only to plan Pro and to tell you when it opens. We never share or sell them. To be removed, write to <a href="mailto:cato@rostralabs.app">cato@rostralabs.app</a>.</p></form></div></section>`;
+  const f=document.getElementById('wl'),m=document.getElementById('wl-msg');
+  f.addEventListener('submit',async e=>{e.preventDefault();const d=Object.fromEntries(new FormData(f));if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email||'')){m.textContent='Please enter a valid email address.';f.email.focus();return}
+    const b=f.querySelector('button');b.disabled=true;m.textContent='Sending…';
+    try{const r=await fetch('/api/waitlist',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(d)});if(!r.ok)throw r.status;f.querySelectorAll('input,select,textarea,button').forEach(x=>x.disabled=true);m.textContent='Thank you. You’re on the list, and we’ll be in touch when Pro opens.'}
+    catch(x){b.disabled=false;m.textContent=x===429?'Too many sign-ups from this connection today. Please try again tomorrow.':'Something went wrong. Please try again, or write to cato@rostralabs.app.'}})}
 function aboutPage(){document.title='About · Worldview';document.body.classList.remove('home');
   const nE=D.entities.filter(e=>!e.id.startsWith('o-')),cos=D.entities.filter(e=>e.type==='company'&&((IN[e.id]||[]).length||e.rev)).length,br=nE.filter(e=>e.type==='brand').length,pe=nE.filter(e=>e.type==='person').length,po=nE.filter(e=>e.type==='politician').length;
   const srcs=Object.values(S),off=srcs.filter(x=>srcQ(x.url)==='o').length,sec=srcs.filter(x=>srcQ(x.url)==='s').length;
@@ -1007,7 +1029,7 @@ document.addEventListener('click',e=>{if(!e.target.closest('#lucky,#tnext'))retu
 function chainOf(id){const steps=[{id,l:null}];let cur=id;const seen=new Set([id]);
   for(let i=0;i<8;i++){const c=(IN[cur]||[]).filter(l=>ctl(l)&&l.kind!=='former').sort((a,b)=>(b.kind==='brand')-(a.kind==='brand')||(b.pct||0)-(a.pct||0))[0];if(!c||seen.has(c.from))break;seen.add(c.from);steps.push({id:c.from,l:c});cur=c.from}
   const top=steps[steps.length-1].id,fan=(IN[top]||[]).filter(l=>l.pct!=null&&l.kind!=='former'&&!ctl(l)).sort((a,b)=>b.pct-a.pct).slice(0,3);return {steps,fan}}
-const relOf=l=>!l?'':l.kind==='brand'?'made and owned by':l.kind==='votes'?`controlled through ${l.pct}% of ${l.unit?l.unit.replace(/^of /,''):'the votes'} by`:l.pct==null?'owned by':l.pct>=99.5?'wholly owned by':`${l.pct}% owned by`;
+const relOf=l=>!l?'':l.kind==='brand'?'made and owned by':l.kind==='votes'?(l.pct==null?'controlled by':`controlled through ${l.pct}% of ${l.unit?l.unit.replace(/^of /,''):'the votes'} by`):l.pct==null?'owned by':l.pct>=99.5?'wholly owned by':`${l.pct}% owned by`;
 const yrOf=l=>{const m=String((l&&(l.note||'')+' '+(l.basis||''))||'').match(/\b(19|20)\d\d\b/g);return m?m[m.length-1]:''};
 function traceHtml(id,hero){const n=E[id];if(!n||n.type==='person')return'';const {steps,fan}=chainOf(id);if(steps.length<2&&!fan.length)return'';
   const top=E[steps[steps.length-1].id],tt=top.type;let d=0;
@@ -1529,7 +1551,7 @@ function wire(){const map=document.getElementById('map');if(!map)return;const sv
   map.querySelectorAll('[data-k="d1"]').forEach(el=>line(el,pt(me,false),pt(el.getBoundingClientRect(),true)));
 
   svg.innerHTML=s}
-function route(){const id=here();document.querySelectorAll('[data-nav]').forEach(a=>a.dataset.nav===id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(id==='map'){mapPage();scrollTo(0,0);return}leaveMap();if(id==='about'){aboutPage();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true});return}if(id==='lobbying'){lobbyingPage();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true});return}if(id==='owners'||id==='money'){(id==='owners'?ownersPage:moneyPage)();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true});return}if(id==='council'){councilPage();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true});return}
+function route(){const id=here();document.querySelectorAll('[data-nav]').forEach(a=>a.dataset.nav===id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(id==='map'){mapPage();scrollTo(0,0);return}leaveMap();if(id==='pro'){proPage();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true});return}if(id==='about'){aboutPage();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true});return}if(id==='lobbying'){lobbyingPage();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true});return}if(id==='owners'||id==='money'){(id==='owners'?ownersPage:moneyPage)();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true});return}if(id==='council'){councilPage();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true});return}
   if(id&&E[id]){if(location.pathname!==pth(id))history.replaceState(null,'',pth(id));entity(id);playTrace();scrollTo(0,0);app.querySelector('h1')?.focus({preventScroll:true})}
   else{if(id&&!id.startsWith('cat-'))history.replaceState(null,'','/');document.title='Worldview';home();playTrace();if(id.startsWith('cat-'))document.getElementById(id)?.scrollIntoView();else scrollTo(0,0)}}
 let sel=-1;

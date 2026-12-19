@@ -6,11 +6,11 @@ def sl(n):
   n=unicodedata.normalize('NFKD',n).encode('ascii','ignore').decode().lower().replace('&',' and ').replace("'",'').replace('’','')
   return re.sub(r'[^a-z0-9]+','-',n).strip('-')[:70].strip('-')
 PRI={'company':0,'financial':1,'family':2,'state':3,'trust':4,'person':5,'brand':6,'crowd':7,'politician':8}
-used={'map','council','about','owners','money','lobbying','og','img','api','admin','o','sitemap-xml','robots-txt','data-json'}
+used={'pro','map','council','about','owners','money','lobbying','og','img','api','admin','o','sitemap-xml','robots-txt','data-json'}
 es=sorted(d['entities'],key=lambda e:(PRI.get(e['type'],9),-(e.get('rev') or 0),e['id']))
 ids={e['id'] for e in es}
 for e in es:
-  used2=used|(ids-{e['id']})
+  used2=used
   b=sl(e['name']) or e['id'].lower();s=b
   if s in used2: s=f"{b}-{e['type']}"
   k=2
