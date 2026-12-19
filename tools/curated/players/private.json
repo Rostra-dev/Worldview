@@ -1,0 +1,2913 @@
+{
+ "lane": "private",
+ "sources": {
+  "cbs": {
+   "title": "StockAnalysis: biggest private companies by valuation (Dec 2026)",
+   "url": "https://stockanalysis.com/private/",
+   "official": false
+  },
+  "dbx": {
+   "title": "The Next Web: Databricks raises $4bn at $236bn valuation, led by TPG (Dec 17, 2026)",
+   "url": "https://thenextweb.com/news/databricks-valuation-236bn-4bn-tpg-revenue-8bn",
+   "official": false
+  },
+  "stripe_tc": {
+   "title": "TechCrunch: Stripe's valuation soars 74% to $159 billion (Feb 24, 2026)",
+   "url": "https://techcrunch.com/2026/02/24/stripes-valuation-soars-74-to-159-billion/",
+   "official": false
+  },
+  "stripe_letter": {
+   "title": "Stripe: 2025 annual letter and tender offer (Feb 24, 2026)",
+   "url": "https://stripe.com/en-us/newsroom/news/stripe-2025-update",
+   "official": true
+  },
+  "and_tc": {
+   "title": "TechCrunch: Anduril raises $5B, doubles valuation to $61B (May 13, 2026)",
+   "url": "https://techcrunch.com/2026/05/13/anduril-raises-5b-doubles-valuation-to-61b/",
+   "official": false
+  },
+  "and_vavc": {
+   "title": "ValueAdd VC: Anduril $90B employee tender and funding history (Oct 2026)",
+   "url": "https://valueaddvc.com/blog/anduril-valuation-2026-90b-employee-tender-100b-talks",
+   "official": false
+  },
+  "and_contrary": {
+   "title": "Contrary Research: Anduril report (founders and roles, Apr 2026)",
+   "url": "https://research.contrary.com/report/anduril",
+   "official": false
+  },
+  "cog": {
+   "title": "Let's Data Science: Cognition raises $3 billion at $78 billion valuation (Dec 3, 2026)",
+   "url": "https://letsdatascience.com/news/cognition-raises-3-billion-at-78-billion-valuation-1d962835",
+   "official": false
+  },
+  "ramp": {
+   "title": "ValueAdd VC: Ramp raises $3 billion at $78 billion valuation (Dec 16, 2026)",
+   "url": "https://valueaddvc.com/blog/ramp-3-billion-78-billion-valuation-december-2026",
+   "official": false
+  },
+  "bo": {
+   "title": "GeekWire: Blue Origin raises $10B in its first outside funding round (Dec 7, 2026)",
+   "url": "https://www.geekwire.com/2026/blue-origin-raises-10b-in-its-first-outside-funding-round-with-amazon-among-the-investors/",
+   "official": false
+  },
+  "waymo": {
+   "title": "Waymo: Waymo raises $16 billion investment round (Feb 2, 2026)",
+   "url": "https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round",
+   "official": true
+  },
+  "prom": {
+   "title": "GeekWire: Bezos AI startup Prometheus raises $12B at $41B valuation (Jun 11, 2026)",
+   "url": "https://www.geekwire.com/2026/bezos-ai-startup-prometheus-raises-12b-at-41b-valuation/",
+   "official": false
+  },
+  "cursor": {
+   "title": "AI Magazine: Cursor, the AI coding agent SpaceX bought in a $60bn deal (Oct 28, 2026)",
+   "url": "https://aimagazine.com/news/cursor-the-ai-coding-agent-spacex-bought-in-a-us-60bn-deal",
+   "official": false
+  },
+  "kalshi": {
+   "title": "The Standard (HK): Kalshi raises $1 billion at $40 billion valuation (Oct 29, 2026)",
+   "url": "https://www.thestandard.com.hk/finance/article/346942/Kalshi-raises-US1-billion-at-US40-billion-valuation-as-it-expands-beyond-prediction-markets",
+   "official": false
+  },
+  "kalshi22": {
+   "title": "The Block: Kalshi hits $22 billion valuation after $1 billion raise led by Coatue (May 2026)",
+   "url": "https://theblock.co/post/400413/kalshi-hits-22-billion-valuation-after-1-billion-raise-led-by-coatue",
+   "official": false
+  },
+  "scale": {
+   "title": "Nasdaq/Reuters: Meta invests $14.3 bln in Scale AI, takes 49% non-voting stake (Jun 13, 2025)",
+   "url": "https://www.nasdaq.com/articles/meta-invests-143-bln-scale-ai-taps-ceo-alexandr-wang-lead-superintelligence-push",
+   "official": false
+  },
+  "tml": {
+   "title": "Dealroom: Thinking Machines Lab nears $5B round at $40B valuation led by Accel (Nov 6, 2026)",
+   "url": "https://dealroom.co/news/170334-thinking-machines-lab-nears-5b-round-at-40b-valuation-led-by-accel/",
+   "official": false
+  },
+  "tml_ctrl": {
+   "title": "Dealroom: Thinking Machines Lab in talks for $1B Series A at $40B valuation (Sep 3, 2026)",
+   "url": "https://dealroom.co/news/148714-thinking-machines-lab-in-talks-for-1b-series-a-at-40b-valuation/",
+   "official": false
+  },
+  "fig": {
+   "title": "Figure: Series C at $39B post-money valuation (Sep 16, 2025)",
+   "url": "https://www.figure.ai/news/series-c",
+   "official": true
+  },
+  "ppx": {
+   "title": "The AI Insider: Perplexity reaches $35B valuation with Nvidia backing (Dec 15, 2026)",
+   "url": "https://theaiinsider.tech/2026/12/15/perplexity-reaches-35b-valuation-with-nvidia-backing/",
+   "official": false
+  },
+  "ssi": {
+   "title": "Built In: Safe Superintelligence raises $2B at $32B valuation (Apr 15, 2025)",
+   "url": "https://builtin.com/articles/safe-superintelligence-raises-2b-32b-valuation-20250415",
+   "official": false
+  },
+  "ssi_ceo": {
+   "title": "TechCrunch: Ilya Sutskever will lead Safe Superintelligence following his CEO's exit (Jul 3, 2025)",
+   "url": "https://techcrunch.com/2025/07/03/ilya-sutskever-will-lead-safe-superintelligence-following-his-ceos-exit",
+   "official": false
+  },
+  "fan": {
+   "title": "Sacra: Fanatics research (valuation history, investors)",
+   "url": "https://sacra.com/research/fanatics/",
+   "official": false
+  },
+  "epic": {
+   "title": "News & Observer via AOL: What is Epic Games now worth, and who owns it after its Disney deal (Feb 2024)",
+   "url": "https://www.aol.com/epic-games-value-disney-deal-130000181.html",
+   "official": false
+  },
+  "epic_bgr": {
+   "title": "BGR: Who owns Epic Games? (2026)",
+   "url": "https://www.bgr.com/2210439/who-owns-epic-games/",
+   "official": false
+  },
+  "crusoe": {
+   "title": "SiliconANGLE: Crusoe valued at $30.9B in $3.9B round (Sep 17, 2026)",
+   "url": "https://siliconangle.com/2026/09/17/ai-data-center-builder-crusoe-valued-at-30-9b-in-3-9b-round/",
+   "official": false
+  },
+  "sierra": {
+   "title": "Let's Data Science: Sierra raises $1.75B Series F at $30B valuation (Nov 23, 2026)",
+   "url": "https://letsdatascience.com/news/sierra-raises-175b-series-f-at-30b-valuation-83b0a54c",
+   "official": false
+  },
+  "baseten": {
+   "title": "Dealroom: Baseten raises $3B at $30B valuation (Dec 3, 2026)",
+   "url": "https://dealroom.co/news/178617-baseten-raises-3b-at-30b-valuation-as-ai-inference-booms/",
+   "official": false
+  },
+  "vast": {
+   "title": "VAST Data: Series F financing at $30 billion valuation (Apr 22, 2026)",
+   "url": "https://www.vastdata.com/press-releases/vast-series-f-financing-at-30-billion-valuation",
+   "official": true
+  },
+  "shield": {
+   "title": "The Next Web: Shield AI buys Echodyne for $5.3B at a $28.8B valuation (Nov 5, 2026)",
+   "url": "https://thenextweb.com/news/shield-ai-echodyne-5-3b-acquisition-28-8b-valuation",
+   "official": false
+  },
+  "refl": {
+   "title": "Sacra: Reflection AI research (valuation and funding)",
+   "url": "https://sacra.com/research/reflection-ai",
+   "official": false
+  },
+  "click": {
+   "title": "The Next Web: ClickHouse raises $500M at $25B valuation in Goldman Sachs-led round (2026)",
+   "url": "https://thenextweb.com/news/clickhouse-500m-series-e-25b-valuation-goldman",
+   "official": false
+  },
+  "ripple50": {
+   "title": "Fortune: Ripple valued at $50 billion after $750 million share buyback (Mar 12, 2026)",
+   "url": "https://fortune.com/2026/03/12/ripple-valued-at-50-billion-after-750-million-share-buyback/",
+   "official": false
+  },
+  "ripple_pr": {
+   "title": "Ripple: $500 million strategic investment led by Fortress, Citadel Securities at $40 billion (Nov 5, 2025)",
+   "url": "https://ripple.com/ripple-press/ripple-announces-500-million-strategic-investment-led-by-fortress-citadel-securities-valuing-the-company-at-40-billion-following-record-growth/",
+   "official": true
+  },
+  "kraken": {
+   "title": "Kraken: $800 million raise to advance strategic roadmap (Nov 18, 2025)",
+   "url": "https://blog.kraken.com/news/800-million-raise-to-advance-strategic-roadmap",
+   "official": true
+  },
+  "kraken_ipo": {
+   "title": "Finance Magnates: Kraken parent pushes IPO to Q2 2027 at earliest (2026)",
+   "url": "https://www.financemagnates.com/cryptocurrency/kraken-parent-pushes-ipo-to-q2-2027-at-earliest/",
+   "official": false
+  },
+  "etched": {
+   "title": "The Next Web: Etched raises $700M at a $21B valuation led by Jane Street (Aug 2026)",
+   "url": "https://thenextweb.com/news/etched-700m-series-d-21-billion-jane-street",
+   "official": false
+  },
+  "pi": {
+   "title": "ValueAdd VC: Physical Intelligence raises $1.5B at $20.6B valuation, Avenir and Lux lead (Dec 17, 2026)",
+   "url": "https://valueaddvc.com/pulse/physical-intelligence-1-5b-round-20-6b-valuation-avenir-lux-2026",
+   "official": false
+  },
+  "cyera": {
+   "title": "ValueAdd VC: Cyera raises $1B at $20B valuation (Dec 17, 2026)",
+   "url": "https://valueaddvc.com/pulse/cyera-1b-round-20b-valuation-cyberstarts-2026",
+   "official": false
+  },
+  "mercor": {
+   "title": "SiliconANGLE: Mercor raises $750M at $20B valuation (Nov 10, 2026)",
+   "url": "https://siliconangle.com/2026-11-10/mercor-raises-750m-at-20b-valuation-to-take-ai-agent-evaluation-to-enterprises",
+   "official": false
+  },
+  "whatnot": {
+   "title": "Dealroom: Whatnot raises $545M Series G at $20B valuation (Aug 7, 2026)",
+   "url": "https://dealroom.co/news/143738-whatnot-raises-545m-series-g-at-20b-valuation-defying-ai-focused-market/",
+   "official": false
+  },
+  "zipline": {
+   "title": "TechCrunch: Zipline hits $21.5B valuation as Walmart expands bet on drone delivery (Nov 5, 2026)",
+   "url": "https://techcrunch.com/2026/11/05/zipline-hits-21-5b-valuation-as-walmart-expands-bet-on-drone-delivery/",
+   "official": false
+  },
+  "neuralink": {
+   "title": "Sacra: Neuralink research (valuation and investors)",
+   "url": "https://sacra.com/research/neuralink",
+   "official": false
+  },
+  "poly": {
+   "title": "The Block: NYSE parent ICE invests another $600 million in Polymarket (Mar 27, 2026)",
+   "url": "https://www.theblock.co/news/business/2026-03-27-nyse-parent-ice-invests-another-600-million-in-polymarket-expanding-bet-on-prediction-markets-395458",
+   "official": false
+  },
+  "rippling": {
+   "title": "StockAnalysis: Rippling private company profile",
+   "url": "https://stockanalysis.com/private/rippling/",
+   "official": false
+  },
+  "harvey": {
+   "title": "Harvey: Harvey raises $550M at a $15.5B valuation (Sep 9, 2026)",
+   "url": "https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence",
+   "official": true
+  },
+  "oe": {
+   "title": "Crypto Briefing: OpenEvidence hits $15 billion valuation (Oct 21, 2026)",
+   "url": "https://cryptobriefing.com/openevidence-15-billion-valuation-ai-doctors/",
+   "official": false
+  },
+  "saronic": {
+   "title": "SiliconANGLE: Saronic raises $1.75B at $9.25B valuation (Mar 31, 2026)",
+   "url": "https://siliconangle.com/2026/03/31/saronic-raises-1-75b-9-25b-valuation-ramp-autonomous-ship-production/",
+   "official": false
+  },
+  "skild": {
+   "title": "Bloomberg: Robotics startup Skild AI valued above $14 billion after SoftBank-led funding round (Jan 14, 2026)",
+   "url": "https://bloomberg.com/news/articles/2026-01-14/robotics-startup-skild-valued-above-14-billion-after-softbank-led-funding-round",
+   "official": false
+  },
+  "skild2": {
+   "title": "SiliconANGLE: Skild AI raises $1.4B round backed by Nvidia, Jeff Bezos (Jan 14, 2026)",
+   "url": "https://siliconangle.com/2026/01/14/robot-software-startup-skild-ai-raises-1-4b-round-backed-nvidia-jeff-bezos/",
+   "official": false
+  },
+  "discord": {
+   "title": "Tech Insider: Discord IPO 2026 status (Nov 2026)",
+   "url": "https://tech-insider.org/discord-ipo-2026/",
+   "official": false
+  },
+  "a16z": {
+   "title": "a16z: Who we are (founded 2009 by Marc Andreessen and Ben Horowitz; AUM as of Apr 30, 2026)",
+   "url": "https://a16z.com/about/",
+   "official": true
+  },
+  "a16z_tc": {
+   "title": "TechCrunch: The venture firm that ate Silicon Valley, a16z raises $15B (Jan 9, 2026)",
+   "url": "https://techcrunch.com/2026/01/09/the-venture-firm-that-ate-silicon-valley",
+   "official": false
+  },
+  "ff": {
+   "title": "The Next Web: Founders Fund closes $6 billion growth fund (May 1, 2026)",
+   "url": "https://thenextweb.com/news/founders-fund-6-billion-ai-venture",
+   "official": false
+  },
+  "thrive_tc": {
+   "title": "TechCrunch: Thrive raises $10B for new fund, its largest yet (Feb 17, 2026)",
+   "url": "https://techcrunch.com/2026/02/17/thrive-raises-10b-for-new-fund-its-largest-yet/",
+   "official": false
+  },
+  "thrive_wiki": {
+   "title": "Wikipedia: Thrive Capital (infobox ownership, AUM 2026)",
+   "url": "https://en.wikipedia.org/wiki/Thrive_Capital",
+   "official": false
+  },
+  "seq": {
+   "title": "TechCrunch: Sequoia names Alfred Lin and Pat Grady as co-stewards as Roelof Botha steps down (Nov 4, 2025)",
+   "url": "https://techcrunch.com/2025/11/04/sequoia-names-alfred-lin-and-pat-grady-as-new-co-stewards-as-roelof-botha-steps-down",
+   "official": false
+  },
+  "tiger": {
+   "title": "Tiger Global: Chase Coleman, Founder and Partner",
+   "url": "https://www.tigerglobal.com/chase-coleman",
+   "official": true
+  },
+  "coatue": {
+   "title": "Wikipedia: Philippe Laffont (founder of Coatue Management)",
+   "url": "https://en.wikipedia.org/wiki/Philippe_Laffont",
+   "official": false
+  },
+  "gc": {
+   "title": "General Catalyst: Hemant Taneja team page",
+   "url": "https://generalcatalyst.com/team/hemant-taneja",
+   "official": true
+  },
+  "khosla": {
+   "title": "Wikipedia: Khosla Ventures",
+   "url": "https://en.wikipedia.org/wiki/Khosla_Ventures",
+   "official": false
+  },
+  "kp": {
+   "title": "Fortune: Inside Kleiner Perkins' turnaround under Mamoon Hamid (Jan 31, 2026)",
+   "url": "https://fortune.com/2026/01/31/inside-vc-firm-kleiner-perkins-turnaround-mamoon-hamid/",
+   "official": false
+  },
+  "greenoaks": {
+   "title": "Wikipedia: Neil Mehta (founder of Greenoaks)",
+   "url": "https://en.wikipedia.org/wiki/Neil_Mehta",
+   "official": false
+  }
+ },
+ "entities": [
+  {
+   "id": "a16z",
+   "name": "Andreessen Horowitz",
+   "type": "financial",
+   "note": "Venture firm founded in 2009 by Marc Andreessen and Ben Horowitz; reports over $100 billion under management (Apr 2026). Raised about $15 billion across five funds in Jan 2026.",
+   "sec": "fin"
+  },
+  {
+   "id": "p-ben-horowitz",
+   "name": "Ben Horowitz",
+   "type": "person",
+   "note": "Co-founder of Andreessen Horowitz."
+  },
+  {
+   "id": "founders-fund",
+   "name": "Founders Fund",
+   "type": "financial",
+   "note": "San Francisco venture firm co-founded by Peter Thiel. Closed a $6 billion growth fund in May 2026, $1.5 billion of it from its own partners and employees.",
+   "sec": "fin"
+  },
+  {
+   "id": "p-trae-stephens",
+   "name": "Trae Stephens",
+   "type": "person",
+   "note": "General partner at Founders Fund and co-founder and executive chairman of Anduril."
+  },
+  {
+   "id": "thrive-capital",
+   "name": "Thrive Capital",
+   "type": "financial",
+   "note": "New York venture firm founded by Joshua Kushner in 2009; raised a $10 billion fund (Thrive X) in Feb 2026. Wikipedia puts its AUM at $50 billion (2026).",
+   "sec": "fin"
+  },
+  {
+   "id": "p-pat-grady",
+   "name": "Pat Grady",
+   "type": "person",
+   "note": "Co-steward (co-leader) of Sequoia Capital since Nov 2025."
+  },
+  {
+   "id": "lightspeed",
+   "name": "Lightspeed Venture Partners",
+   "type": "financial",
+   "note": "Menlo Park venture firm; co-led 2026 rounds in Sierra, Harvey and Whatnot. No controlling owner disclosed; run by its partnership.",
+   "sec": "fin"
+  },
+  {
+   "id": "general-catalyst",
+   "name": "General Catalyst",
+   "type": "financial",
+   "note": "Venture firm led by CEO and managing partner Hemant Taneja. No controlling owner disclosed.",
+   "sec": "fin"
+  },
+  {
+   "id": "p-hemant-taneja",
+   "name": "Hemant Taneja",
+   "type": "person",
+   "note": "CEO and managing partner of General Catalyst."
+  },
+  {
+   "id": "khosla-ventures",
+   "name": "Khosla Ventures",
+   "type": "financial",
+   "note": "Venture firm founded by Vinod Khosla in 2004.",
+   "sec": "fin"
+  },
+  {
+   "id": "p-vinod-khosla",
+   "name": "Vinod Khosla",
+   "type": "person",
+   "note": "Founder of Khosla Ventures; co-founder of Sun Microsystems."
+  },
+  {
+   "id": "accel",
+   "name": "Accel",
+   "type": "financial",
+   "note": "Venture firm with US and European partnerships. No controlling owner disclosed.",
+   "sec": "fin"
+  },
+  {
+   "id": "kleiner-perkins",
+   "name": "Kleiner Perkins",
+   "type": "financial",
+   "note": "Menlo Park venture firm; raised $3.5 billion in Mar 2026. Led day to day by Mamoon Hamid and Ilya Fushman; John Doerr is chair. No controlling owner disclosed.",
+   "sec": "fin"
+  },
+  {
+   "id": "p-mamoon-hamid",
+   "name": "Mamoon Hamid",
+   "type": "person",
+   "note": "Partner who leads Kleiner Perkins."
+  },
+  {
+   "id": "tiger-global",
+   "name": "Tiger Global Management",
+   "type": "financial",
+   "note": "New York investment firm founded by Chase Coleman in 2001.",
+   "sec": "fin"
+  },
+  {
+   "id": "p-chase-coleman",
+   "name": "Chase Coleman",
+   "type": "person",
+   "note": "Founder and partner of Tiger Global Management."
+  },
+  {
+   "id": "coatue",
+   "name": "Coatue Management",
+   "type": "financial",
+   "note": "New York investment firm founded by Philippe Laffont in 1999; led 2026 rounds in Ramp, Kalshi and Blue Origin.",
+   "sec": "fin"
+  },
+  {
+   "id": "p-philippe-laffont",
+   "name": "Philippe Laffont",
+   "type": "person",
+   "note": "Founder of Coatue Management."
+  },
+  {
+   "id": "tpg",
+   "name": "TPG",
+   "type": "financial",
+   "note": "Listed private-equity firm; led Databricks' Dec 2026 round and co-led Ramp's.",
+   "sec": "fin"
+  },
+  {
+   "id": "dragoneer",
+   "name": "Dragoneer Investment Group",
+   "type": "financial",
+   "note": "San Francisco growth investor founded by Marc Stad; co-led Waymo's 2026 round.",
+   "sec": "fin"
+  },
+  {
+   "id": "dst-global",
+   "name": "DST Global",
+   "type": "financial",
+   "note": "Growth investor; co-led Waymo's 2026 round and invested in Prometheus.",
+   "sec": "fin"
+  },
+  {
+   "id": "valor-equity",
+   "name": "Valor Equity Partners",
+   "type": "financial",
+   "note": "Chicago investment firm led by Antonio Gracias; co-led Crusoe's 2026 round and led Anduril's 2022 Series E.",
+   "sec": "fin"
+  },
+  {
+   "id": "avenir",
+   "name": "Avenir Growth",
+   "type": "financial",
+   "note": "Growth investor; co-led Cognition's Dec 2026 round and Physical Intelligence's Dec 2026 round.",
+   "sec": "fin"
+  },
+  {
+   "id": "iconiq",
+   "name": "ICONIQ",
+   "type": "financial",
+   "note": "Investment firm; co-led Whatnot's 2026 Series G.",
+   "sec": "fin"
+  },
+  {
+   "id": "lux-capital",
+   "name": "Lux Capital",
+   "type": "financial",
+   "note": "Venture firm; co-led Physical Intelligence's Dec 2026 round.",
+   "sec": "fin"
+  },
+  {
+   "id": "paradigm",
+   "name": "Paradigm",
+   "type": "financial",
+   "note": "Investment firm; co-led Zipline's Nov 2026 round.",
+   "sec": "fin"
+  },
+  {
+   "id": "sands-capital",
+   "name": "Sands Capital",
+   "type": "financial",
+   "note": "Investment firm; co-led Baseten's Dec 2026 round and Anduril's 2024 Series F.",
+   "sec": "fin"
+  },
+  {
+   "id": "atreides",
+   "name": "Atreides Management",
+   "type": "financial",
+   "note": "Investment firm; co-led Crusoe's Sep 2026 round.",
+   "sec": "fin"
+  },
+  {
+   "id": "citadel-securities",
+   "name": "Citadel Securities",
+   "type": "financial",
+   "note": "Market maker; co-led Ripple's 2025 round and made a $200 million strategic investment in Kraken.",
+   "sec": "fin"
+  },
+  {
+   "id": "databricks",
+   "name": "Databricks",
+   "type": "company",
+   "note": "Data and AI software company. Valued at $236 billion in a $4 billion round led by TPG (Dec 2026); revenue run rate above $8 billion. CEO Ali Ghodsi says it will go public, no date set. No controlling owner disclosed.",
+   "sec": "tech"
+  },
+  {
+   "id": "p-ali-ghodsi",
+   "name": "Ali Ghodsi",
+   "type": "person",
+   "note": "Co-founder and CEO of Databricks."
+  },
+  {
+   "id": "stripe",
+   "name": "Stripe",
+   "type": "company",
+   "note": "Payments company. Valued at $159 billion in a Feb 2026 tender offer; processed $1.9 trillion in total payment volume in 2025. No controlling owner disclosed.",
+   "sec": "fin"
+  },
+  {
+   "id": "p-patrick-collison",
+   "name": "Patrick Collison",
+   "type": "person",
+   "note": "Co-founder and CEO of Stripe."
+  },
+  {
+   "id": "anduril",
+   "name": "Anduril Industries",
+   "type": "company",
+   "note": "Defense technology company founded in 2017. Raised $5 billion at $61 billion (May 2026), then an Oct 2026 employee tender valued it at about $90 billion. Revenue doubled to $2.2 billion in 2025, per its CEO. No controlling owner disclosed.",
+   "sec": "ind",
+   "rev": 2.2,
+   "revSrc": "and_tc",
+   "revNote": "2025, company statement via TechCrunch"
+  },
+  {
+   "id": "p-palmer-luckey",
+   "name": "Palmer Luckey",
+   "type": "person",
+   "note": "Co-founder of Anduril Industries."
+  },
+  {
+   "id": "p-brian-schimpf",
+   "name": "Brian Schimpf",
+   "type": "person",
+   "note": "Co-founder and CEO of Anduril Industries."
+  },
+  {
+   "id": "p-matt-grimm",
+   "name": "Matt Grimm",
+   "type": "person",
+   "note": "Co-founder and COO of Anduril Industries."
+  },
+  {
+   "id": "p-joe-chen",
+   "name": "Joe Chen",
+   "type": "person",
+   "note": "Co-founder of Anduril Industries."
+  },
+  {
+   "id": "cognition",
+   "name": "Cognition",
+   "type": "company",
+   "note": "AI software-engineering company (maker of Devin). Raised over $3 billion at $78 billion (Dec 2026); annualized revenue above $1.4 billion. No controlling owner disclosed.",
+   "sec": "tech"
+  },
+  {
+   "id": "ramp",
+   "name": "Ramp",
+   "type": "company",
+   "note": "Corporate cards and finance software company. Raised $3 billion at $78 billion (Dec 2026); expects annualized revenue above $2.5 billion at end of 2026. No controlling owner disclosed.",
+   "sec": "fin"
+  },
+  {
+   "id": "blue-origin",
+   "name": "Blue Origin",
+   "type": "company",
+   "note": "Space company founded by Jeff Bezos in 2000. Raised more than $10 billion at more than $140 billion in its first outside round (Dec 2026), led by Coatue. Bezos has put in about $30 billion; his stake is not disclosed.",
+   "sec": "move"
+  },
+  {
+   "id": "waymo",
+   "name": "Waymo",
+   "type": "company",
+   "note": "Autonomous ride-hailing company; Alphabet is its majority investor. Raised $16 billion at a $126 billion post-money valuation (Feb 2026). Gave 15 million rides in 2025.",
+   "sec": "move"
+  },
+  {
+   "id": "prometheus",
+   "name": "Prometheus (Project Prometheus)",
+   "type": "company",
+   "note": "AI company building an 'artificial general engineer' for industry, co-led by Jeff Bezos and Vik Bajaj. Raised $12 billion at about $41 billion (Jun 2026).",
+   "sec": "tech"
+  },
+  {
+   "id": "p-vik-bajaj",
+   "name": "Vik Bajaj",
+   "type": "person",
+   "note": "Co-CEO of Prometheus."
+  },
+  {
+   "id": "kalshi",
+   "name": "Kalshi",
+   "type": "company",
+   "note": "US prediction-market exchange. Raised $1 billion at $40 billion (Oct 2026), co-led by Sequoia and Wellington, after a Coatue-led round at $22 billion (May 2026). No controlling owner disclosed.",
+   "sec": "fin"
+  },
+  {
+   "id": "polymarket",
+   "name": "Polymarket",
+   "type": "company",
+   "note": "Prediction-market platform. NYSE owner Intercontinental Exchange had invested about $1.6 billion by Mar 2026; valuation for that round not disclosed.",
+   "sec": "fin"
+  },
+  {
+   "id": "scale-ai",
+   "name": "Scale AI",
+   "type": "company",
+   "note": "AI data-labelling company. Meta bought a 49% non-voting stake for $14.3 billion in Jun 2025, valuing it at $29 billion; founder Alexandr Wang left to join Meta.",
+   "sec": "tech"
+  },
+  {
+   "id": "thinking-machines",
+   "name": "Thinking Machines Lab",
+   "type": "company",
+   "note": "AI lab led by former OpenAI CTO Mira Murati. Raised $2 billion at a $10 billion pre-money valuation (Jul 2025), led by a16z; reported in Nov 2026 to be nearing a $5 billion round at $40 billion pre-money led by Accel.",
+   "sec": "tech"
+  },
+  {
+   "id": "p-mira-murati",
+   "name": "Mira Murati",
+   "type": "person",
+   "note": "Founder and CEO of Thinking Machines Lab; former OpenAI CTO."
+  },
+  {
+   "id": "figure-ai",
+   "name": "Figure AI",
+   "type": "company",
+   "note": "Humanoid robot maker. Raised over $1 billion at a $39 billion post-money valuation (Sep 2025), led by Parkway Venture Capital. No controlling owner disclosed.",
+   "sec": "ind"
+  },
+  {
+   "id": "perplexity",
+   "name": "Perplexity",
+   "type": "company",
+   "note": "AI search company led by CEO Aravind Srinivas. Raised at a $35 billion valuation (Dec 2026), amount undisclosed. No controlling owner disclosed.",
+   "sec": "tech"
+  },
+  {
+   "id": "p-aravind-srinivas",
+   "name": "Aravind Srinivas",
+   "type": "person",
+   "note": "Co-founder and CEO of Perplexity."
+  },
+  {
+   "id": "ssi",
+   "name": "Safe Superintelligence",
+   "type": "company",
+   "note": "AI lab co-founded by Ilya Sutskever, CEO since Jul 2025. Raised $2 billion at $32 billion (Apr 2025). No controlling owner disclosed.",
+   "sec": "tech"
+  },
+  {
+   "id": "p-ilya-sutskever",
+   "name": "Ilya Sutskever",
+   "type": "person",
+   "note": "Co-founder and CEO of Safe Superintelligence; OpenAI co-founder."
+  },
+  {
+   "id": "fanatics",
+   "name": "Fanatics",
+   "type": "company",
+   "note": "Sports merchandise, trading cards and betting company founded and run by Michael Rubin. Last primary round valued it at $31 billion (Dec 2022). Rubin's stake is not disclosed.",
+   "sec": "retail"
+  },
+  {
+   "id": "p-michael-rubin",
+   "name": "Michael Rubin",
+   "type": "person",
+   "note": "Founder and CEO of Fanatics."
+  },
+  {
+   "id": "epic-games",
+   "name": "Epic Games",
+   "type": "company",
+   "note": "Maker of Fortnite and Unreal Engine. Disney's $1.5 billion investment (2024) valued it at $22.5 billion, per The Information.",
+   "sec": "media"
+  },
+  {
+   "id": "p-tim-sweeney",
+   "name": "Tim Sweeney",
+   "type": "person",
+   "note": "Founder and CEO of Epic Games."
+  },
+  {
+   "id": "tencent",
+   "name": "Tencent",
+   "type": "company",
+   "note": "Chinese internet company; Epic Games' largest outside investor.",
+   "sec": "tech"
+  },
+  {
+   "id": "crusoe",
+   "name": "Crusoe",
+   "type": "company",
+   "note": "AI data-centre and cloud company. Raised $3.9 billion at $30.9 billion (Sep 2026), led by Atreides, Mubadala Capital and Valor. No controlling owner disclosed.",
+   "sec": "tech"
+  },
+  {
+   "id": "sierra",
+   "name": "Sierra",
+   "type": "company",
+   "note": "AI customer-service agent company founded by Bret Taylor and Clay Bavor. Raised $1.75 billion at $30 billion (Nov 2026); ARR above $400 million.",
+   "sec": "tech"
+  },
+  {
+   "id": "p-bret-taylor",
+   "name": "Bret Taylor",
+   "type": "person",
+   "note": "Co-founder of Sierra; former co-CEO of Salesforce."
+  },
+  {
+   "id": "p-clay-bavor",
+   "name": "Clay Bavor",
+   "type": "person",
+   "note": "Co-founder of Sierra."
+  },
+  {
+   "id": "baseten",
+   "name": "Baseten",
+   "type": "company",
+   "note": "AI inference platform led by co-founder and CEO Tuhin Srivastava. Raised $3 billion at up to $30 billion (Dec 2026), led by Sands Capital and Altimeter.",
+   "sec": "tech"
+  },
+  {
+   "id": "vast-data",
+   "name": "VAST Data",
+   "type": "company",
+   "note": "AI data-storage company founded by Renen Hallak and Jeff Denworth. Series F at $30 billion (Apr 2026), led by Drive Capital; exited its last fiscal year with over $500 million committed ARR.",
+   "sec": "tech"
+  },
+  {
+   "id": "shield-ai",
+   "name": "Shield AI",
+   "type": "company",
+   "note": "Defense AI and drone company. Valued at $28.8 billion (Nov 2026) in a $1 billion Series H plus $1 billion structured equity from Blackstone funds, to buy Echodyne for $5.3 billion.",
+   "sec": "ind"
+  },
+  {
+   "id": "reflection-ai",
+   "name": "Reflection AI",
+   "type": "company",
+   "note": "Open-weight frontier AI lab led by CEO Misha Laskin. Raised $2.5 billion at $27.5 billion (Mar 2026), after a $2 billion Nvidia-led round (Oct 2025).",
+   "sec": "tech"
+  },
+  {
+   "id": "clickhouse",
+   "name": "ClickHouse",
+   "type": "company",
+   "note": "Database company. Raised $500 million at $25 billion in a Goldman Sachs-led round (2026).",
+   "sec": "tech"
+  },
+  {
+   "id": "ripple",
+   "name": "Ripple",
+   "type": "company",
+   "note": "Crypto payments company. Valued at $50 billion in a $750 million share buyback (Mar 2026), after a $500 million round at $40 billion led by Fortress and Citadel Securities (Nov 2025).",
+   "sec": "fin"
+  },
+  {
+   "id": "kraken",
+   "name": "Kraken (Payward)",
+   "type": "company",
+   "note": "Crypto exchange. Raised $800 million (Nov 2025), with Citadel Securities investing $200 million at a $20 billion valuation; IPO pushed to Q2 2027 at the earliest.",
+   "sec": "fin"
+  },
+  {
+   "id": "etched",
+   "name": "Etched",
+   "type": "company",
+   "note": "AI inference chip maker. Raised $700 million at $21 billion (Aug 2026), led by Jane Street.",
+   "sec": "tech"
+  },
+  {
+   "id": "physical-intelligence",
+   "name": "Physical Intelligence",
+   "type": "company",
+   "note": "Robot AI company founded in 2024. Reported to have raised $1.5 billion at $20.6 billion (Dec 2026), led by Avenir and Lux Capital.",
+   "sec": "tech"
+  },
+  {
+   "id": "cyera",
+   "name": "Cyera",
+   "type": "company",
+   "note": "New York data-security company founded in 2021 by Yotam Segev and Tamar Bar-Ilan. Raised $1 billion at $20 billion (Dec 2026), led by Cyberstarts.",
+   "sec": "tech"
+  },
+  {
+   "id": "mercor",
+   "name": "Mercor",
+   "type": "company",
+   "note": "AI training-data and expert-network company led by co-CEOs Brendan Foody and Adarsh Hiremath. Raised $750 million at $20 billion (Nov 2026); annualized revenue passed $2 billion in Jun 2026.",
+   "sec": "tech"
+  },
+  {
+   "id": "whatnot",
+   "name": "Whatnot",
+   "type": "company",
+   "note": "Live-shopping marketplace. Raised $545 million at $20 billion (Aug 2026), led by ICONIQ, Lightspeed and Avra.",
+   "sec": "retail"
+  },
+  {
+   "id": "zipline",
+   "name": "Zipline",
+   "type": "company",
+   "note": "Drone-delivery company. Raised $1.5 billion at $21.5 billion (Nov 2026), led by Paradigm, WCM and Layer Global.",
+   "sec": "move"
+  },
+  {
+   "id": "neuralink",
+   "name": "Neuralink",
+   "type": "company",
+   "note": "Brain-computer interface company co-founded by Elon Musk. Valued at about $9.6 billion in May 2025; raised a $650 million Series E in Apr 2026 (valuation not stated).",
+   "sec": "health"
+  },
+  {
+   "id": "rippling",
+   "name": "Rippling",
+   "type": "company",
+   "note": "HR and payroll software company founded by Parker Conrad and Prasanna Sankar. Last reported primary valuation $16.8 billion (May 2025); about $1 billion ARR.",
+   "sec": "tech"
+  },
+  {
+   "id": "p-parker-conrad",
+   "name": "Parker Conrad",
+   "type": "person",
+   "note": "Co-founder and CEO of Rippling."
+  },
+  {
+   "id": "harvey",
+   "name": "Harvey",
+   "type": "company",
+   "note": "Legal AI company founded by Winston Weinberg and Gabe Pereyra. Raised $550 million at $15.5 billion (Sep 2026), co-led by Diffusion and Lightspeed.",
+   "sec": "tech"
+  },
+  {
+   "id": "openevidence",
+   "name": "OpenEvidence",
+   "type": "company",
+   "note": "AI medical-information platform founded by Daniel Nadler in 2022. Valued at $15 billion (Sep 2026) in a $250 million round co-led by a16z and Byers Capital.",
+   "sec": "health"
+  },
+  {
+   "id": "saronic",
+   "name": "Saronic Technologies",
+   "type": "company",
+   "note": "Autonomous naval vessel maker. Raised $1.75 billion at $9.25 billion (Mar 2026), led by Kleiner Perkins.",
+   "sec": "ind"
+  },
+  {
+   "id": "skild-ai",
+   "name": "Skild AI",
+   "type": "company",
+   "note": "Robot-software company. Valued above $14 billion in a $1.4 billion SoftBank-led round backed by Nvidia and Jeff Bezos (Jan 2026).",
+   "sec": "tech"
+  }
+ ],
+ "links": [
+  {
+   "from": "p-marc-andreessen",
+   "to": "a16z",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "a16z",
+   "basis": "2026",
+   "note": "Co-founder; the firm is named for its two founding partners. Ownership split not disclosed."
+  },
+  {
+   "from": "p-ben-horowitz",
+   "to": "a16z",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "a16z",
+   "basis": "2026",
+   "note": "Co-founder; the firm is named for its two founding partners. Ownership split not disclosed."
+  },
+  {
+   "from": "p-peter-thiel",
+   "to": "founders-fund",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "ff",
+   "basis": "May 2026",
+   "note": "Co-founder and partner; committed to the 2026 growth fund alongside other partners. Ownership of the management company not disclosed."
+  },
+  {
+   "from": "p-joshua-kushner",
+   "to": "thrive-capital",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "thrive_wiki",
+   "basis": "2026",
+   "note": "Founder and controlling partner"
+  },
+  {
+   "from": "p-hemant-taneja",
+   "to": "general-catalyst",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "gc",
+   "basis": "2026",
+   "note": "Leads the firm as CEO; ownership of the firm not disclosed."
+  },
+  {
+   "from": "p-vinod-khosla",
+   "to": "khosla-ventures",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "khosla",
+   "basis": "2026",
+   "note": "Founder; the firm carries his name. Ownership split not disclosed."
+  },
+  {
+   "from": "p-chase-coleman",
+   "to": "tiger-global",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "tiger",
+   "basis": "2026",
+   "note": "Founder; ownership split not disclosed."
+  },
+  {
+   "from": "p-philippe-laffont",
+   "to": "coatue",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "coatue",
+   "basis": "2026",
+   "note": "Founder; ownership split not disclosed."
+  },
+  {
+   "from": "p-neil-mehta",
+   "to": "f-greenoaks-capital-partners",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "greenoaks",
+   "basis": "2026",
+   "note": "Founder; ownership split not disclosed."
+  },
+  {
+   "from": "p-marc-stad",
+   "to": "dragoneer",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "waymo",
+   "basis": "2026",
+   "note": "Founder; ownership not disclosed."
+  },
+  {
+   "from": "p-antonio-gracias",
+   "to": "valor-equity",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "crusoe",
+   "basis": "2026",
+   "note": "Founder; ownership not disclosed."
+  },
+  {
+   "from": "p-ali-ghodsi",
+   "to": "databricks",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "dbx",
+   "basis": "Dec 2026",
+   "note": "Co-founder; stake not disclosed."
+  },
+  {
+   "from": "tpg",
+   "to": "databricks",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "dbx",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed. Led the Dec 2026 round."
+  },
+  {
+   "from": "a16z",
+   "to": "databricks",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "dbx",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "coatue",
+   "to": "databricks",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "dbx",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed. Led the Jul 2026 round at $188 billion."
+  },
+  {
+   "from": "thrive-capital",
+   "to": "databricks",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "dbx",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "blackrock",
+   "to": "databricks",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "dbx",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "f-gic",
+   "to": "databricks",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "dbx",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "t-rowe-price",
+   "to": "databricks",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "dbx",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed. Co-led the Dec 2026 round."
+  },
+  {
+   "from": "p-patrick-collison",
+   "to": "stripe",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "stripe_tc",
+   "basis": "Feb 2026",
+   "note": "Co-founder; stake not disclosed."
+  },
+  {
+   "from": "p-john-collison",
+   "to": "stripe",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "stripe_tc",
+   "basis": "Feb 2026",
+   "note": "Co-founder; stake not disclosed."
+  },
+  {
+   "from": "thrive-capital",
+   "to": "stripe",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "stripe_letter",
+   "basis": "Feb 2026",
+   "note": "Investor; stake not disclosed. Buyer in the Feb 2026 tender offer."
+  },
+  {
+   "from": "coatue",
+   "to": "stripe",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "stripe_letter",
+   "basis": "Feb 2026",
+   "note": "Investor; stake not disclosed. Buyer in the Feb 2026 tender offer."
+  },
+  {
+   "from": "a16z",
+   "to": "stripe",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "stripe_letter",
+   "basis": "Feb 2026",
+   "note": "Investor; stake not disclosed. Buyer in the Feb 2026 tender offer."
+  },
+  {
+   "from": "p-palmer-luckey",
+   "to": "anduril",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "and_contrary",
+   "basis": "Apr 2026",
+   "note": "Co-founder; stake not disclosed."
+  },
+  {
+   "from": "p-brian-schimpf",
+   "to": "anduril",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "and_contrary",
+   "basis": "Apr 2026",
+   "note": "Co-founder; stake not disclosed."
+  },
+  {
+   "from": "p-matt-grimm",
+   "to": "anduril",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "and_contrary",
+   "basis": "Apr 2026",
+   "note": "Co-founder; stake not disclosed."
+  },
+  {
+   "from": "p-joe-chen",
+   "to": "anduril",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "and_contrary",
+   "basis": "Apr 2026",
+   "note": "Co-founder; stake not disclosed."
+  },
+  {
+   "from": "p-trae-stephens",
+   "to": "anduril",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "and_contrary",
+   "basis": "Apr 2026",
+   "note": "Co-founder; stake not disclosed."
+  },
+  {
+   "from": "founders-fund",
+   "to": "anduril",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "and_vavc",
+   "basis": "2025",
+   "note": "Investor; stake not disclosed. Led the 2018 Series A and wrote a $1 billion check in the 2025 Series G."
+  },
+  {
+   "from": "a16z",
+   "to": "anduril",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "and_tc",
+   "basis": "May 2026",
+   "note": "Investor; stake not disclosed. Co-led the 2026 Series H."
+  },
+  {
+   "from": "thrive-capital",
+   "to": "anduril",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "and_tc",
+   "basis": "May 2026",
+   "note": "Investor; stake not disclosed. Co-led the 2026 Series H."
+  },
+  {
+   "from": "general-catalyst",
+   "to": "anduril",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "and_vavc",
+   "basis": "2019",
+   "note": "Investor; stake not disclosed. Co-led the 2019 Series B."
+  },
+  {
+   "from": "valor-equity",
+   "to": "anduril",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "and_vavc",
+   "basis": "2022",
+   "note": "Investor; stake not disclosed. Led the 2022 Series E."
+  },
+  {
+   "from": "sands-capital",
+   "to": "anduril",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "and_vavc",
+   "basis": "2024",
+   "note": "Investor; stake not disclosed. Co-led the 2024 Series F."
+  },
+  {
+   "from": "founders-fund",
+   "to": "cognition",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "cog",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed. Co-led the Dec 2026 round."
+  },
+  {
+   "from": "general-catalyst",
+   "to": "cognition",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "cog",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed. Co-led the Dec 2026 round."
+  },
+  {
+   "from": "lightspeed",
+   "to": "cognition",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "cog",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed. Co-led the Dec 2026 round."
+  },
+  {
+   "from": "khosla-ventures",
+   "to": "cognition",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "cog",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed. Co-led the Dec 2026 round."
+  },
+  {
+   "from": "avenir",
+   "to": "cognition",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "cog",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed. Co-led the Dec 2026 round."
+  },
+  {
+   "from": "coatue",
+   "to": "ramp",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "ramp",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed. Led the Dec 2026 round."
+  },
+  {
+   "from": "thrive-capital",
+   "to": "ramp",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "ramp",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed. Co-led the Dec 2026 round."
+  },
+  {
+   "from": "founders-fund",
+   "to": "ramp",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "ramp",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed. Co-led the Dec 2026 round."
+  },
+  {
+   "from": "tpg",
+   "to": "ramp",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "ramp",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed. Co-led the Dec 2026 round."
+  },
+  {
+   "from": "capresearch",
+   "to": "ramp",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "ramp",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "fidelity",
+   "to": "ramp",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "ramp",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "f-gic",
+   "to": "ramp",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "ramp",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "blackrock",
+   "to": "ramp",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "ramp",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "iconiq",
+   "to": "ramp",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "ramp",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "avenir",
+   "to": "ramp",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "ramp",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "dragoneer",
+   "to": "ramp",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "ramp",
+   "basis": "Oct 2026",
+   "note": "Investor; stake not disclosed. Co-led the Oct 2026 round."
+  },
+  {
+   "from": "bezos",
+   "to": "blue-origin",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "bo",
+   "basis": "Dec 2026",
+   "note": "Founder and, before Dec 2026, sole funder; put about $2 billion into the first outside round. Stake not disclosed but outside investors bought in only in 2026."
+  },
+  {
+   "from": "coatue",
+   "to": "blue-origin",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "bo",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed. Led the Dec 2026 round."
+  },
+  {
+   "from": "amazon",
+   "to": "blue-origin",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "bo",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "nvidia",
+   "to": "blue-origin",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "bo",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "openai",
+   "to": "blue-origin",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "bo",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "accel",
+   "to": "blue-origin",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "bo",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "fidelity",
+   "to": "blue-origin",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "bo",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "franklin-templeton",
+   "to": "blue-origin",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "bo",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "goldman",
+   "to": "blue-origin",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "bo",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "jpm",
+   "to": "blue-origin",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "bo",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "khosla-ventures",
+   "to": "blue-origin",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "bo",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "alphabet",
+   "to": "waymo",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "waymo",
+   "basis": "Feb 2026",
+   "note": "Majority investor, per Waymo; exact share not disclosed."
+  },
+  {
+   "from": "dragoneer",
+   "to": "waymo",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "waymo",
+   "basis": "Feb 2026",
+   "note": "Investor; stake not disclosed. Co-led the 2026 round."
+  },
+  {
+   "from": "dst-global",
+   "to": "waymo",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "waymo",
+   "basis": "Feb 2026",
+   "note": "Investor; stake not disclosed. Co-led the 2026 round."
+  },
+  {
+   "from": "f-sequoia",
+   "to": "waymo",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "waymo",
+   "basis": "Feb 2026",
+   "note": "Investor; stake not disclosed. Co-led the 2026 round."
+  },
+  {
+   "from": "a16z",
+   "to": "waymo",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "waymo",
+   "basis": "Feb 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "silverlake",
+   "to": "waymo",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "waymo",
+   "basis": "Feb 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "tiger-global",
+   "to": "waymo",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "waymo",
+   "basis": "Feb 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "t-rowe-price",
+   "to": "waymo",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "waymo",
+   "basis": "Feb 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "fidelity",
+   "to": "waymo",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "waymo",
+   "basis": "Feb 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "kleiner-perkins",
+   "to": "waymo",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "waymo",
+   "basis": "Feb 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "bezos",
+   "to": "prometheus",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "prom",
+   "basis": "Jun 2026",
+   "note": "Founding investor and co-CEO; the largest backer of the $6.2 billion Series A. Stake not disclosed."
+  },
+  {
+   "from": "jpm",
+   "to": "prometheus",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "prom",
+   "basis": "Jun 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "blackrock",
+   "to": "prometheus",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "prom",
+   "basis": "Jun 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "goldman",
+   "to": "prometheus",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "prom",
+   "basis": "Jun 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "dst-global",
+   "to": "prometheus",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "prom",
+   "basis": "Jun 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "f-sequoia",
+   "to": "kalshi",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "kalshi",
+   "basis": "Oct 2026",
+   "note": "Investor; stake not disclosed. Co-led the Oct 2026 round."
+  },
+  {
+   "from": "wellington",
+   "to": "kalshi",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "kalshi",
+   "basis": "Oct 2026",
+   "note": "Investor; stake not disclosed. Co-led the Oct 2026 round."
+  },
+  {
+   "from": "tiger-global",
+   "to": "kalshi",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "kalshi",
+   "basis": "Oct 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "dragoneer",
+   "to": "kalshi",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "kalshi",
+   "basis": "Oct 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "coatue",
+   "to": "kalshi",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "kalshi22",
+   "basis": "May 2026",
+   "note": "Investor; stake not disclosed. Led the May 2026 round."
+  },
+  {
+   "from": "intercontinental-exchange",
+   "to": "polymarket",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "poly",
+   "basis": "Mar 2026",
+   "note": "Invested $1 billion (Oct 2025) and $600 million (Mar 2026); percentage not disclosed."
+  },
+  {
+   "from": "meta",
+   "to": "scale-ai",
+   "kind": "shares",
+   "pct": 49,
+   "maj": false,
+   "src": "scale",
+   "basis": "Jun 2025",
+   "note": "Non-voting stake; Meta took no board seats."
+  },
+  {
+   "from": "p-mira-murati",
+   "to": "thinking-machines",
+   "kind": "votes",
+   "pct": null,
+   "maj": true,
+   "src": "tml_ctrl",
+   "basis": "Sep 2026",
+   "note": "Holds a board vote that outweighs all other directors combined; equity stake not disclosed."
+  },
+  {
+   "from": "a16z",
+   "to": "thinking-machines",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "tml",
+   "basis": "Jul 2025",
+   "note": "Investor; stake not disclosed. Led the Jul 2025 round."
+  },
+  {
+   "from": "accel",
+   "to": "thinking-machines",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "tml",
+   "basis": "Nov 2026",
+   "note": "Investor; stake not disclosed. Reported lead of the pending 2026 round."
+  },
+  {
+   "from": "nvidia",
+   "to": "thinking-machines",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "tml",
+   "basis": "Jul 2025",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "amd",
+   "to": "thinking-machines",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "tml",
+   "basis": "Jul 2025",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "f-jane-street",
+   "to": "thinking-machines",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "tml",
+   "basis": "Jul 2025",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "nvidia",
+   "to": "figure-ai",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fig",
+   "basis": "Sep 2025",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "intel",
+   "to": "figure-ai",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fig",
+   "basis": "Sep 2025",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "salesforce",
+   "to": "figure-ai",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fig",
+   "basis": "Sep 2025",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "qualcomm",
+   "to": "figure-ai",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fig",
+   "basis": "Sep 2025",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "nvidia",
+   "to": "perplexity",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "ppx",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "p-ilya-sutskever",
+   "to": "ssi",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "ssi",
+   "basis": "Apr 2025",
+   "note": "Co-founder; stake not disclosed."
+  },
+  {
+   "from": "f-greenoaks-capital-partners",
+   "to": "ssi",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "ssi",
+   "basis": "Apr 2025",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "alphabet",
+   "to": "ssi",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "ssi",
+   "basis": "Apr 2025",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "nvidia",
+   "to": "ssi",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "ssi",
+   "basis": "Apr 2025",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "p-michael-rubin",
+   "to": "fanatics",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fan",
+   "basis": "2025",
+   "note": "Founder and CEO; stake not disclosed."
+  },
+  {
+   "from": "f-softbank-vision",
+   "to": "fanatics",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fan",
+   "basis": "2025",
+   "note": "Investor; stake not disclosed. Sacra names it a key investor. Leagues, players' associations and team owners together own about 10%."
+  },
+  {
+   "from": "silverlake",
+   "to": "fanatics",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fan",
+   "basis": "2025",
+   "note": "Investor; stake not disclosed. Sacra names it a key investor. Leagues, players' associations and team owners together own about 10%."
+  },
+  {
+   "from": "fidelity",
+   "to": "fanatics",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fan",
+   "basis": "2025",
+   "note": "Investor; stake not disclosed. Sacra names it a key investor. Leagues, players' associations and team owners together own about 10%."
+  },
+  {
+   "from": "p-tim-sweeney",
+   "to": "epic-games",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "epic",
+   "basis": "2024",
+   "note": "Controlling shareholder; percentage not disclosed."
+  },
+  {
+   "from": "tencent",
+   "to": "epic-games",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "epic",
+   "basis": "2024",
+   "note": "Largest outside investor; bought a stake reported at about 40% in 2012. BGR put it near 28% in 2026; Epic has not disclosed it."
+  },
+  {
+   "from": "disney",
+   "to": "epic-games",
+   "kind": "shares",
+   "pct": 9,
+   "maj": false,
+   "src": "epic",
+   "basis": "2024",
+   "note": "$1.5 billion investment, about 9% per The Information."
+  },
+  {
+   "from": "sony",
+   "to": "epic-games",
+   "kind": "shares",
+   "pct": 5,
+   "maj": false,
+   "src": "epic",
+   "basis": "2024",
+   "note": "Roughly 5% after its 2022 investment."
+  },
+  {
+   "from": "atreides",
+   "to": "crusoe",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "crusoe",
+   "basis": "Sep 2026",
+   "note": "Investor; stake not disclosed. Co-led the Sep 2026 round."
+  },
+  {
+   "from": "valor-equity",
+   "to": "crusoe",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "crusoe",
+   "basis": "Sep 2026",
+   "note": "Investor; stake not disclosed. Co-led the Sep 2026 round."
+  },
+  {
+   "from": "nvidia",
+   "to": "crusoe",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "crusoe",
+   "basis": "Sep 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "salesforce",
+   "to": "crusoe",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "crusoe",
+   "basis": "Sep 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "p-bret-taylor",
+   "to": "sierra",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "sierra",
+   "basis": "Nov 2026",
+   "note": "Co-founder; stake not disclosed."
+  },
+  {
+   "from": "p-clay-bavor",
+   "to": "sierra",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "sierra",
+   "basis": "Nov 2026",
+   "note": "Co-founder; stake not disclosed."
+  },
+  {
+   "from": "f-greenoaks-capital-partners",
+   "to": "sierra",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "sierra",
+   "basis": "Nov 2026",
+   "note": "Investor; stake not disclosed. Co-led the Nov 2026 round."
+  },
+  {
+   "from": "lightspeed",
+   "to": "sierra",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "sierra",
+   "basis": "Nov 2026",
+   "note": "Investor; stake not disclosed. Co-led the Nov 2026 round."
+  },
+  {
+   "from": "f-sequoia",
+   "to": "sierra",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "sierra",
+   "basis": "Nov 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "tiger-global",
+   "to": "sierra",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "sierra",
+   "basis": "Nov 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "sands-capital",
+   "to": "baseten",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "baseten",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed. Co-led the Dec 2026 round."
+  },
+  {
+   "from": "nvidia",
+   "to": "baseten",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "baseten",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "wellington",
+   "to": "baseten",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "baseten",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "fidelity",
+   "to": "vast-data",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "vast",
+   "basis": "Apr 2026",
+   "note": "Investor; stake not disclosed. Existing investor."
+  },
+  {
+   "from": "nvidia",
+   "to": "vast-data",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "vast",
+   "basis": "Apr 2026",
+   "note": "Investor; stake not disclosed. Existing investor."
+  },
+  {
+   "from": "blackstone",
+   "to": "shield-ai",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "shield",
+   "basis": "Nov 2026",
+   "note": "Investor; stake not disclosed. Funds provided $1 billion of structured equity."
+  },
+  {
+   "from": "a16z",
+   "to": "shield-ai",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "shield",
+   "basis": "Nov 2026",
+   "note": "Investor; stake not disclosed. Earlier backer."
+  },
+  {
+   "from": "nvidia",
+   "to": "reflection-ai",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "refl",
+   "basis": "Oct 2025",
+   "note": "Investor; stake not disclosed. Led the Oct 2025 round."
+  },
+  {
+   "from": "lightspeed",
+   "to": "reflection-ai",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "refl",
+   "basis": "Mar 2025",
+   "note": "Investor; stake not disclosed. Co-led the 2025 Series A."
+  },
+  {
+   "from": "f-sequoia",
+   "to": "reflection-ai",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "refl",
+   "basis": "Mar 2025",
+   "note": "Investor; stake not disclosed. Co-led the 2025 Series A."
+  },
+  {
+   "from": "goldman",
+   "to": "clickhouse",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "click",
+   "basis": "2026",
+   "note": "Investor; stake not disclosed. Led the 2026 Series E."
+  },
+  {
+   "from": "citadel-securities",
+   "to": "ripple",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "ripple_pr",
+   "basis": "Nov 2025",
+   "note": "Investor; stake not disclosed. Co-led the Nov 2025 round."
+  },
+  {
+   "from": "galaxy-digital",
+   "to": "ripple",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "ripple_pr",
+   "basis": "Nov 2025",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "f-jane-street",
+   "to": "kraken",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "kraken",
+   "basis": "Nov 2025",
+   "note": "Investor; stake not disclosed. Co-led the primary tranche."
+  },
+  {
+   "from": "citadel-securities",
+   "to": "kraken",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "kraken",
+   "basis": "Nov 2025",
+   "note": "Investor; stake not disclosed. $200 million strategic investment."
+  },
+  {
+   "from": "f-jane-street",
+   "to": "etched",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "etched",
+   "basis": "Aug 2026",
+   "note": "Investor; stake not disclosed. Led the Aug 2026 Series D."
+  },
+  {
+   "from": "avenir",
+   "to": "physical-intelligence",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "pi",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed. Co-led the Dec 2026 round."
+  },
+  {
+   "from": "lux-capital",
+   "to": "physical-intelligence",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "pi",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed. Co-led the Dec 2026 round."
+  },
+  {
+   "from": "bezos",
+   "to": "physical-intelligence",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "pi",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed. Earlier investor."
+  },
+  {
+   "from": "thrive-capital",
+   "to": "physical-intelligence",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "pi",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed. Earlier investor."
+  },
+  {
+   "from": "accel",
+   "to": "cyera",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "cyera",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "blackstone",
+   "to": "cyera",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "cyera",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "coatue",
+   "to": "cyera",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "cyera",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "goldman",
+   "to": "cyera",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "cyera",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "f-sequoia",
+   "to": "cyera",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "cyera",
+   "basis": "Dec 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "nvidia",
+   "to": "mercor",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "mercor",
+   "basis": "Nov 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "salesforce",
+   "to": "mercor",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "mercor",
+   "basis": "Nov 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "general-catalyst",
+   "to": "mercor",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "mercor",
+   "basis": "Nov 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "iconiq",
+   "to": "whatnot",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "whatnot",
+   "basis": "Aug 2026",
+   "note": "Investor; stake not disclosed. Co-led the Aug 2026 Series G."
+  },
+  {
+   "from": "lightspeed",
+   "to": "whatnot",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "whatnot",
+   "basis": "Aug 2026",
+   "note": "Investor; stake not disclosed. Co-led the Aug 2026 Series G."
+  },
+  {
+   "from": "a16z",
+   "to": "whatnot",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "whatnot",
+   "basis": "Aug 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "kleiner-perkins",
+   "to": "whatnot",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "whatnot",
+   "basis": "Aug 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "wellington",
+   "to": "whatnot",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "whatnot",
+   "basis": "Aug 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "paradigm",
+   "to": "zipline",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "zipline",
+   "basis": "Nov 2026",
+   "note": "Investor; stake not disclosed. Co-led the Nov 2026 round."
+  },
+  {
+   "from": "valor-equity",
+   "to": "zipline",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "zipline",
+   "basis": "Nov 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "fidelity",
+   "to": "zipline",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "zipline",
+   "basis": "Nov 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "uber",
+   "to": "zipline",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "zipline",
+   "basis": "Nov 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "tiger-global",
+   "to": "zipline",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "zipline",
+   "basis": "Nov 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "jpm",
+   "to": "zipline",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "zipline",
+   "basis": "Nov 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "p-elon-musk",
+   "to": "neuralink",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "neuralink",
+   "basis": "2025",
+   "note": "Co-founder; stake not disclosed."
+  },
+  {
+   "from": "founders-fund",
+   "to": "neuralink",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "neuralink",
+   "basis": "2025",
+   "note": "Investor; stake not disclosed. Listed by Sacra among investors across rounds."
+  },
+  {
+   "from": "f-sequoia",
+   "to": "neuralink",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "neuralink",
+   "basis": "2025",
+   "note": "Investor; stake not disclosed. Listed by Sacra among investors across rounds."
+  },
+  {
+   "from": "thrive-capital",
+   "to": "neuralink",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "neuralink",
+   "basis": "2025",
+   "note": "Investor; stake not disclosed. Listed by Sacra among investors across rounds."
+  },
+  {
+   "from": "valor-equity",
+   "to": "neuralink",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "neuralink",
+   "basis": "2025",
+   "note": "Investor; stake not disclosed. Listed by Sacra among investors across rounds."
+  },
+  {
+   "from": "lightspeed",
+   "to": "neuralink",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "neuralink",
+   "basis": "2025",
+   "note": "Investor; stake not disclosed. Listed by Sacra among investors across rounds."
+  },
+  {
+   "from": "p-parker-conrad",
+   "to": "rippling",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "rippling",
+   "basis": "May 2025",
+   "note": "Co-founder; stake not disclosed."
+  },
+  {
+   "from": "lightspeed",
+   "to": "harvey",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "harvey",
+   "basis": "Sep 2026",
+   "note": "Investor; stake not disclosed. Co-led the Sep 2026 round."
+  },
+  {
+   "from": "f-sequoia",
+   "to": "harvey",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "harvey",
+   "basis": "Sep 2026",
+   "note": "Investor; stake not disclosed. Existing investor."
+  },
+  {
+   "from": "kleiner-perkins",
+   "to": "harvey",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "harvey",
+   "basis": "Sep 2026",
+   "note": "Investor; stake not disclosed. Existing investor."
+  },
+  {
+   "from": "a16z",
+   "to": "harvey",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "harvey",
+   "basis": "Sep 2026",
+   "note": "Investor; stake not disclosed. Existing investor."
+  },
+  {
+   "from": "coatue",
+   "to": "harvey",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "harvey",
+   "basis": "Sep 2026",
+   "note": "Investor; stake not disclosed. Existing investor."
+  },
+  {
+   "from": "f-gic",
+   "to": "harvey",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "harvey",
+   "basis": "Sep 2026",
+   "note": "Investor; stake not disclosed. Existing investor."
+  },
+  {
+   "from": "a16z",
+   "to": "openevidence",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "oe",
+   "basis": "Sep 2026",
+   "note": "Investor; stake not disclosed. Co-led the Sep 2026 round."
+  },
+  {
+   "from": "f-sequoia",
+   "to": "openevidence",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "oe",
+   "basis": "Sep 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "thrive-capital",
+   "to": "openevidence",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "oe",
+   "basis": "Sep 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "nvidia",
+   "to": "openevidence",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "oe",
+   "basis": "Sep 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "kleiner-perkins",
+   "to": "saronic",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "saronic",
+   "basis": "Mar 2026",
+   "note": "Investor; stake not disclosed. Led the Mar 2026 Series D."
+  },
+  {
+   "from": "a16z",
+   "to": "saronic",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "saronic",
+   "basis": "Mar 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "f-softbank-vision",
+   "to": "skild-ai",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "skild",
+   "basis": "Jan 2026",
+   "note": "Investor; stake not disclosed. SoftBank led the Jan 2026 round; the investing SoftBank entity is not specified."
+  },
+  {
+   "from": "nvidia",
+   "to": "skild-ai",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "skild2",
+   "basis": "Jan 2026",
+   "note": "Investor; stake not disclosed."
+  },
+  {
+   "from": "bezos",
+   "to": "skild-ai",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "skild2",
+   "basis": "Jan 2026",
+   "note": "Investor; stake not disclosed."
+  }
+ ],
+ "roles": [
+  {
+   "person": "p-marc-andreessen",
+   "org": "a16z",
+   "orgName": "Andreessen Horowitz",
+   "title": "Co-founder and General Partner",
+   "src": "a16z"
+  },
+  {
+   "person": "p-ben-horowitz",
+   "org": "a16z",
+   "orgName": "Andreessen Horowitz",
+   "title": "Co-founder and General Partner",
+   "src": "a16z"
+  },
+  {
+   "person": "p-peter-thiel",
+   "org": "founders-fund",
+   "orgName": "Founders Fund",
+   "title": "Co-founder and Partner",
+   "src": "ff"
+  },
+  {
+   "person": "p-trae-stephens",
+   "org": "founders-fund",
+   "orgName": "Founders Fund",
+   "title": "General Partner",
+   "src": "ff"
+  },
+  {
+   "person": "p-joshua-kushner",
+   "org": "thrive-capital",
+   "orgName": "Thrive Capital",
+   "title": "Founder and CEO",
+   "src": "thrive_tc"
+  },
+  {
+   "person": "p-alfred-lin",
+   "org": "f-sequoia",
+   "orgName": "Sequoia Capital",
+   "title": "Co-steward",
+   "src": "seq"
+  },
+  {
+   "person": "p-pat-grady",
+   "org": "f-sequoia",
+   "orgName": "Sequoia Capital",
+   "title": "Co-steward",
+   "src": "seq"
+  },
+  {
+   "person": "p-hemant-taneja",
+   "org": "general-catalyst",
+   "orgName": "General Catalyst",
+   "title": "CEO and Managing Partner",
+   "src": "gc"
+  },
+  {
+   "person": "p-vinod-khosla",
+   "org": "khosla-ventures",
+   "orgName": "Khosla Ventures",
+   "title": "Founder",
+   "src": "khosla"
+  },
+  {
+   "person": "p-mamoon-hamid",
+   "org": "kleiner-perkins",
+   "orgName": "Kleiner Perkins",
+   "title": "Partner (firm leader)",
+   "src": "kp"
+  },
+  {
+   "person": "p-chase-coleman",
+   "org": "tiger-global",
+   "orgName": "Tiger Global Management",
+   "title": "Founder and Partner",
+   "src": "tiger"
+  },
+  {
+   "person": "p-philippe-laffont",
+   "org": "coatue",
+   "orgName": "Coatue Management",
+   "title": "Founder",
+   "src": "coatue"
+  },
+  {
+   "person": "p-neil-mehta",
+   "org": "f-greenoaks-capital-partners",
+   "orgName": "Greenoaks Capital Partners",
+   "title": "Founder and Managing Partner",
+   "src": "greenoaks"
+  },
+  {
+   "person": "p-ali-ghodsi",
+   "org": "databricks",
+   "orgName": "Databricks",
+   "title": "Co-founder and CEO",
+   "src": "dbx"
+  },
+  {
+   "person": "p-patrick-collison",
+   "org": "stripe",
+   "orgName": "Stripe",
+   "title": "Co-founder and CEO",
+   "src": "stripe_tc"
+  },
+  {
+   "person": "p-john-collison",
+   "org": "stripe",
+   "orgName": "Stripe",
+   "title": "Co-founder and President",
+   "src": "stripe_tc"
+  },
+  {
+   "person": "p-palmer-luckey",
+   "org": "anduril",
+   "orgName": "Anduril Industries",
+   "title": "Co-founder",
+   "src": "and_contrary"
+  },
+  {
+   "person": "p-brian-schimpf",
+   "org": "anduril",
+   "orgName": "Anduril Industries",
+   "title": "Co-founder and CEO",
+   "src": "and_contrary"
+  },
+  {
+   "person": "p-matt-grimm",
+   "org": "anduril",
+   "orgName": "Anduril Industries",
+   "title": "Co-founder and COO",
+   "src": "and_contrary"
+  },
+  {
+   "person": "p-joe-chen",
+   "org": "anduril",
+   "orgName": "Anduril Industries",
+   "title": "Co-founder",
+   "src": "and_contrary"
+  },
+  {
+   "person": "p-trae-stephens",
+   "org": "anduril",
+   "orgName": "Anduril Industries",
+   "title": "Co-founder and Executive Chairman",
+   "src": "and_contrary"
+  },
+  {
+   "person": "bezos",
+   "org": "blue-origin",
+   "orgName": "Blue Origin",
+   "title": "Founder",
+   "src": "bo"
+  },
+  {
+   "person": "bezos",
+   "org": "prometheus",
+   "orgName": "Prometheus",
+   "title": "Co-CEO and founding investor",
+   "src": "prom"
+  },
+  {
+   "person": "p-vik-bajaj",
+   "org": "prometheus",
+   "orgName": "Prometheus",
+   "title": "Co-CEO and founding investor",
+   "src": "prom"
+  },
+  {
+   "person": "p-alexandr-wang",
+   "org": "scale-ai",
+   "orgName": "Scale AI",
+   "title": "Founder (former CEO; left for Meta Jun 2025)",
+   "src": "scale"
+  },
+  {
+   "person": "p-mira-murati",
+   "org": "thinking-machines",
+   "orgName": "Thinking Machines Lab",
+   "title": "Founder and CEO",
+   "src": "tml_ctrl"
+  },
+  {
+   "person": "p-aravind-srinivas",
+   "org": "perplexity",
+   "orgName": "Perplexity",
+   "title": "CEO",
+   "src": "ppx"
+  },
+  {
+   "person": "p-ilya-sutskever",
+   "org": "ssi",
+   "orgName": "Safe Superintelligence",
+   "title": "Co-founder and CEO",
+   "src": "ssi_ceo"
+  },
+  {
+   "person": "p-michael-rubin",
+   "org": "fanatics",
+   "orgName": "Fanatics",
+   "title": "Founder and CEO",
+   "src": "fan"
+  },
+  {
+   "person": "p-tim-sweeney",
+   "org": "epic-games",
+   "orgName": "Epic Games",
+   "title": "Founder and CEO",
+   "src": "epic"
+  },
+  {
+   "person": "p-bret-taylor",
+   "org": "sierra",
+   "orgName": "Sierra",
+   "title": "Co-founder",
+   "src": "sierra"
+  },
+  {
+   "person": "p-clay-bavor",
+   "org": "sierra",
+   "orgName": "Sierra",
+   "title": "Co-founder",
+   "src": "sierra"
+  },
+  {
+   "person": "p-parker-conrad",
+   "org": "rippling",
+   "orgName": "Rippling",
+   "title": "Co-founder and CEO",
+   "src": "rippling"
+  }
+ ],
+ "gaps": [
+  "Discord: confidentially filed for an IPO in Jan 2026 but had not listed as of Nov 2026; could not source its valuation, investors or founder stakes, so it is left out.",
+  "Cursor (Anysphere) is no longer independent: SpaceX completed an all-stock $60 billion acquisition on Aug 14, 2026 (source: AI Magazine); not added. xAI is already a SpaceX brand.",
+  "Already public, skipped: Cerebras (Nasdaq IPO May 2026), Anthropic (IPO Nov 2026, exists), SpaceX (IPO Jun 2026, exists), CoreWeave, Figma, Chime.",
+  "Not one percentage of a founder's or VC's stake in any of these companies is published by a reliable source, except Meta's 49% non-voting stake in Scale AI and Disney/Sony in Epic Games. Every other investor link has pct null.",
+  "Control of most companies (Stripe, Databricks, Anduril, Ramp, Cognition, etc.) is not disclosed: no dual-class or founder-voting details are public for private firms. Exceptions sourced: Mira Murati's board super-vote at Thinking Machines, Tim Sweeney's controlling stake in Epic, Alphabet's majority of Waymo.",
+  "Thrive Capital ownership (Joshua Kushner 96.7%) comes only from Wikipedia's infobox; it should be checked against Thrive's SEC Form ADV Schedule A.",
+  "Did not check Form ADV ownership for a16z, Founders Fund, Coatue, Tiger Global, Khosla, Greenoaks or Dragoneer. maj=true there rests on their founders' roles, not on filed percentages.",
+  "Index Ventures: none of the sourced 2026 rounds named it, so it is not added. Lightspeed and Accel have no single controlling owner disclosed.",
+  "Could not source a current valuation or investor list for The Boring Company, Plaid, Deel, Notion, Glean, Abridge, Applied Intuition, Anysphere-era rounds, or the ~$22B 'Axiom' entry on StockAnalysis.",
+  "Some lead investors were not added as entities because they are small or ambiguous: Parkway Venture Capital (Figure), Drive Capital and Access Industries (VAST), Cyberstarts (Cyera), Diffusion (Harvey), Byers Capital (OpenEvidence), Altimeter (Baseten), Mubadala Capital (Crusoe), Fortress (Ripple), WCM and Layer Global (Zipline), Disruptive and Innovation X (Shield AI), Clearlake (Databricks, Fanatics).",
+  "Citadel Securities is created here as a new entity; the billionaires lane may create Ken Griffin/Citadel separately. Check for duplicates.",
+  "Rippling's valuation is from May 2025; a later 2026 round may exist but was not found.",
+  "Revenue (rev field) is given only for Anduril (2025, $2.2B). Everything else is run-rate or not reported, so it appears only in notes."
+ ]
+}

@@ -1,0 +1,1658 @@
+{
+ "lane": "donors",
+ "sources": {
+  "dn-ps24": {
+   "title": "PoliStack: 2024 Donor Intelligence & Networks, 2024-cycle totals by individual donor from FEC data",
+   "url": "https://polistack.com/platform/examples/donor-intelligence-2024",
+   "official": false
+  },
+  "dn-os24": {
+   "title": "OpenSecrets via GoLocalProv: Elon Musk Tops List of 2024 Political Donors (top 10 individual donors, 2024 cycle)",
+   "url": "https://www.golocalprov.com/politics/elon-musk-tops-list-of-2024-political-donors-one-rhode-islander-gave-40m",
+   "official": false
+  },
+  "dn-usr26": {
+   "title": "USRESIST NEWS: Who are the Biggest Donors in American Politics? (2024-cycle totals citing OpenSecrets), Aug 2026",
+   "url": "https://www.usresistnews.org/2026/08/31/who-are-the-biggest-donors-in-american-politics-economic-policy-brief-94/",
+   "official": false
+  },
+  "dn-vc26": {
+   "title": "Visual Capitalist (Yahoo News): Ranked: The 50 Biggest Donors to the 2026 U.S. Midterm Elections, FEC data as of Oct 26, 2026",
+   "url": "https://www.yahoo.com/news/politics/articles/ranked-50-biggest-donors-2026-194458802.html",
+   "official": false
+  },
+  "dn-pc26": {
+   "title": "Public Citizen: Millionaires and Billionaires Fuel 2026 Super PAC Spending (analysis of FEC data), Oct 2026",
+   "url": "https://www.citizen.org/article/millionaires-and-billionaires-fuel-2026-super-pac-spending/",
+   "official": false
+  },
+  "dn-bbg24": {
+   "title": "Bloomberg: Trump, Harris' Top Billionaire Donors in 2024 Election (FEC data through Sep/Oct 2024)",
+   "url": "https://www.bloomberg.com/features/2024-billionaire-donors-us-election/",
+   "official": false
+  },
+  "dn-ttv24": {
+   "title": "Track the Vote: Campaign Contributions, top individual donors 2024 federal cycle (cites FEC and OpenSecrets)",
+   "url": "https://www.trackthevote.net/campaign-contributions",
+   "official": false
+  },
+  "dn-cnbc-perlmutter": {
+   "title": "CNBC: Trump to get big donation from ex-Marvel boss Perlmutter, Jul 13, 2023",
+   "url": "https://www.cnbc.com/2023/07/13/trump-to-get-big-donation-from-ex-marvel-boss-perlmutter.html",
+   "official": false
+  },
+  "dn-lvs-proxy26": {
+   "title": "Las Vegas Sands: 2026 proxy statement (DEF 14A), beneficial ownership as of Mar 16, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000031/lvs-20260401.htm",
+   "official": true
+  },
+  "dn-nbc-mavs": {
+   "title": "NBC News: Mark Cuban selling majority share of Dallas Mavericks to family of Miriam Adelson, Nov 2023",
+   "url": "https://www.nbcnews.com/news/us-news/mark-cuban-selling-majority-share-dallas-mavericks-family-miriam-adels-rcna127248",
+   "official": false
+  },
+  "dn-wiki-uline": {
+   "title": "Wikipedia: Uline (owned by the Uihlein family; revenue $11B in 2023)",
+   "url": "https://en.wikipedia.org/wiki/Uline",
+   "official": false
+  },
+  "dn-wiki-mellon": {
+   "title": "Wikipedia: Timothy Mellon (businesses; 2024 political giving)",
+   "url": "https://en.wikipedia.org/wiki/Timothy_Mellon",
+   "official": false
+  },
+  "dn-wiki-panam": {
+   "title": "Wikipedia: Pan Am Systems (owned by Timothy Mellon; sold to CSX, June 1, 2022)",
+   "url": "https://en.wikipedia.org/wiki/Pan_Am_Systems",
+   "official": false
+  },
+  "dn-fortune-yass": {
+   "title": "Fortune: The biggest donor in the 2024 election holds a $15 billion stake in TikTok's parent company, Mar 13, 2024",
+   "url": "https://fortune.com/2024/03/13/tiktok-billionaire-jeff-yass-biggest-donor-2024-election/",
+   "official": false
+  },
+  "dn-inq-yass": {
+   "title": "Philadelphia Inquirer: Who is Jeff Yass? (Susquehanna set up in 1987; firm owns 15% stake), Mar 25, 2024",
+   "url": "https://inquirer.com/politics/election/jeff-yass-pennsylvania-billionaire-susquehanna-international-group-tiktok-investor-20240325.html",
+   "official": false
+  },
+  "dn-bbg-griffin": {
+   "title": "Bloomberg Billionaires Index: Kenneth C. Griffin (ownership estimates for Citadel and Citadel Securities)",
+   "url": "https://www.bloomberg.com/billionaires/profiles/kenneth-c-griffin/",
+   "official": false
+  },
+  "dn-wiki-griffin": {
+   "title": "Wikipedia: Kenneth C. Griffin",
+   "url": "https://en.wikipedia.org/wiki/Kenneth_C._Griffin",
+   "official": false
+  },
+  "dn-wiki-elliott": {
+   "title": "Wikipedia: Elliott Investment Management (founded 1977 by Paul Singer; private)",
+   "url": "https://en.wikipedia.org/wiki/Elliott_Investment_Management",
+   "official": false
+  },
+  "dn-asan-proxy26": {
+   "title": "Asana: 2026 proxy statement (DEF 14A), beneficial ownership as of Mar 23, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026025998/asan-20260420.htm",
+   "official": true
+  },
+  "dn-asan-10k26": {
+   "title": "Asana: Form 10-K for fiscal year ended Jan 31, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1477720/000147772026000021/asan-20260131.htm",
+   "official": true
+  },
+  "dn-wiki-moskovitz": {
+   "title": "Wikipedia: Dustin Moskovitz",
+   "url": "https://en.wikipedia.org/wiki/Dustin_Moskovitz",
+   "official": false
+  },
+  "dn-bx-10k25": {
+   "title": "Blackstone Inc.: Form 10-K for 2025 (Item 12 ownership; Series II preferred structure), filed Feb 27, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm",
+   "official": true
+  },
+  "dn-wiki-dunn": {
+   "title": "Wikipedia: Tim Dunn (businessman)",
+   "url": "https://en.wikipedia.org/wiki/Tim_Dunn_(businessman)",
+   "official": false
+  },
+  "dn-wiki-bigelow": {
+   "title": "Wikipedia: Robert Bigelow",
+   "url": "https://en.wikipedia.org/wiki/Robert_Bigelow",
+   "official": false
+  },
+  "dn-wiki-hendricks": {
+   "title": "Wikipedia: Diane Hendricks",
+   "url": "https://en.wikipedia.org/wiki/Diane_Hendricks",
+   "official": false
+  },
+  "dn-wiki-eychaner": {
+   "title": "Wikipedia: Fred Eychaner",
+   "url": "https://en.wikipedia.org/wiki/Fred_Eychaner",
+   "official": false
+  },
+  "dn-wiki-hoffman": {
+   "title": "Wikipedia: Reid Hoffman",
+   "url": "https://en.wikipedia.org/wiki/Reid_Hoffman",
+   "official": false
+  },
+  "dn-wiki-stephens": {
+   "title": "Wikipedia: Stephens Inc.",
+   "url": "https://en.wikipedia.org/wiki/Stephens_Inc.",
+   "official": false
+  },
+  "dn-wiki-simons": {
+   "title": "Wikipedia: Jim Simons",
+   "url": "https://en.wikipedia.org/wiki/Jim_Simons",
+   "official": false
+  },
+  "dn-bbg-larsen": {
+   "title": "Bloomberg Billionaires Index: Christian A. Larsen (18% of Ripple)",
+   "url": "https://www.bloomberg.com/billionaires/profiles/christian-a-larsen/",
+   "official": false
+  },
+  "dn-wiki-visy": {
+   "title": "Wikipedia: Visy (Pratt Industries USA)",
+   "url": "https://en.wikipedia.org/wiki/Visy",
+   "official": false
+  },
+  "dn-wiki-klingenstein": {
+   "title": "Wikipedia: Thomas Klingenstein",
+   "url": "https://en.wikipedia.org/wiki/Thomas_Klingenstein",
+   "official": false
+  },
+  "dn-booth-pritzker": {
+   "title": "Chicago Booth: The one question Tony and J.B. Pritzker ask before they invest",
+   "url": "https://www.chicagobooth.edu/media-relations-and-communications/press-releases/one-question-tony-and-jb-pritzker-ask-they-invest",
+   "official": false
+  },
+  "dn-wiki-jimwalton": {
+   "title": "Wikipedia: Jim Walton",
+   "url": "https://en.wikipedia.org/wiki/Jim_Walton",
+   "official": false
+  },
+  "dn-wiki-arvest": {
+   "title": "Wikipedia: Arvest Bank",
+   "url": "https://en.wikipedia.org/wiki/Arvest_Bank",
+   "official": false
+  },
+  "dn-fortune-marcus": {
+   "title": "Fortune: Bernard Marcus, Home Depot co-founder, dies at 95, Nov 5, 2024",
+   "url": "https://fortune.com/2024/11/05/bernard-marcus-home-depot-republican-mega-donor-billionaire-trump-supporter-dies/",
+   "official": false
+  },
+  "dn-wiki-thirdpoint": {
+   "title": "Wikipedia: Third Point",
+   "url": "https://en.wikipedia.org/wiki/Third_Point",
+   "official": false
+  },
+  "dn-wiki-a16z": {
+   "title": "Wikiwand (Wikipedia): Andreessen Horowitz",
+   "url": "https://wikiwand.com/en/Andreessen_Horowitz",
+   "official": false
+  },
+  "dn-wiki-sfm": {
+   "title": "Wikiwand (Wikipedia): Soros Fund Management",
+   "url": "https://www.wikiwand.com/en/articles/Soros_Fund_Management",
+   "official": false
+  },
+  "dn-bbg-soros": {
+   "title": "Bloomberg: Soros Hands Son Control to Manage Most of Family's $25 Billion of Assets, Jun 11, 2023",
+   "url": "https://www.bloomberg.com/news/articles/2023-06-11/george-soros-hands-control-of-open-society-foundations-to-son",
+   "official": false
+  },
+  "dn-gemi-proxy26": {
+   "title": "Gemini Space Station, Inc.: 2026 proxy statement (DEF 14A), beneficial ownership table",
+   "url": "https://www.sec.gov/Archives/edgar/data/2055592/000205559226000040/gemi-20260430.htm",
+   "official": true
+  },
+  "dn-gemi-10k25": {
+   "title": "Gemini Space Station, Inc.: Form 10-K for 2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/2055592/000205559226000026/gemi-20251231.htm",
+   "official": true
+  },
+  "dn-ap-brockman": {
+   "title": "AP via Yahoo Finance: OpenAI president discloses his stake in the company is worth $30B, May 2026",
+   "url": "https://finance.yahoo.com/sectors/technology/articles/openai-president-discloses-stake-company-212254102.html",
+   "official": false
+  },
+  "dn-wiki-lonepine": {
+   "title": "Wikipedia: Lone Pine Capital",
+   "url": "https://en.wikipedia.org/wiki/Lone_Pine_Capital",
+   "official": false
+  },
+  "dn-wiki-ricketts": {
+   "title": "Wikipedia: Joe Ricketts",
+   "url": "https://en.wikipedia.org/wiki/Joe_Ricketts",
+   "official": false
+  },
+  "dn-news3lv-wynn": {
+   "title": "News 3 Las Vegas: Steve Wynn no longer has stock in Wynn Resorts, Mar 2018",
+   "url": "https://news3lv.com/news/local/steve-wynn-no-longer-has-stock-in-wynn-resorts",
+   "official": false
+  },
+  "dn-wiki-reyes": {
+   "title": "Wikipedia: J. Christopher Reyes",
+   "url": "https://en.wikipedia.org/wiki/J._Christopher_Reyes",
+   "official": false
+  },
+  "dn-yahoo-perlmutter": {
+   "title": "Yahoo Finance: Ex-Marvel boss sells entire stake in Disney after losing board fight, 2024",
+   "url": "https://sg.finance.yahoo.com/news/ex-marvel-boss-sells-entire-152417963.html",
+   "official": false
+  },
+  "dn-hhh-13d26": {
+   "title": "Howard Hughes Holdings: Schedule 13D/A by Pershing Square Capital Management and William A. Ackman, event date Jun 4, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1981792/000114036126024479/xslSCHEDULE_13D_X02/primary_doc.xml",
+   "official": true
+  },
+  "dn-et-10k25": {
+   "title": "Energy Transfer LP: Form 10-K for 2025 (Item 12 ownership as of Feb 13, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm",
+   "official": true
+  },
+  "dn-ibkr-proxy26": {
+   "title": "Interactive Brokers Group: 2026 proxy statement (DEF 14A)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000066/ibkr-20260311.htm",
+   "official": true
+  },
+  "dn-ibkr-10k25": {
+   "title": "Interactive Brokers Group: Form 10-K for 2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/ibkr-20251231.htm",
+   "official": true
+  },
+  "dn-clr-10k22": {
+   "title": "Continental Resources: Form 10-K for 2022 (company wholly owned by the Hamm Family after Nov 2022 take-private)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732834/000095017023003794/ck0000732834-20221231.htm",
+   "official": true
+  },
+  "dn-wiki-hilcorp": {
+   "title": "Wikipedia: Hilcorp",
+   "url": "https://en.wikipedia.org/wiki/Hilcorp",
+   "official": false
+  }
+ },
+ "entities": [
+  {
+   "id": "p-timothy-mellon",
+   "name": "Timothy Mellon",
+   "type": "person",
+   "note": "Mellon banking-family heir who owned the railroad and aviation holding company Pan Am Systems until its 2022 sale to CSX; gave about $197 million to federal candidates and committees in the 2024 cycle and $23.1 million in the 2026 cycle through Oct 2026, per FEC-based tallies.",
+   "sources": [
+    "dn-ps24",
+    "dn-wiki-mellon",
+    "dn-vc26"
+   ]
+  },
+  {
+   "id": "pan-am-systems",
+   "name": "Pan Am Systems",
+   "type": "company",
+   "sec": "move",
+   "note": "Former New England railroad holding company (Pan Am Railways, Boston and Maine, Maine Central); sold to CSX for $600 million, with CSX operating it from June 1, 2022.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "p-miriam-adelson",
+   "name": "Miriam Adelson",
+   "type": "person",
+   "note": "Controlling shareholder of Las Vegas Sands; gave about $148 million in the 2024 cycle (OpenSecrets) and $67.6 million in the 2026 cycle through Oct 2026, per FEC data.",
+   "sources": [
+    "dn-usr26",
+    "dn-vc26",
+    "dn-lvs-proxy26"
+   ]
+  },
+  {
+   "id": "dallas-mavericks",
+   "name": "Dallas Mavericks",
+   "type": "company",
+   "sec": "media",
+   "note": "NBA team; the Adelson and Dumont families agreed in Nov 2023 to buy majority ownership from Mark Cuban.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "p-richard-uihlein",
+   "name": "Richard Uihlein",
+   "type": "person",
+   "note": "Co-founder and chairman of Uline; with Elizabeth Uihlein gave about $143 million in the 2024 cycle (OpenSecrets) and $150 million in the 2026 cycle through Oct 2026, per FEC data.",
+   "sources": [
+    "dn-usr26",
+    "dn-vc26",
+    "dn-wiki-uline"
+   ]
+  },
+  {
+   "id": "p-elizabeth-uihlein",
+   "name": "Elizabeth Uihlein",
+   "type": "person",
+   "note": "Co-founder, president and CEO of Uline; with Richard Uihlein gave about $143 million in the 2024 cycle (OpenSecrets) and $150 million in the 2026 cycle through Oct 2026, per FEC data.",
+   "sources": [
+    "dn-usr26",
+    "dn-vc26",
+    "dn-wiki-uline"
+   ]
+  },
+  {
+   "id": "f-uihlein",
+   "name": "Uihlein family",
+   "type": "family",
+   "note": "Owns Uline, the shipping-supply distributor founded by Richard and Elizabeth Uihlein in 1980."
+  },
+  {
+   "id": "uline",
+   "name": "Uline",
+   "type": "company",
+   "sec": "ind",
+   "note": "Privately owned shipping, industrial and packaging supply distributor based in Pleasant Prairie, Wisconsin; founded 1980.",
+   "rev": 11.0,
+   "revSrc": "dn-wiki-uline",
+   "revNote": "2023, Wikipedia infobox",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "p-jeff-yass",
+   "name": "Jeff Yass",
+   "type": "person",
+   "note": "Co-founder of trading firm Susquehanna International Group; gave about $100 million in the 2024 cycle (OpenSecrets) and, with Janine Yass, $110 million in the 2026 cycle through Oct 2026, per FEC data.",
+   "sources": [
+    "dn-usr26",
+    "dn-vc26",
+    "dn-inq-yass"
+   ]
+  },
+  {
+   "id": "p-ken-griffin",
+   "name": "Ken Griffin",
+   "type": "person",
+   "note": "Founder and CEO of Citadel and owner of market maker Citadel Securities; gave about $108 million in the 2024 cycle (OpenSecrets) and $32.6 million in the 2026 cycle through Oct 2026, per FEC data.",
+   "sources": [
+    "dn-usr26",
+    "dn-vc26",
+    "dn-bbg-griffin"
+   ]
+  },
+  {
+   "id": "citadel",
+   "name": "Citadel",
+   "type": "financial",
+   "sec": "fin",
+   "note": "Hedge fund firm founded by Ken Griffin in 1990.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "citadel-securities",
+   "name": "Citadel Securities",
+   "type": "financial",
+   "sec": "fin",
+   "note": "Market-making firm owned by Ken Griffin; raised $1.15 billion from Sequoia and Paradigm in Jan 2022 at a $22 billion valuation.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "p-paul-singer",
+   "name": "Paul Singer",
+   "type": "person",
+   "note": "Founder and co-CEO of Elliott Investment Management; gave about $68 million in the 2024 cycle (OpenSecrets) and $53.5 million in the 2026 cycle through Oct 2026, per FEC data.",
+   "sources": [
+    "dn-usr26",
+    "dn-vc26",
+    "dn-wiki-elliott"
+   ]
+  },
+  {
+   "id": "elliott-management",
+   "name": "Elliott Investment Management",
+   "type": "financial",
+   "sec": "fin",
+   "note": "Private investment firm founded by Paul Singer in 1977, based in West Palm Beach, Florida; managed about $80-85 billion in 2026.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "p-dustin-moskovitz",
+   "name": "Dustin Moskovitz",
+   "type": "person",
+   "note": "Facebook co-founder and co-founder and controlling shareholder of Asana; gave about $51 million in the 2024 cycle, per OpenSecrets.",
+   "sources": [
+    "dn-os24",
+    "dn-asan-proxy26"
+   ]
+  },
+  {
+   "id": "asana",
+   "name": "Asana",
+   "type": "company",
+   "sec": "tech",
+   "note": "Work-management software company co-founded in 2008 by Dustin Moskovitz and Justin Rosenstein.",
+   "rev": 0.79,
+   "revSrc": "dn-asan-10k26",
+   "revNote": "fiscal year ended Jan 31, 2026",
+   "tk": "ASAN",
+   "cik": "1477720"
+  },
+  {
+   "id": "p-stephen-schwarzman",
+   "name": "Stephen Schwarzman",
+   "type": "person",
+   "note": "Co-founder, chairman and CEO of Blackstone; gave more than $40 million in the 2024 cycle (OpenSecrets) and, with Christine Schwarzman, $41.3 million in the 2026 cycle through Oct 2026, per FEC data.",
+   "sources": [
+    "dn-os24",
+    "dn-vc26",
+    "dn-bx-10k25"
+   ]
+  },
+  {
+   "id": "p-tim-dunn",
+   "name": "Tim Dunn",
+   "type": "person",
+   "note": "Founder and CEO of Permian Basin oil producer CrownQuest Operating; gave about $35.8 million in the 2024 cycle, per FEC-based tallies.",
+   "sources": [
+    "dn-ps24",
+    "dn-wiki-dunn"
+   ]
+  },
+  {
+   "id": "crownquest",
+   "name": "CrownQuest Operating",
+   "type": "company",
+   "sec": "energy",
+   "note": "Midland, Texas oil and gas company founded by Tim Dunn in 1996; its CrownRock venture was sold to Occidental Petroleum in a deal announced Dec 2023 valued at $12.4 billion.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "p-robert-bigelow",
+   "name": "Robert Bigelow",
+   "type": "person",
+   "note": "Owner of Budget Suites of America and founder of Bigelow Aerospace; gave about $35.0 million in the 2024 cycle, per FEC-based tallies.",
+   "sources": [
+    "dn-ps24",
+    "dn-wiki-bigelow"
+   ]
+  },
+  {
+   "id": "budget-suites",
+   "name": "Budget Suites of America",
+   "type": "company",
+   "sec": "media",
+   "note": "Extended-stay apartment-hotel chain founded in 1987 with locations in Las Vegas, Phoenix, Dallas and San Antonio.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "bigelow-aerospace",
+   "name": "Bigelow Aerospace",
+   "type": "company",
+   "sec": "ind",
+   "note": "Space-habitat company founded by Robert Bigelow in 1999; laid off its staff and halted operations in March 2020.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "p-diane-hendricks",
+   "name": "Diane Hendricks",
+   "type": "person",
+   "note": "Co-founder, owner and chair of ABC Supply; gave about $33.4 million in the 2024 cycle and $32.7 million in the 2026 cycle through Oct 2026, per FEC-based tallies.",
+   "sources": [
+    "dn-ps24",
+    "dn-vc26",
+    "dn-wiki-hendricks"
+   ]
+  },
+  {
+   "id": "abc-supply",
+   "name": "ABC Supply",
+   "type": "company",
+   "sec": "ind",
+   "note": "Roofing, siding and windows wholesale distributor co-founded in 1982 by Ken and Diane Hendricks.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "hendricks-holding",
+   "name": "Hendricks Holding Company",
+   "type": "financial",
+   "sec": "fin",
+   "note": "Holding company owned by Diane Hendricks.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "p-fred-eychaner",
+   "name": "Fred Eychaner",
+   "type": "person",
+   "note": "Chairman of Chicago printing and media company Newsweb; gave about $32.1 million in the 2024 cycle and $24.2 million in the 2026 cycle through Oct 2026, per FEC-based tallies.",
+   "sources": [
+    "dn-ps24",
+    "dn-vc26",
+    "dn-wiki-eychaner"
+   ]
+  },
+  {
+   "id": "newsweb",
+   "name": "Newsweb Corporation",
+   "type": "company",
+   "sec": "media",
+   "note": "Chicago newspaper printer and radio owner (WCPT) that grew out of Metrowest Corporation, founded by Fred Eychaner in the late 1970s.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "p-reid-hoffman",
+   "name": "Reid Hoffman",
+   "type": "person",
+   "note": "LinkedIn co-founder, Greylock venture partner and Microsoft director; gave about $27.3 million in the 2024 cycle and, with Michelle Yee, $41.2 million in the 2026 cycle through Oct 2026, per FEC-based tallies.",
+   "sources": [
+    "dn-ps24",
+    "dn-vc26",
+    "dn-wiki-hoffman"
+   ]
+  },
+  {
+   "id": "greylock",
+   "name": "Greylock Partners",
+   "type": "financial",
+   "sec": "fin",
+   "note": "Venture capital firm; Reid Hoffman joined as a partner in 2009.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "p-warren-stephens",
+   "name": "Warren Stephens",
+   "type": "person",
+   "note": "Owner and former CEO of Little Rock investment bank Stephens Inc., named US ambassador to the UK in 2025; gave about $25.7 million in the 2024 cycle, per FEC-based tallies.",
+   "sources": [
+    "dn-ps24",
+    "dn-wiki-stephens"
+   ]
+  },
+  {
+   "id": "stephens-inc",
+   "name": "Stephens Inc.",
+   "type": "financial",
+   "sec": "fin",
+   "note": "Family-owned investment bank in Little Rock, Arkansas, with roots in 1933; Miles and John Stephens became co-CEOs in 2025.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "p-jim-simons",
+   "name": "Jim Simons",
+   "type": "person",
+   "note": "Founder of Renaissance Technologies (died May 10, 2024); gave about $23.0 million in the 2024 cycle, per FEC-based tallies.",
+   "sources": [
+    "dn-ps24",
+    "dn-wiki-simons"
+   ]
+  },
+  {
+   "id": "p-chris-larsen",
+   "name": "Chris Larsen",
+   "type": "person",
+   "note": "Co-founder and executive chairman of Ripple; gave about $14.6 million in the 2024 cycle and, with Lyna Lam, $21.5 million in the 2026 cycle through Oct 2026, per FEC-based tallies.",
+   "sources": [
+    "dn-ps24",
+    "dn-vc26",
+    "dn-pc26",
+    "dn-bbg-larsen"
+   ]
+  },
+  {
+   "id": "ripple",
+   "name": "Ripple",
+   "type": "company",
+   "sec": "fin",
+   "note": "Blockchain payments company (Ripple Labs) co-founded by Chris Larsen; Ripple itself gave $49.6 million to 2026-cycle committees through Oct 2026.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "p-anthony-pratt",
+   "name": "Anthony Pratt",
+   "type": "person",
+   "note": "Executive chairman of Australian-American packaging company Visy and chairman of Pratt Industries USA; gave about $14.0 million in the 2024 cycle, per FEC-based tallies.",
+   "sources": [
+    "dn-ps24",
+    "dn-wiki-visy"
+   ]
+  },
+  {
+   "id": "f-pratt",
+   "name": "Pratt family",
+   "type": "family",
+   "note": "Australian family that privately owns Visy / Pratt Industries."
+  },
+  {
+   "id": "visy",
+   "name": "Visy / Pratt Industries",
+   "type": "company",
+   "sec": "ind",
+   "note": "Privately owned paper, packaging and recycling company, known as Pratt Industries in the US.",
+   "rev": 3.0,
+   "revSrc": "dn-wiki-visy",
+   "revNote": "2020, Wikipedia infobox",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "p-thomas-klingenstein",
+   "name": "Thomas Klingenstein",
+   "type": "person",
+   "note": "Partner and principal owner of investment firm Cohen Klingenstein and chairman of the Claremont Institute; gave about $17.7 million in the 2024 cycle, per FEC-based tallies.",
+   "sources": [
+    "dn-ps24",
+    "dn-wiki-klingenstein"
+   ]
+  },
+  {
+   "id": "cohen-klingenstein",
+   "name": "Cohen Klingenstein",
+   "type": "financial",
+   "sec": "fin",
+   "note": "Investment firm founded in 1981, principally owned by George M. Cohen and Thomas Klingenstein.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "p-jb-pritzker",
+   "name": "JB Pritzker",
+   "type": "person",
+   "note": "Governor of Illinois and co-founder of investment firm Pritzker Group; gave about $13.5 million in the 2024 cycle and $23.9 million in the 2026 cycle through Oct 2026, per FEC-based tallies.",
+   "sources": [
+    "dn-ps24",
+    "dn-vc26",
+    "dn-booth-pritzker"
+   ]
+  },
+  {
+   "id": "pritzker-group",
+   "name": "Pritzker Group",
+   "type": "financial",
+   "sec": "fin",
+   "note": "Chicago private investment firm founded in 1996 by brothers Tony and J.B. Pritzker.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "p-jim-walton",
+   "name": "Jim Walton",
+   "type": "person",
+   "note": "Walmart heir, Walmart director and longtime head of family-owned Arvest Bank; gave about $12.8 million in the 2024 cycle, per FEC-based tallies.",
+   "sources": [
+    "dn-ps24",
+    "dn-wiki-jimwalton"
+   ]
+  },
+  {
+   "id": "arvest-bank",
+   "name": "Arvest Bank",
+   "type": "financial",
+   "sec": "fin",
+   "note": "Arkansas-based bank almost entirely owned by the Walton family.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "p-bernard-marcus",
+   "name": "Bernard Marcus",
+   "type": "person",
+   "note": "Co-founder and first CEO of The Home Depot (died Nov 2024); gave about $7.4 million in the 2024 cycle, per FEC-based tallies.",
+   "sources": [
+    "dn-ps24",
+    "dn-fortune-marcus"
+   ]
+  },
+  {
+   "id": "p-daniel-loeb",
+   "name": "Daniel Loeb",
+   "type": "person",
+   "note": "Founder and CEO of hedge fund Third Point; listed with about $14 million in 2024-cycle giving in a Track the Vote compilation of FEC and OpenSecrets data.",
+   "sources": [
+    "dn-ttv24",
+    "dn-wiki-thirdpoint"
+   ]
+  },
+  {
+   "id": "third-point",
+   "name": "Third Point",
+   "type": "financial",
+   "sec": "fin",
+   "note": "New York hedge fund founded by Daniel Loeb in 1995; employee-owned; about $11.5 billion under management in 2024.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "p-ben-horowitz",
+   "name": "Ben Horowitz",
+   "type": "person",
+   "note": "Co-founder of venture firm Andreessen Horowitz; with Marc Andreessen gave $92.2 million in the 2026 cycle through Oct 2026, per FEC data.",
+   "sources": [
+    "dn-vc26",
+    "dn-pc26",
+    "dn-wiki-a16z"
+   ]
+  },
+  {
+   "id": "a16z",
+   "name": "Andreessen Horowitz",
+   "type": "financial",
+   "sec": "fin",
+   "note": "Menlo Park venture capital firm (AH Capital Management) founded in 2009 by Marc Andreessen and Ben Horowitz; $35 billion under management as of 2022.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "p-george-soros",
+   "name": "George Soros",
+   "type": "person",
+   "note": "Founder of Soros Fund Management and the Open Society Foundations; Soros family entities gave $102 million to 2026-cycle committees through Oct 2026, per FEC data; OpenSecrets did not rank him in the 2024 top 100 because his Fund for Policy Reform gave instead.",
+   "sources": [
+    "dn-vc26",
+    "dn-pc26",
+    "dn-os24",
+    "dn-wiki-sfm"
+   ]
+  },
+  {
+   "id": "p-alex-soros",
+   "name": "Alex Soros",
+   "type": "person",
+   "note": "Son of George Soros and chair of the Open Society Foundations since Dec 2022.",
+   "sources": [
+    "dn-bbg-soros",
+    "dn-pc26"
+   ]
+  },
+  {
+   "id": "soros-fund-management",
+   "name": "Soros Fund Management",
+   "type": "financial",
+   "sec": "fin",
+   "note": "Investment firm founded by George Soros in 1970, now a family office managing about $25 billion (2023).",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "open-society-foundations",
+   "name": "Open Society Foundations",
+   "type": "trust",
+   "note": "Philanthropic network founded by George Soros; controls most of the assets managed by the Soros family office, per Bloomberg."
+  },
+  {
+   "id": "p-cameron-winklevoss",
+   "name": "Cameron Winklevoss",
+   "type": "person",
+   "note": "President and director of crypto exchange Gemini; with Tyler Winklevoss gave $55.9 million in the 2026 cycle through Oct 2026, per FEC data.",
+   "sources": [
+    "dn-vc26",
+    "dn-gemi-proxy26"
+   ]
+  },
+  {
+   "id": "p-tyler-winklevoss",
+   "name": "Tyler Winklevoss",
+   "type": "person",
+   "note": "CEO and director of crypto exchange Gemini; with Cameron Winklevoss gave $55.9 million in the 2026 cycle through Oct 2026, per FEC data.",
+   "sources": [
+    "dn-vc26",
+    "dn-gemi-proxy26"
+   ]
+  },
+  {
+   "id": "winklevoss-capital-fund",
+   "name": "Winklevoss Capital Fund",
+   "type": "financial",
+   "sec": "fin",
+   "note": "Investment vehicle managed by Tyler and Cameron Winklevoss; holds all of Gemini's Class B stock.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini Space Station",
+   "type": "company",
+   "sec": "fin",
+   "note": "Crypto exchange and custodian; public since its September 2025 IPO; controlled by the Winklevoss twins.",
+   "rev": 0.18,
+   "revSrc": "dn-gemi-10k25",
+   "revNote": "2025",
+   "tk": "GEMI",
+   "cik": "2055592"
+  },
+  {
+   "id": "p-greg-brockman",
+   "name": "Greg Brockman",
+   "type": "person",
+   "note": "Co-founder and president of OpenAI, who testified in May 2026 that his stake is worth nearly $30 billion; with Anna Brockman gave $50.0 million in the 2026 cycle through Oct 2026, per FEC data.",
+   "sources": [
+    "dn-vc26",
+    "dn-pc26",
+    "dn-ap-brockman"
+   ]
+  },
+  {
+   "id": "p-stephen-mandel",
+   "name": "Stephen Mandel",
+   "type": "person",
+   "note": "Founder of hedge fund Lone Pine Capital; gave $35.1 million in the 2026 cycle through Oct 2026, per FEC data.",
+   "sources": [
+    "dn-vc26",
+    "dn-wiki-lonepine"
+   ]
+  },
+  {
+   "id": "lone-pine-capital",
+   "name": "Lone Pine Capital",
+   "type": "financial",
+   "sec": "fin",
+   "note": "Hedge fund founded by Stephen Mandel in 1997; $19 billion under management as of Oct 2025.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "p-joe-ricketts",
+   "name": "Joe Ricketts",
+   "type": "person",
+   "note": "Founder of the brokerage that became TD Ameritrade and patriarch of the family that owns the Chicago Cubs; with Marlene Ricketts gave $28.0 million in the 2026 cycle through Oct 2026, per FEC data.",
+   "sources": [
+    "dn-vc26",
+    "dn-wiki-ricketts",
+    "dn-bbg24"
+   ]
+  },
+  {
+   "id": "f-ricketts",
+   "name": "Ricketts family",
+   "type": "family",
+   "note": "Family of TD Ameritrade founder Joe Ricketts; controls the Chicago Cubs, chaired by Tom Ricketts."
+  },
+  {
+   "id": "chicago-cubs",
+   "name": "Chicago Cubs",
+   "type": "company",
+   "sec": "media",
+   "note": "Major League Baseball team; Ricketts family acquired a 95% controlling interest in Oct 2009.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "p-steve-wynn",
+   "name": "Steve Wynn",
+   "type": "person",
+   "note": "Founder of Wynn Resorts who sold his remaining shares in March 2018; with Andrea Wynn gave $25.7 million in the 2026 cycle through Oct 2026, per FEC data.",
+   "sources": [
+    "dn-vc26",
+    "dn-news3lv-wynn"
+   ]
+  },
+  {
+   "id": "p-chris-reyes",
+   "name": "Chris Reyes",
+   "type": "person",
+   "note": "Co-chairman of beverage and food distributor Reyes Holdings; with Jude Reyes gave $20.3 million in the 2026 cycle through Oct 2026, per FEC data.",
+   "sources": [
+    "dn-vc26",
+    "dn-wiki-reyes"
+   ]
+  },
+  {
+   "id": "p-jude-reyes",
+   "name": "Jude Reyes",
+   "type": "person",
+   "note": "Co-chairman of beverage and food distributor Reyes Holdings; with Chris Reyes gave $20.3 million in the 2026 cycle through Oct 2026, per FEC data.",
+   "sources": [
+    "dn-vc26",
+    "dn-wiki-reyes"
+   ]
+  },
+  {
+   "id": "p-isaac-perlmutter",
+   "name": "Isaac Perlmutter",
+   "type": "person",
+   "note": "Former Marvel Entertainment chief who sold his entire 25.6 million-share Disney stake in 2024; gave $10.5 million to a pro-Trump super PAC in the 2020 cycle, per CNBC.",
+   "sources": [
+    "dn-cnbc-perlmutter",
+    "dn-yahoo-perlmutter"
+   ]
+  },
+  {
+   "id": "p-bill-ackman",
+   "name": "Bill Ackman",
+   "type": "person",
+   "note": "Controlling figure of Pershing Square Capital Management, which holds 46.7% of Howard Hughes Holdings; gave $419,600 to the Trump 47 Committee in 2024, per Bloomberg.",
+   "sources": [
+    "dn-bbg24",
+    "dn-hhh-13d26"
+   ]
+  },
+  {
+   "id": "pershing-square",
+   "name": "Pershing Square Capital Management",
+   "type": "financial",
+   "sec": "fin",
+   "note": "Investment adviser controlled by Bill Ackman.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "howard-hughes",
+   "name": "Howard Hughes Holdings",
+   "type": "company",
+   "sec": "other",
+   "note": "Real estate company.",
+   "tk": "HHH",
+   "cik": "1981792"
+  },
+  {
+   "id": "p-kelcy-warren",
+   "name": "Kelcy Warren",
+   "type": "person",
+   "note": "Holder of the controlling interest in the general partner of pipeline operator Energy Transfer; gave about $10.8 million to pro-Trump committees in 2024, per Bloomberg.",
+   "sources": [
+    "dn-bbg24",
+    "dn-et-10k25"
+   ]
+  },
+  {
+   "id": "energy-transfer",
+   "name": "Energy Transfer",
+   "type": "company",
+   "sec": "energy",
+   "note": "Dallas-based pipeline and midstream partnership.",
+   "rev": 85.5,
+   "revSrc": "dn-et-10k25",
+   "revNote": "2025",
+   "tk": "ET",
+   "cik": "1276187"
+  },
+  {
+   "id": "p-thomas-peterffy",
+   "name": "Thomas Peterffy",
+   "type": "person",
+   "note": "Founder and chairman of Interactive Brokers; gave $844,600 to the Trump 47 Committee in 2024, per Bloomberg.",
+   "sources": [
+    "dn-bbg24",
+    "dn-ibkr-proxy26"
+   ]
+  },
+  {
+   "id": "ibg-holdings",
+   "name": "IBG Holdings LLC",
+   "type": "financial",
+   "sec": "fin",
+   "note": "Holding company for the Interactive Brokers stake of Thomas Peterffy, his affiliates and employees; holds all Class B stock.",
+   "tk": null,
+   "cik": null
+  },
+  {
+   "id": "interactive-brokers",
+   "name": "Interactive Brokers Group",
+   "type": "company",
+   "sec": "fin",
+   "note": "Electronic brokerage; controlled company under Nasdaq rules.",
+   "rev": 6.2,
+   "revSrc": "dn-ibkr-10k25",
+   "revNote": "2025 total net revenues",
+   "tk": "IBKR",
+   "cik": "1381197"
+  },
+  {
+   "id": "p-harold-hamm",
+   "name": "Harold Hamm",
+   "type": "person",
+   "note": "Controlling owner of Continental Resources, taken private by the Hamm family in 2022; gave about $1.8 million to pro-Trump committees in 2024, per Bloomberg.",
+   "sources": [
+    "dn-bbg24",
+    "dn-clr-10k22"
+   ]
+  },
+  {
+   "id": "continental-resources",
+   "name": "Continental Resources",
+   "type": "company",
+   "sec": "energy",
+   "note": "Oil and gas producer; delisted in Nov 2022 after a take-private by the Hamm Family.",
+   "rev": 9.47,
+   "revSrc": "dn-clr-10k22",
+   "revNote": "2022",
+   "tk": null,
+   "cik": "732834"
+  },
+  {
+   "id": "p-jeffery-hildebrand",
+   "name": "Jeffery Hildebrand",
+   "type": "person",
+   "note": "Co-founder and sole owner of oil and gas producer Hilcorp; gave about $515,000 to the Trump 47 Committee in 2024, per Bloomberg.",
+   "sources": [
+    "dn-bbg24",
+    "dn-wiki-hilcorp"
+   ]
+  },
+  {
+   "id": "hilcorp",
+   "name": "Hilcorp Energy",
+   "type": "company",
+   "sec": "energy",
+   "note": "Privately held oil and gas producer co-founded by Jeffery Hildebrand in 1989.",
+   "tk": null,
+   "cik": null
+  }
+ ],
+ "links": [
+  {
+   "from": "p-miriam-adelson",
+   "to": "las-vegas-sands",
+   "kind": "shares",
+   "pct": 51.4,
+   "maj": true,
+   "src": "dn-lvs-proxy26",
+   "basis": "2026-03-16",
+   "note": "Beneficially owns 51.4%; with two Sheldon G. Adelson 2007 trusts (13.2% each) and others, part of a group controlling the company."
+  },
+  {
+   "from": "p-miriam-adelson",
+   "to": "dallas-mavericks",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "dn-nbc-mavs",
+   "basis": "2023-11",
+   "note": "Adelson and Dumont families hold majority ownership; exact split not published."
+  },
+  {
+   "from": "f-uihlein",
+   "to": "uline",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "dn-wiki-uline",
+   "basis": "2021-08",
+   "note": "Owned by the Uihlein family; ProPublica reported the couple held a majority as of Aug 2021."
+  },
+  {
+   "from": "p-jeff-yass",
+   "to": "f-susquehanna",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "dn-inq-yass",
+   "basis": "2024",
+   "note": "Co-founder (1987); personal ownership share not published."
+  },
+  {
+   "from": "f-susquehanna",
+   "to": "bytedance",
+   "kind": "shares",
+   "pct": 15,
+   "maj": false,
+   "src": "dn-inq-yass",
+   "basis": "2024",
+   "note": "Reported stake of about 15% (WSJ via Inquirer); Fortune values Yass's share at about $15 billion."
+  },
+  {
+   "from": "p-ken-griffin",
+   "to": "citadel",
+   "kind": "shares",
+   "pct": 85,
+   "maj": true,
+   "src": "dn-bbg-griffin",
+   "basis": "2025",
+   "note": "Bloomberg estimate based on ADV filings and ratings reports."
+  },
+  {
+   "from": "p-ken-griffin",
+   "to": "citadel-securities",
+   "kind": "shares",
+   "pct": 80,
+   "maj": true,
+   "src": "dn-bbg-griffin",
+   "basis": "2025",
+   "note": "Bloomberg estimate."
+  },
+  {
+   "from": "p-paul-singer",
+   "to": "elliott-management",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "dn-wiki-elliott",
+   "basis": "2026",
+   "note": "Founder; one of seven equity partners; ownership split not published."
+  },
+  {
+   "from": "p-dustin-moskovitz",
+   "to": "asana",
+   "kind": "votes",
+   "pct": 74.2,
+   "maj": true,
+   "src": "dn-asan-proxy26",
+   "basis": "2026-03-23",
+   "note": "Holds 87.0% of Class B and 38.6% of Class A shares, 74.2% of total voting power."
+  },
+  {
+   "from": "p-dustin-moskovitz",
+   "to": "asana",
+   "kind": "shares",
+   "pct": 53,
+   "maj": true,
+   "src": "dn-wiki-moskovitz",
+   "basis": "2025-06",
+   "note": "About 53% stake when he stepped down as CEO in June 2025."
+  },
+  {
+   "from": "p-stephen-schwarzman",
+   "to": "blackstone",
+   "kind": "votes",
+   "pct": null,
+   "maj": true,
+   "src": "dn-bx-10k25",
+   "basis": "2026-02",
+   "note": "Controls Blackstone Group Management L.L.C., holder of the Series II preferred share; also holds 52.2% of Blackstone Holdings partnership units."
+  },
+  {
+   "from": "p-tim-dunn",
+   "to": "crownquest",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "dn-wiki-dunn",
+   "basis": "2026",
+   "note": "Founder; ownership share not published."
+  },
+  {
+   "from": "p-robert-bigelow",
+   "to": "budget-suites",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "dn-wiki-bigelow",
+   "basis": "2026",
+   "note": "Owned by Robert Bigelow."
+  },
+  {
+   "from": "p-robert-bigelow",
+   "to": "bigelow-aerospace",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "dn-wiki-bigelow",
+   "basis": "2020",
+   "note": "Founder and owner."
+  },
+  {
+   "from": "p-diane-hendricks",
+   "to": "abc-supply",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "dn-wiki-hendricks",
+   "basis": "2026",
+   "note": "Owner and chairperson."
+  },
+  {
+   "from": "p-diane-hendricks",
+   "to": "hendricks-holding",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "dn-wiki-hendricks",
+   "basis": "2026",
+   "note": "Owner."
+  },
+  {
+   "from": "p-fred-eychaner",
+   "to": "newsweb",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "dn-wiki-eychaner",
+   "basis": "2026",
+   "note": "Founder of predecessor company and chairman; ownership share not published."
+  },
+  {
+   "from": "p-warren-stephens",
+   "to": "stephens-inc",
+   "kind": "shares",
+   "pct": 100,
+   "maj": true,
+   "src": "dn-wiki-stephens",
+   "basis": "2006",
+   "note": "Acquired 100% in 2006; described as family-owned in 2025."
+  },
+  {
+   "from": "p-chris-larsen",
+   "to": "ripple",
+   "kind": "shares",
+   "pct": 18,
+   "maj": false,
+   "src": "dn-bbg-larsen",
+   "basis": "2025",
+   "note": "Bloomberg estimate; also holds about 2.65 billion XRP tokens."
+  },
+  {
+   "from": "f-pratt",
+   "to": "visy",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "dn-wiki-visy",
+   "basis": "2026",
+   "note": "Privately owned by the Pratt family; led by Richard Pratt until 2009 and Anthony Pratt since."
+  },
+  {
+   "from": "p-thomas-klingenstein",
+   "to": "cohen-klingenstein",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "dn-wiki-klingenstein",
+   "basis": "2026",
+   "note": "Principal owner with George M. Cohen; split not published."
+  },
+  {
+   "from": "p-jb-pritzker",
+   "to": "pritzker-group",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "dn-booth-pritzker",
+   "basis": "2026",
+   "note": "Co-founder with Tony Pritzker; ownership split not published."
+  },
+  {
+   "from": "waltons",
+   "to": "arvest-bank",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "dn-wiki-arvest",
+   "basis": "2026",
+   "note": "Almost entirely owned by the Walton family."
+  },
+  {
+   "from": "p-daniel-loeb",
+   "to": "third-point",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "dn-wiki-thirdpoint",
+   "basis": "2024",
+   "note": "Founder; employee-owned firm, his share not published."
+  },
+  {
+   "from": "p-ben-horowitz",
+   "to": "a16z",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "dn-wiki-a16z",
+   "basis": "2026",
+   "note": "Co-founder; ownership split not published."
+  },
+  {
+   "from": "p-marc-andreessen",
+   "to": "a16z",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "dn-wiki-a16z",
+   "basis": "2026",
+   "note": "Co-founder; ownership split not published."
+  },
+  {
+   "from": "p-george-soros",
+   "to": "soros-fund-management",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "dn-wiki-sfm",
+   "basis": "2023",
+   "note": "Founder; structured as the Soros family office."
+  },
+  {
+   "from": "winklevoss-capital-fund",
+   "to": "gemini",
+   "kind": "votes",
+   "pct": 94.5,
+   "maj": true,
+   "src": "dn-gemi-proxy26",
+   "basis": "2026-04",
+   "note": "Holds 100% of Class B (10 votes per share), 94.5% of total voting power."
+  },
+  {
+   "from": "p-cameron-winklevoss",
+   "to": "winklevoss-capital-fund",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "dn-gemi-proxy26",
+   "basis": "2026-04",
+   "note": "Co-manager of the fund's managing entity with Tyler Winklevoss; shares voting and dispositive power."
+  },
+  {
+   "from": "p-tyler-winklevoss",
+   "to": "winklevoss-capital-fund",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "dn-gemi-proxy26",
+   "basis": "2026-04",
+   "note": "Co-manager of the fund's managing entity with Cameron Winklevoss; shares voting and dispositive power."
+  },
+  {
+   "from": "p-greg-brockman",
+   "to": "openai",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "dn-ap-brockman",
+   "basis": "2026-05",
+   "note": "Co-founder; stake valued at nearly $30 billion, percentage not disclosed."
+  },
+  {
+   "from": "p-stephen-mandel",
+   "to": "lone-pine-capital",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "dn-wiki-lonepine",
+   "basis": "2025",
+   "note": "Founder; stepped back from day-to-day management in 2019; ownership not published."
+  },
+  {
+   "from": "f-ricketts",
+   "to": "chicago-cubs",
+   "kind": "shares",
+   "pct": 95,
+   "maj": true,
+   "src": "dn-wiki-ricketts",
+   "basis": "2009-10",
+   "note": "Acquired 95% controlling interest in 2009."
+  },
+  {
+   "from": "p-bill-ackman",
+   "to": "pershing-square",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "dn-hhh-13d26",
+   "basis": "2026-06-04",
+   "note": "Controls the adviser through Pershing Square Inc. and related entities; listed as a reporting person."
+  },
+  {
+   "from": "pershing-square",
+   "to": "howard-hughes",
+   "kind": "shares",
+   "pct": 46.7,
+   "maj": true,
+   "src": "dn-hhh-13d26",
+   "basis": "2026-06-04",
+   "note": "27.85 million shares (46.7%), including 9 million held by Pershing Square HHH Holdings."
+  },
+  {
+   "from": "p-kelcy-warren",
+   "to": "energy-transfer",
+   "kind": "shares",
+   "pct": 8.9,
+   "maj": false,
+   "src": "dn-et-10k25",
+   "basis": "2026-02-13",
+   "note": "306 million common units (8.9%), largely via Kelcy Warren Partners entities."
+  },
+  {
+   "from": "p-kelcy-warren",
+   "to": "energy-transfer",
+   "kind": "votes",
+   "pct": 27,
+   "maj": true,
+   "src": "dn-et-10k25",
+   "basis": "2026-02-13",
+   "note": "Owns all Class A units; combined voting interest of 27%; holds controlling interest in the general partner."
+  },
+  {
+   "from": "p-thomas-peterffy",
+   "to": "ibg-holdings",
+   "kind": "shares",
+   "pct": 91.6,
+   "maj": true,
+   "src": "dn-ibkr-proxy26",
+   "basis": "2026-03",
+   "note": "Peterffy and affiliates own about 91.6% of Holdings and all of its voting membership interests."
+  },
+  {
+   "from": "ibg-holdings",
+   "to": "interactive-brokers",
+   "kind": "votes",
+   "pct": 73.7,
+   "maj": true,
+   "src": "dn-ibkr-proxy26",
+   "basis": "2026-03",
+   "note": "Class B stock carries about 73.7% of combined voting power; Holdings also owns about 73.7% of operating company IBG LLC."
+  },
+  {
+   "from": "p-harold-hamm",
+   "to": "continental-resources",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "dn-clr-10k22",
+   "basis": "2022-11",
+   "note": "Wholly owned by Hamm and family members and their affiliated entities."
+  },
+  {
+   "from": "p-jeffery-hildebrand",
+   "to": "hilcorp",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "dn-wiki-hilcorp",
+   "basis": "2026",
+   "note": "Bought out his partner for sole ownership."
+  }
+ ],
+ "roles": [
+  {
+   "person": "p-timothy-mellon",
+   "org": "pan-am-systems",
+   "orgName": "Pan Am Systems",
+   "title": "Former owner (sold to CSX in 2022)",
+   "src": "dn-wiki-panam"
+  },
+  {
+   "person": "p-richard-uihlein",
+   "org": "uline",
+   "orgName": "Uline",
+   "title": "Co-founder and chairman",
+   "src": "dn-wiki-uline"
+  },
+  {
+   "person": "p-elizabeth-uihlein",
+   "org": "uline",
+   "orgName": "Uline",
+   "title": "Co-founder, president and CEO",
+   "src": "dn-wiki-uline"
+  },
+  {
+   "person": "p-ken-griffin",
+   "org": "citadel",
+   "orgName": "Citadel",
+   "title": "Founder and CEO",
+   "src": "dn-wiki-griffin"
+  },
+  {
+   "person": "p-paul-singer",
+   "org": "elliott-management",
+   "orgName": "Elliott Investment Management",
+   "title": "Founder, co-CEO and co-CIO",
+   "src": "dn-wiki-elliott"
+  },
+  {
+   "person": "p-dustin-moskovitz",
+   "org": "asana",
+   "orgName": "Asana",
+   "title": "Co-founder; board chair (CEO until 2025)",
+   "src": "dn-wiki-moskovitz"
+  },
+  {
+   "person": "p-tim-dunn",
+   "org": "crownquest",
+   "orgName": "CrownQuest Operating",
+   "title": "Founder and CEO",
+   "src": "dn-wiki-dunn"
+  },
+  {
+   "person": "p-diane-hendricks",
+   "org": "abc-supply",
+   "orgName": "ABC Supply",
+   "title": "Co-founder and chair",
+   "src": "dn-wiki-hendricks"
+  },
+  {
+   "person": "p-fred-eychaner",
+   "org": "newsweb",
+   "orgName": "Newsweb Corporation",
+   "title": "Chairman",
+   "src": "dn-wiki-eychaner"
+  },
+  {
+   "person": "p-reid-hoffman",
+   "org": "greylock",
+   "orgName": "Greylock Partners",
+   "title": "Venture partner",
+   "src": "dn-wiki-hoffman"
+  },
+  {
+   "person": "p-reid-hoffman",
+   "org": "msft",
+   "orgName": "Microsoft",
+   "title": "Director (since 2017)",
+   "src": "dn-wiki-hoffman"
+  },
+  {
+   "person": "p-warren-stephens",
+   "org": "stephens-inc",
+   "orgName": "Stephens Inc.",
+   "title": "Chairman (CEO until 2025)",
+   "src": "dn-wiki-stephens"
+  },
+  {
+   "person": "p-jim-simons",
+   "org": "f-renaissance-technologies",
+   "orgName": "Renaissance Technologies",
+   "title": "Founder and former chairman (died 2024)",
+   "src": "dn-wiki-simons"
+  },
+  {
+   "person": "p-chris-larsen",
+   "org": "ripple",
+   "orgName": "Ripple",
+   "title": "Co-founder and executive chairman",
+   "src": "dn-bbg-larsen"
+  },
+  {
+   "person": "p-anthony-pratt",
+   "org": "visy",
+   "orgName": "Visy / Pratt Industries",
+   "title": "Global executive chairman",
+   "src": "dn-wiki-visy"
+  },
+  {
+   "person": "p-jim-walton",
+   "org": "arvest-bank",
+   "orgName": "Arvest Bank",
+   "title": "Former CEO; chairman",
+   "src": "dn-wiki-jimwalton"
+  },
+  {
+   "person": "p-jim-walton",
+   "org": "walmart",
+   "orgName": "Walmart",
+   "title": "Director (since 2005)",
+   "src": "dn-wiki-jimwalton"
+  },
+  {
+   "person": "p-bernard-marcus",
+   "org": "homedepot",
+   "orgName": "The Home Depot",
+   "title": "Co-founder; CEO and chairman until 2002",
+   "src": "dn-fortune-marcus"
+  },
+  {
+   "person": "p-daniel-loeb",
+   "org": "third-point",
+   "orgName": "Third Point",
+   "title": "Founder, CEO and CIO",
+   "src": "dn-wiki-thirdpoint"
+  },
+  {
+   "person": "p-alex-soros",
+   "org": "open-society-foundations",
+   "orgName": "Open Society Foundations",
+   "title": "Chair",
+   "src": "dn-bbg-soros"
+  },
+  {
+   "person": "p-tyler-winklevoss",
+   "org": "gemini",
+   "orgName": "Gemini",
+   "title": "CEO and director",
+   "src": "dn-gemi-proxy26"
+  },
+  {
+   "person": "p-cameron-winklevoss",
+   "org": "gemini",
+   "orgName": "Gemini",
+   "title": "President and director",
+   "src": "dn-gemi-proxy26"
+  },
+  {
+   "person": "p-greg-brockman",
+   "org": "openai",
+   "orgName": "OpenAI",
+   "title": "Co-founder and president",
+   "src": "dn-ap-brockman"
+  },
+  {
+   "person": "p-steve-wynn",
+   "org": "wynn-resorts",
+   "orgName": "Wynn Resorts",
+   "title": "Founder; former chairman and CEO (sold all shares 2018)",
+   "src": "dn-news3lv-wynn"
+  },
+  {
+   "person": "p-chris-reyes",
+   "org": "reyes-holdings",
+   "orgName": "Reyes Holdings",
+   "title": "Co-chairman",
+   "src": "dn-wiki-reyes"
+  },
+  {
+   "person": "p-jude-reyes",
+   "org": "reyes-holdings",
+   "orgName": "Reyes Holdings",
+   "title": "Co-chairman",
+   "src": "dn-wiki-reyes"
+  }
+ ],
+ "gaps": [
+  "FEC API not usable here: no API key file at /tmp/wvpol/tools/.fec_key and DEMO_KEY was rate-limited; OpenSecrets pages were not fetchable. Giving totals come from secondary FEC/OpenSecrets-based compilations, so no official FEC source key is attached to any total.",
+  "Could not assemble a full top-75 list; covered the top ~15 of 2024 (OpenSecrets/PoliStack), the individual top-50 of the 2026 cycle (Visual Capitalist/Al Jazeera, Oct 26, 2026) and the lead's named donors. Ranks ~25-75 of 2024 are missing.",
+  "Existing people not re-added; their giving for the merge step: Elon Musk 2024 >$291M (OpenSecrets via dn-os24), 2026 $446M (dn-vc26); Michael Bloomberg 2024 $64M (dn-os24), 2026 $84.2M (dn-vc26); Marc Andreessen 2026 $92.2M with Ben Horowitz (dn-vc26); Reed Hastings 2024 $14.1M (dn-ps24); Larry Ellison 2024 $18M (dn-ttv24); Barry Diller 2024 $17M (dn-ttv24).",
+  "Musk holdings not in existing.tsv (xAI/X, Neuralink, The Boring Company) were left to the billionaires lane.",
+  "Ken Langone (Invemed, founded 1974) left out: no sourced 2024/2026 giving total found.",
+  "Linda McMahon ($24.3M, 2024), Deborah Simon ($22.1M 2024; $20.8M 2026), Vivek Ramaswamy, Nicole Shanahan, Kathryn Murdoch, Shirley Ryan, Marjorie Buckley, Gavin de Becker, Jan Koum, Woody Johnson and Andy Beal not added: holdings not sourced in time, or they are candidates/officials giving to their own campaigns.",
+  "Personal stake percentages not published for: Jeff Yass in Susquehanna, Paul Singer in Elliott, Fred Eychaner in Newsweb, Tim Dunn in CrownQuest, the Pritzker brothers in Pritzker Group, Andreessen/Horowitz in a16z.",
+  "Joe Ricketts's current Charles Schwab stake (from the TD Ameritrade sale) is not in the Schwab proxy's 5% table; not recorded.",
+  "Arvest Bank chairmanship is unclear: Wikipedia lists Jim Walton as chairman, but a Mar 2024 Talk Business report says Kevin Sabin became chairman.",
+  "Timothy Mellon's holdings since the 2022 Pan Am Systems sale are not disclosed; only the former ownership is recorded.",
+  "Dallas Mavericks: the Adelson/Dumont split and Mark Cuban's retained stake are not published.",
+  "Citadel/Citadel Securities ownership is from Bloomberg estimates (85%/80%); Wikipedia gives 80% and 85% in different places.",
+  "PoliStack's 2024 table is an FEC-derived third-party compilation and is internally inconsistent in places (e.g., Hoffman $27.3M vs $35.9M)."
+ ]
+}

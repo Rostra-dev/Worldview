@@ -587,6 +587,8 @@ function verdict(id){const n=E[id],os=owners(id),cs=os.filter(ctl);
   const top=os.find(l=>l.pct!=null&&E[l.from].type!=='crowd')||os.find(l=>l.pct!=null),grp=os.find(l=>l.pct!=null&&E[l.from].type==='crowd'&&top&&l.pct>top.pct);
   if(top)return `No single owner controls ${esc(n.name)}. Its largest holder is ${the(top.from)}, with ${esc(top.pct)}% of its ${top.kind==='votes'?'votes':'shares'}.${grp?` ${esc(E[grp.from].name)} together hold ${esc(grp.pct)}%.`:''}`;
   const np=os.filter(l=>l.pct==null&&l.kind==='shares');
+  const inv=np.filter(l=>!['person','family','trust','state'].includes(E[l.from].type));
+  if(inv.length){const ppl=np.filter(l=>!inv.includes(l)),nm=[...ppl,...inv].map(l=>the(l.from)),sh=nm.slice(0,5),more=nm.length-sh.length;return `Its ${ppl.length?'founders and backers':'backers'} include ${list(more?[...sh,`${more} others`]:sh)}. Their stakes aren’t published, and none is known to control it.`}
   if(np.length)return `Owned by ${list(np.map(l=>the(l.from)))}. How ${np.length>1?'the shares are split':'large their stake is'} isn’t published.`;
   const h=OUT[id]||[];
   if(h.length&&n.type!=='company')return `${(n.type==='family'||n.type==='trust')&&!/^the /i.test(n.name)?'The ':''}${esc(n.name)} sits at the top of its chain here. It holds stakes in ${h.length} ${h.length===1?'company':'companies and brands'} on this site${h.filter(ctl).length?` and controls ${h.filter(ctl).length}`:''}.`;

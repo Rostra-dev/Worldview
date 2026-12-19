@@ -1,0 +1,3021 @@
+{
+ "lane": "billionaires",
+ "sources": {
+  "ibkrpx": {
+   "title": "Interactive Brokers Group: 2026 proxy statement (DEF 14A), ownership as of Mar 9, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000066/ibkr-20260311.htm",
+   "official": true
+  },
+  "ibkr10k": {
+   "title": "Interactive Brokers Group: 2025 Form 10-K (net revenues)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/",
+   "official": true
+  },
+  "bx10k": {
+   "title": "Blackstone Inc.: 2025 Form 10-K, Item 12 ownership as of Feb 20, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm",
+   "official": true
+  },
+  "wmgpx": {
+   "title": "Warner Music Group: 2026 proxy statement, ownership as of Jan 6, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1319161/000114036126001664/ny20057694x1_def14a.htm",
+   "official": true
+  },
+  "wmg10k": {
+   "title": "Warner Music Group: fiscal 2026 Form 10-K (revenue)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1319161/000131916126000042/",
+   "official": true
+  },
+  "lybpx": {
+   "title": "LyondellBasell: 2026 proxy statement, ownership as of Apr 1, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1489393/000130817926000250/lyb014791-def14a.htm",
+   "official": true
+  },
+  "uipx": {
+   "title": "Ubiquiti: 2026 proxy statement, ownership as of Oct 16, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000063/ubnt-20261023.htm",
+   "official": true
+  },
+  "ui10k": {
+   "title": "Ubiquiti: fiscal 2026 Form 10-K (revenue)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000056/",
+   "official": true
+  },
+  "lvspx": {
+   "title": "Las Vegas Sands: 2026 proxy statement, ownership as of Mar 16, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000031/lvs-20260401.htm",
+   "official": true
+  },
+  "foxpx": {
+   "title": "Fox Corporation: 2026 proxy statement, Class B ownership per Schedule 13D/A of Jun 16, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026062480/fox-20260917.htm",
+   "official": true
+  },
+  "nwspx": {
+   "title": "News Corp: 2026 proxy statement, Class B ownership",
+   "url": "https://www.sec.gov/Archives/edgar/data/1564708/000110465926109969/tm2624691-1_def14a.htm",
+   "official": true
+  },
+  "cvnapx": {
+   "title": "Carvana: 2026 proxy statement, ownership as of Mar 10, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082026000024/cvna-20260325.htm",
+   "official": true
+  },
+  "crkpx": {
+   "title": "Comstock Resources: 2026 proxy statement, ownership as of Apr 7, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/23194/000119312526170561/crk-20260422.htm",
+   "official": true
+  },
+  "crk10k": {
+   "title": "Comstock Resources: 2025 Form 10-K (revenue)",
+   "url": "https://www.sec.gov/Archives/edgar/data/23194/000119312526059001/",
+   "official": true
+  },
+  "rktpx": {
+   "title": "Rocket Companies: 2026 proxy statement, ownership as of Apr 15, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528426000056/rkt-20260428.htm",
+   "official": true
+  },
+  "rkt10k": {
+   "title": "Rocket Companies: 2025 Form 10-K (revenue net of interest expense)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000162828026013283/",
+   "official": true
+  },
+  "sympx": {
+   "title": "Symbotic: 2026 proxy statement, ownership as of Jan 6, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312526015381/sym-20260116.htm",
+   "official": true
+  },
+  "sym10k": {
+   "title": "Symbotic: fiscal 2026 Form 10-K (revenue)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/",
+   "official": true
+  },
+  "hcapx": {
+   "title": "HCA Healthcare: 2026 proxy statement (Frist Group ~32% as of Feb 23, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526106142/d939252ddef14a.htm",
+   "official": true
+  },
+  "bokfpx": {
+   "title": "BOK Financial: 2026 proxy statement (George B. Kaiser 62.50%)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875357/000087535726000023/bokf-20260318.htm",
+   "official": true
+  },
+  "eepx": {
+   "title": "Excelerate Energy: 2026 proxy statement, voting power as of Apr 7, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1888447/000119312526159047/ee-20260416.htm",
+   "official": true
+  },
+  "ee10k": {
+   "title": "Excelerate Energy: 2025 Form 10-K (revenue)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1888447/000119312526078407/",
+   "official": true
+  },
+  "vgpx": {
+   "title": "Venture Global: 2026 proxy statement (Class B ownership and voting power)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000026/vg-20260407.htm",
+   "official": true
+  },
+  "smmtpx": {
+   "title": "Summit Therapeutics: 2026 proxy statement (beneficial ownership)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1599298/000119312526424642/d126889ddef14a.htm",
+   "official": true
+  },
+  "qxopx": {
+   "title": "QXO: 2026 proxy statement (Jacobs Private Equity II beneficial ownership)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1236275/000110465926033501/tm267778-6_def14a.htm",
+   "official": true
+  },
+  "qxo10k": {
+   "title": "QXO: 2025 Form 10-K (revenue)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1236275/000162828026012601/",
+   "official": true
+  },
+  "kmipx": {
+   "title": "Kinder Morgan: 2026 proxy statement, ownership as of Mar 16, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000024/kmi-20260401.htm",
+   "official": true
+  },
+  "satspx": {
+   "title": "EchoStar: 2026 proxy statement, voting power as of Sep 4, 2026 record date",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926108960/sats-20261030xdef14a.htm",
+   "official": true
+  },
+  "schwpx": {
+   "title": "Charles Schwab: 2026 proxy statement (beneficial ownership)",
+   "url": "https://www.sec.gov/Archives/edgar/data/316709/000119312526142826/d930509ddef14a.htm",
+   "official": true
+  },
+  "asanpx": {
+   "title": "Asana: 2026 proxy statement (beneficial ownership and voting power)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026025998/asan-20260420.htm",
+   "official": true
+  },
+  "asan10k": {
+   "title": "Asana: fiscal 2026 Form 10-K (revenue, year ended Jan 31, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1477720/000147772026000021/",
+   "official": true
+  },
+  "fangpx": {
+   "title": "Diamondback Energy: 2026 proxy statement, ownership as of Mar 30, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1539838/000130817926000242/fang015366-def14a.htm",
+   "official": true
+  },
+  "apopx": {
+   "title": "Apollo Global Management: 2026 proxy statement (5% stockholders)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858681/000119312526177321/d948913ddef14a.htm",
+   "official": true
+  },
+  "kkrpx": {
+   "title": "KKR & Co.: 2026 information statement (beneficial ownership)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036126007164/ny20061501x2_def14a.htm",
+   "official": true
+  },
+  "clr10k": {
+   "title": "Continental Resources: 2022 Form 10-K (wholly owned by the Hamm Family after Nov 2022 merger)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732834/000095017023003794/ck0000732834-20221231.htm",
+   "official": true
+  },
+  "bigriffin": {
+   "title": "Business Insider (citing Bloomberg Billionaires Index): Griffin to own about 80% of Citadel Securities after Sequoia/Paradigm deal, Jan 2022",
+   "url": "https://www.businessinsider.in/investment/news/ken-griffins-net-worth-jumps-6-5-billion-after-huge-citadel-deal-making-him-the-3rd-richest-person-in-finance-with-28-billion/articleshow/88858720.cms/",
+   "official": false
+  },
+  "fortuneyass": {
+   "title": "Fortune: SIG China, set up by Jeff Yass, invested in ByteDance in 2012 and owns about 15%, Mar 2024",
+   "url": "https://fortune.com/2024/03/13/tiktok-billionaire-jeff-yass-biggest-donor-2024-election/",
+   "official": false
+  },
+  "tcschmidt": {
+   "title": "TechCrunch: Eric Schmidt takes a controlling stake in Relativity Space and becomes CEO, Mar 2025",
+   "url": "https://techcrunch.com/2025/03/10/eric-schmidt-joins-relativity-space-as-ceo/",
+   "official": false
+  },
+  "f400": {
+   "title": "Forbes 400 (2026) ranking, Sep 2026",
+   "url": "https://www.forbes.com/forbes-400/",
+   "official": false
+  },
+  "fb-steve-ballmer": {
+   "title": "Forbes: Steve Ballmer profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/steve-ballmer/",
+   "official": false
+  },
+  "fb-thomas-peterffy": {
+   "title": "Forbes: Thomas Peterffy profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/thomas-peterffy/",
+   "official": false
+  },
+  "fb-julia-koch": {
+   "title": "Forbes: Julia Koch profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/julia-koch/",
+   "official": false
+  },
+  "fb-jeff-yass": {
+   "title": "Forbes: Jeff Yass profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/jeff-yass/",
+   "official": false
+  },
+  "fb-arthur-dantchik": {
+   "title": "Forbes: Arthur Dantchik profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/arthur-dantchik/",
+   "official": false
+  },
+  "fb-ken-griffin": {
+   "title": "Forbes: Ken Griffin profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/ken-griffin/",
+   "official": false
+  },
+  "fb-stephen-schwarzman": {
+   "title": "Forbes: Stephen Schwarzman profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/stephen-schwarzman/",
+   "official": false
+  },
+  "fb-abigail-johnson": {
+   "title": "Forbes: Abigail Johnson profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/abigail-johnson/",
+   "official": false
+  },
+  "fb-edward-johnson-iv": {
+   "title": "Forbes: Edward Johnson IV profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/edward-johnson-iv/",
+   "official": false
+  },
+  "fb-elizabeth-johnson": {
+   "title": "Forbes: Elizabeth Johnson profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/elizabeth-johnson/",
+   "official": false
+  },
+  "fb-eric-schmidt": {
+   "title": "Forbes: Eric Schmidt profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/eric-schmidt/",
+   "official": false
+  },
+  "fb-peter-thiel": {
+   "title": "Forbes: Peter Thiel profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/peter-thiel/",
+   "official": false
+  },
+  "fb-melinda-french-gates": {
+   "title": "Forbes: Melinda French Gates profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/melinda-french-gates/",
+   "official": false
+  },
+  "fb-henry-samueli": {
+   "title": "Forbes: Henry Samueli profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/henry-samueli/",
+   "official": false
+  },
+  "fb-miriam-adelson": {
+   "title": "Forbes: Miriam Adelson profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/miriam-adelson/",
+   "official": false
+  },
+  "fb-john-tu": {
+   "title": "Forbes: John Tu profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/john-tu/",
+   "official": false
+  },
+  "fb-david-sun": {
+   "title": "Forbes: David Sun profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/david-sun/",
+   "official": false
+  },
+  "fb-robert-pera": {
+   "title": "Forbes: Robert Pera profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/robert-pera/",
+   "official": false
+  },
+  "fb-david-tepper": {
+   "title": "Forbes: David Tepper profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/david-tepper/",
+   "official": false
+  },
+  "fb-israel-englander": {
+   "title": "Forbes: Israel Englander profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/israel-englander/",
+   "official": false
+  },
+  "fb-stanley-kroenke": {
+   "title": "Forbes: Stan Kroenke profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/stanley-kroenke/",
+   "official": false
+  },
+  "fb-steve-cohen": {
+   "title": "Forbes: Steve Cohen profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/steve-cohen/",
+   "official": false
+  },
+  "fb-greg-brockman": {
+   "title": "Forbes: Greg Brockman profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/greg-brockman/",
+   "official": false
+  },
+  "fb-ernest-garcia-ii": {
+   "title": "Forbes: Ernest Garcia II profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/ernest-garcia-ii/",
+   "official": false
+  },
+  "fb-diane-hendricks": {
+   "title": "Forbes: Diane Hendricks profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/diane-hendricks/",
+   "official": false
+  },
+  "fb-jerry-jones": {
+   "title": "Forbes: Jerry Jones profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/jerry-jones/",
+   "official": false
+  },
+  "fb-brett-adcock": {
+   "title": "Forbes: Brett Adcock profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/brett-adcock/",
+   "official": false
+  },
+  "fb-john-doerr": {
+   "title": "Forbes: John Doerr profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/john-doerr/",
+   "official": false
+  },
+  "fb-douglas-leone": {
+   "title": "Forbes: Douglas Leone profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/douglas-leone/",
+   "official": false
+  },
+  "fb-rick-cohen": {
+   "title": "Forbes: Rick Cohen profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/rick-cohen/",
+   "official": false
+  },
+  "fb-stephen-ross": {
+   "title": "Forbes: Stephen Ross profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/stephen-ross/",
+   "official": false
+  },
+  "fb-todd-graves": {
+   "title": "Forbes: Todd Graves profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/todd-graves/",
+   "official": false
+  },
+  "fb-donald-bren": {
+   "title": "Forbes: Donald Bren profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/donald-bren/",
+   "official": false
+  },
+  "fb-philip-anschutz": {
+   "title": "Forbes: Philip Anschutz profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/philip-anschutz/",
+   "official": false
+  },
+  "fb-harold-hamm": {
+   "title": "Forbes: Harold Hamm profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/harold-hamm/",
+   "official": false
+  },
+  "fb-edwin-chen": {
+   "title": "Forbes: Edwin Chen profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/edwin-chen/",
+   "official": false
+  },
+  "fb-eric-smidt": {
+   "title": "Forbes: Eric Smidt profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/eric-smidt/",
+   "official": false
+  },
+  "fb-antonio-gracias": {
+   "title": "Forbes: Antonio Gracias profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/antonio-gracias/",
+   "official": false
+  },
+  "fb-josh-kushner": {
+   "title": "Forbes: Josh Kushner profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/josh-kushner/",
+   "official": false
+  },
+  "fb-george-kaiser": {
+   "title": "Forbes: George Kaiser profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/george-kaiser/",
+   "official": false
+  },
+  "fb-shahid-khan": {
+   "title": "Forbes: Shahid Khan profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/shahid-khan/",
+   "official": false
+  },
+  "fb-peter-mallouk": {
+   "title": "Forbes: Peter Mallouk profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/peter-mallouk/",
+   "official": false
+  },
+  "fb-robert-kraft": {
+   "title": "Forbes: Robert Kraft profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/robert-kraft/",
+   "official": false
+  },
+  "fb-laurene-powell-jobs": {
+   "title": "Forbes: Laurene Powell Jobs profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/laurene-powell-jobs/",
+   "official": false
+  },
+  "fb-josh-harris": {
+   "title": "Forbes: Josh Harris profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/josh-harris/",
+   "official": false
+  },
+  "fb-ken-fisher": {
+   "title": "Forbes: Ken Fisher profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/ken-fisher/",
+   "official": false
+  },
+  "fb-george-roberts": {
+   "title": "Forbes: George Roberts profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/george-roberts/",
+   "official": false
+  },
+  "fb-henry-kravis": {
+   "title": "Forbes: Henry Kravis profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/henry-kravis/",
+   "official": false
+  },
+  "fb-charles-schwab": {
+   "title": "Forbes: Charles Schwab profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/charles-schwab/",
+   "official": false
+  },
+  "fb-jeffery-hildebrand": {
+   "title": "Forbes: Jeffery Hildebrand profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/jeffery-hildebrand/",
+   "official": false
+  },
+  "fb-robert-duggan": {
+   "title": "Forbes: Robert Duggan profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/robert-duggan/",
+   "official": false
+  },
+  "fb-brad-jacobs": {
+   "title": "Forbes: Brad Jacobs profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/brad-jacobs/",
+   "official": false
+  },
+  "fb-arthur-blank": {
+   "title": "Forbes: Arthur Blank profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/arthur-blank/",
+   "official": false
+  },
+  "fb-richard-kinder": {
+   "title": "Forbes: Richard Kinder profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/richard-kinder/",
+   "official": false
+  },
+  "fb-dan-friedkin": {
+   "title": "Forbes: Dan Friedkin profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/dan-friedkin/",
+   "official": false
+  },
+  "fb-tilman-fertitta": {
+   "title": "Forbes: Tilman Fertitta profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/tilman-fertitta/",
+   "official": false
+  },
+  "fb-andrew-beal": {
+   "title": "Forbes: Andrew Beal profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/andrew-beal/",
+   "official": false
+  },
+  "fb-john-paulson": {
+   "title": "Forbes: John Paulson profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/john-paulson/",
+   "official": false
+  },
+  "fb-david-steward": {
+   "title": "Forbes: David Steward profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/david-steward/",
+   "official": false
+  },
+  "fb-jimmy-haslam": {
+   "title": "Forbes: Jimmy Haslam profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/jimmy-haslam/",
+   "official": false
+  },
+  "fb-terrence-pegula": {
+   "title": "Forbes: Terry Pegula profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/terrence-pegula/",
+   "official": false
+  },
+  "fb-elon-musk": {
+   "title": "Forbes: Elon Musk profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/elon-musk/",
+   "official": false
+  },
+  "fb-jeff-bezos": {
+   "title": "Forbes: Jeff Bezos profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/jeff-bezos/",
+   "official": false
+  },
+  "fb-michael-dell": {
+   "title": "Forbes: Michael Dell profile and Forbes 400 bio, Sep 2026",
+   "url": "https://www.forbes.com/profile/michael-dell/",
+   "official": false
+  }
+ },
+ "entities": [
+  {
+   "id": "p-steve-ballmer",
+   "name": "Steve Ballmer",
+   "type": "person",
+   "note": "Microsoft CEO from 2000 to 2014; bought the Los Angeles Clippers in 2014."
+  },
+  {
+   "id": "la-clippers",
+   "name": "Los Angeles Clippers",
+   "type": "company",
+   "note": "NBA team bought by Steve Ballmer for $2 billion in 2014.",
+   "sec": "media"
+  },
+  {
+   "id": "p-thomas-peterffy",
+   "name": "Thomas Peterffy",
+   "type": "person",
+   "note": "Founded Interactive Brokers in 1993 and chairs it."
+  },
+  {
+   "id": "interactive-brokers",
+   "name": "Interactive Brokers Group",
+   "type": "financial",
+   "note": "Electronic brokerage. The listed company owns about 26% of the operating firm IBG LLC; Peterffy’s IBG Holdings owns the rest.",
+   "sec": "fin",
+   "rev": 6.205,
+   "revSrc": "ibkr10k",
+   "revNote": "2025 net revenues",
+   "tk": "IBKR",
+   "cik": "1381197"
+  },
+  {
+   "id": "ibg-holdings",
+   "name": "IBG Holdings LLC",
+   "type": "financial",
+   "note": "Holding company for Interactive Brokers’ founder and employees. It holds about 73.7% of IBG LLC and all 400 Class B shares of Interactive Brokers Group.",
+   "sec": "fin"
+  },
+  {
+   "id": "bse-global",
+   "name": "BSE Global",
+   "type": "company",
+   "note": "Owner of the NBA’s Brooklyn Nets and the WNBA’s New York Liberty.",
+   "sec": "media"
+  },
+  {
+   "id": "ny-giants",
+   "name": "New York Giants",
+   "type": "company",
+   "note": "NFL team.",
+   "sec": "media"
+  },
+  {
+   "id": "p-jeff-yass",
+   "name": "Jeff Yass",
+   "type": "person",
+   "note": "Cofounded trading firm Susquehanna International Group in 1987."
+  },
+  {
+   "id": "p-arthur-dantchik",
+   "name": "Arthur Dantchik",
+   "type": "person",
+   "note": "Cofounded Susquehanna International Group in 1987 with Jeff Yass; a managing director."
+  },
+  {
+   "id": "p-ken-griffin",
+   "name": "Ken Griffin",
+   "type": "person",
+   "note": "Founded hedge fund firm Citadel in 1990; also controls market maker Citadel Securities."
+  },
+  {
+   "id": "citadel",
+   "name": "Citadel",
+   "type": "financial",
+   "note": "Miami-based hedge fund firm founded by Ken Griffin in 1990; manages about $77 billion.",
+   "sec": "fin"
+  },
+  {
+   "id": "p-stephen-schwarzman",
+   "name": "Stephen Schwarzman",
+   "type": "person",
+   "note": "Cofounded Blackstone in 1985; chairman and CEO."
+  },
+  {
+   "id": "bx-group-management",
+   "name": "Blackstone Group Management L.L.C.",
+   "type": "financial",
+   "note": "Owned by Blackstone senior managing directors and controlled by Schwarzman; holds the single Series II preferred share, which carries over 50% of the vote for directors.",
+   "sec": "fin"
+  },
+  {
+   "id": "p-abigail-johnson",
+   "name": "Abigail Johnson",
+   "type": "person",
+   "note": "CEO of Fidelity Investments since 2014 and chairman since 2016; granddaughter of Edward C. Johnson II."
+  },
+  {
+   "id": "p-edward-johnson-iv",
+   "name": "Edward Johnson IV",
+   "type": "person",
+   "note": "President of Pembroke Real Estate, affiliated with Fidelity parent FMR; brother of Abigail Johnson."
+  },
+  {
+   "id": "p-elizabeth-johnson",
+   "name": "Elizabeth Johnson",
+   "type": "person",
+   "note": "Granddaughter of Edward C. Johnson II; sister of Abigail Johnson."
+  },
+  {
+   "id": "p-eric-schmidt",
+   "name": "Eric Schmidt",
+   "type": "person",
+   "note": "Google CEO from 2001 to 2011; left the Alphabet board in 2019."
+  },
+  {
+   "id": "relativity-space",
+   "name": "Relativity Space",
+   "type": "company",
+   "note": "Rocket maker in Long Beach, California.",
+   "sec": "ind"
+  },
+  {
+   "id": "p-len-blavatnik",
+   "name": "Len Blavatnik",
+   "type": "person",
+   "note": "Founder and chairman of Access Industries; bought Warner Music in 2011."
+  },
+  {
+   "id": "access-industries",
+   "name": "Access Industries",
+   "type": "financial",
+   "note": "Privately held industrial group controlled by Len Blavatnik.",
+   "sec": "fin"
+  },
+  {
+   "id": "warner-music-group",
+   "name": "Warner Music Group",
+   "type": "company",
+   "note": "Record labels and music publishing. A controlled company: Access affiliates hold nearly all Class B shares, which have 20 votes each.",
+   "sec": "media",
+   "rev": 7.437,
+   "revSrc": "wmg10k",
+   "revNote": "fiscal year to Sep 30, 2026",
+   "tk": "WMG",
+   "cik": "1319161"
+  },
+  {
+   "id": "p-melinda-french-gates",
+   "name": "Melinda French Gates",
+   "type": "person",
+   "note": "Co-chaired the Gates Foundation until 2024; founded Pivotal Ventures."
+  },
+  {
+   "id": "pivotal-ventures",
+   "name": "Pivotal Ventures",
+   "type": "financial",
+   "note": "Investing, advocacy and philanthropic firm founded by Melinda French Gates.",
+   "sec": "fin"
+  },
+  {
+   "id": "anaheim-ducks",
+   "name": "Anaheim Ducks",
+   "type": "company",
+   "note": "NHL team.",
+   "sec": "media"
+  },
+  {
+   "id": "p-thomas-frist-jr",
+   "name": "Thomas Frist Jr.",
+   "type": "person",
+   "note": "Founded Hospital Corporation of America (HCA) with his father in 1968."
+  },
+  {
+   "id": "f-frist",
+   "name": "Frist family",
+   "type": "family",
+   "note": "Thomas Frist Jr. and relatives; their “Frist Group” can nominate two HCA directors while it holds 3% or more."
+  },
+  {
+   "id": "p-miriam-adelson",
+   "name": "Miriam Adelson",
+   "type": "person",
+   "note": "Widow of Las Vegas Sands founder Sheldon Adelson."
+  },
+  {
+   "id": "dallas-mavericks",
+   "name": "Dallas Mavericks",
+   "type": "company",
+   "note": "NBA team.",
+   "sec": "media"
+  },
+  {
+   "id": "p-david-sun",
+   "name": "David Sun",
+   "type": "person",
+   "note": "Cofounded Kingston Technology with John Tu; its COO."
+  },
+  {
+   "id": "p-john-tu",
+   "name": "John Tu",
+   "type": "person",
+   "note": "Cofounded Kingston Technology with David Sun; its CEO."
+  },
+  {
+   "id": "kingston-technology",
+   "name": "Kingston Technology",
+   "type": "company",
+   "note": "Private maker of memory and storage products in Fountain Valley, California.",
+   "sec": "tech"
+  },
+  {
+   "id": "p-lyndal-stephens-greth",
+   "name": "Lyndal Stephens Greth",
+   "type": "person",
+   "note": "Daughter of Endeavor Energy founder Autry Stephens; chaired Endeavor until its 2024 sale to Diamondback Energy."
+  },
+  {
+   "id": "sgf-fang-holdings",
+   "name": "SGF FANG Holdings, LP",
+   "type": "financial",
+   "note": "Stephens family holding partnership that received Diamondback shares in the 2024 Endeavor sale.",
+   "sec": "fin"
+  },
+  {
+   "id": "p-robert-pera",
+   "name": "Robert Pera",
+   "type": "person",
+   "note": "Founded Ubiquiti in 2005 and is its CEO."
+  },
+  {
+   "id": "ubiquiti",
+   "name": "Ubiquiti",
+   "type": "company",
+   "note": "Maker of wireless networking equipment.",
+   "sec": "tech",
+   "rev": 3.274,
+   "revSrc": "ui10k",
+   "revNote": "fiscal year to Jun 30, 2026",
+   "tk": "UI",
+   "cik": "1511737"
+  },
+  {
+   "id": "memphis-grizzlies",
+   "name": "Memphis Grizzlies",
+   "type": "company",
+   "note": "NBA team.",
+   "sec": "media"
+  },
+  {
+   "id": "p-david-tepper",
+   "name": "David Tepper",
+   "type": "person",
+   "note": "Founded hedge fund firm Appaloosa Management in 1993."
+  },
+  {
+   "id": "carolina-panthers",
+   "name": "Carolina Panthers",
+   "type": "company",
+   "note": "NFL team.",
+   "sec": "media"
+  },
+  {
+   "id": "p-israel-englander",
+   "name": "Israel Englander",
+   "type": "person",
+   "note": "Founded hedge fund firm Millennium Management in 1989."
+  },
+  {
+   "id": "p-stan-kroenke",
+   "name": "Stan Kroenke",
+   "type": "person",
+   "note": "Real estate developer and owner of Kroenke Sports & Entertainment teams in the US and UK."
+  },
+  {
+   "id": "la-rams",
+   "name": "Los Angeles Rams",
+   "type": "company",
+   "note": "NFL team.",
+   "sec": "media"
+  },
+  {
+   "id": "denver-nuggets",
+   "name": "Denver Nuggets",
+   "type": "company",
+   "note": "NBA team.",
+   "sec": "media"
+  },
+  {
+   "id": "colorado-avalanche",
+   "name": "Colorado Avalanche",
+   "type": "company",
+   "note": "NHL team.",
+   "sec": "media"
+  },
+  {
+   "id": "arsenal-fc",
+   "name": "Arsenal",
+   "type": "company",
+   "note": "English Premier League team.",
+   "sec": "media"
+  },
+  {
+   "id": "p-steven-a-cohen",
+   "name": "Steven A. Cohen",
+   "type": "person",
+   "note": "Founder of Point72 Asset Management and, earlier, SAC Capital; owner of the New York Mets."
+  },
+  {
+   "id": "point72",
+   "name": "Point72 Asset Management",
+   "type": "financial",
+   "note": "Hedge fund firm with about $58 billion in assets; took outside capital from 2018.",
+   "sec": "fin"
+  },
+  {
+   "id": "ny-mets",
+   "name": "New York Mets",
+   "type": "company",
+   "note": "MLB team.",
+   "sec": "media"
+  },
+  {
+   "id": "p-greg-brockman",
+   "name": "Greg Brockman",
+   "type": "person",
+   "note": "Cofounder and president of OpenAI; testified in 2026 that his stake is worth over $20 billion, about 2.5%–3%."
+  },
+  {
+   "id": "p-rupert-murdoch",
+   "name": "Rupert Murdoch",
+   "type": "person",
+   "note": "Built News Corp and Fox; chairman emeritus of both since November 2023."
+  },
+  {
+   "id": "lgc-holdco",
+   "name": "LGC Holdco, LLC",
+   "type": "trust",
+   "note": "Formed in September 2025 to buy out departing Murdoch Family Trust beneficiaries. Owned equally by trusts of Lachlan, Grace and Chloe Murdoch; run by Cruden 2, LLC, whose managing director Lachlan appoints."
+  },
+  {
+   "id": "p-ernest-garcia-ii",
+   "name": "Ernest Garcia II",
+   "type": "person",
+   "note": "Biggest Carvana shareholder; owns and runs used-car dealer DriveTime. Father of Carvana CEO Ernest Garcia III."
+  },
+  {
+   "id": "drivetime",
+   "name": "DriveTime Automotive",
+   "type": "company",
+   "note": "Used car retailer and lender based in Arizona.",
+   "sec": "retail"
+  },
+  {
+   "id": "p-diane-hendricks",
+   "name": "Diane Hendricks",
+   "type": "person",
+   "note": "Cofounded ABC Supply with her late husband Ken in 1982; chairs it."
+  },
+  {
+   "id": "abc-supply",
+   "name": "ABC Supply",
+   "type": "company",
+   "note": "Wholesale distributor of roofing, siding and windows, based in Beloit, Wisconsin.",
+   "sec": "retail",
+   "rev": 20.2,
+   "revSrc": "fb-diane-hendricks",
+   "revNote": "2025, Forbes"
+  },
+  {
+   "id": "p-jerry-jones",
+   "name": "Jerry Jones",
+   "type": "person",
+   "note": "Owner of the Dallas Cowboys since 1989; controlling shareholder of Comstock Resources."
+  },
+  {
+   "id": "dallas-cowboys",
+   "name": "Dallas Cowboys",
+   "type": "company",
+   "note": "NFL team.",
+   "sec": "media"
+  },
+  {
+   "id": "blue-star-exploration",
+   "name": "Blue Star Exploration Company",
+   "type": "financial",
+   "note": "Jones-owned general partner of Arkoma Drilling, Williston Drilling and JWJ BES, which hold his Comstock shares.",
+   "sec": "fin"
+  },
+  {
+   "id": "comstock-resources",
+   "name": "Comstock Resources",
+   "type": "company",
+   "note": "Natural gas producer in Frisco, Texas.",
+   "sec": "energy",
+   "rev": 2.22,
+   "revSrc": "crk10k",
+   "revNote": "2025",
+   "tk": "CRK",
+   "cik": "23194"
+  },
+  {
+   "id": "p-brett-adcock",
+   "name": "Brett Adcock",
+   "type": "person",
+   "note": "Founded humanoid robot maker Figure in 2022; earlier cofounded Archer Aviation."
+  },
+  {
+   "id": "p-dan-gilbert",
+   "name": "Dan Gilbert",
+   "type": "person",
+   "note": "Cofounded Rocket Mortgage in 1985; majority owner of the Cleveland Cavaliers."
+  },
+  {
+   "id": "rocket-companies",
+   "name": "Rocket Companies",
+   "type": "financial",
+   "note": "Mortgage lender (Rocket Mortgage). A controlled company: Gilbert’s Class L shares carry 57% of the vote.",
+   "sec": "fin",
+   "rev": 6.695,
+   "revSrc": "rkt10k",
+   "revNote": "2025, revenue net of interest expense",
+   "tk": "RKT",
+   "cik": "1805284"
+  },
+  {
+   "id": "cleveland-cavaliers",
+   "name": "Cleveland Cavaliers",
+   "type": "company",
+   "note": "NBA team.",
+   "sec": "media"
+  },
+  {
+   "id": "bedrock",
+   "name": "Bedrock",
+   "type": "company",
+   "note": "Detroit and Cleveland real estate firm founded by Dan Gilbert.",
+   "sec": "other"
+  },
+  {
+   "id": "p-douglas-leone",
+   "name": "Douglas Leone",
+   "type": "person",
+   "note": "Led Sequoia Capital from 1996 to 2022."
+  },
+  {
+   "id": "p-rick-cohen",
+   "name": "Rick Cohen",
+   "type": "person",
+   "note": "Owner and executive chairman of C&S Wholesale Grocers; founded Symbotic and is its chairman and CEO."
+  },
+  {
+   "id": "symbotic",
+   "name": "Symbotic",
+   "type": "company",
+   "note": "Warehouse automation firm whose biggest customer is Walmart.",
+   "sec": "ind",
+   "rev": 2.805,
+   "revSrc": "sym10k",
+   "revNote": "fiscal year to Sep 2026",
+   "tk": "SYM",
+   "cik": "1837240"
+  },
+  {
+   "id": "cs-wholesale-grocers",
+   "name": "C&S Wholesale Grocers",
+   "type": "company",
+   "note": "Largest US grocery wholesaler, started by the Cohen family in 1918.",
+   "sec": "retail",
+   "rev": 30,
+   "revSrc": "fb-rick-cohen",
+   "revNote": "annual, Forbes estimate"
+  },
+  {
+   "id": "p-stephen-ross",
+   "name": "Stephen Ross",
+   "type": "person",
+   "note": "Founded real estate developer Related Companies in 1972; owns the Miami Dolphins."
+  },
+  {
+   "id": "related-companies",
+   "name": "Related Companies",
+   "type": "company",
+   "note": "Real estate developer behind Hudson Yards in New York.",
+   "sec": "other"
+  },
+  {
+   "id": "miami-dolphins",
+   "name": "Miami Dolphins",
+   "type": "company",
+   "note": "NFL team.",
+   "sec": "media"
+  },
+  {
+   "id": "p-todd-graves",
+   "name": "Todd Graves",
+   "type": "person",
+   "note": "Founded chicken finger chain Raising Cane’s in 1996."
+  },
+  {
+   "id": "raising-canes",
+   "name": "Raising Cane’s",
+   "type": "company",
+   "note": "Fast food chain with about 900 locations in 42 states.",
+   "sec": "cons",
+   "rev": 5.7,
+   "revSrc": "fb-todd-graves",
+   "revNote": "system sales, Forbes"
+  },
+  {
+   "id": "p-donald-bren",
+   "name": "Donald Bren",
+   "type": "person",
+   "note": "Chairman and owner of the Irvine Company."
+  },
+  {
+   "id": "irvine-company",
+   "name": "Irvine Company",
+   "type": "company",
+   "note": "Owns 129 million square feet of real estate, mostly in Southern California, plus the MetLife Building in Manhattan.",
+   "sec": "other"
+  },
+  {
+   "id": "p-philip-anschutz",
+   "name": "Philip Anschutz",
+   "type": "person",
+   "note": "Investor in oil, railroads, telecom, real estate and entertainment; owns Anschutz Entertainment Group."
+  },
+  {
+   "id": "aeg",
+   "name": "Anschutz Entertainment Group",
+   "type": "company",
+   "note": "Owns and operates more than 70 arenas and concert venues, including Crypto.com Arena.",
+   "sec": "media"
+  },
+  {
+   "id": "la-kings",
+   "name": "Los Angeles Kings",
+   "type": "company",
+   "note": "NHL team.",
+   "sec": "media"
+  },
+  {
+   "id": "p-harold-hamm",
+   "name": "Harold Hamm",
+   "type": "person",
+   "note": "Founded Continental Resources and took it private in 2022."
+  },
+  {
+   "id": "f-hamm",
+   "name": "Hamm family",
+   "type": "family",
+   "note": "Harold Hamm, certain family members and their affiliated entities."
+  },
+  {
+   "id": "continental-resources",
+   "name": "Continental Resources",
+   "type": "company",
+   "note": "Oil and gas producer in Oklahoma City, private since November 2022.",
+   "sec": "energy"
+  },
+  {
+   "id": "p-edwin-chen",
+   "name": "Edwin Chen",
+   "type": "person",
+   "note": "Founded AI data-labeling firm Surge AI in 2020 and is its CEO."
+  },
+  {
+   "id": "surge-ai",
+   "name": "Surge AI",
+   "type": "company",
+   "note": "Labels data for training AI models; says it has raised no outside funding.",
+   "sec": "tech",
+   "rev": 1.2,
+   "revSrc": "fb-edwin-chen",
+   "revNote": "2024, Forbes"
+  },
+  {
+   "id": "p-eric-smidt",
+   "name": "Eric Smidt",
+   "type": "person",
+   "note": "CEO and sole owner of Harbor Freight Tools since 1999."
+  },
+  {
+   "id": "harbor-freight",
+   "name": "Harbor Freight Tools",
+   "type": "company",
+   "note": "Tool retailer with over 1,600 stores.",
+   "sec": "retail",
+   "rev": 9.5,
+   "revSrc": "fb-eric-smidt",
+   "revNote": "sales, Forbes"
+  },
+  {
+   "id": "p-george-kaiser",
+   "name": "George Kaiser",
+   "type": "person",
+   "note": "Runs Kaiser-Francis Oil; bought the Bank of Oklahoma in 1991 and chairs BOK Financial."
+  },
+  {
+   "id": "bok-financial",
+   "name": "BOK Financial",
+   "type": "financial",
+   "note": "Tulsa-based bank holding company (Bank of Oklahoma).",
+   "sec": "fin",
+   "tk": "BOKF",
+   "cik": "875357"
+  },
+  {
+   "id": "ee-holdings",
+   "name": "Excelerate Energy Holdings, LLC",
+   "type": "financial",
+   "note": "Kaiser’s vehicle holding all Class B shares of Excelerate Energy.",
+   "sec": "fin"
+  },
+  {
+   "id": "excelerate-energy",
+   "name": "Excelerate Energy",
+   "type": "company",
+   "note": "Floating LNG import terminals and LNG supply.",
+   "sec": "energy",
+   "rev": 1.228,
+   "revSrc": "ee10k",
+   "revNote": "2025",
+   "tk": "EE",
+   "cik": "1888447"
+  },
+  {
+   "id": "p-shahid-khan",
+   "name": "Shahid Khan",
+   "type": "person",
+   "note": "Owner of auto parts maker Flex-N-Gate, the Jacksonville Jaguars and Fulham FC."
+  },
+  {
+   "id": "flex-n-gate",
+   "name": "Flex-N-Gate",
+   "type": "company",
+   "note": "Auto parts supplier with 76 plants worldwide, based in Urbana, Illinois.",
+   "sec": "ind"
+  },
+  {
+   "id": "jacksonville-jaguars",
+   "name": "Jacksonville Jaguars",
+   "type": "company",
+   "note": "NFL team.",
+   "sec": "media"
+  },
+  {
+   "id": "fulham-fc",
+   "name": "Fulham FC",
+   "type": "company",
+   "note": "English football club.",
+   "sec": "media"
+  },
+  {
+   "id": "p-peter-mallouk",
+   "name": "Peter Mallouk",
+   "type": "person",
+   "note": "CEO of wealth manager Creative Planning, which he bought in 2004."
+  },
+  {
+   "id": "creative-planning",
+   "name": "Creative Planning",
+   "type": "financial",
+   "note": "Wealth management firm in Overland Park, Kansas, with $780 billion under management or advisement.",
+   "sec": "fin"
+  },
+  {
+   "id": "p-robert-kraft",
+   "name": "Robert Kraft",
+   "type": "person",
+   "note": "Chairman and CEO of The Kraft Group; bought the New England Patriots in 1994."
+  },
+  {
+   "id": "kraft-group",
+   "name": "The Kraft Group",
+   "type": "company",
+   "note": "Kraft family holding company: paper and packaging, sports teams and real estate.",
+   "sec": "other"
+  },
+  {
+   "id": "ne-patriots",
+   "name": "New England Patriots",
+   "type": "company",
+   "note": "NFL team.",
+   "sec": "media"
+  },
+  {
+   "id": "emerson-collective",
+   "name": "Emerson Collective",
+   "type": "financial",
+   "note": "Impact investing, philanthropy and advocacy firm; owns part of The Atlantic.",
+   "sec": "fin"
+  },
+  {
+   "id": "p-leon-black",
+   "name": "Leon Black",
+   "type": "person",
+   "note": "Cofounded Apollo Global Management in 1990; stepped down as CEO and chairman in 2021."
+  },
+  {
+   "id": "p-josh-harris",
+   "name": "Josh Harris",
+   "type": "person",
+   "note": "Cofounded Apollo in 1990; founded investment firm 26North after leaving in 2022; managing partner of the Washington Commanders."
+  },
+  {
+   "id": "washington-commanders",
+   "name": "Washington Commanders",
+   "type": "company",
+   "note": "NFL team.",
+   "sec": "media"
+  },
+  {
+   "id": "hbse",
+   "name": "Harris Blitzer Sports & Entertainment",
+   "type": "company",
+   "note": "Owns the Philadelphia 76ers and New Jersey Devils.",
+   "sec": "media"
+  },
+  {
+   "id": "p-ken-fisher",
+   "name": "Ken Fisher",
+   "type": "person",
+   "note": "Founded Fisher Investments in 1979; executive chairman and co-CIO."
+  },
+  {
+   "id": "fisher-investments",
+   "name": "Fisher Investments",
+   "type": "financial",
+   "note": "Money manager with more than $441 billion under management.",
+   "sec": "fin"
+  },
+  {
+   "id": "p-george-roberts",
+   "name": "George Roberts",
+   "type": "person",
+   "note": "Cofounded KKR in 1976; executive co-chair."
+  },
+  {
+   "id": "p-henry-kravis",
+   "name": "Henry Kravis",
+   "type": "person",
+   "note": "Cofounded KKR in 1976; executive co-chair."
+  },
+  {
+   "id": "p-charles-schwab",
+   "name": "Charles R. Schwab",
+   "type": "person",
+   "note": "Founded the brokerage that bears his name in 1971; co-chairman."
+  },
+  {
+   "id": "p-jeffery-hildebrand",
+   "name": "Jeffery Hildebrand",
+   "type": "person",
+   "note": "Cofounded Hilcorp Energy in 1990 and later bought out his partner."
+  },
+  {
+   "id": "hilcorp",
+   "name": "Hilcorp Energy",
+   "type": "company",
+   "note": "Private oil and gas producer, more than 400,000 barrels a day.",
+   "sec": "energy"
+  },
+  {
+   "id": "p-robert-duggan",
+   "name": "Robert Duggan",
+   "type": "person",
+   "note": "Co-CEO and largest shareholder of Summit Therapeutics; earlier ran Pharmacyclics."
+  },
+  {
+   "id": "summit-therapeutics",
+   "name": "Summit Therapeutics",
+   "type": "company",
+   "note": "Oncology drug developer.",
+   "sec": "health",
+   "tk": "SMMT",
+   "cik": "1599298"
+  },
+  {
+   "id": "p-brad-jacobs",
+   "name": "Brad Jacobs",
+   "type": "person",
+   "note": "Founder of United Rentals and XPO; chairman and CEO of QXO."
+  },
+  {
+   "id": "jacobs-private-equity-ii",
+   "name": "Jacobs Private Equity II, LLC",
+   "type": "financial",
+   "note": "Brad Jacobs’s investment vehicle; holds QXO convertible preferred stock and warrants.",
+   "sec": "fin"
+  },
+  {
+   "id": "qxo",
+   "name": "QXO",
+   "type": "company",
+   "note": "Building products distributor, chiefly roofing.",
+   "sec": "retail",
+   "rev": 6.842,
+   "revSrc": "qxo10k",
+   "revNote": "2025",
+   "tk": "QXO",
+   "cik": "1236275"
+  },
+  {
+   "id": "p-arthur-blank",
+   "name": "Arthur Blank",
+   "type": "person",
+   "note": "Cofounded Home Depot in 1978; owner of the Atlanta Falcons."
+  },
+  {
+   "id": "atlanta-falcons",
+   "name": "Atlanta Falcons",
+   "type": "company",
+   "note": "NFL team.",
+   "sec": "media"
+  },
+  {
+   "id": "p-dan-friedkin",
+   "name": "Dan Friedkin",
+   "type": "person",
+   "note": "Owner and CEO of The Friedkin Group and Gulf States Toyota."
+  },
+  {
+   "id": "friedkin-group",
+   "name": "The Friedkin Group",
+   "type": "company",
+   "note": "Houston holding company: Toyota distribution, Auberge Resorts, film studio NEON and sports teams.",
+   "sec": "other"
+  },
+  {
+   "id": "gulf-states-toyota",
+   "name": "Gulf States Toyota",
+   "type": "company",
+   "note": "Distributes Toyota vehicles in Texas, Arkansas, Louisiana, Mississippi and Oklahoma.",
+   "sec": "retail"
+  },
+  {
+   "id": "everton-fc",
+   "name": "Everton FC",
+   "type": "company",
+   "note": "English football club.",
+   "sec": "media"
+  },
+  {
+   "id": "fertitta-entertainment",
+   "name": "Fertitta Entertainment",
+   "type": "company",
+   "note": "Restaurants (Landry’s, Mastro’s), hotels and Golden Nugget casinos.",
+   "sec": "media"
+  },
+  {
+   "id": "houston-rockets",
+   "name": "Houston Rockets",
+   "type": "company",
+   "note": "NBA team.",
+   "sec": "media"
+  },
+  {
+   "id": "p-andrew-beal",
+   "name": "Andrew Beal",
+   "type": "person",
+   "note": "Founder and owner of Beal Financial, parent of Beal Bank."
+  },
+  {
+   "id": "beal-financial",
+   "name": "Beal Financial",
+   "type": "financial",
+   "note": "Texas bank holding company (Beal Bank), assets over $22 billion.",
+   "sec": "fin"
+  },
+  {
+   "id": "p-john-paulson",
+   "name": "John Paulson",
+   "type": "person",
+   "note": "Founded Paulson & Co. in 1994; converted it to a family office in 2020."
+  },
+  {
+   "id": "paulson-co",
+   "name": "Paulson & Co.",
+   "type": "financial",
+   "note": "Former hedge fund, now John Paulson’s family office.",
+   "sec": "fin"
+  },
+  {
+   "id": "p-david-steward",
+   "name": "David Steward",
+   "type": "person",
+   "note": "Cofounded IT provider World Wide Technology in 1990 and chairs it."
+  },
+  {
+   "id": "world-wide-technology",
+   "name": "World Wide Technology",
+   "type": "company",
+   "note": "IT services and hardware provider in St. Louis.",
+   "sec": "tech",
+   "rev": 20,
+   "revSrc": "fb-david-steward",
+   "revNote": "sales, Forbes"
+  },
+  {
+   "id": "p-jimmy-haslam",
+   "name": "Jimmy Haslam",
+   "type": "person",
+   "note": "Former chairman of Pilot Flying J, which his family sold to Berkshire Hathaway by 2024; owner of the Cleveland Browns."
+  },
+  {
+   "id": "cleveland-browns",
+   "name": "Cleveland Browns",
+   "type": "company",
+   "note": "NFL team.",
+   "sec": "media"
+  },
+  {
+   "id": "p-terry-pegula",
+   "name": "Terry Pegula",
+   "type": "person",
+   "note": "Founded natural gas producer East Resources; owns the Buffalo Bills and Buffalo Sabres."
+  },
+  {
+   "id": "buffalo-bills",
+   "name": "Buffalo Bills",
+   "type": "company",
+   "note": "NFL team.",
+   "sec": "media"
+  },
+  {
+   "id": "buffalo-sabres",
+   "name": "Buffalo Sabres",
+   "type": "company",
+   "note": "NHL team.",
+   "sec": "media"
+  },
+  {
+   "id": "p-dustin-moskovitz",
+   "name": "Dustin Moskovitz",
+   "type": "person",
+   "note": "Facebook cofounder; cofounded Asana and was its CEO until 2025."
+  },
+  {
+   "id": "asana",
+   "name": "Asana",
+   "type": "company",
+   "note": "Work management software.",
+   "sec": "tech",
+   "rev": 0.791,
+   "revSrc": "asan10k",
+   "revNote": "fiscal year to Jan 31, 2026",
+   "tk": "ASAN",
+   "cik": "1477720"
+  },
+  {
+   "id": "boring-company",
+   "name": "The Boring Company",
+   "type": "company",
+   "note": "Tunneling company founded by Elon Musk.",
+   "sec": "ind"
+  },
+  {
+   "id": "washington-post",
+   "name": "The Washington Post",
+   "type": "company",
+   "note": "Newspaper bought by Jeff Bezos in 2013.",
+   "sec": "media"
+  },
+  {
+   "id": "dfo-management",
+   "name": "DFO Management",
+   "type": "financial",
+   "note": "Michael Dell’s private investment firm; holds hotels and corporate credit.",
+   "sec": "fin"
+  }
+ ],
+ "links": [
+  {
+   "from": "p-steve-ballmer",
+   "to": "la-clippers",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-steve-ballmer",
+   "basis": "2026",
+   "note": "Owner since 2014"
+  },
+  {
+   "from": "p-thomas-peterffy",
+   "to": "ibg-holdings",
+   "kind": "shares",
+   "pct": 91.6,
+   "maj": false,
+   "src": "ibkrpx",
+   "basis": "Mar 2026 proxy",
+   "note": "With his affiliates; he owns all voting membership interests in Holdings"
+  },
+  {
+   "from": "ibg-holdings",
+   "to": "interactive-brokers",
+   "kind": "votes",
+   "pct": 73.7,
+   "maj": false,
+   "src": "ibkrpx",
+   "basis": "Mar 9, 2026",
+   "note": "Holdings owns about 73.7% of IBG LLC; its Class B shares vote that interest as if converted, and Peterffy votes them"
+  },
+  {
+   "from": "davidkochfam",
+   "to": "bse-global",
+   "kind": "shares",
+   "pct": 15,
+   "maj": false,
+   "src": "fb-julia-koch",
+   "basis": "2024",
+   "note": "Julia Koch and her three children paid nearly $700 million for 15% in 2024"
+  },
+  {
+   "from": "davidkochfam",
+   "to": "ny-giants",
+   "kind": "shares",
+   "pct": 10,
+   "maj": false,
+   "src": "fb-julia-koch",
+   "basis": "2025",
+   "note": "Acquired 10% in 2025 at a valuation above $10 billion"
+  },
+  {
+   "from": "p-jeff-yass",
+   "to": "f-susquehanna",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fb-jeff-yass",
+   "basis": "2026",
+   "note": "Cofounder; ownership share not published"
+  },
+  {
+   "from": "p-arthur-dantchik",
+   "to": "f-susquehanna",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fb-arthur-dantchik",
+   "basis": "2026",
+   "note": "Cofounder; ownership share not published"
+  },
+  {
+   "from": "f-susquehanna",
+   "to": "bytedance",
+   "kind": "shares",
+   "pct": 15,
+   "maj": false,
+   "src": "fortuneyass",
+   "basis": "Mar 2024",
+   "note": "Held through SIG China, the venture arm Yass set up; invested in 2012"
+  },
+  {
+   "from": "p-ken-griffin",
+   "to": "citadel",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fb-ken-griffin",
+   "basis": "2026",
+   "note": "Founder and CEO; ownership share not published"
+  },
+  {
+   "from": "p-ken-griffin",
+   "to": "citadel-securities",
+   "kind": "shares",
+   "pct": 80,
+   "maj": false,
+   "src": "bigriffin",
+   "basis": "Jan 2022",
+   "note": "Bloomberg estimate after Sequoia and Paradigm bought a stake"
+  },
+  {
+   "from": "p-stephen-schwarzman",
+   "to": "blackstone",
+   "kind": "shares",
+   "pct": 19.7,
+   "maj": false,
+   "src": "bx10k",
+   "basis": "Feb 20, 2026",
+   "note": "231.9 million Blackstone Holdings partnership units, 52.2% of units; about 19.7% of all shares and units combined (1.177 billion at Dec 31, 2025), computed from the 10-K"
+  },
+  {
+   "from": "p-stephen-schwarzman",
+   "to": "bx-group-management",
+   "kind": "votes",
+   "pct": null,
+   "maj": true,
+   "src": "bx10k",
+   "basis": "Feb 2026",
+   "note": "Controls the entity"
+  },
+  {
+   "from": "bx-group-management",
+   "to": "blackstone",
+   "kind": "votes",
+   "pct": null,
+   "maj": true,
+   "src": "bx10k",
+   "basis": "Feb 2026",
+   "note": "Series II preferred holder has over 50% of the vote for directors, making Blackstone a controlled company"
+  },
+  {
+   "from": "p-abigail-johnson",
+   "to": "fidelity",
+   "kind": "shares",
+   "pct": 29,
+   "maj": false,
+   "src": "fb-abigail-johnson",
+   "basis": "Forbes estimate, Sep 2026"
+  },
+  {
+   "from": "p-edward-johnson-iv",
+   "to": "fidelity",
+   "kind": "shares",
+   "pct": 10,
+   "maj": false,
+   "src": "fb-edward-johnson-iv",
+   "basis": "Forbes estimate, Sep 2026",
+   "note": "Stake in FMR"
+  },
+  {
+   "from": "p-elizabeth-johnson",
+   "to": "fidelity",
+   "kind": "shares",
+   "pct": 10,
+   "maj": false,
+   "src": "fb-elizabeth-johnson",
+   "basis": "Forbes estimate, Sep 2026"
+  },
+  {
+   "from": "p-eric-schmidt",
+   "to": "relativity-space",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "tcschmidt",
+   "basis": "Mar 2025",
+   "note": "Took a controlling stake and became CEO"
+  },
+  {
+   "from": "p-eric-schmidt",
+   "to": "f-d-e-shaw-and-co",
+   "kind": "shares",
+   "pct": 20,
+   "maj": false,
+   "src": "fb-eric-schmidt",
+   "basis": "May 2015",
+   "note": "Bought by his family investment vehicle"
+  },
+  {
+   "from": "p-peter-thiel",
+   "to": "founders-fund",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fb-peter-thiel",
+   "basis": "2026",
+   "note": "Cofounder and general partner"
+  },
+  {
+   "from": "p-len-blavatnik",
+   "to": "access-industries",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "lybpx",
+   "basis": "Apr 2026",
+   "note": "LyondellBasell’s proxy states that Blavatnik controls Access Industries"
+  },
+  {
+   "from": "access-industries",
+   "to": "warner-music-group",
+   "kind": "shares",
+   "pct": 71.7,
+   "maj": false,
+   "src": "wmgpx",
+   "basis": "Jan 6, 2026",
+   "note": "374.5 million Class B shares held by Blavatnik-controlled entities, mainly AI Entertainment Holdings; share of all common stock computed from the proxy"
+  },
+  {
+   "from": "access-industries",
+   "to": "warner-music-group",
+   "kind": "votes",
+   "pct": 97.9,
+   "maj": false,
+   "src": "wmgpx",
+   "basis": "Jan 6, 2026",
+   "note": "Class B has 20 votes per share; voting share computed from proxy share counts"
+  },
+  {
+   "from": "access-industries",
+   "to": "lyondellbasell",
+   "kind": "shares",
+   "pct": 20.0,
+   "maj": false,
+   "src": "lybpx",
+   "basis": "Apr 1, 2026"
+  },
+  {
+   "from": "p-melinda-french-gates",
+   "to": "pivotal-ventures",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-melinda-french-gates",
+   "basis": "2026",
+   "note": "Founder"
+  },
+  {
+   "from": "p-henry-samueli",
+   "to": "anaheim-ducks",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-henry-samueli",
+   "basis": "2005",
+   "note": "Bought with his wife Susan for $70 million in 2005"
+  },
+  {
+   "from": "f-frist",
+   "to": "hca-healthcare",
+   "kind": "shares",
+   "pct": 32,
+   "maj": false,
+   "src": "hcapx",
+   "basis": "Feb 23, 2026",
+   "note": "Frist Group; includes Frisco Holding II with 17.4%"
+  },
+  {
+   "from": "p-miriam-adelson",
+   "to": "las-vegas-sands",
+   "kind": "shares",
+   "pct": 51.4,
+   "maj": false,
+   "src": "lvspx",
+   "basis": "Mar 16, 2026",
+   "note": "With Irwin Chafetz and two Sheldon G. Adelson 2007 trusts, part of a group holding 58.2%"
+  },
+  {
+   "from": "p-miriam-adelson",
+   "to": "dallas-mavericks",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-miriam-adelson",
+   "basis": "2023",
+   "note": "Bought a majority stake from Mark Cuban in 2023"
+  },
+  {
+   "from": "p-david-sun",
+   "to": "kingston-technology",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fb-david-sun",
+   "basis": "2026",
+   "note": "Cofounder; ownership split not published"
+  },
+  {
+   "from": "p-john-tu",
+   "to": "kingston-technology",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fb-john-tu",
+   "basis": "2026",
+   "note": "Cofounder; ownership split not published"
+  },
+  {
+   "from": "p-lyndal-stephens-greth",
+   "to": "sgf-fang-holdings",
+   "kind": "votes",
+   "pct": null,
+   "maj": true,
+   "src": "fangpx",
+   "basis": "Mar 2026",
+   "note": "Reports voting and dispositive power over its Diamondback shares"
+  },
+  {
+   "from": "sgf-fang-holdings",
+   "to": "diamondback-energy",
+   "kind": "shares",
+   "pct": 29.87,
+   "maj": false,
+   "src": "fangpx",
+   "basis": "Mar 30, 2026"
+  },
+  {
+   "from": "p-robert-pera",
+   "to": "ubiquiti",
+   "kind": "shares",
+   "pct": 93,
+   "maj": false,
+   "src": "uipx",
+   "basis": "Oct 16, 2026"
+  },
+  {
+   "from": "p-robert-pera",
+   "to": "memphis-grizzlies",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-robert-pera",
+   "basis": "2012",
+   "note": "Bought the team in 2012"
+  },
+  {
+   "from": "p-david-tepper",
+   "to": "f-appaloosa",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fb-david-tepper",
+   "basis": "2026",
+   "note": "Founder; most of its $17 billion is his own capital"
+  },
+  {
+   "from": "p-david-tepper",
+   "to": "carolina-panthers",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-david-tepper",
+   "basis": "2018",
+   "note": "Bought for $2.3 billion in 2018"
+  },
+  {
+   "from": "p-israel-englander",
+   "to": "f-millennium-management",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fb-israel-englander",
+   "basis": "2026",
+   "note": "Founder; ownership share not published"
+  },
+  {
+   "from": "p-stan-kroenke",
+   "to": "la-rams",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-stanley-kroenke",
+   "basis": "2026",
+   "note": "Owner"
+  },
+  {
+   "from": "p-stan-kroenke",
+   "to": "denver-nuggets",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-stanley-kroenke",
+   "basis": "2026",
+   "note": "Owner"
+  },
+  {
+   "from": "p-stan-kroenke",
+   "to": "colorado-avalanche",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-stanley-kroenke",
+   "basis": "2026",
+   "note": "Owner"
+  },
+  {
+   "from": "p-stan-kroenke",
+   "to": "arsenal-fc",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-stanley-kroenke",
+   "basis": "2026",
+   "note": "Owner"
+  },
+  {
+   "from": "p-steven-a-cohen",
+   "to": "point72",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fb-steve-cohen",
+   "basis": "2026",
+   "note": "Founder; ownership share not published"
+  },
+  {
+   "from": "p-steven-a-cohen",
+   "to": "ny-mets",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-steve-cohen",
+   "basis": "2020",
+   "note": "Bought for $2.4 billion in 2020"
+  },
+  {
+   "from": "p-lachlan-murdoch",
+   "to": "lgc-holdco",
+   "kind": "votes",
+   "pct": null,
+   "maj": true,
+   "src": "foxpx",
+   "basis": "Sep 2026",
+   "note": "Appoints and can replace the managing director who votes its shares"
+  },
+  {
+   "from": "lgc-holdco",
+   "to": "fox-corporation",
+   "kind": "votes",
+   "pct": 38.76,
+   "maj": false,
+   "src": "foxpx",
+   "basis": "Jun 16, 2026",
+   "note": "Of Class B, Fox’s only voting stock"
+  },
+  {
+   "from": "lgc-holdco",
+   "to": "news-corp",
+   "kind": "votes",
+   "pct": 34.8,
+   "maj": false,
+   "src": "nwspx",
+   "basis": "2026 proxy",
+   "note": "Of Class B, News Corp’s only voting stock"
+  },
+  {
+   "from": "p-ernest-garcia-ii",
+   "to": "carvana",
+   "kind": "votes",
+   "pct": 50,
+   "maj": false,
+   "src": "cvnapx",
+   "basis": "Mar 10, 2026",
+   "note": "Holds 56% of Class B, which has 10 votes per share while the Garcias hold 25%+"
+  },
+  {
+   "from": "p-ernest-garcia-ii",
+   "to": "drivetime",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-ernest-garcia-ii",
+   "basis": "2026",
+   "note": "Owns and runs it"
+  },
+  {
+   "from": "p-diane-hendricks",
+   "to": "abc-supply",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-diane-hendricks",
+   "basis": "2026",
+   "note": "Owns and chairs it"
+  },
+  {
+   "from": "p-jerry-jones",
+   "to": "dallas-cowboys",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-jerry-jones",
+   "basis": "1989",
+   "note": "Bought for $150 million in 1989"
+  },
+  {
+   "from": "p-jerry-jones",
+   "to": "blue-star-exploration",
+   "kind": "shares",
+   "pct": 100,
+   "maj": false,
+   "src": "crkpx",
+   "basis": "Apr 2026",
+   "note": "Director and sole shareholder"
+  },
+  {
+   "from": "blue-star-exploration",
+   "to": "comstock-resources",
+   "kind": "shares",
+   "pct": 70.9,
+   "maj": false,
+   "src": "crkpx",
+   "basis": "Apr 7, 2026",
+   "note": "Through Arkoma Drilling, Williston Drilling and JWJ BES; they name 5 of 9 directors"
+  },
+  {
+   "from": "p-brett-adcock",
+   "to": "figure-ai",
+   "kind": "shares",
+   "pct": 50,
+   "maj": false,
+   "src": "fb-brett-adcock",
+   "basis": "Forbes estimate, Sep 2026"
+  },
+  {
+   "from": "p-dan-gilbert",
+   "to": "rocket-companies",
+   "kind": "votes",
+   "pct": 57.2,
+   "maj": false,
+   "src": "rktpx",
+   "basis": "Apr 15, 2026",
+   "note": "87.6% of Class L, held in his trusts plus shares of others bound by voting agreements with him"
+  },
+  {
+   "from": "p-dan-gilbert",
+   "to": "cleveland-cavaliers",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "rktpx",
+   "basis": "2026",
+   "note": "Majority shareholder"
+  },
+  {
+   "from": "p-dan-gilbert",
+   "to": "bedrock",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "rktpx",
+   "basis": "2026",
+   "note": "Founder and majority shareholder"
+  },
+  {
+   "from": "p-rick-cohen",
+   "to": "symbotic",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-rick-cohen",
+   "basis": "2026",
+   "note": "Forbes calls him majority owner; the proxy lists Cohen family trusts, e.g. 31.6% under trustee David Ladensohn, as of Jan 2026"
+  },
+  {
+   "from": "p-rick-cohen",
+   "to": "cs-wholesale-grocers",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-rick-cohen",
+   "basis": "2026",
+   "note": "Owner"
+  },
+  {
+   "from": "p-stephen-ross",
+   "to": "related-companies",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fb-stephen-ross",
+   "basis": "2026",
+   "note": "Founder; ownership share not published"
+  },
+  {
+   "from": "p-stephen-ross",
+   "to": "miami-dolphins",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-stephen-ross",
+   "basis": "2026",
+   "note": "Owner; sold 1% to Lin Bin in April 2026"
+  },
+  {
+   "from": "p-todd-graves",
+   "to": "raising-canes",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fb-todd-graves",
+   "basis": "2026",
+   "note": "Founder; ownership share not published"
+  },
+  {
+   "from": "p-donald-bren",
+   "to": "irvine-company",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-donald-bren",
+   "basis": "2026",
+   "note": "Owner"
+  },
+  {
+   "from": "p-philip-anschutz",
+   "to": "aeg",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-philip-anschutz",
+   "basis": "2026",
+   "note": "Owner"
+  },
+  {
+   "from": "p-philip-anschutz",
+   "to": "la-kings",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-philip-anschutz",
+   "basis": "2026",
+   "note": "Majority owner"
+  },
+  {
+   "from": "f-hamm",
+   "to": "continental-resources",
+   "kind": "shares",
+   "pct": 100,
+   "maj": false,
+   "src": "clr10k",
+   "basis": "Nov 2022",
+   "note": "Wholly owned after the 2022 tender offer and merger"
+  },
+  {
+   "from": "p-edwin-chen",
+   "to": "surge-ai",
+   "kind": "shares",
+   "pct": 75,
+   "maj": false,
+   "src": "fb-edwin-chen",
+   "basis": "Forbes estimate, Sep 2026"
+  },
+  {
+   "from": "p-eric-smidt",
+   "to": "harbor-freight",
+   "kind": "shares",
+   "pct": 100,
+   "maj": false,
+   "src": "fb-eric-smidt",
+   "basis": "2026",
+   "note": "Sole owner since 1999"
+  },
+  {
+   "from": "p-antonio-gracias",
+   "to": "valor-equity",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fb-antonio-gracias",
+   "basis": "2026",
+   "note": "Founder; ownership share not published"
+  },
+  {
+   "from": "p-joshua-kushner",
+   "to": "thrive-capital",
+   "kind": "shares",
+   "pct": 66,
+   "maj": false,
+   "src": "fb-josh-kushner",
+   "basis": "Forbes estimate, Sep 2026"
+  },
+  {
+   "from": "p-george-kaiser",
+   "to": "bok-financial",
+   "kind": "shares",
+   "pct": 62.5,
+   "maj": false,
+   "src": "bokfpx",
+   "basis": "2026 proxy"
+  },
+  {
+   "from": "p-george-kaiser",
+   "to": "ee-holdings",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "eepx",
+   "basis": "Apr 2026",
+   "note": "Controls Excelerate through his ownership of EE Holdings"
+  },
+  {
+   "from": "ee-holdings",
+   "to": "excelerate-energy",
+   "kind": "votes",
+   "pct": 71.89,
+   "maj": false,
+   "src": "eepx",
+   "basis": "Apr 7, 2026",
+   "note": "Holds 100% of Class B"
+  },
+  {
+   "from": "p-shahid-khan",
+   "to": "flex-n-gate",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-shahid-khan",
+   "basis": "2026",
+   "note": "Owner since buying it in 1980"
+  },
+  {
+   "from": "p-shahid-khan",
+   "to": "jacksonville-jaguars",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-shahid-khan",
+   "basis": "2012",
+   "note": "Bought in 2012"
+  },
+  {
+   "from": "p-shahid-khan",
+   "to": "fulham-fc",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-shahid-khan",
+   "basis": "2013",
+   "note": "Bought in 2013"
+  },
+  {
+   "from": "p-peter-mallouk",
+   "to": "creative-planning",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fb-peter-mallouk",
+   "basis": "2026",
+   "note": "Bought the firm in 2004; current stake not published"
+  },
+  {
+   "from": "p-robert-kraft",
+   "to": "kraft-group",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fb-robert-kraft",
+   "basis": "2026",
+   "note": "Holds a stake; size not published"
+  },
+  {
+   "from": "p-robert-kraft",
+   "to": "ne-patriots",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-robert-kraft",
+   "basis": "1994",
+   "note": "Bought for $172 million in 1994"
+  },
+  {
+   "from": "p-laurene-jobs",
+   "to": "emerson-collective",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-laurene-powell-jobs",
+   "basis": "2026",
+   "note": "Founder and president"
+  },
+  {
+   "from": "p-leon-black",
+   "to": "apollo-global-management",
+   "kind": "shares",
+   "pct": 6.6,
+   "maj": false,
+   "src": "apopx",
+   "basis": "2026 proxy"
+  },
+  {
+   "from": "p-josh-harris",
+   "to": "apollo-global-management",
+   "kind": "shares",
+   "pct": 6.0,
+   "maj": false,
+   "src": "apopx",
+   "basis": "2026 proxy"
+  },
+  {
+   "from": "p-josh-harris",
+   "to": "washington-commanders",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fb-josh-harris",
+   "basis": "2023",
+   "note": "Led the group that bought it for $6.05 billion; managing partner"
+  },
+  {
+   "from": "p-josh-harris",
+   "to": "hbse",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fb-josh-harris",
+   "basis": "2026",
+   "note": "Cofounder with David Blitzer"
+  },
+  {
+   "from": "p-ken-fisher",
+   "to": "fisher-investments",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-ken-fisher",
+   "basis": "Jan 2025",
+   "note": "Founder; sold a minority stake to Advent and ADIA in January 2025"
+  },
+  {
+   "from": "p-george-roberts",
+   "to": "o-kkr",
+   "kind": "shares",
+   "pct": 9.41,
+   "maj": false,
+   "src": "kkrpx",
+   "basis": "Feb 2026 statement"
+  },
+  {
+   "from": "p-henry-kravis",
+   "to": "o-kkr",
+   "kind": "shares",
+   "pct": 9.11,
+   "maj": false,
+   "src": "kkrpx",
+   "basis": "Feb 2026 statement"
+  },
+  {
+   "from": "p-charles-schwab",
+   "to": "o-charles-schwab",
+   "kind": "shares",
+   "pct": 5.9,
+   "maj": false,
+   "src": "schwpx",
+   "basis": "2026 proxy"
+  },
+  {
+   "from": "p-jeffery-hildebrand",
+   "to": "hilcorp",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-jeffery-hildebrand",
+   "basis": "2026",
+   "note": "Bought out his cofounder for $500 million"
+  },
+  {
+   "from": "p-michael-sabel",
+   "to": "f-vg-founders",
+   "kind": "votes",
+   "pct": null,
+   "maj": true,
+   "src": "vgpx",
+   "basis": "2026 proxy",
+   "note": "Shares beneficial ownership of all Class B (97.5% of votes) with Robert Pender"
+  },
+  {
+   "from": "p-robert-pender",
+   "to": "f-vg-founders",
+   "kind": "votes",
+   "pct": null,
+   "maj": true,
+   "src": "vgpx",
+   "basis": "2026 proxy",
+   "note": "Shares beneficial ownership of all Class B (97.5% of votes) with Michael Sabel"
+  },
+  {
+   "from": "p-robert-duggan",
+   "to": "summit-therapeutics",
+   "kind": "shares",
+   "pct": 71.8,
+   "maj": false,
+   "src": "smmtpx",
+   "basis": "2026 proxy"
+  },
+  {
+   "from": "p-brad-jacobs",
+   "to": "jacobs-private-equity-ii",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "qxopx",
+   "basis": "2026 proxy",
+   "note": "Managing member"
+  },
+  {
+   "from": "jacobs-private-equity-ii",
+   "to": "qxo",
+   "kind": "shares",
+   "pct": 35.7,
+   "maj": false,
+   "src": "qxopx",
+   "basis": "Apr 2025 13D/A",
+   "note": "Counts common stock issuable on converting preferred and exercising warrants; JPE can designate 40% of the board"
+  },
+  {
+   "from": "p-arthur-blank",
+   "to": "atlanta-falcons",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-arthur-blank",
+   "basis": "2002",
+   "note": "Bought for $545 million in 2002"
+  },
+  {
+   "from": "p-richard-kinder",
+   "to": "kinder-morgan",
+   "kind": "shares",
+   "pct": 11.6,
+   "maj": false,
+   "src": "kmipx",
+   "basis": "Mar 16, 2026"
+  },
+  {
+   "from": "p-charles-ergen",
+   "to": "echostar",
+   "kind": "votes",
+   "pct": 90.3,
+   "maj": false,
+   "src": "satspx",
+   "basis": "Sep 4, 2026",
+   "note": "With Cantey Ergen and family trusts; 50.9% of Class A plus Class B"
+  },
+  {
+   "from": "p-dan-friedkin",
+   "to": "friedkin-group",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-dan-friedkin",
+   "basis": "2026",
+   "note": "Owner"
+  },
+  {
+   "from": "p-dan-friedkin",
+   "to": "gulf-states-toyota",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-dan-friedkin",
+   "basis": "2026",
+   "note": "Owner; his father started it in 1969"
+  },
+  {
+   "from": "friedkin-group",
+   "to": "everton-fc",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-dan-friedkin",
+   "basis": "2024",
+   "note": "Bought Farhad Moshiri’s majority stake in 2024"
+  },
+  {
+   "from": "p-tilman-fertitta",
+   "to": "fertitta-entertainment",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-tilman-fertitta",
+   "basis": "2026",
+   "note": "Owner"
+  },
+  {
+   "from": "p-tilman-fertitta",
+   "to": "houston-rockets",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-tilman-fertitta",
+   "basis": "2026",
+   "note": "Owner"
+  },
+  {
+   "from": "p-andrew-beal",
+   "to": "beal-financial",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-andrew-beal",
+   "basis": "2026",
+   "note": "Founder and owner"
+  },
+  {
+   "from": "p-john-paulson",
+   "to": "paulson-co",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-john-paulson",
+   "basis": "2020",
+   "note": "Founder; a family office since 2020"
+  },
+  {
+   "from": "p-david-steward",
+   "to": "world-wide-technology",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-david-steward",
+   "basis": "2026",
+   "note": "Majority owner"
+  },
+  {
+   "from": "p-jimmy-haslam",
+   "to": "cleveland-browns",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-jimmy-haslam",
+   "basis": "2012",
+   "note": "Majority owner since 2012"
+  },
+  {
+   "from": "p-terry-pegula",
+   "to": "buffalo-bills",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-terrence-pegula",
+   "basis": "2014",
+   "note": "Bought for $1.4 billion in 2014"
+  },
+  {
+   "from": "p-terry-pegula",
+   "to": "buffalo-sabres",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-terrence-pegula",
+   "basis": "2011",
+   "note": "Bought for $189 million in 2011"
+  },
+  {
+   "from": "p-dustin-moskovitz",
+   "to": "asana",
+   "kind": "votes",
+   "pct": 74.2,
+   "maj": false,
+   "src": "asanpx",
+   "basis": "2026 proxy",
+   "note": "38.6% of Class A and 87.0% of Class B"
+  },
+  {
+   "from": "p-elon-musk",
+   "to": "neuralink",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fb-elon-musk",
+   "basis": "2026",
+   "note": "Founder with a stake of undisclosed size"
+  },
+  {
+   "from": "p-elon-musk",
+   "to": "boring-company",
+   "kind": "shares",
+   "pct": null,
+   "maj": false,
+   "src": "fb-elon-musk",
+   "basis": "2026",
+   "note": "Founder with a stake of undisclosed size"
+  },
+  {
+   "from": "bezos",
+   "to": "blue-origin",
+   "kind": "shares",
+   "pct": 93,
+   "maj": false,
+   "src": "fb-jeff-bezos",
+   "basis": "Forbes estimate, Sep 2026"
+  },
+  {
+   "from": "bezos",
+   "to": "washington-post",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-jeff-bezos",
+   "basis": "2026",
+   "note": "Owner"
+  },
+  {
+   "from": "p-michael-dell",
+   "to": "dfo-management",
+   "kind": "shares",
+   "pct": null,
+   "maj": true,
+   "src": "fb-michael-dell",
+   "basis": "2026",
+   "note": "His private investment firm"
+  }
+ ],
+ "roles": [
+  {
+   "person": "p-steve-ballmer",
+   "org": "la-clippers",
+   "orgName": "Los Angeles Clippers",
+   "title": "Owner",
+   "src": "fb-steve-ballmer"
+  },
+  {
+   "person": "p-thomas-peterffy",
+   "org": "interactive-brokers",
+   "orgName": "Interactive Brokers Group",
+   "title": "Founder and Chairman",
+   "src": "fb-thomas-peterffy"
+  },
+  {
+   "person": "p-jeff-yass",
+   "org": "f-susquehanna",
+   "orgName": "Susquehanna International Group",
+   "title": "Cofounder",
+   "src": "fb-jeff-yass"
+  },
+  {
+   "person": "p-arthur-dantchik",
+   "org": "f-susquehanna",
+   "orgName": "Susquehanna International Group",
+   "title": "Cofounder and Managing Director",
+   "src": "fb-arthur-dantchik"
+  },
+  {
+   "person": "p-ken-griffin",
+   "org": "citadel",
+   "orgName": "Citadel",
+   "title": "Founder and CEO",
+   "src": "fb-ken-griffin"
+  },
+  {
+   "person": "p-stephen-schwarzman",
+   "org": "blackstone",
+   "orgName": "Blackstone",
+   "title": "Cofounder, Chairman and CEO",
+   "src": "fb-stephen-schwarzman"
+  },
+  {
+   "person": "p-abigail-johnson",
+   "org": "fidelity",
+   "orgName": "Fidelity Investments",
+   "title": "Chairman and CEO",
+   "src": "fb-abigail-johnson"
+  },
+  {
+   "person": "p-edward-johnson-iv",
+   "org": null,
+   "orgName": "Pembroke Real Estate",
+   "title": "President",
+   "src": "fb-edward-johnson-iv"
+  },
+  {
+   "person": "p-eric-schmidt",
+   "org": "relativity-space",
+   "orgName": "Relativity Space",
+   "title": "CEO",
+   "src": "tcschmidt"
+  },
+  {
+   "person": "p-peter-thiel",
+   "org": "founders-fund",
+   "orgName": "Founders Fund",
+   "title": "Cofounder and General Partner",
+   "src": "fb-peter-thiel"
+  },
+  {
+   "person": "p-len-blavatnik",
+   "org": "access-industries",
+   "orgName": "Access Industries",
+   "title": "Founder and Chairman",
+   "src": "wmgpx"
+  },
+  {
+   "person": "p-len-blavatnik",
+   "org": "warner-music-group",
+   "orgName": "Warner Music Group",
+   "title": "Director",
+   "src": "wmgpx"
+  },
+  {
+   "person": "p-melinda-french-gates",
+   "org": "pivotal-ventures",
+   "orgName": "Pivotal Ventures",
+   "title": "Founder",
+   "src": "fb-melinda-french-gates"
+  },
+  {
+   "person": "p-thomas-frist-jr",
+   "org": "hca-healthcare",
+   "orgName": "HCA Healthcare",
+   "title": "Founder",
+   "src": "hcapx"
+  },
+  {
+   "person": "p-david-sun",
+   "org": "kingston-technology",
+   "orgName": "Kingston Technology",
+   "title": "Cofounder and COO",
+   "src": "fb-david-sun"
+  },
+  {
+   "person": "p-john-tu",
+   "org": "kingston-technology",
+   "orgName": "Kingston Technology",
+   "title": "Cofounder and CEO",
+   "src": "fb-john-tu"
+  },
+  {
+   "person": "p-robert-pera",
+   "org": "ubiquiti",
+   "orgName": "Ubiquiti",
+   "title": "Founder, Chairman and CEO",
+   "src": "fb-robert-pera"
+  },
+  {
+   "person": "p-david-tepper",
+   "org": "f-appaloosa",
+   "orgName": "Appaloosa Management",
+   "title": "Founder and President",
+   "src": "fb-david-tepper"
+  },
+  {
+   "person": "p-israel-englander",
+   "org": "f-millennium-management",
+   "orgName": "Millennium Management",
+   "title": "Founder and CEO",
+   "src": "fb-israel-englander"
+  },
+  {
+   "person": "p-steven-a-cohen",
+   "org": "point72",
+   "orgName": "Point72 Asset Management",
+   "title": "Founder",
+   "src": "fb-steve-cohen"
+  },
+  {
+   "person": "p-greg-brockman",
+   "org": "openai",
+   "orgName": "OpenAI",
+   "title": "Cofounder and President",
+   "src": "fb-greg-brockman"
+  },
+  {
+   "person": "p-rupert-murdoch",
+   "org": "fox-corporation",
+   "orgName": "Fox Corporation",
+   "title": "Chairman Emeritus",
+   "src": "foxpx"
+  },
+  {
+   "person": "p-rupert-murdoch",
+   "org": "news-corp",
+   "orgName": "News Corp",
+   "title": "Chairman Emeritus",
+   "src": "nwspx"
+  },
+  {
+   "person": "p-diane-hendricks",
+   "org": "abc-supply",
+   "orgName": "ABC Supply",
+   "title": "Cofounder and Chairman",
+   "src": "fb-diane-hendricks"
+  },
+  {
+   "person": "p-jerry-jones",
+   "org": "dallas-cowboys",
+   "orgName": "Dallas Cowboys",
+   "title": "Owner, President and General Manager",
+   "src": "fb-jerry-jones"
+  },
+  {
+   "person": "p-brett-adcock",
+   "org": "figure-ai",
+   "orgName": "Figure AI",
+   "title": "Founder and CEO",
+   "src": "fb-brett-adcock"
+  },
+  {
+   "person": "p-dan-gilbert",
+   "org": "rocket-companies",
+   "orgName": "Rocket Companies",
+   "title": "Founder and Chairman",
+   "src": "rktpx"
+  },
+  {
+   "person": "p-john-doerr",
+   "org": "kleiner-perkins",
+   "orgName": "Kleiner Perkins",
+   "title": "Chairman",
+   "src": "fb-john-doerr"
+  },
+  {
+   "person": "p-douglas-leone",
+   "org": "f-sequoia",
+   "orgName": "Sequoia Capital",
+   "title": "Chairman",
+   "src": "fb-douglas-leone"
+  },
+  {
+   "person": "p-rick-cohen",
+   "org": "symbotic",
+   "orgName": "Symbotic",
+   "title": "Chairman and CEO",
+   "src": "sympx"
+  },
+  {
+   "person": "p-rick-cohen",
+   "org": "cs-wholesale-grocers",
+   "orgName": "C&S Wholesale Grocers",
+   "title": "Executive Chairman",
+   "src": "fb-rick-cohen"
+  },
+  {
+   "person": "p-stephen-ross",
+   "org": "related-companies",
+   "orgName": "Related Companies",
+   "title": "Founder and Chairman",
+   "src": "fb-stephen-ross"
+  },
+  {
+   "person": "p-todd-graves",
+   "org": "raising-canes",
+   "orgName": "Raising Cane’s",
+   "title": "Founder",
+   "src": "fb-todd-graves"
+  },
+  {
+   "person": "p-donald-bren",
+   "org": "irvine-company",
+   "orgName": "Irvine Company",
+   "title": "Chairman",
+   "src": "fb-donald-bren"
+  },
+  {
+   "person": "p-harold-hamm",
+   "org": "continental-resources",
+   "orgName": "Continental Resources",
+   "title": "Founder and Chairman Emeritus",
+   "src": "fb-harold-hamm"
+  },
+  {
+   "person": "p-edwin-chen",
+   "org": "surge-ai",
+   "orgName": "Surge AI",
+   "title": "Founder and CEO",
+   "src": "fb-edwin-chen"
+  },
+  {
+   "person": "p-eric-smidt",
+   "org": "harbor-freight",
+   "orgName": "Harbor Freight Tools",
+   "title": "CEO",
+   "src": "fb-eric-smidt"
+  },
+  {
+   "person": "p-antonio-gracias",
+   "org": "valor-equity",
+   "orgName": "Valor Equity Partners",
+   "title": "Founder, CEO and CIO",
+   "src": "fb-antonio-gracias"
+  },
+  {
+   "person": "p-joshua-kushner",
+   "org": "thrive-capital",
+   "orgName": "Thrive Capital",
+   "title": "Founder",
+   "src": "fb-josh-kushner"
+  },
+  {
+   "person": "p-george-kaiser",
+   "org": "bok-financial",
+   "orgName": "BOK Financial",
+   "title": "Chairman",
+   "src": "fb-george-kaiser"
+  },
+  {
+   "person": "p-peter-mallouk",
+   "org": "creative-planning",
+   "orgName": "Creative Planning",
+   "title": "CEO",
+   "src": "fb-peter-mallouk"
+  },
+  {
+   "person": "p-robert-kraft",
+   "org": "kraft-group",
+   "orgName": "The Kraft Group",
+   "title": "Chairman and CEO",
+   "src": "fb-robert-kraft"
+  },
+  {
+   "person": "p-laurene-jobs",
+   "org": "emerson-collective",
+   "orgName": "Emerson Collective",
+   "title": "Founder and President",
+   "src": "fb-laurene-powell-jobs"
+  },
+  {
+   "person": "p-josh-harris",
+   "org": "washington-commanders",
+   "orgName": "Washington Commanders",
+   "title": "Managing Partner",
+   "src": "fb-josh-harris"
+  },
+  {
+   "person": "p-ken-fisher",
+   "org": "fisher-investments",
+   "orgName": "Fisher Investments",
+   "title": "Executive Chairman and Co-CIO",
+   "src": "fb-ken-fisher"
+  },
+  {
+   "person": "p-george-roberts",
+   "org": "o-kkr",
+   "orgName": "KKR",
+   "title": "Cofounder and Executive Co-Chairman",
+   "src": "fb-george-roberts"
+  },
+  {
+   "person": "p-henry-kravis",
+   "org": "o-kkr",
+   "orgName": "KKR",
+   "title": "Cofounder and Executive Co-Chairman",
+   "src": "fb-henry-kravis"
+  },
+  {
+   "person": "p-charles-schwab",
+   "org": "o-charles-schwab",
+   "orgName": "Charles Schwab",
+   "title": "Founder and Co-Chairman",
+   "src": "fb-charles-schwab"
+  },
+  {
+   "person": "p-robert-duggan",
+   "org": "summit-therapeutics",
+   "orgName": "Summit Therapeutics",
+   "title": "Co-CEO",
+   "src": "fb-robert-duggan"
+  },
+  {
+   "person": "p-brad-jacobs",
+   "org": "qxo",
+   "orgName": "QXO",
+   "title": "Chairman and CEO",
+   "src": "fb-brad-jacobs"
+  },
+  {
+   "person": "p-arthur-blank",
+   "org": "atlanta-falcons",
+   "orgName": "Atlanta Falcons",
+   "title": "Chairman",
+   "src": "fb-arthur-blank"
+  },
+  {
+   "person": "p-richard-kinder",
+   "org": "kinder-morgan",
+   "orgName": "Kinder Morgan",
+   "title": "Cofounder and Executive Chairman",
+   "src": "fb-richard-kinder"
+  },
+  {
+   "person": "p-charles-ergen",
+   "org": "echostar",
+   "orgName": "EchoStar",
+   "title": "Cofounder and Chairman",
+   "src": "satspx"
+  },
+  {
+   "person": "p-dan-friedkin",
+   "org": "friedkin-group",
+   "orgName": "The Friedkin Group",
+   "title": "Owner and CEO",
+   "src": "fb-dan-friedkin"
+  },
+  {
+   "person": "p-tilman-fertitta",
+   "org": "fertitta-entertainment",
+   "orgName": "Fertitta Entertainment",
+   "title": "Chairman and CEO",
+   "src": "fb-tilman-fertitta"
+  },
+  {
+   "person": "p-david-steward",
+   "org": "world-wide-technology",
+   "orgName": "World Wide Technology",
+   "title": "Founder and Chairman",
+   "src": "fb-david-steward"
+  }
+ ],
+ "gaps": [
+  "Steve Ballmer: Microsoft stake about 4% at his 2014 retirement (Forbes); no current filing puts it at 5%+, so no Microsoft link recorded.",
+  "Eric Schmidt: Alphabet stake is below 5%; no link recorded. Name of the family vehicle holding the D. E. Shaw stake (reportedly Hillspire) not confirmed in a source read.",
+  "Access Industries stakes in Constellation Energy and DigitalOcean (named by Forbes) were not found at 5%+ in a filing read.",
+  "Henry Samueli and Henry Nicholas: Broadcom stakes are below 5%; no link recorded.",
+  "Symbotic: total Cohen family voting power is not stated in the proxy (trusts overlap across trustees); Forbes describes Rick Cohen as majority owner.",
+  "Tilman Fertitta: Forbes reports a May 2026 deal to buy Caesars Entertainment; closing status not confirmed, so no Caesars link added.",
+  "MacKenzie Scott: Forbes says she received a 4% Amazon stake in 2019 and has since given much away; below 5%, no link.",
+  "Jan Koum: his firm Newlands holds about 10 million Meta shares (Forbes), well under 5%; not added.",
+  "Ray Dalio: Forbes says he sold his full Bridgewater stake by 2025; not added.",
+  "Marilyn Simons & family (Renaissance Technologies): family ownership share of Renaissance not published; not traced.",
+  "Ken Griffin: his ownership share of Citadel (the hedge fund firm) is not published; Citadel Securities figure (about 80%) dates from Jan 2022.",
+  "Jeff Yass / Arthur Dantchik: their shares of Susquehanna are not published; the ByteDance stake (about 15%) is held via SIG China and dates from Mar 2024.",
+  "Pierre Omidyar, George Kurtz, Henry Nicholas, Leon Black (Apollo 6.6% added), Doug Leone: no other 5%+ public stakes found; Omidyar and Kurtz not added.",
+  "Phil Knight, Larry Ellison, Mars, Cargill-MacMillan, Reyes, Cathy, Menard, Walton and Koch families already traced; only Julia Koch family sports stakes added.",
+  "Laurene Powell Jobs: Disney and Apple holdings are below 5%; The Atlantic stake size not sourced.",
+  "Brett Adcock (50%), Edwin Chen (75%), Josh Kushner (66%), Abigail Johnson (29%), Edward Johnson IV and Elizabeth Johnson (10% each), Bezos in Blue Origin (93%) are Forbes estimates, not filings.",
+  "Sports team ownership percentages (Clippers, Mavericks, Rams, Mets, Cowboys etc.) are not published; recorded as maj:true from Forbes."
+ ]
+}
