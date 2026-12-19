@@ -471,7 +471,7 @@ const ctl=l=>l.kind==='brand'||((l.kind==='shares'||l.kind==='votes')&&(l.pct>D.
 const rank=(a,b)=>(ctl(b)-ctl(a))||((b.pct??-1)-(a.pct??-1));
 const owners=id=>(IN[id]||[]).slice().sort(rank);
 const holds=id=>(OUT[id]||[]).slice().sort(rank);
-function ult(id,seen=new Set()){if(seen.has(id))return[id];seen.add(id);const cs=(IN[id]||[]).filter(ctl);if(!cs.length)return[id];return[...new Set(cs.flatMap(l=>ult(l.from,seen)))]}
+function ult(id,seen=new Set()){if(seen.has(id))return[id];seen.add(id);const cs=(IN[id]||[]).filter(ctl);if(!cs.length)return[id];return[...new Set(cs.flatMap(l=>ult(l.from,new Set(seen))))]}
 function cat(id){const os=IN[id]||[];if(!os.some(l=>l.pct!=null||l.kind==='brand'))return'untraced';const u=ult(id).map(x=>E[x].type);for(const t of['state','family','person','trust'])if(u.includes(t))return t==='trust'?'family':t;return'widely'}
 const ln=id=>`<a href="${esc(pth(id))}">${esc(E[id].name)}</a>`;
 const the=id=>{const e=E[id];return (e.type==='family'||e.type==='crowd'||e.type==='trust'||(e.type==='state'&&!/’s /.test(e.name))?'the ':'')+ln(id)};
@@ -572,14 +572,14 @@ function verdict(id){const n=E[id],os=owners(id),cs=os.filter(ctl);
   if(n.type==='politician'){const p=n.pol,xs=MR[id]||[],tot=xs.reduce((s2,x)=>s2+x.a,0);return `${esc(p.now)}, ${PARTY[p.p]||'party not listed'}. PACs of ${xs.length} ${xs.length===1?'company':'companies'} on Worldview gave ${dol(tot)} to this campaign in the 2025–26 cycle${xs[0]?`, led by ${ln(xs[0].c)}`:''}.`}
   if(n.type==='person'&&!cs.length){const h=OUT[id]||[],cur=(RP[id]||[]).filter(r=>r.current);let t='';
     const cc=h.filter(ctl),st=h.filter(l=>!ctl(l)),pc=l=>l.pct!=null?` (${esc(l.pct)}% of its ${l.kind==='votes'?'votes':'shares'})`:'';
-    if(cc.length)t+=`Controls ${list(cc.map(l=>ln(l.to)+pc(l)))}. `;if(st.length)t+=`Holds stakes in ${list(st.map(l=>ln(l.to)+pc(l)))}. `;
+    {const sn=new Set();cc.splice(0,cc.length,...cc.filter(l=>!sn.has(l.to)&&sn.add(l.to)))}if(cc.length)t+=`Controls ${list(cc.map(l=>ln(l.to)+pc(l)))}. `;if(st.length)t+=`Holds stakes in ${list(st.map(l=>ln(l.to)+pc(l)))}. `;
     if(cur.length)t+=cur.map(r=>esc(r.title)+(r.org&&E[r.org]&&E[r.org].type==='family'?' of '+the(r.org):' at '+orgL(r))).join('; ')+'.';
     const gv=govOf(id);if(gv.length)t+=` Government: ${gv.map(r=>esc(r.title.replace(/^Former /,'former '))+', '+orgL(r)).join('; ')}.`;
     const ro=(RP[id]||[]).filter(r=>r.org&&E[r.org]&&E[r.org].type!=='family'),seenX=new Set();
     ro.forEach(a=>ro.forEach(b=>{if(a.org===b.org)return;const l=(OUT[a.org]||[]).find(x=>x.to===b.org&&x.pct!=null);if(!l||seenX.has(a.org+b.org))return;seenX.add(a.org+b.org);
       t+=` <span class="tie">Tie worth noticing: ${ln(a.org)}, where ${esc(n.name.split(' ').slice(-1)[0]==='III'?n.name.split(' ').slice(-2,-1)[0]:n.name.split(' ').slice(-1)[0])} ${a.current?'is':'was'} ${esc(a.title.replace(/^Former /,'').toLowerCase().replace(/\bceo\b/g,'CEO').replace(/\bcfo\b/g,'CFO'))}, holds ${esc(l.pct)}% of ${ln(b.org)}.</span>`}));
     if(t)return t}
-  if(cs.length){const d=cs.map(l=>l.from),u=ult(id),same=u.length===d.length&&u.every(x=>d.includes(x));
+  if(cs.length){const d=[...new Set(cs.map(l=>l.from))],u=ult(id),same=u.length===d.length&&u.every(x=>d.includes(x));
     let s=`${n.type==='brand'?'Owned':d.every(x=>E[x].type==='crowd')?'Owned collectively':'Controlled'} by ${list(d.map(the))}`;
     if(same){const t=E[u[0]].type;const mem=(IN[u[0]]||[]).filter(l=>l.pct==null&&l.kind==='votes'&&E[l.from].type==='person');if(mem.length>1)s+=`, whose members are ${list(mem.map(l=>ln(l.from)))}.`;else if(t==='company'||t==='financial')s+=(IN[u[0]]||[]).length?`. ${esc(E[u[0]].name)} itself has no controlling owner.`:`. Who owns ${esc(E[u[0]].name)} isn’t public or hasn’t been traced yet.`;else s+='.'}
     else s+=`, and ultimately by ${list(u.map(the))}.`;
